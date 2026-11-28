@@ -1,0 +1,85 @@
+title = "Just What I Need He Gives"
+copyrights = [
+  "Lyrics: James Rowe, 1918 (public domain)",
+  "Music: A. J. Showalter, 1918 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 9
+time_sig_denominator = 8
+tempo_bpm = 90
+verse_count = 4
+phrase_breaks = ["4:72", "8:72", "12:72"]
+optional_phrase_breaks = ["2:72", "6:72", "10:72", "14:72"]
+non_breaking_phrase_breaks = ["10:16", "12:16"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+b'8 b'8 b'8 b'4. g'4. | a'8 g'8 e'8 d'2. | b'8 b'8 b'8 d''4. d''4. | b'8 a'8 g'8 a'2.
+| a'8 a'8 b'8 c''4. a'4. | b'8 b'8 c''8 d''2. | e''8 e''8 e''8 d''4. fis'4. | g'2.~ g'4 r8
+| b'8@c b'8 b'8 b'4. g'4. | d''4.~ d''4.~ d''4 r8 | d''8 a'8 a'8 a'4. b'4. | a'4.~ a'4.~ a'4 r8
+| b'8 b'8 a'8 g'4. a'4. | b'8 b'8 d''8 c''2. | e''8 e''8 e''8 d''4. fis'4. | g'2.~ g'4.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+d'8 d'8 d'8 d'4. d'4. | e'8 e'8 c'8 b2. | d'8 d'8 d'8 g'4. g'4. | g'8 d'8 e'8 fis'2.
+| fis'8 fis'8 g'8 a'4. fis'4. | g'8 g'8 g'8 g'2. | g'8 g'8 g'8 g'4. d'4. | d'2.~ d'4 r8
+| g'8@c g'8 g'8 g'4. d'4. | g'4 g'8 fis'4 fis'8 g'4 r8 | fis'8 fis'8 fis'8 fis'4. g'4. | fis'4 fis'8 e'4 e'8 fis'4 r8
+| g'8 g'8 fis'8 e'4. fis'4. | g'8 g'8 f'8 e'2. | g'8 g'8 g'8 g'4. d'4. | d'2.~ d'4.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+g8 g8 g8 g4. b4. | c'8 c'8 g8 g2. | g8 g8 g8 b4. b4. | d'8 d'8 cis'8 d'2.
+| d'8 d'8 d'8 d'4. d'4. | d'8 d'8 a8 b2. | c'8 c'8 c'8 b4. a4. | b2.~ b4 r8
+| d'8@c d'8 d'8 d'4. b4. | b4 b8 a4 a8 b4 r8 | a8 d'8 d'8 d'4. d'4. | d'4 d'8 cis'4 cis'8 d'4 r8
+| d'8 d'8 c'8 b4. d'4. | d'8 d'8 g8 g2. | ais8 ais8 ais8 b4. c'4. | b2.~ b4.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+g8 g8 g8 g4. g4. | c8 c8 c8 g,2. | g8 g8 g8 g4. g4. | g8 fis8 e8 d2.
+| d8 d8 d8 d4. d4. | g8 g8 g8 g2. | c8 c8 c8 d4. d4. | g,2.~ g,4 r8
+| g8@c g8 g8 g4. g4. | g4 g8 d4 d8 g4 r8 | d8 d8 d8 d4. g4. | d4 d8 a,4 a,8 d4 r8
+| g8 g8 d8 e4. d4. | g8 g8 b,8 c2. | cis8 cis8 cis8 d4. d4. | g,2.~ g,4.
+"""
+
+[lyrics.1]
+text = "When I am tempt -- ed e -- vil to do, Je -- sus is near my strength to re -- new; Keep -- ing me spot -- less, keep -- ing me true, @s1"
+
+[lyrics.2]
+text = "Wheth -- er the path is drear -- y or bright, Wheth -- er my care is heav -- y or light, Hold -- ing my hand by day and by night, @s1"
+
+[lyrics.3]
+text = "He is in -- deed a mar -- vel -- ous Friend, Step aft -- er step with Him I as -- cend, Keep -- ing me faith -- ful un -- to the end, @s1"
+
+[lyrics.4]
+text = "I shall be -- hold Him, aft -- er a -- while, Hear His glad wel -- come, see His dear smile; That we may meet on yon -- der fair isle, @s1"
+
+[lyrics.chorus]
+text = "Just what I need He gives, Close to my side He lives; Hon -- or and glo -- ry be to His name, Just what I need He gives."
+
+[parts.Alto.lyrics.chorus]
+text = "Just what I need He gives, my Sav -- ior gives, Close to my side He lives; my Sav -- ior lives; Hon -- or and glo -- ry be to His name, Just what I need He gives."
+
+[parts.Tenor.lyrics.chorus]
+text = "Just what I need He gives, my Sav -- ior gives, Close to my side He lives; my Sav -- ior lives; Hon -- or and glo -- ry be to His name, Just what I need He gives."
+
+[parts.Bass.lyrics.chorus]
+text = "Just what I need He gives, my Sav -- ior gives, Close to my side He lives; my Sav -- ior lives; Hon -- or and glo -- ry be to His name, Just what I need He gives."
+
+[lyrics.s1]
+text = "Just what I need He gives."
