@@ -1,0 +1,77 @@
+title = "Coming Nearer the Cross"
+copyrights = [
+  "Lyrics and Music: Phillip Nimrod, 1916 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Db"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["4:48", "8:48", "12:48"]
+optional_phrase_breaks = ["2:48", "6:48", "10:48", "14:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+f'8 f'8 f'8 f'4 ges'8 | aes'4. des''4. | bes'8 a'8 bes'8 des''8[ c''8] bes'8 | aes'4.~ aes'4. |
+ges'8 ges'8 ges'8 ees'4 aes'8 | c''4. c''4. | bes'8 aes'8 g'8 ees'4 bes'8 | aes'4.~ aes'4. |
+des''4.~@c des''8 c''8 bes'8 | c''4.~ c''4. | bes'8 bes'8 bes'8 c''4 bes'8 | aes'4.~ aes'4. |
+f''8 f''8 f''8 ees''8[ des''8] bes'8 | aes'4. f'4. | ees'8 f'8 ges'8 f'4 ees'8 | des'4.~ des'4.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+des'8 des'8 des'8 des'4 ees'8 | f'4. f'4. | ges'8 ges'8 ges'8 ges'4 ges'8 | f'4.~ f'4.
+| ees'8 ees'8 ees'8 c'4 ees'8 | ges'4. ges'4. | g'8 f'8 ees'8 ees'4 g'8 | aes'4.( ges'4.)
+| f'4.~@c f'8 f'8 f'8 | ges'4.~ ges'4. | ges'8 ges'8 ges'8 aes'4 ges'8 | f'4.~ f'4.
+| aes'8 aes'8 aes'8 aes'4 ges'8 | f'4. des'4. | c'8 des'8 ees'8 des'4 c'8 | des'4.~ des'4.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+aes8 aes8 aes8 aes4 bes8 | des'4. des'4. | des'8 c'8 des'8 bes4 des'8 | des'4.~ des'4. |
+c'8 c'8 c'8 aes4 aes8 | aes4. aes4. | ees8 ees8 bes8 g4 des'8 | c'4.~ c'4. |
+aes4.~@c aes8 aes8 aes8 | aes4 aes8 aes4. | c'8 c'8 c'8 ees'4 c'8 | des'4.~ des'4. |
+des'8 des'8 des'8 c'8[ des'8] des'8 | des'4. aes4. | aes8 aes8 aes8 aes4 ges8 | f4.~ f4.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+des8 des8 des8 des4 des8 | des4. des4. | ges8 ges8 ges8 ges4 ges8 | des4.~ des4. |
+aes,8 aes,8 aes,8 aes,4 c8 | ees4. ees4. | ees8 ees8 ees8 ees4 ees8 | aes,4.~ aes,4. |
+des4.~@c des8 des8 des8 | ees4 aes,8 ees4. | aes,8 aes,8 aes,8 aes,4 aes,8 | des4.~ des4. |
+des8 des8 des8 ees8[ f8] ges8 | des4. des4. | aes8 aes8 aes8 aes,4 aes,8 | des4.~ des4.
+"""
+
+[lyrics.1]
+text = "Near -- er the cross of Je -- sus, Near -- er the crim -- son tide, Near -- er the cross I’m com -- ing, Near -- er where Je -- sus died."
+
+[lyrics.2]
+text = "Stained is my soul with e -- vil, Sor -- row and fear with -- in; Thirst -- ing for liv -- ing wa -- ter, Worn by the cares of sin."
+
+[lyrics.3]
+text = "Near -- er, dear Lord, I’m com -- ing, Free -- dom from sin to know, Let Thy soul- -- cleans -- ing foun -- tain Wash me as white as snow."
+
+[lyrics.4]
+text = "Near -- er the cross I’m com -- ing, There would my soul a -- bide; Keep me, dear Sav -- iour, keep me, Close to Thy wound -- ed side."
+
+[lyrics.chorus]
+text = "Near -- er the cross,...... Near -- er the Sav -- iour’s side; Near -- er the cross I’m com -- ing,— Near -- er where Je -- sus died."
+
+[parts.Tenor.lyrics.chorus]
+text = "Near -- er the bleed -- ing cross, Near -- er the Sav -- iour’s side; Near -- er the cross I’m com -- ing,— Near -- er where Je -- sus died."
+
+[parts.Bass.lyrics.chorus]
+text = "Near -- er the bleed -- ing cross, Near -- er the Sav -- iour’s side; Near -- er the cross I’m com -- ing,— Near -- er where Je -- sus died."
