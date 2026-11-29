@@ -1,0 +1,86 @@
+title = "Have a Broader Vision"
+copyrights = [
+  "Lyrics and Music: William D. Evridge, 1923 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "A"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["2:64", "4:64", "6:64", "8:64", "10:64", "12:64", "14:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+e'8. e'16 e'8. fis'16 e'8. a'16 a'8. b'16 | a'8. gis'16 gis'8. fis'16 gis'2
+| e'8. fis'16 gis'8. a'16 b'8. gis'16 fis'8. e'16 | b'8. a'16 a'8. gis'16 a'2
+| e'8. e'16 e'8. fis'16 e'8. e'16 a'8. a'16 | b'8. b'16 b'8. cis''16 d''2
+| e''8. d''16 cis''8. b'16 a'8. fis'16 e'8. fis'16 | a'4 b'4 a'2
+| e''8.@c e''16 e''8. e''16 fis''16 e''8. r8. e''16 | e''8. d''16 d''8. cis''16 d''2
+| b'8. cis''16 d''8. cis''16 d''16 b'8. r8. d''16 | d''8. cis''16 cis''8. bis'16 cis''2
+| cis''8. d''16 e''8. fis''16 e''8. cis''16 a'8. a'16 | b'8. b'16 b'8. cis''16 d''2
+| e''8. d''16 cis''8. b'16 a'8. fis'16 e'8. fis'16 | a'4 b'4 a'2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+cis'8. cis'16 cis'8. d'16 cis'8. cis'16 cis'8. cis'16 | d'8. d'16 d'8. d'16 d'2
+| d'8. d'16 d'8. d'16 d'8. d'16 d'8. d'16 | cis'8. cis'16 cis'8. b16 cis'2
+| cis'8. cis'16 cis'8. d'16 cis'8. cis'16 cis'8. e'16 | fis'8. fis'16 fis'8. fis'16 fis'2
+| gis'8. fis'16 e'8. d'16 cis'8. d'16 e'8. d'16 | cis'4 d'4 cis'2
+| a'8.@c a'16 a'8. a'16 a'16 a'8. r8. a'16 | gis'8. gis'16 gis'8. e'16 e'2
+| e'8. e'16 e'8. e'16 e'16 e'8. r8. e'16 | e'8. e'16 e'8. dis'16 e'2
+| e'8. e'16 a'8. a'16 a'8. e'16 cis'8. e'16 | fis'8. fis'16 fis'8. fis'16 fis'2
+| gis'8. fis'16 e'8. d'16 cis'8. d'16 e'8. d'16 | cis'4 d'4 cis'2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+a8. a16 a8. a16 a8. e16 e8. e16 | e8. b16 b8. b16 b2
+| b8. b16 b8. fis16 gis8. b16 b8. gis16 | a8. e16 e8. e16 e2
+| a8. a16 a8. a16 a8. a16 a8. a16 | a8. a16 a8. ais16 b2
+| a8. a16 a8. gis16 a8. a16 a8. a16 | a4 e4 e2
+| cis'8.@c cis'16 cis'8. cis'16 d'16 cis'8. r8. cis'16 | b8. b16 b8. a16 gis2
+| gis8. a16 b8. a16 b16 gis8. r8. b16 | b8. a16 a8. a16 a2
+| a8. b16 cis'8. d'16 cis'8. a16 a8. a16 | a8. a16 a8. ais16 b2
+| a8. a16 a8. gis16 a8. a16 a8. a16 | a4 e4 e2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+a,8. a,16 a,8. a,16 a,8. a,16 a,8. a,16 | b,8. b,16 b,8. b,16 e2
+| e8. e16 e8. e16 e8. e16 e8. e16 | a,8. a,16 a,8. a,16 a,2
+| a,8. a,16 a,8. a,16 a,8. a,16 a,8. cis16 | d8. d16 d8. cis16 b,2
+| cis8. d16 e8. eis16 fis8. d16 cis8. d16 | e4 e4 e2
+| a8.@c a16 a8. a16 a16 a8. r8. a16 | b8. b16 e8. e16 e2
+| e8. e16 e8. e16 e16 e8. r8. e16 | a,8. a,16 a,8. a,16 a,2
+| a8. a16 a8. a16 a8. a16 a8. cis16 | d8. d16 d8. cis16 b,2
+| cis8. d16 e8. eis16 fis8. d16 cis8. d16 | e4 e4 e2
+"""
+
+[lyrics.1]
+text = "Have you had a vi -- sion of the work there is to do In the Mas -- ter’s vine -- yard with the faith -- ful, tried and true? Lab’ -- rers there are need -- ed with a zeal to do or die, Who will gar -- ner pre -- cious sheaves that wast -- ing, lie."
+
+[lyrics.2]
+text = "Ma -- ny kind -- ly deeds of love your hands may find to do, As you pass a -- long your dai -- ly du -- ties to per -- sue; You may speak a word of cheer to some poor soul a -- stray, That would be a star with -- in your crown some day."
+
+[lyrics.3]
+text = "Have you been to vis -- it ’mong the low -- ly and the poor, Tak -- ing them the bread of life, their souls to make se -- cure? Have you them en -- cour -- aged by your deeds of mer -- cy shown, That some sheaves may gar -- nered be from seed you’ve sown?"
+
+[lyrics.4]
+text = "Broth -- er, more and more the life of Christ ex -- em -- pli -- fy, Do -- ing good to oth -- ers as the days are pass -- ing by; Let your light be shin -- ing that the lost may find the way To that home of glo -- ry and e -- ter -- nal day."
+
+[lyrics.chorus]
+text = "Have a broad -- er vi -- sion of life and right -- eous -- ness, Help to bear the bur -- dens of those by care de -- pressed; Let the spir -- it of the Christ your ev -- ’ry act per -- vade, Prov -- ing to the world, in Him, your hope is staid."
