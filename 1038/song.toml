@@ -1,0 +1,116 @@
+title = "No Room for the Saviour"
+copyrights = [
+  "Lyrics: H. Y. May, 1924 (public domain)",
+  "Music: Edward H. Merrick, 1924 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 84
+verse_count = 4
+phrase_breaks = ["3:40", "5:40", "7:40", "9:40", "11:40", "13:40", "15:40"]
+non_breaking_phrase_breaks = ["10:12", "10:40", "11:12", "14:12", "14:40", "15:12"]
+converge_verses = true
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 ees'8 | ees'8 aes'8 bes'8 c''4 aes'16-( aes'16-) | bes'8 aes'8 f'8 ees'4 c''16-( des''16-) | ees''8 ees''8 ees''8 c''8 bes'8 aes'8
+| bes'4.~ bes'4 aes'16-( bes'16-) | c''8 bes'8 aes'8 c''4 aes'8 | bes'8 aes'8 f'8 ees'4 ees'8 | f'8 aes'8 des''8 c''4 bes'16-( bes'16-)
+| aes'4.~ aes'4 aes'8 | des''4.~ des''4 aes'8 | c''4.~%p c''4 c''16 des''16 | ees''8%mf ees''8 ees''8 c''8 bes'8 aes'8
+| bes'4.~ bes'4 ees'8 | c''4.~ c''4 aes'8 | ees''4.~ ees''4 f''8! | ees''4\\rit c''16 c''16 bes'8 c''8. bes'16
+| aes'4.~ aes'4\\spanend s8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+suppress_verses = [2, 3, 4]
+suppress_verses_when = ["soprano"]
+notes = """
+s4. s4 c'8 | ees'8 ees'8 ees'8 ees'4 ees'16-( ees'16-) | f'8 f'8 des'8 c'4 ees'16-( ees'16-) | aes'8 aes'8 aes'8 ees'8 ees'8 d'8
+| ees'4.~ ees'4 ees'16-( ees'16-) | ees'8 des'8 c'8 ees'4 ees'8 | f'8 f'8 des'8 c'4 c'8 | des'8 f'8 f'8 ees'4 des'16-( des'16-)
+| c'4.~ c'4 ges'8 | f'4.~ f'4 fes'8 | ees'4.~%p ees'4 ees'16 ees'16 | aes'8%mf aes'8 aes'8 ees'8 ees'8 d'8
+| ees'4.~ ees'4 ees'8 | f'8. ees'16 ees'8 f'8 f'8 aes'8 | aes'8. g'16 g'8 aes'8 aes'8 aes'8! | aes'4 ees'16 ees'16 des'8 ees'8. des'16
+| c'8 ees'8 des'8 c'4 s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+suppress_verses = [2, 3, 4]
+suppress_verses_when = ["soprano", "alto"]
+notes = """
+s4. s4 aes8 | aes8 aes8 g8 aes4 aes16-( aes16-) | des'8 des'8 aes8 aes4 aes16-( bes16-) | c'8 c'8 c'8 aes8 bes8 bes8
+| g4.~ g4 aes16-( g16-) | aes8 aes8 aes8 aes4 aes8 | des'8 des'8 aes8 aes4 aes8 | aes8 aes8 aes8 aes4 g16-( g16-)
+| aes4.~ aes4 c'8 | aes8. aes16 aes8 aes8 aes8 aes8 | aes8.%p aes16 aes8 aes8 aes8 aes16 bes16 | c'8%mf c'8 c'8 aes8 bes8 bes8
+| g4.~ g4 c'8 | aes8. g16 g8 aes8 aes8 c'8 | c'8. bes16 bes8 c'8 c'8 des'8! | c'4 aes16 aes16 g8 aes8. g16
+| ees8 ges8 f8 ees4 s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+suppress_verses = [2, 3, 4]
+suppress_verses_when = ["soprano", "alto", "tenor"]
+notes = """
+s4. s4 aes,8 | aes,8 c8 ees8 aes4 c16-( c16-) | des8 des8 des8 aes,4 aes16-( aes16-) | aes8 aes8 aes8 aes8 g8 f8
+| ees4.( des4) c16-( bes,16-) | aes,8 aes,8 aes,8 aes4 c8 | des8 des8 des8 aes,4 aes,8 | des8 des8 bes,8 ees4 ees16-( ees16-)
+| aes,4.~ aes,4 aes,8 | des8. des16 des8 des8 des8 des8 | aes,8.%p c16 ees8 aes8 aes8 aes16 aes16 | aes8%mf aes8 aes8 aes8 g8 f8
+| ees4.~ ees4 aes8 | f8. c16 c8 f8 f8 f8 | ees8. ees16 ees8 aes8 aes8 des8! | ees4 ees16 ees16 ees8 ees8. ees16
+| aes,4.~ aes,4 s8
+"""
+
+[lyrics.1]
+text = "No room in the inn for the Sav -- iour of men, When He came as a babe from a -- bove; In a man -- ger did lie, while an -- gels on high, Pro -- claimed this great gift of _ love. No room no room, For the Sav -- iour who died for our sin; No room, no room, No room for the Sav -- iour of men."
+
+[parts.Alto.lyrics.1]
+text = "No room in the inn for the Sav -- iour of men, When He came as a babe from a -- bove; In a man -- ger did lie, while an -- gels on high, Pro -- claimed this great gift of _ love. No room no room, For the Sav -- iour who died for our sin; No room, for the Sav -- iour, no room, for the Sav -- iour, No room for the Sav -- iour the Sav -- iour of men."
+
+[parts.Tenor.lyrics.1]
+text = "No room in the inn for the Sav -- iour of men, When He came as a babe from a -- bove; In a man -- ger did lie, while an -- gels on high, Pro -- claimed this great gift of _ love. No room for the Sav -- iour, no room, for the Sav -- iour, For the Sav -- iour who died for our sin; No room, for the Sav -- iour, no room, for the Sav -- iour, No room for the Sav -- iour the Sav -- iour of men."
+
+[parts.Bass.lyrics.1]
+text = "No room in the inn for the Sav -- iour of men, When He came as a babe from a -- bove; In a man -- ger did lie, while an -- gels on high, Pro -- claimed this great gift of _ love. No room for the Sav -- iour, no room, for the Sav -- iour, For the Sav -- iour who died for our sin; No room, for the Sav -- iour, no room, for the Sav -- iour, No room for the Sav -- iour of men."
+
+[lyrics.2]
+text = "No room in the life, in the strug -- gle and strife, Of the lost ones He came to re -- deem; Re -- _ -- ject -- ed, de -- nied, He suf -- fered and died, This gift of God’s love su -- _ -- preme. No room no room, For the Sav -- iour who died for our sin; No room, no room, No room for the Sav -- iour of men."
+
+[parts.Alto.lyrics.2]
+text = "No room in the life, in the strug -- gle and strife, Of the lost ones He came to re -- deem; Re -- _ -- ject -- ed, de -- nied, He suf -- fered and died, This gift of God’s love su -- _ -- preme. No room no room, For the Sav -- iour who died for our sin; No room, for the Sav -- iour, no room, for the Sav -- iour, No room for the Sav -- iour the Sav -- iour of men."
+
+[parts.Tenor.lyrics.2]
+text = "No room in the life, in the strug -- gle and strife, Of the lost ones He came to re -- deem; Re -- _ -- ject -- ed, de -- nied, He suf -- fered and died, This gift of God’s love su -- _ -- preme. No room for the Sav -- iour, no room, for the Sav -- iour, For the Sav -- iour who died for our sin; No room, for the Sav -- iour, no room, for the Sav -- iour, No room for the Sav -- iour the Sav -- iour of men."
+
+[parts.Bass.lyrics.2]
+text = "No room in the life, in the strug -- gle and strife, Of the lost ones He came to re -- deem; Re -- _ -- ject -- ed, de -- nied, He suf -- fered and died, This gift of God’s love su -- _ -- preme. No room for the Sav -- iour, no room, for the Sav -- iour, For the Sav -- iour who died for our sin; No room, for the Sav -- iour, no room, for the Sav -- iour, No room for the Sav -- iour of men."
+
+[lyrics.3]
+text = "No room in the heart, they _ bade Him de -- part, They re -- ject -- ed His grace so be -- nign; They _ led Him a -- way, His bod -- y to slay, Re -- fus -- ing God’s mer -- cy di -- vine. No room no room, For the Sav -- iour who died for our sin; No room, no room, No room for the Sav -- iour of men."
+
+[parts.Alto.lyrics.3]
+text = "No room in the heart, they _ bade Him de -- part, They re -- ject -- ed His grace so be -- nign; They _ led Him a -- way, His bod -- y to slay, Re -- fus -- ing God’s mer -- cy di -- vine. No room no room, For the Sav -- iour who died for our sin; No room, for the Sav -- iour, no room, for the Sav -- iour, No room for the Sav -- iour the Sav -- iour of men."
+
+[parts.Tenor.lyrics.3]
+text = "No room in the heart, they _ bade Him de -- part, They re -- ject -- ed His grace so be -- nign; They _ led Him a -- way, His bod -- y to slay, Re -- fus -- ing God’s mer -- cy di -- vine. No room for the Sav -- iour, no room, for the Sav -- iour, For the Sav -- iour who died for our sin; No room, for the Sav -- iour, no room, for the Sav -- iour, No room for the Sav -- iour the Sav -- iour of men."
+
+[parts.Bass.lyrics.3]
+text = "No room in the heart, they _ bade Him de -- part, They re -- ject -- ed His grace so be -- nign; They _ led Him a -- way, His bod -- y to slay, Re -- fus -- ing God’s mer -- cy di -- vine. No room for the Sav -- iour, no room, for the Sav -- iour, For the Sav -- iour who died for our sin; No room, for the Sav -- iour, no room, for the Sav -- iour, No room for the Sav -- iour of men."
+
+[lyrics.4]
+text = "No room in the heart? will you bid Him de -- part? In _ vain must He plead for your soul? I am com -- ing to Thee, dear Lord re -- ceive me, Oh! wash me and make me _ whole. Yes, room, yes, room, For the Sav -- iour who died for our sin; Yes, room, yes, room, Yes, room for the Sav -- iour of men."
+
+[parts.Alto.lyrics.4]
+text = "No room in the heart? will you bid Him de -- part? In _ vain must He plead for your soul? I am com -- ing to Thee, dear Lord re -- ceive me, Oh! wash me and make me _ whole. Yes, room, yes, room, For the Sav -- iour who died for our sin; Yes, room, for the Sav -- iour, yes, room, for the Sav -- iour, Yes, room for the Sav -- iour the Sav -- iour of men."
+
+[parts.Tenor.lyrics.4]
+text = "No room in the heart? will you bid Him de -- part? In _ vain must He plead for your soul? I am com -- ing to Thee, dear Lord re -- ceive me, Oh! wash me and make me _ whole. Yes, room, for the Sav -- iour, yes, room, for the Sav -- iour, For the Sav -- iour who died for our sin; Yes, room, for the Sav -- iour, yes, room, for the Sav -- iour, Yes, room for the Sav -- iour the Sav -- iour of men."
+
+[parts.Bass.lyrics.4]
+text = "No room in the heart? will you bid Him de -- part? In _ vain must He plead for your soul? I am com -- ing to Thee, dear Lord re -- ceive me, Oh! wash me and make me _ whole. Yes, room, for the Sav -- iour, yes, room, for the Sav -- iour, For the Sav -- iour who died for our sin; Yes, room, for the Sav -- iour, yes, room, for the Sav -- iour, Yes, room for the Sav -- iour of men."
