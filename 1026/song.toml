@@ -1,0 +1,78 @@
+title = "More Like Jesus"
+copyrights = [
+  "Lyrics and Music: Jairus Maxson Stillman, 1878 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "F"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["5:40", "9:48", "13:48"]
+optional_phrase_breaks = ["3:40", "7:40", "11:48", "15:40"]
+non_breaking_phrase_breaks = ["12:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 c''8 | c''8. d''16 c''8 f'8[ g'8] a'8 | bes'4( a'8) g'4 f'8 | e'8 f'8 g'8 a'4 g'8 | g'4.~ g'4 c''8
+| c''8. d''16 c''8 f'8[ g'8] a'8 | bes'4( a'8) g'4 f'8 | e'8 f'8 g'8 a'4 g'8 | f'4.~ f'4 r8
+| d''4@c cis''8 d''8[ e''8] f''8 | c''4( a'8) f'4 r8 | bes'4 a'8 bes'8[ a'8] g'8 | a'4( bes'8 c''4) r8
+| d''4 cis''8 d''8[ e''8] f''8 | c''4( a'8) c''4 d''8 | c''8 a'8 f'8 a'4 g'8 | f'4.~ f'4 s8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 f'8 | f'8. f'16 f'8 f'4 f'8 | f'4. d'4 d'8 | c'8 d'8 e'8 f'4 d'8 | e'4.~ e'4 e'8
+| f'8. f'16 f'8 f'4 f'8 | f'4. d'4 d'8 | c'8 c'8 c'8 e'4 e'8 | f'4.~ f'4 r8
+| f'4@c e'8 f'4 f'8 | f'4. f'4 r8 | e'4 f'8 g'8[ f'8] e'8 | f'4( g'8 a'4) r8
+| f'4 e'8 f'4 f'8 | f'4. f'4 f'8 | f'8 f'8 f'8 f'4 e'8 | f'4.~ f'4 s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 a8 | a8. a16 a8 a8[ bes8] c'8 | d'4( c'8) bes4 g8 | g8 g8 c'8 b4 bes8 | c'4.~ c'4 bes8
+| a8. bes16 a8 a8[ bes8] c'8 | d'4( c'8) bes4 g8 | g8 a8 bes8 c'4 bes8 | a4.~ a4 r8
+| bes4@c bes8 bes8[ c'8] d'8 | a4( c'8) a4 r8 | c'4 c'8 c'4 c'8 | c'4 c'8 c'4 r8
+| bes4 bes8 bes8[ c'8] d'8 | a4( c'8) a4 bes8 | a8 f8 a8 c'4 bes8 | a4.~ a4 s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 f8 | f8. f16 f8 f4 f8 | bes,4. bes,4 b,8 | c8 c8 c8 g,4 g,8 | c4.~ c4 c8
+| f8. f16 f8 f4 f8 | bes,4. bes,4 b,8 | c8 c8 c8 c4 c8 | f4.~ f4 r8
+| bes,4@c bes,8 bes,4 bes,8 | f4. f4 r8 | c4 c8 c4 c8 | f4 f8 f4 r8
+| bes,4 bes,8 bes,4 bes,8 | f4. f4 bes,8 | c8 c8 c8 c4 c8 | f4.~ f4 s8
+"""
+
+[lyrics.1]
+text = "I want to be more like Je -- sus, And fol -- low Him day by day; I want to be true and faith -- ful, And ev -- ’ry com -- mand o -- bey."
+
+[lyrics.2]
+text = "I want to be kind and gen -- tle To those who are in dis -- tress; To com -- fort the brok -- en- -- heart -- ed With sweet words of ten -- der -- ness."
+
+[lyrics.3]
+text = "I want to be meek and lone -- ly, Like Je -- sus, our Friend and King; I want to be strong and earn -- est, And souls to the Sav -- iour bring."
+
+[lyrics.4]
+text = "I want to be pure and ho -- ly, As pure as the crys -- tal snow; I want to love Je -- sus tru -- ly, For Je -- sus loves me, I know."
+
+[lyrics.chorus]
+text = "More and more like Je -- sus, I would ev -- er be; More and more like Je -- sus, My Sav -- iour who died for me."
+
+[parts.Tenor.lyrics.chorus]
+text = "More and more like Je -- sus, I would ev -- er ev -- er be; More and more like Je -- sus, My Sav -- iour who died for me."
+
+[parts.Bass.lyrics.chorus]
+text = "More and more like Je -- sus, I would ev -- er ev -- er be; More and more like Je -- sus, My Sav -- iour who died for me."
