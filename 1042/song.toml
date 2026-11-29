@@ -1,0 +1,72 @@
+title = "Happy With Jesus"
+copyrights = [
+  "Lyrics and Music: R. L. Powell, 1924 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "F"
+time_sig_numerator = 9
+time_sig_denominator = 8
+tempo_bpm = 90
+verse_count = 3
+phrase_breaks = ["5:48", "9:48", "13:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4. f'8 g'8 a'8 | c''4. a'4. g'8 a'8 g'8 | f'4. c'4. f'8 g'8 a'8 | c''4. a'4. d''8 d''8 d''8
+| c''4.~ c''4. c''8 d''8 e''8 | f''4. c''4. a'8 a'8 a'8 | f'4. c'4. f'8 g'8 a'8 | c''4. a'4. g'8 a'8 g'8
+| f'4.~ f'4. c''8@c d''8 e''8 | f''4. c''4. d''8 e''8 f''8 | c''4. a'4. f'8 g'8 a'8 | c''4. a'4. a'8 g'8 f'8
+| g'4.~ g'4. c''8 c''8 c''8 | c''4. a'4. d''8 e''8 f''8 | c''4. a'4. c''8 c''8 c''8 | a'4. f'4. g'8 a'8 g'8
+| f'4.~ f'4. s4.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4. f'8 f'8 f'8 | f'4. f'4. e'8 f'8 c'8 | c'4. a4. c'8 c'8 f'8 | f'4. f'4. f'8 f'8 f'8
+| f'4.~ f'4. a'8 a'8 a'8 | a'4. f'4. f'8 f'8 f'8 | c'4. a4. c'8 c'8 f'8 | f'4. f'4. e'8 f'8 e'8
+| f'4.~ f'4. c''8@c b'8 bes'8 | a'4. f'4. f'8 f'8 f'8 | f'4. f'4. c'8 c'8 f'8 | a'4. f'4. f'8 e'8 d'8
+| e'4.~ e'4. e'8 f'8 g'8 | f'4. f'4. f'8 f'8 f'8 | f'4. c'4. f'8 f'8 f'8 | f'4. f'4. e'8 f'8 c'8
+| c'4.~ c'4. s4.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4. a8 bes8 c'8 | a4. c'4. c'8 c'8 bes8 | a4. f4. a8 bes8 c'8 | a4. c'4. bes8 bes8 bes8
+| a4.~ a4. f'8 e'8 d'8 | c'4. a4. c'8 c'8 c'8 | a4. f4. a8 bes8 c'8 | a4. c'4. bes8 c'8 bes8
+| a4.~ a4. c'8@c c'8 c'8 | c'4. a4. bes8 bes8 bes8 | a4. c'4. a8 bes8 c'8 | f'4. c'4. d'8 d'8 a8
+| c'4.~ c'4. bes8 bes8 bes8 | a4. c'4. bes8 bes8 bes8 | a4. f4. f8 f8 f8 | f4. a4. bes8 c'8 bes8
+| a4.~ a4. s4.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4. f8 f8 f8 | f4. f4. c8 c8 c8 | f4. f4. f8 f8 f8 | f4. f4. bes,8 c8 d8
+| f4.~ f4. f8 f8 f8 | f4. f4. f8 f8 f8 | f4. f4. f8 f8 f8 | f4. f4. c8 c8 c8
+| f4.~ f4. c'8@c c'8 c'8 | f4. f4. bes,8 c8 d8 | f4. f4. f8 f8 f8 | f4. f4. d8 d8 d8
+| c4.~ c4. c8 d8 e8 | f4. f4. bes,8 c8 d8 | f4. f4. a,8 a,8 a,8 | d4. d4. c8 c8 c8
+| f4.~ f4. s4.
+"""
+
+[lyrics.1]
+text = "I am con -- tent -- ed on -- ly with Je -- sus, He is a true com -- pan -- ion and guide; Safe -- ly He’ll lead me, shel -- ter and feed me, All of my needs the Lord will pro -- vide."
+
+[lyrics.2]
+text = "Glo -- ry to Je -- sus, He is my Lead -- er, Him I will fol -- low all of the way; Ov -- er the mount -- ain, down by the fount -- ain, Safe in His keep -- ing glad -- ly I stay."
+
+[lyrics.3]
+text = "Safe in the high -- way lead -- ing to glo -- ry, Walk -- ing be -- side the Cru -- ci -- fied One; He will up -- hold me, for He has told me, That I shall be an heir to His throne."
+
+[lyrics.chorus]
+text = "Hap -- py with Je -- sus, bless -- ed Re -- deem -- er, No oth -- er friend so near me I know; He is my Shep -- herd, He is my Lead -- er, Hap -- py with Him wher -- ev -- er I go."
