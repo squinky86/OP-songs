@@ -1,0 +1,83 @@
+title = "What Is He Worth to Your Soul?"
+copyrights = [
+  "Lyrics: James Rowe, 1922 (public domain)",
+  "Music: William B. Walbert and Adger M. Pace, 1922 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 60
+verse_count = 4
+phrase_breaks = ["4:48", "8:48", "12:48", "16:48", "26:32", "32:48"]
+optional_phrase_breaks = ["19:48", "22:48", "29:32"]
+non_breaking_phrase_breaks = ["18:32", "21:32", "27:48", "31:32"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+b'4. ais'8 b'4 | d''4 e''4 d''4 | b'4 g'4 a'4 | g'2. | b'4. ais'8 b'4 | g'4 a'4 b'4 | a'2.~ | a'2 r4
+| b'4. ais'8 b'4 | d''4 e''4 d''4 | b'4 g'4 a'4 | g'2. | g'4 g'4 c''4 | b'4. g'8 a'4 | g'2.~ | g'2 r4
+| b'4.@c ais'8 b'4 | d''2.~ | d''2 r4 | e''4 d''4 b'4 | g'2.~ | g'2 r4
+| b'4. ais'8 b'4 | g'4 a'4 b'4 | a'2.~ | a'2 g'4 | b'4. ais'8 b'4 | d''2.~ | d''2 d''4
+| e''4 d''4 b'4 | g'2.~ | g'2 r4 | g'4 g'4 c''4 | b'4. g'8 a'4 | g'2.~ | g'2 r4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+g'4. g'8 g'4 | g'4 g'4 g'4 | g'4 e'4 fis'4 | g'2. | g'4. g'8 g'4 | g'4 fis'4 g'4 | fis'2.~ | fis'2 r4
+| g'4. g'8 g'4 | g'4 g'4 g'4 | g'4 g'4 fis'4 | e'2. | e'4 e'4 g'4 | g'4. g'8 fis'4 | d'2.~ | d'2 r4
+| g'4.@c g'8 g'4 | g'2 fis'4 | g'2 r4 | g'4 g'4 g'4 | d'2 e'4 | d'2 r4
+| g'4. g'8 g'4 | g'4 fis'4 g'4 | fis'2( g'4 | fis'2) d'4 | g'4. g'8 g'4 | g'2 fis'4 | g'2 g'4
+| g'4 g'4 d'4 | e'2 f'4 | e'2 r4 | e'4 e'4 g'4 | g'4. g'8 fis'4 | d'2( e'4 | d'2) r4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+d'4. cis'8 d'4 | b4 c'4 b4 | d'4 b4 c'4 | b2. | d'4. cis'8 d'4 | d'4 d'4 d'4 | d'2.~ | d'2 r4
+| d'4. cis'8 d'4 | b4 c'4 b4 | d'4 b4 c'4 | b2. | c'4 d'4 e'4 | d'4. b8 c'4 | b2.~ | b2 r4
+| d'4.@c cis'8 d'4 | b2 a4 | b2 r4 | c'4 b4 d'4 | b2 c'4 | b2 r4
+| d'4. cis'8 d'4 | d'4 d'4 d'4 | d'2( cis'4 | c'2) b4 | d'4. cis'8 d'4 | b2 a4 | b2 b4
+| c'4 b4 d'4 | b2 b4 | c'2 r4 | c'4 d'4 e'4 | d'4. b8 c'4 | b2( ais4 | b2) r4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+g4. g8 g4 | g4 g4 g4 | d4 e4 d4 | g2. | g4. g8 g4 | b4 a4 g4 | d2.~ | d2 r4
+| g4. g8 g4 | g4 g4 g4 | d4 d4 dis4 | e2. | c4 c4 c4 | d4. d8 d4 | <g, g>2.~ | <g, g>2 r4
+| g4.@c g8 g4 | g2 d4 | g2 r4 | g4 g4 g4 | g2 c4 | g,2 r4
+| g4. g8 g4 | b4 a4 g4 | d2( e4 | d2) g4 | g4. g8 g4 | g2 d4 | g2 g4
+| g4 g4 f4 | e2 d4 | c2 r4 | c4 c4 c4 | d4. d8 d4 | <g, g>2.~ | <g, g>2 r4
+"""
+
+[lyrics.1]
+text = "Je -- sus the Lord laid His glo -- ry a -- side, Sin -- ners to save and make whole, Free -- ly He died our trans -- gres -- sions to hide, @s1"
+
+[lyrics.2]
+text = "All that was His for the sin -- ner He gave, Point -- ed the path to the goal; Sin would de -- prave, but the Sav -- iour would save, @s1"
+
+[lyrics.3]
+text = "All that He saves He will keep till the end, Un -- der His bless -- ed con -- trol; Men may de -- pend on this won -- der -- ful Friend, @s1"
+
+[lyrics.4]
+text = "All who will trust Him in sun -- shine and gloam, Shall, when they reach the bright goal; Ceas -- ing to roam, be for -- ev -- er at home, @s1"
+
+[lyrics.chorus]
+text = "What is He worth, to you, What is He worth to you, What is He worth to your soul? He died on the cru -- el tree, for you and for me, for me, What is He worth to your soul?"
+
+[parts.Soprano.lyrics.chorus]
+text = "What is He worth, What is He worth What is He worth to your soul? He died on the tree, for you and for me, What is He worth to your soul?"
+
+[lyrics.s1]
+text = "What is He worth to your soul?"
