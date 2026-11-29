@@ -1,0 +1,84 @@
+title = "Jesus Lives"
+copyrights = [
+  "Lyrics and Music: Austin Taylor, 1924 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 108
+verse_count = 3
+phrase_breaks = ["5:24", "9:24", "13:24", "17:24", "21:24"]
+optional_phrase_breaks = ["3:24", "7:24", "11:24", "15:24", "19:24", "23:24"]
+non_breaking_phrase_breaks = ["25:8"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. d'8 e'8 g'8 | b'4 ais'8 b'4 c''8 | b'4. g'8 a'8 b'8 | d''4 cis''8 d''4 e''8 |
+d''4. d''4. | d''4. b'4 g'8 | a'4. d'8 e'8 g'8 | b'4 ais'8 b'4 c''8 |
+b'4. g'8 a'8 b'8 | d''4 cis''8 d''4 e''8 | d''4. e''4. | d''4. b'4 a'8 |
+g'4. g'8[@c fis'8] g'8 | e''4 dis''8 e''4 fis''8 | e''4. c''8 d''8 e''8 | d''4 cis''8 d''4 e''8 |
+d''4. d''4. | d''4. b'4 g'8 | a'4. d'8 e'8 g'8 | b'4 ais'8 b'4 c''8 |
+b'4. g'8 a'8 b'8 | d''4 cis''8 d''4 e''8 | d''4. e''4. | d''4. b'4 a'8 |
+g'4. s4.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. b8 c'8 b8 | d'4 cis'8 d'4 e'8 | d'4. d'8 d'8 g'8 | g'4 g'8 g'4 g'8 |
+g'4. fis'4. | g'4. g'4 d'8 | fis'4. d'8 c'8 b8 | d'4 cis'8 d'4 e'8 |
+d'4. d'8 d'8 g'8 | g'4 g'8 g'4 g'8 | g'4. g'4. | g'4. d'4 c'8 |
+b4. e'8[@c dis'8] e'8 | g'4 fis'8 g'4 a'8 | g'4. e'8 fis'8 g'8 | g'4 g'8 g'4 g'8 |
+g'4. fis'4. | g'4. g'4 e'8 | fis'4. d'8 c'8 b8 | d'4 cis'8 d'4 e'8 |
+d'4. d'8 d'8 g'8 | g'4 g'8 g'4 g'8 | g'4. g'4. | g'4. d'4 c'8 |
+b4. s4.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. g8 g8 g8 | g4 g8 g4 g8 | g4. b8 c'8 d'8 | b4 ais8 b4 c'8
+| b4. c'4. | d'4. d'4 b8 | d'4. b8 a8 g8 | g4 g8 g4 g8
+| g4. b8 c'8 d'8 | b4 ais8 b4 c'8 | b4. c'4. | b4. g4 fis8
+| g4. c'4@c c'8 | c'4 c'8 c'4 c'8 | c'4. g8 g8 c'8 | b4 ais8 b4 c'8
+| b4. c'4. | d'4. d'4 cis'8 | d'4. b8 a8 g8 | g4 g8 g4 g8
+| g4. b8 c'8 d'8 | b4 ais8 b4 c'8 | b4. c'4. | b4. g4 fis8
+| g8 e8 d8 s4.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. g8 g8 g8 | g4 g8 g4 g8 | g4. g8 g8 g8 | g4 g8 g4 g8
+| g4. a4. | b4. g4 g8 | d4. g8 g8 g8 | g4 g8 g4 g8
+| g4. g8 g8 g8 | g4 g8 g4 g8 | g4. c4. | d4. d4 d8
+| g,4. c4@c c8 | c4 c8 c4 c8 | c4. c8 c8 c8 | g4 g8 g4 g8
+| g4. a4. | b4. g4 a8 | d4. g8 g8 g8 | g4 g8 g4 g8
+| g4. g8 g8 g8 | g4 g8 g4 g8 | g4. c4. | d4. d4 d8
+| g,4. s4.
+"""
+
+[lyrics.1]
+text = "Ti -- dings of joy to you we bring, News of the ris -- en Lord and King, He lives, Je -- sus lives; On the dark cross the Lord was slain, Tho’ He was dead, He lives a -- gain, He lives, Je -- sus lives."
+
+[lyrics.2]
+text = "Low in the grave the Sav -- iour lay, But the dark world could not Him stay, He lives, Je -- sus lives; Up from the grave the Lord a -- rose, Win -- ning the vic -- t’ry o’er His foes, He lives, Je -- sus lives."
+
+[lyrics.3]
+text = "Je -- sus a -- rose, O praise His name! Shout it a -- loud, the news pro -- claim, He lives, Je -- sus lives; He in -- ter -- cedes for one and all, Who will in faith up -- on Him call, He lives, Je -- sus lives."
+
+[lyrics.chorus]
+text = "He a -- rose and lives a -- gain, Je -- sus, the Lamb for sin -- ners slain, He lives, Je -- sus lives; Break -- ing the pris -- on of the grave, Rose He with pow’r from sin to save, He lives, Je -- sus lives."
+
+[parts.Tenor.lyrics.chorus]
+text = "He a -- rose and lives a -- gain, Je -- sus, the Lamb for sin -- ners slain, He lives, Je -- sus lives; Break -- ing the pris -- on of the grave, Rose He with pow’r from sin to save, He lives, Je -- sus lives. a -- gain."
