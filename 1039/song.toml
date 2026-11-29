@@ -1,0 +1,79 @@
+title = "Preach, Sing and Pray"
+copyrights = [
+  "Lyrics and Music: James W. Acuff, 1923 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "A"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["5:24", "9:32", "13:32", "17:32", "21:32"]
+optional_phrase_breaks = ["3:24", "7:24", "11:32", "19:32"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. e'8 e'8 fis'8 | e'4. e'8 fis'8 a'8 | a'4. a'8 cis''8 cis''8 | cis''4. a'8 d''8 cis''8 | b'4. a'8 cis''8 e''8
+| e''4. cis''8 cis''8 b'8 | a'4. a'8 gis'8 fis'8 | e'8 a'8 cis''4! b'4 | a'2 cis''8.@c d''16
+| e''4 e''4 fis''4 | e''2 a'8. b'16 | cis''4 cis''4 d''4 | cis''2 a'8. a'16
+| b'4 a'4 fis'4 | e'4 a'4 a'8. a'16 | b'4 fis'4 cis''4 | b'2 cis''8. d''16
+| e''4 e''4 fis''4 | e''2 a'8. b'16 | cis''4 cis''4 d''4 | cis''2 a'8. a'16
+| b'4 a'4 fis'4 | e'4 a'4! a'8. d''16 | cis''4 cis''4! b'4 | a'4. s4.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. cis'8 cis'8 d'8 | cis'4. e'8 d'8 d'8 | cis'4. cis'8 e'8 eis'8 | fis'4. e'8 e'8 e'8 | e'4. cis'8 e'8 a'8
+| a'4. e'8 e'8 d'8 | cis'4. e'8 d'8 bis8 | cis'8 dis'8 e'4! d'4 | cis'2 e'8.@c e'16
+| a'4 a'4 a'4 | a'2 e'8. e'16 | e'4 e'4 fis'4 | e'2 e'8. e'16
+| fis'4 fis'4 d'4 | cis'4 cis'4 cis'8. e'16 | d'4 d'4 d'4 | e'2 e'8. e'16
+| a'4 a'4 a'4 | a'2 e'8. e'16 | e'4 e'4 fis'4 | e'2 e'8. e'16
+| fis'4 fis'4 d'4 | cis'4 cis'4! e'8. fis'16 | e'4 e'4! d'4 | cis'4. s4.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. a8 a8 a8 | a4. a8 a8 a8 | a4. a8 a8 b8 | a4. cis'8 b8 a8 | gis4. a8 a8 cis'8
+| cis'4. a8 a8 gis8 | a4. a8 a8 a8 | a8 a8 a4! e4 | e2 a8.@c b16
+| cis'4 cis'4 d'4 | cis'2 a8. gis16 | a4 a4 a4 | a2 a8. a16
+| d'4 d'4 a4 | a4 e4 e8. a16 | fis4 b4 a4 | gis2 a8. b16
+| cis'4 cis'4 d'4 | cis'2 a8. gis16 | a4 a4 a4 | a2 a8. a16
+| d'4 d'4 a4 | a4 a4! a8. a16 | a4 a4! e4 | e4. s4.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. a,8 a,8 a,8 | a,4. cis8 d8 fis8 | a4. a8 a8 gis8 | fis4. a8 gis8 a8 | e4. a8 a8 a8
+| a4. a8 e8 eis8 | fis4. cis8 d8 dis8 | e8 fis8 e4! e4 | a,2 a8.@c a16
+| a4 a4 a4 | a2 cis8. e16 | a4 a4 a4 | a2 cis8. cis16
+| d4 d4 d4 | a,4 a,4 a,8. cis16 | b,4 b,4 b,4 | e2 a8. a16
+| a4 a4 a4 | a2 cis8. e16 | a4 a4 a4 | a2 cis8. cis16
+| d4 d4 d4 | a,4 fis4! cis8. d16 | e4 e4! e4 | a,4. s4.
+"""
+
+[lyrics.1]
+text = "We’re here to preach, to sing and pray, And work for Je -- sus ev -- ’ry day, Thru -- out this world of sin and woe, ’Till all the earth God’s love shall know."
+
+[lyrics.2]
+text = "The gos -- pel mes -- sage we’ll pro -- claim, The sto -- ry tell in Je -- sus’ name, ’Till ev -- ’ry na -- tion, tongue and tribe, Shall come and in the Christ a -- bide."
+
+[lyrics.3]
+text = "Dear sin -- ner, stop and think, we pray, And walk no more sin’s drear -- y way; O -- bey the Sav -- iour’s blest com -- mand, And start with us to Glo -- ry- -- Land."
+
+[lyrics.4]
+text = "And when we reach those man -- sions fair, We’ll there, with saints, His glo -- ry share, And sing the glad, new song of love A -- round the great white throne a -- bove."
+
+[lyrics.chorus]
+text = "Let us preach, sing and pray, Point the lost to the Way— To the bless -- ed Re -- deem -- er, who on Cal -- v’ry was slain; E’er the day dawns at last, And the work- -- time is past, Let us has -- ten to gath -- er pre -- cious sheaves in His name."
