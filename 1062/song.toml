@@ -1,0 +1,73 @@
+title = "The Gospel Way Leads Home"
+copyrights = [
+  "Lyrics: James Rowe, 1924 (public domain)",
+  "Music: Jack Ross, 1924 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "A"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 3
+phrase_breaks = ["5:48", "9:48", "13:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. e'4 | a'4 cis''4 cis''4 a'4 | e'4 fis'4 e'4 a'4 | cis''4 cis''4 a'4 a'4
+| b'2. b'4 | cis''4 cis''4 cis''4 a'4 | e'4 fis'4 e'4 e'4 | a'4 cis''4 b'4 b'4
+| a'2. e'4@c | a'4 a'4 a'4 cis''4 | a'2. a'4 | b'4 b'4 b'4 d''4
+| cis''2. cis''4 | e''4 e''4 e''4 a'4 | a'4 b'4 cis''4! e''4 | e''4 cis''4 b'4 b'4
+| a'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. cis'4 | cis'4 e'4 e'4 e'4 | cis'4 d'4 cis'4 cis'4 | e'4 e'4 e'4 e'4
+| e'2. e'4 | e'4 e'4 e'4 e'4 | cis'4 d'4 cis'4 cis'4 | cis'4 e'4 e'4 e'4
+| e'2. cis'4@c | e'4 e'4 e'4 e'4 | e'2. e'4 | e'4 e'4 e'4 e'4
+| e'2. a'4 | gis'4 a'4 a'4 e'4 | fis'4 fis'4 eis'4! e'4 | gis'4 a'4 e'4 e'4
+| e'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. a4 | a4 a4 a4 cis'4 | a4 a4 a4 e4 | a4 a4 cis'4 a4
+| gis2. gis4 | a4 a4 a4 cis'4 | a4 a4 a4 a4 | a4 a4 gis4 d'4
+| cis'2. a4@c | cis'4 cis'4 cis'4 e'4 | cis'2. cis'4 | d'4 d'4 gis4 gis4
+| a2. a4 | b4 a4 cis'4 a4 | a4 fis4 gis4! gis4 | b4 a4 gis4 d'4
+| cis'2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. a,4 | a,4 a,4 a,4 a,4 | a,4 a,4 a,4 a,4 | a,4 a,4 a,4 cis4
+| e2. e4 | a,4 a,4 a,4 a,4 | a,4 d4 a,4 a,4 | a,4 a,4 e4 e4
+| a,2. a,4@c | a,4 a,4 a,4 a,4 | a,2. a,4 | e4 e4 e4 e4
+| a2. a4 | e4 cis4 a,4 cis4 | d4 d4 cis4! b,4 | e4 e4 e4 e4
+| a,2. s4
+"""
+
+[lyrics.1]
+text = "How sweet the thought, as on we go, In sin we shall not roam, For Christ is near and this we know: The gos -- pel way leads home."
+
+[lyrics.2]
+text = "It may be rough, it may be steep, And hard at times to see; But Christ from harm our souls will keep— The lead -- er true is He."
+
+[lyrics.3]
+text = "At length our tri -- als will be past, And ours the joys that wait, For with our Sav -- iour we at last Shall be be -- yond the gate."
+
+[lyrics.chorus]
+text = "The gos -- pel way leads home, The gos -- pel way leads home: ’Twill lead us straight to heav -- en’s gate; The gos -- pel way leads home."
