@@ -1,0 +1,104 @@
+title = "Since the Pardon Came"
+copyrights = [
+  "Lyrics: James Rowe, 1924 (public domain)",
+  "Music: A. J. Showalter, 1924 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "A"
+time_sig_numerator = 6
+time_sig_denominator = 4
+tempo_bpm = 100
+verse_count = 3
+phrase_breaks = ["3:80", "5:80", "7:80", "9:80", "13:80", "15:80"]
+optional_phrase_breaks = ["11:80"]
+non_breaking_phrase_breaks = ["5:32", "9:32", "10:80", "12:80", "16:80"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s1 s4 e'8 a'8 | cis''4 b'4 cis''4 a'2 a'8 cis''8 | b'4 a'4 fis'4 a'2 fis'4 | e'4 a'4 a'4 cis''4 b'4 a'4
+| b'2.~ b'2 e'8 a'8 | cis''4 b'4 cis''4 a'2 a'8 cis''8 | b'4 a'4 fis'4 a'2 fis'4 | e'4 a'4 cis''4 b'4 e'4 b'4
+| a'2.~ a'2 cis''4@c | d''4 d''4 d''4 d''4 a'4 b'4 | cis''2.~ cis''2 cis''4 | cis''4 b'4 a'4 fis'8 a'4. cis''4
+| b'2.~ b'2 e'8 a'8 | cis''4 b'4 cis''4 a'2 a'8 cis''8 | b'4 a'4 fis'4 a'2 fis'4 | e'4 a'4 cis''4 b'4 e'4 b'4
+| a'2.~ a'2 s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+suppress_verses = [2, 3]
+suppress_verses_when = ["soprano", "bass"]
+notes = """
+s1 s4 cis'8 cis'8 | e'4 dis'4 e'4 cis'2 cis'8 cis'8 | d'4 d'4 d'4 fis'2 d'4 | cis'4 cis'4 cis'4 e'4 e'4 dis'4
+| e'2 dis'4 d'2 cis'8 cis'8 | e'4 dis'4 e'4 cis'2 cis'8 cis'8 | d'4 d'4 d'4 fis'2 d'4 | cis'4 cis'4 e'4 d'4 d'4 d'4
+| cis'2 d'4 cis'2 e'4@c | fis'4 fis'4 fis'4 fis'4 fis'4 fis'4 | e'4 e'4 e'4 e'2 e'4 | dis'4 dis'4 dis'4 dis'8 dis'4. dis'4
+| e'8 e'4. dis'4 d'2 cis'8 cis'8 | e'4 dis'4 e'4 cis'2 cis'8 cis'8 | d'4 d'4 d'4 fis'2 d'4 | cis'4 cis'4 e'4 d'4 d'4 d'4
+| cis'4 cis'4 d'4 cis'2 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+suppress_verses = [2, 3]
+suppress_verses_when = ["soprano", "bass"]
+notes = """
+s1 s4 a8 a8 | a4 a4 a4 e2 g8 g8 | fis4 fis4 a4 d'2 a4 | a4 a4 a4 a4 b4 b4
+| gis2 fis4 gis2 a8 a8 | a4 a4 a4 e2 g8 g8 | fis4 fis4 a4 d'2 a4 | a4 a4 a4 gis4 gis4 gis4
+| a2 fis4 e2 a4@c | a4 a4 a4 a4 a4 a4 | a4 a4 a4 a2 a4 | a4 fis4 fis4 b8 fis4. a4
+| gis8 gis4. a4 gis2 a8 a8 | a4 a4 a4 e2 g8 g8 | fis4 fis4 a4 d'2 a4 | a4 a4 a4 gis4 gis4 gis4
+| a4 e4 fis4 e2 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+suppress_verses = [2, 3]
+suppress_verses_when = ["soprano"]
+notes = """
+s1 s4 a,8 a,8 | a,4 a,4 a,4 a,2 a,8 a,8 | d4 d4 d4 d2 d4 | a,4 a,4 a,4 a4 gis4 fis4
+| e2 b,4 e2 a,8 a,8 | a,4 a,4 a,4 a,2 a,8 a,8 | d4 d4 d4 d2 d4 | e4 e4 e4 e4 e4 e4
+| a,2.~ a,2 a,4@c | d4 d4 d4 d4 d4 d4 | a,4 cis4 e4 a2 a,4 | b,4 b,4 b,4 b,8 b,4. b,4
+| e8 e4. fis4 e2 a,8 a,8 | a,4 a,4 a,4 a,2 a,8 a,8 | d4 d4 d4 d2 d4 | e4 e4 e4 e4 e4 e4
+| a,2.~ a,2 s4
+"""
+
+[lyrics.1]
+text = "All the world has been bright With a beau -- ti -- ful light, Since Je -- sus gave par -- don to me; to me; And each day with a song, I’ve been press -- ing a -- long, Since Je -- sus gave par -- don to me. to me."
+
+[parts.Soprano.lyrics.1]
+text = "All the world has been bright With a beau -- ti -- ful light, Since Je -- sus gave par -- don to me; And each day with a song, I’ve been press -- ing a -- long, Since Je -- sus gave par -- don to me."
+
+[parts.Bass.lyrics.1]
+text = "All the world has been bright With a beau -- ti -- ful light, Since Je -- sus gave par -- don to me; to me; And each day with a song, I’ve been press -- ing a -- long, Since Je -- sus gave par -- don to me."
+
+[lyrics.2]
+text = "Bless -- ings great ev -- ’ry day I have met on the way, Since Je -- sus gave par -- don to me; to me; And my best I have done, That some soul might be won, Since Je -- sus gave par -- don to me. to me."
+
+[parts.Soprano.lyrics.2]
+text = "Bless -- ings great ev -- ’ry day I have met on the way, Since Je -- sus gave par -- don to me; And my best I have done, That some soul might be won, Since Je -- sus gave par -- don to me."
+
+[parts.Bass.lyrics.2]
+text = "Bless -- ings great ev -- ’ry day I have met on the way, Since Je -- sus gave par -- don to me; to me; And my best I have done, That some soul might be won, Since Je -- sus gave par -- don to me."
+
+[lyrics.3]
+text = "Sin no more makes me roam, For my soul fac -- es home, Since Je -- sus gave par -- don to me; to me; And I’ll sing of the grace, That is sav -- ing the race, Since Je -- sus gave par -- don to me. to me."
+
+[parts.Soprano.lyrics.3]
+text = "Sin no more makes me roam, For my soul fac -- es home, Since Je -- sus gave par -- don to me; And I’ll sing of the grace, That is sav -- ing the race, Since Je -- sus gave par -- don to me."
+
+[parts.Bass.lyrics.3]
+text = "Sin no more makes me roam, For my soul fac -- es home, Since Je -- sus gave par -- don to me; to me; And I’ll sing of the grace, That is sav -- ing the race, Since Je -- sus gave par -- don to me."
+
+[lyrics.chorus]
+text = "Since Je -- sus gave par -- don gave par -- don to me, And made me so hap -- py, so hap -- py and free, Waves of joy swell and roll Like a flood o’er my soul, Since Je -- sus gave par -- don gave par -- don to me."
+
+[parts.Soprano.lyrics.chorus]
+text = "Since Je -- sus gave par -- don to me, And made me so hap -- py, and free, Waves of joy swell and roll Like a flood o’er my soul, Since Je -- sus gave par -- don to me,"
+
+[parts.Bass.lyrics.chorus]
+text = "Since Je -- sus gave par -- don gave par -- don to me, And made me so hap -- py, so hap -- py and free, Waves of joy swell and roll Like a flood o’er my soul, Since Je -- sus gave par -- don to me,"
