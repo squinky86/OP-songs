@@ -1,0 +1,106 @@
+title = "Love and Help Each Other"
+copyrights = [
+  "Lyrics: Palmer Hartsough, 1898 (public domain)",
+  "Music: J. H. Fillmore, Sr., 1898 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "C"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 100
+verse_count = 3
+phrase_breaks = ["5:48", "9:48", "13:48", "17:48", "21:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48", "19:48", "23:48"]
+non_breaking_phrase_breaks = ["4:48", "8:48", "20:48", "24:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. e'8. f'16 | g'4 g'4 a'4 e'4 | g'4 f'2 b'8. c''16 | d''2. c''8. b'16 | c''2. e'8. f'16 |
+g'4 g'4 a'4 e'4 | g'4 f'2 b'8. c''16 | d''2. c''8. b'16 | c''2. c''8. d''16 |
+e''4 c''4 c''4 a'4 | g'2. e'8. f'16 | g'4 c''4 b'4 c''4 | d''2. c''8. d''16 |
+e''4 c''4 c''4 a'4 | g'2. c''8. c''16 | b'4 b'4 c''4 a'4 | g'2. e'8.@c f'16 |
+g'4 g'4 a'4 e'4 | g'4 f'2 b'8. c''16 | d''2. c''8. b'16 | c''2. c''8. d''16 |
+e''4 c''4 c''4 a'4 | a'4 g'2 c''8. c''16 | b'2. d''8. d''16 | c''2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. c'8. d'16 | e'4 e'4 e'4 c'4 | e'4 d'2 d'8. e'16 | f'2. e'8. d'16 | e'2. c'8. d'16
+| e'4 e'4 e'4 c'4 | e'4 d'2 d'8. e'16 | f'2. e'8. d'16 | e'2. e'8. f'16
+| g'4 g'4 a'4 f'4 | e'2. c'8. d'16 | e'4 g'4 f'4 e'4 | g'2. e'8. f'16
+| g'4 g'4 a'4 f'4 | e'2. e'8. e'16 | d'4 d'4 d'4 d'4 | d'2. c'8.@c d'16
+| e'4 e'4 e'4 c'4 | e'4 d'2 d'8. e'16 | f'2. e'8. d'16 | e'2. e'8. f'16
+| g'4 g'4 a'4 f'4 | f'4 e'2 e'8. e'16 | d'2. f'8. f'16 | e'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+suppress_verses = [2, 3]
+suppress_verses_when = ["soprano", "alto"]
+notes = """
+s2. g8. g16 | c'4 c'4 c'4 g4 | g4 g2 r4 | r4 b8. b16 b4 r4 | r4 g8. g16 g4 g8. g16
+| c'4 c'4 c'4 g4 | g4 g2 r4 | r4 b8. b16 b4 c'8. g16 | g2. g8. g16
+| c'4 c'4 c'4 c'4 | c'2. g8. g16 | c'4 c'4 g4 g4 | b2. c'8. c'16
+| c'4 c'4 c'4 c'4 | c'2. g8. g16 | g4 g4 a4 c'4 | b2. g8.@c g16
+| c'4 c'4 c'4 g4 | g4 g2 r4 | r4 b8. b16 b4 r4 | r4 g8. g16 g4 g8. g16
+| c'4 c'4 c'4 c'4 | c'4 c'2 r4 | r4 g8. g16 g4 g8. g16 | g2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+suppress_verses = [2, 3]
+suppress_verses_when = ["soprano", "alto"]
+notes = """
+s2. c8. c16 | c4 c4 c4 c4 | g,4 g,2 r4 | r4 g8. g16 g4 r4 | r4 c8. c16 c4 c8. c16
+| c4 c4 c4 c4 | g,4 g,2 r4 | r4 g8. g16 g4 g,8. g,16 | c2. c8. c16
+| c4 e4 f4 f4 | c2. c8. c16 | c4 e4 d4 c4 | g2. c8. c16
+| c4 e4 f4 f4 | c2. c8. c16 | d4 d4 d4 d4 | g2. c8.@c c16
+| c4 c4 c4 c4 | g,4 g,2 r4 | r4 g8. g16 g4 r4 | r4 c8. c16 c4 c8. c16
+| c4 e4 f4 f4 | c4 c2 r4 | r4 g8. g16 g4 g,8. g,16 | c2. s4
+"""
+
+[lyrics.1]
+text = "We should love and help each oth -- er, Day by day, day by day, We should raise the fall -- en broth -- er On the way, on the way, For the road is rough at best, As we count each wear -- y mile, Let us cheer the faint -- ing breast With a ten -- der word and smile."
+
+[parts.Tenor.lyrics.1]
+text = "We should love and help each oth -- er, day by day, day by day, We should raise the fall -- en broth -- er On the way, on the way, For the road is rough at best, As we count each wear -- y mile, Let us cheer the faint -- ing breast With a ten -- der word and smile."
+
+[parts.Bass.lyrics.1]
+text = "We should love and help each oth -- er, day by day, day by day, We should raise the fall -- en broth -- er On the way, on the way, For the road is rough at best, As we count each wear -- y mile, Let us cheer the faint -- ing breast With a ten -- der word and smile."
+
+[lyrics.2]
+text = "Let us go in scenes of sor -- row, Un -- dis -- mayed, un -- dis -- mayed, Trou -- ble’s hand on us to -- mor -- row May be laid, may be laid, Let us help while now we can, Ev -- ’ry bur -- den to re -- lieve; As we bless our fel -- low man So a bless -- ing we’ll re -- ceive."
+
+[parts.Tenor.lyrics.2]
+text = "Let us go in scenes of sor -- row, un -- dis -- mayed, un -- dis -- mayed, Trou -- ble’s hand on us to -- mor -- row May be laid, may be laid, Let us help while now we can, Ev -- ’ry bur -- den to re -- lieve; As we bless our fel -- low man So a bless -- ing we’ll re -- ceive."
+
+[parts.Bass.lyrics.2]
+text = "Let us go in scenes of sor -- row, un -- dis -- mayed, un -- dis -- mayed, Trou -- ble’s hand on us to -- mor -- row May be laid, may be laid, Let us help while now we can, Ev -- ’ry bur -- den to re -- lieve; As we bless our fel -- low man So a bless -- ing we’ll re -- ceive."
+
+[lyrics.3]
+text = "How the hand of love can light -- en All our woe, all our woe, How the gleam of hope can bright -- en All be -- low, all be -- low, Let us do the kind -- ly deed, Let us speak the lov -- ing word; They will spring like pre -- cious seed In the gar -- den of the Lord."
+
+[parts.Tenor.lyrics.3]
+text = "How the hand of love can light -- en all our woe, all our woe, How the gleam of hope can bright -- en All be -- low, all be -- low, Let us do the kind -- ly deed, Let us speak the lov -- ing word; They will spring like pre -- cious seed In the gar -- den of the Lord."
+
+[parts.Bass.lyrics.3]
+text = "How the hand of love can light -- en all our woe, all our woe, How the gleam of hope can bright -- en All be -- low, all be -- low, Let us do the kind -- ly deed, Let us speak the lov -- ing word; They will spring like pre -- cious seed In the gar -- den of the Lord."
+
+[lyrics.chorus]
+text = "We should love and help each oth -- er, Day by day, day by day, We should raise the fall -- en broth -- er, On the way, on the way."
+
+[parts.Tenor.lyrics.chorus]
+text = "We should love and help each oth -- er, day by day, day by day, We should raise the fall -- en broth -- er, On the way, on the way."
+
+[parts.Bass.lyrics.chorus]
+text = "We should love and help each oth -- er, day by day, day by day, We should raise the fall -- en broth -- er, On the way, on the way."
