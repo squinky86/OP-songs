@@ -1,0 +1,87 @@
+title = "Whosoever Will"
+copyrights = [
+  "Lyrics and Music: Austin Taylor, 1922 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 100
+verse_count = 4
+phrase_breaks = ["4:64", "8:64", "12:64"]
+optional_phrase_breaks = ["2:64", "6:64", "10:64", "14:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+b'8 c''8 b'8 a'8 g'4 b'4 | a'8 g'8 g'8 e'8 d'2
+| d''8 d''8 d''8 b'8 c''4 b'4 | a'2. r4
+| b'8 c''8 b'8 a'8 g'4 b'4 | a'8 g'8 g'8 e'8 d'2
+| d''8 d''8 d''8 g'8 b'4 a'4 | g'2. r4
+| b'2~@c b'8 a'8 g'8 b'8 | d''4 d''4 d''2
+| d''8 d''8 d''8 b'8 c''4 b'4 | a'2. r4
+| b'8 c''8 b'8 a'8 g'4 b'4 | a'8 g'8 g'8 e'8 d'2
+| d''8 d''8 d''8 g'8 b'4 a'4 | g'2. r4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+g'8 g'8 g'8 d'8 d'4 d'4 | e'8 e'8 e'8 c'8 b2
+| g'8 g'8 g'8 g'8 a'4 g'4 | fis'2. r4
+| g'8 g'8 g'8 d'8 d'4 d'4 | e'8 e'8 e'8 c'8 b2
+| g'8 g'8 g'8 g'8 g'4 d'4 | d'2. r4
+| d'2~@c d'8 d'8 d'8 d'8 | g'4 fis'4 g'2
+| g'8 g'8 g'8 g'8 a'4 g'4 | fis'2. r4
+| g'8 g'8 g'8 d'8 d'4 d'4 | e'8 e'8 e'8 c'8 b2
+| g'8 g'8 g'8 g'8 g'4 d'4 | d'2. r4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+d'8 e'8 d'8 c'8 b4 g4 | c'8 c'8 c'8 g8 g2
+| b8 b8 b8 d'8 d'4 d'4 | d'2. r4
+| d'8 e'8 d'8 c'8 b4 g4 | c'8 c'8 c'8 g8 g2
+| b8 b8 b8 b8 d'4 c'4 | b2. r4
+| g2~@c g8 fis8 g8 g8 | b4 a4 b2
+| b8 b8 b8 d'8 d'4 d'4 | d'2. r4
+| d'8 e'8 d'8 c'8 b4 g4 | c'8 c'8 c'8 g8 g2
+| b8 b8 b8 b8 d'4 c'4 | b2. r4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+g8 g8 g8 g8 g4 g4 | c8 c8 c8 e8 g2
+| g8 g8 g8 g8 fis4 g4 | d2. r4
+| g8 g8 g8 g8 g4 g4 | c8 c8 c8 e8 g2
+| g8 g8 g8 e8 d4 d4 | <g, g>2. r4
+| g2~@c g8 d8 b,8 g,8 | g4 d4 g2
+| g8 g8 g8 g8 fis4 g4 | d2. r4
+| g8 g8 g8 g8 g4 g4 | c8 c8 c8 e8 g2
+| g8 g8 g8 e8 d4 d4 | <g, g>2. r4
+"""
+
+[lyrics.1]
+text = "There’s a heal -- ing foun -- tain o -- pened free to all, “Who -- so -- ev -- er will may come;” Ye that thirst and fam -- ish. hear the wel -- come call, “Who -- so -- ev -- er will may come.”"
+
+[lyrics.2]
+text = "Come from ev -- ’ry na -- tion to the liv -- ing well, “Who -- so -- ev -- er will may come;” Keep the mes -- sage ring -- ing o -- ver hill and dell, “Who -- so -- ev -- er will may come.”"
+
+[lyrics.3]
+text = "Yield in full sub -- mis -- sion, heed -- ing His com -- mands, “Who -- so -- ev -- er will may come;” ’Tis the on -- ly price the lov -- ing Lord de -- mands, “Who -- so -- ev -- er will may come.”"
+
+[lyrics.4]
+text = "Hear the in -- vi -- ta -- tion sent to one and all, “Who -- so -- ev -- er will may come;” God is call -- ing, sin -- ners, who will heed His call? “Who -- so -- ev -- er will may come.”"
+
+[lyrics.chorus]
+text = "“Who -- so -- ev -- er will may come,” “Who -- so -- ev -- er will may come;” From the liv -- ing foun -- tain free -- ly drink to -- day, “Who -- so -- ev -- er will may come.”"
