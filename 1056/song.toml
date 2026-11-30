@@ -1,0 +1,88 @@
+title = "Go Bring the Lost One In"
+copyrights = [
+  "Lyrics and Music: Austin Taylor, 1919 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "A"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["4:64", "8:64", "12:64"]
+optional_phrase_breaks = ["2:64", "6:64", "10:64", "14:64"]
+non_breaking_phrase_breaks = ["7:64", "15:64"]
+non_breaking_format_resets = ["6:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+cis''4 cis''8 d''8 cis''4 a'8 e'8 | fis'4 a'4 fis'8 e'8 r4 | a'4 a'8 b'8 cis''4 b'4 | b'2. r4
+| cis''4 cis''8 d''8 cis''4 a'8 e'8 | fis'4 a'4 fis'8 e'8 r4 | cis''4 a'8 cis''8 b'4 b'4 | a'2. r4
+| a'4@c d''8 d''8 d''4 fis'8 gis'8 | a'4 d''4 cis''4 r4 | cis''4 b'8 a'8 e''4 cis''4 | b'4 b'4 b'4! r4
+| cis''4 cis''8 d''8 cis''4 a'8 e'8 | fis'4 a'4 fis'8 e'8 r4 | cis''4 a'8 cis''8 b'4 b'4 | a'2. r4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+e'4 e'8 fis'8 e'4 cis'8 cis'8 | d'4 fis'4 d'8 cis'8 r4 | cis'4 e'8 e'8 e'4 dis'4 | e'2. r4
+| e'4 e'8 fis'8 e'4 cis'8 cis'8 | d'4 fis'4 d'8 cis'8 r4 | e'4 e'8 a'8 gis'4 e'4 | e'4 fis'4 e'4 r4
+| fis'4@c a'8 a'8 a'4 d'8 e'8 | fis'4 fis'4 e'4 r4 | e'4 d'8 cis'8 e'4 e'4 | e'4 dis'4 e'4! r4
+| e'4 e'8 fis'8 e'4 cis'8 cis'8 | d'4 fis'4 d'8 cis'8 r4 | e'4 e'8 a'8 gis'4 e'4 | e'4 fis'4 e'4 r4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+a4 a8 a8 a4 e8 a8 | a4 a4 a8 a8 r4 | e4 a8 gis8 a4 a4 | gis2. r4
+| a4 a8 a8 a4 e8 a8 | a4 a4 a8 a8 r4 | a4 cis'8 e'8 d'4 d'4 | cis'4 d'4 cis'4 r4
+| a4@c fis8 fis8 fis4 a8 a8 | a4 a4 a4 r4 | a4 a8 a8 cis'4 a4 | b4 a4 gis4! r4
+| a4 a8 a8 a4 e8 a8 | a4 a4 a8 a8 r4 | a4 cis'8 e'8 d'4 d'4 | cis'4 d'4 cis'4 r4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+a,4 a,8 a,8 a,4 a,8 a,8 | d4 d4 a,8 a,8 r4 | a,4 cis8 e8 a4 fis4 | e2. r4
+| a,4 a,8 a,8 a,4 a,8 a,8 | d4 d4 a,8 a,8 r4 | a4 a8 a8 e4 e4 | a,2. r4
+| d4@c d8 d8 d4 d8 d8 | d4 fis4 a4 r4 | a4 a8 a8 a4 a4 | gis4 fis4 e4! r4
+| a,4 a,8 a,8 a,4 a,8 a,8 | d4 d4 a,8 a,8 r4 | a4 a8 a8 e4 e4 | a,2. r4
+"""
+
+[lyrics.1]
+text = "Safe -- ly the nine -- ty and nine are shel -- tered, One there is lost in sin; Out in the wil -- der -- ness, dark and drear -- y, @s1"
+
+[lyrics.2]
+text = "Pre -- cious, the lamb from the fold has wan -- dered Out in the ways of sin; Grieved for His sheep is the ten -- der Shep -- herd, @s1"
+
+[lyrics.3]
+text = "All thro’ the night keep the search- -- light burn -- ing, Seek -- ing the lost to win, Back to the fold of the lov -- ing Shep -- herd, @s1"
+
+[lyrics.4]
+text = "Go, find the lamb ere the storm- -- clouds gath -- er, Let now the search be -- gin; Wel -- come and rest in the fold is wait -- ing, @s1"
+
+[lyrics.s1]
+text = "Go, bring the lost one in."
+
+[parts.Alto.lyrics.s1]
+text = "Go, bring the lost one lost one in."
+
+[parts.Tenor.lyrics.s1]
+text = "Go, bring the lost one lost one in."
+
+[lyrics.chorus]
+text = "Go, find the lamb that has gone a -- stray, Ten -- der -- ly bring the lost one in; Search out the vales and the drear -- y moun -- tains, Go, bring the lost one in."
+
+[parts.Alto.lyrics.chorus]
+text = "Go, find the lamb that has gone a -- stray, Ten -- der -- ly bring the lost one in; Search out the vales and the drear -- y moun -- tains, Go, bring the lost one lost one in."
+
+[parts.Tenor.lyrics.chorus]
+text = "Go, find the lamb that has gone a -- stray, Ten -- der -- ly bring the lost one in; Search out the vales and the drear -- y moun -- tains, Go, bring the lost one lost one in."
