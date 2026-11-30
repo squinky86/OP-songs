@@ -1,0 +1,90 @@
+title = "Are You Walking By His Side?"
+copyrights = [
+  "Lyrics and Music: Elbert V. Kelley, 1924 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "F"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 3
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "13:48", "15:48"]
+non_breaking_phrase_breaks = ["10:48", "12:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. f'8. g'16 | a'8. a'16 a'8. a'16 a'8. a'16 g'8. f'16 | a'4 c''4 c''4 c''8. c''16
+| d''8. c''16 c''8. c''16 a'8. a'16 g'8. f'16 | a'4 g'4 g'4 f'8. g'16
+| a'8. a'16 a'8. a'16 a'8. a'16 g'8. f'16 | a'4 c''4 c''4 c''8. d''16
+| c''8. c''16 a'8. f'16 a'4 g'4 | f'2. c''8.@c c''16
+| d''2 f''4 d''8. d''16 | d''8. c''16 c''8. a'16 c''4 c''8. d''16
+| c''2 a'4 g'8. f'16 | a'4 g'4 g'4 f'8. g'16
+| a'8. a'16 a'8. a'16 a'8. a'16 g'8. f'16 | a'4 c''4 c''4 c''8. d''16
+| c''8. c''16 a'8. f'16 a'4 g'4 | f'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. c'8. c'16 | f'8. f'16 f'8. f'16 f'8. f'16 c'8. c'16 | f'4 f'4 f'4 f'8. f'16
+| f'8. f'16 f'8. f'16 f'8. f'16 c'8. c'16 | f'4 e'4 e'4 c'8. e'16
+| f'8. f'16 f'8. f'16 f'8. f'16 c'8. c'16 | f'4 f'4 f'4 f'8. f'16
+| f'8. f'16 f'8. c'16 f'4 c'4 | c'2. f'8.@c f'16
+| f'8. f'16 f'8. f'16 f'4 f'8. f'16 | f'8. f'16 f'8. f'16 f'4 f'8. f'16
+| f'8. f'16 f'8. f'16 f'8. f'16 c'8. c'16 | f'4 e'4 e'4 c'8. e'16
+| f'8. f'16 f'8. f'16 f'8. f'16 c'8. c'16 | f'4 f'4 f'4 f'8. f'16
+| f'8. f'16 f'8. c'16 f'4 c'4 | c'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. a8. bes16 | c'8. c'16 c'8. c'16 c'8. c'16 bes8. a16 | c'4 a4 a4 a8. a16 |
+bes8. a16 a8. a16 c'8. c'16 bes8. a16 | c'4 c'4 c'8[ bes8] a8. bes16 |
+c'8. c'16 c'8. c'16 c'8. c'16 bes8. a16 | c'4 a4 a4 a8. bes16 |
+a8. a16 c'8. a16 c'4 bes4 | a2. a8.@c a16 |
+bes8. bes16 bes8. bes16 d'4 bes8. bes16 | bes8. a16 a8. c'16 a4 a8. bes16 |
+a8. a16 a8. c'16 c'8. c'16 bes8. a16 | c'4 c'4 c'8[ bes8] a8. bes16 |
+c'8. c'16 c'8. c'16 c'8. c'16 bes8. a16 | c'4 a4 a4 a8. bes16 |
+a8. a16 c'8. a16 c'4 bes4 | a2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. f8. f16 | f8. f16 f8. f16 f8. f16 f8. f16 | f4 f4 f4 f8. f16
+| f8. f16 f8. f16 f8. f16 f8. f16 | c4 c4 c4 c8. c16
+| f8. f16 f8. f16 f8. f16 f8. f16 | f4 f4 f4 f8. f16
+| f8. f16 f8. f16 c4 c4 | f2. f8.@c f16
+| bes,8. bes,16 bes,8. bes,16 bes,4 bes,8. bes,16 | f8. f16 f8. f16 f4 f8. f16
+| f8. f16 f8. f16 f8. f16 f8. f16 | c4 c4 c4 c8. c16
+| f8. f16 f8. f16 f8. f16 f8. f16 | f4 f4 f4 f8. f16
+| f8. f16 f8. f16 c4 c4 | f2. s4
+"""
+
+[lyrics.1]
+text = "Wea -- ry broth -- er, are you walk -- ing in the nar -- row way? Do you trust each faith -- ful prom -- ise of the cru -- ci -- fied? Is the love of Je -- sus dwell -- ing in your soul to -- day? @s1"
+
+[lyrics.2]
+text = "Are you long -- ing for the dawn -- ing of a bet -- ter day? When the souls re -- deemed shall en -- ter lands of pure de -- light? Are you tell -- ing of the love of Je -- sus while you may? @s1"
+
+[lyrics.3]
+text = "Je -- sus, Sav -- iour, lov -- ing Shep -- herd of your wea -- ry soul; Bring to Him your ev -- ’ry care and in His pow’r con -- fide; Are you liv -- ing for the Mas -- ter while the a -- ges roll? @s1"
+
+[lyrics.chorus]
+text = "Are you walk -- ing ev -- ’ry day, in the straight and nar -- row way? In the Sav -- iour, bless -- ed Sav -- iour, do you now a -- bide? Does the sun -- shine of His love en -- thrill your soul to -- day? Are you walk -- ing by the Sav -- iour’s side?"
+
+[parts.Soprano.lyrics.chorus]
+text = "Are you walk -- ing in the straight and nar -- row way? In the Sav -- iour do you now a -- bide? Does the sun -- shine of His love en -- thrill your soul to -- day? Are you walk -- ing by the Sav -- iour’s side?"
+
+[lyrics.s1]
+text = "Are you walk -- ing by the Sav -- iour’s side?"
