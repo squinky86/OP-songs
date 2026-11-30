@@ -1,0 +1,88 @@
+title = "When the Harvest Is Past"
+copyrights = [
+  "Lyrics: Abner P. Cobb, 1884 (public domain)",
+  "Music: Fred A. Fillmore, 1921 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "F"
+time_sig_numerator = 6
+time_sig_denominator = 4
+tempo_bpm = 108
+verse_count = 3
+phrase_breaks = ["3:80", "5:80", "7:80", "9:80", "11:80", "13:80", "15:80"]
+optional_phrase_breaks = ["16:80", "17:80"]
+non_breaking_phrase_breaks = ["10:32", "12:32"]
+optional_break_threshold_ticks = 255
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s1 s4 c'8. c'16 | f'4 f'4 f'4 f'4 g'4 a'4 | f'4 f'4 d'4 f'2 c'4 | f'4 f'4 f'4 f'4 g'4 a'4
+| a'4 g'4 d'4 g'2 c'8.-( c'16-) | f'4 f'4 f'4 f'4 g'4 a'4 | c''4. c''8 c''4 c''2 c''8. c''16
+| d''4 c''4 a'4 c''2! f'8.\\rit g'16 | a'4 f'4 g'4 f'2\\spanend a'4@c
+| g'4( a'4) bes'4 c''4 d''4 e''4 | f''4. e''8 d''4 c''2 d''4 | d''2 a'4 f'4. e'8 d'4
+| a'4 e'4 f'4 d'2 c'8. c'16 | f'4 f'4 f'4 f'4 g'4 a'4 | c''4. c''8 c''4 c''2 c''8. c''16
+| d''4 c''4 a'4 c''2 f'8. g'16 | aes'4\\rit g'4 f'4 c''2! f'8. g'16 | a'4! f'4! g'4! f'2!\\spanend s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s1 s4 c'8. c'16 | c'4 c'4 c'4 c'4 c'4 f'4 | c'4 c'4 d'4 c'2 c'4 | c'4 c'4 c'4 c'4 c'4 f'4
+| d'4 d'4 d'4 e'2 c'8.-( c'16-) | c'4 c'4 c'4 c'4 c'4 f'4 | f'4. f'8 e'4 f'2 f'8. f'16
+| f'4 f'4 f'4 f'2! f'8. f'16 | f'4 c'4 e'4 c'2 f'4@c
+| e'4( f'4) g'4 a'4 bes'4 g'4 | a'4. c''8 bes'4 a'2 r4 | r2 a'4 f'4. e'8 d'4
+| cis'4 cis'4 cis'4 d'2 c'8. c'16 | c'4 c'4 c'4 c'4 c'4 f'4 | f'4. f'8 e'4 f'2 f'8. f'16
+| f'4 f'4 f'4 f'2 f'8. g'16 | aes'4 g'4 f'4 e'2! f'8. f'16 | f'4! c'4! e'4! c'2! s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s1 s4 a8. a16 | a4 a4 a4 a4 bes4 c'4 | a4 a4 bes4 a2 a4 | a4 a4 a4 a4 bes4 c'4
+| b4 b4 b4 bes2 bes8.-( bes16-) | a4 a4 a4 a4 bes4 c'4 | a4. a8 g4 a2 a8. a16
+| bes4 a4 f4 a2! c'8. d'16 | c'4 a4 bes4 a2 r4@c
+| r2 c'4 c'4 c'4 c'4 | c'4. d'8 e'4 f'2 r4 | r2 a4 f4. e8 d4
+| e4 a4 a4 f2 g8. g16 | a4 a4 a4 a4 bes4 c'4 | a4. a8 g4 a2 a8. a16
+| bes4 a4 f4 a2 f8. g16 | aes4 g4 f4 g2! b8. b16 | c'4! a4! bes4! a2! s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s1 s4 f8. f16 | f4 f4 f4 f4 f4 f4 | f4 f4 f4 f2 f4 | f4 f4 f4 f4 f4 f4
+| g4 g4 g4 c2 e8.-( e16-) | f4 f4 f4 f4 f4 f4 | f4. f8 c4 f2 f8. f16
+| f4 f4 f4 f2! a,8. bes,16 | c4 c4 c4 <f, f>2 r4@c
+| r2 c4 c4 c4 c4 | f4. f8 f4 f2 r4 | r2 a4 f4. e8 d4
+| a,4 a,4 a,4 d2 e8. e16 | f4 f4 f4 f4 f4 f4 | f4. f8 c4 f2 f8. f16
+| f4 f4 f4 f2 f8. g16 | aes4 g4 f4 c2! des8. des16 | c4! c4! c4! <f, f>2! s4
+"""
+
+[lyrics.1]
+text = "When the har -- vest is past and the sum -- mer is o’er, When gleaned is the grain that in rare beau -- ty waved, How _ fear -- ful my fate if my soul be not saved, When the har -- vest is past and the sum -- mer is o’er!"
+
+[lyrics.2]
+text = "Pray’r -- less broth -- er of mine, for whom Je -- sus has died, He calls thee to la -- bor, o -- bey, ’tis thy Lord, Hear His voice, reap the grain and re -- ceive thy re -- ward, Pray’r -- less broth -- er of mine, for whom Je -- sus has died."
+
+[lyrics.3]
+text = "When the Lord shall de -- scend and the reap -- ers go home, The sheaves may be ma -- ny, the har -- vest be long; But _ on -- ly the faith -- ful will join in the song, When the Lord shall de -- scend and the reap -- ers go home."
+
+[lyrics.chorus]
+text = "In vain, in vain the broad field, the broad field, In vain, in vain the rich yield, the rich yield, And the ri -- pen -- ing grain of the har -- vest that waved, O -- ver hill- -- side and plain, If our souls be not saved, If our souls be not saved."
+
+[parts.Alto.lyrics.chorus]
+text = "In vain, in vain the broad field, the broad field, in vain the rich yield, the rich yield, And the ri -- pen -- ing grain of the har -- vest that waved, O -- ver hill- -- side and plain, If our souls be not saved, If our souls be not saved."
+
+[parts.Tenor.lyrics.chorus]
+text = "in vain the broad field, the broad field, in vain the rich yield, the rich yield, And the ri -- pen -- ing grain of the har -- vest that waved, O -- ver hill- -- side and plain, If our souls be not saved, If our souls be not saved."
+
+[parts.Bass.lyrics.chorus]
+text = "in vain the broad field, the broad field, in vain the rich yield, the rich yield, And the ri -- pen -- ing grain of the har -- vest that waved, O -- ver hill- -- side and plain, If our souls be not saved, If our souls be not saved."
