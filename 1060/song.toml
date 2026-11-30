@@ -1,0 +1,77 @@
+title = "The Home of the Soul"
+copyrights = [
+  "Lyrics: Ellen M. H. Gates, 1865 (public domain)",
+  "Music: Philip Phillips, 1865 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Eb"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 113
+verse_count = 4
+phrase_breaks = ["5:32", "8:32", "12:32", "15:32", "18:32", "22:32"]
+optional_phrase_breaks = ["3:32"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 ees'8 g'8 | bes'4. a'8 bes'4 | g'2 bes'8 bes'8 | c''4. d''8 ees''4 | bes'2 bes'4 |
+bes'4. a'8 bes'4 | g'2 ees'8 f'8 | g'2 ees'8-( f'8-) | g'2 f'8 ees'8 | bes'2 bes'8-( bes'8-) |
+c''4. d''8 ees''4 | bes'2 bes'8-( bes'8-) | bes'2 g'8 ees'8 | f'4. ees'8 f'4 |
+g'8( bes'4.) bes'16[-( c''16] d''8-) | ees''4. d''8 c''4 | bes'2 g'8 ees'8 | f'2 ees'8-( f'8-) |
+g'2 f'8 ees'8 | bes'2 bes'8-( bes'8-) | c''4. d''8 ees''4 | bes'2 bes'8-( bes'8-) |
+bes'4. g'8 ees'4 | f'4. ees'8 f'4 | ees'2 s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 ees'8 ees'8 | g'4. fis'8 g'4 | ees'2 ees'8 ees'8 | ees'4. ees'8 ees'4 | ees'2 ees'4 |
+ees'4. ees'8 ees'4 | ees'2 ees'8 d'8 | ees'2 ees'8-( ees'8-) | ees'2 d'8 ees'8 | ees'2 d'8-( ees'8-) |
+ees'4. ees'8 ees'4 | ees'2 ees'8-( ees'8-) | ees'2 ees'8 ees'8 | d'4. ees'8 d'4 |
+ees'2 g'8-( aes'8-) | g'4. bes'8 aes'4 | g'2 ees'8 ees'8 | d'2 ees'8-( d'8-) |
+ees'2 d'8 ees'8 | ees'2 d'8-( ees'8-) | ees'4. ees'8 ees'4 | ees'2 ees'8-( ees'8-) |
+ees'4. ees'8 ees'4 | d'4. c'8 d'4 | ees'2 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 g8 bes8 | bes4. bes8 bes4 | bes2 bes8 bes8 | aes4. bes8 c'4 | bes2 g4 |
+g4. fis8 g4 | bes2 bes8 bes8 | bes2 g8-( aes8-) | bes2 aes8 g8 | g2 aes8-( bes8-) |
+aes4. bes8 c'4 | bes2 g8-( g8-) | g2 bes8 g8 | aes4. g8 bes4 |
+bes8( g4.) bes8-( bes8-) | bes4. bes8 c'4 | ees'2 bes8 g8 | bes2 g8-( bes8-) |
+bes2 aes8 g8 | g2 aes8-( bes8-) | aes4. bes8 c'4 | bes2 g8-( g8-) |
+g4. bes8 g4 | bes4. bes8 aes4 | g2 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 ees8 ees8 | ees4. ees8 ees4 | ees2 g8 g8 | aes4. aes8 aes4 | g2 ees4 |
+ees4. ees8 ees4 | ees2 g,8 bes,8 | ees2 ees8-( ees8-) | ees2 ees8 ees8 | ees2 f8-( g8-) |
+aes4. aes8 aes4 | g2 ees8-( ees8-) | ees2 ees8 ees8 | bes,4. bes,8 bes,4 |
+ees2 ees8-( ees8-) | ees4. ees8 ees4 | ees2 ees8 ees8 | bes,2 ees8-( bes,8-) |
+ees2 ees8 ees8 | ees2 f8-( g8-) | aes4. aes8 aes4 | g2 ees8-( ees8-) |
+ees4. ees8 ees4 | bes,4. bes,8 bes,4 | ees2 s4
+"""
+
+[lyrics.1]
+text = "I will sing you a song of that beau -- ti -- ful land, The far a -- way home of the soul, Where no storms ev -- er beat on the glit -- ter -- ing strand, While the years of e -- ter -- ni -- ty roll, While the years of e -- ter -- ni -- ty roll; Where no storms ev -- er beat on the glit -- ter -- ing strand, While the years of e -- ter -- ni -- ty roll."
+
+[lyrics.2]
+text = "O that home of the soul, in my vi -- sions and dreams, Its bright jas -- per walls I can see, Till I fan -- cy but thin -- ly the veil in -- ter -- venes Be -- _ -- tween the fair cit -- y and me, Be -- _ -- tween the fair cit -- y and me; Till I fan -- cy but thin -- ly the veil in -- ter -- venes Be -- _ -- tween the fair cit -- y and me."
+
+[lyrics.3]
+text = "That un -- change -- a -- ble home is for you and for me, Where Je -- sus of Naz -- a -- reth stands; The _ King of all king -- doms for -- ev -- er is He, And He hold -- eth our crowns in His hands, And He hold -- eth our crowns in His hands; The _ King of all king -- doms for -- ev -- er is He, And He hold -- eth our crowns in His hands."
+
+[lyrics.4]
+text = "O how sweet it will be in that beau -- ti -- ful land, So free from all sor -- row and pain, With _ songs on our lips and _ harps in our hands, To _ meet one an -- oth -- er a -- gain, To _ meet one an -- oth -- er a -- gain; With _ songs on our lips and _ harps in our hands, To _ meet one an -- oth -- er a -- gain."
