@@ -89,24 +89,24 @@ text = "You can sing a song for Je -- sus and His match -- less love pro -- clai
 
 [lyrics.chorus]
 text = "Let us work, work, work and serve the Lord, serve the Lord, Let us work, work, work in sweet ac -- cord; in one ac -- cord; Till our work on earth is done, and the life- -- crown won, Let us work and la -- bor for the Lord."
-[lyrics.s1]
-text = "There’s a work that you can do;"
-
-[lyrics.s2]
-text = "There’s a work There’s a work that you can do. that you can do."
-
 
 [parts.Soprano.lyrics.chorus]
 text = "Let us work, work, work and serve the Lord, Let us work, work, work in sweet ac -- cord; Till our work on earth is done, and the life- -- crown won, Let us work and la -- bor for the Lord."
 
-[parts.Soprano.lyrics.s2]
-text = "There’s a work that you can do."
-
 [parts.Bass.lyrics.chorus]
 text = "Let us work, work, work and serve the Lord, serve the Lord, Let us work, work, work in sweet ac -- cord; Till our work on earth is done, and the life- -- crown won, Let us work and la -- bor for the Lord."
 
+[lyrics.s1]
+text = "There’s a work that you can do;"
+
 [parts.Bass.lyrics.s1]
 text = "There’s a work There’s a work that you can do;"
+
+[lyrics.s2]
+text = "There’s a work There’s a work that you can do. that you can do."
+
+[parts.Soprano.lyrics.s2]
+text = "There’s a work that you can do."
 
 [parts.Bass.lyrics.s2]
 text = "There’s a work that you can do."
