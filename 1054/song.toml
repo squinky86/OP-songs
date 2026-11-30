@@ -1,0 +1,72 @@
+title = "Over There"
+copyrights = [
+  "Lyrics and Music: Tillit S. Teddlie, 1924 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 92
+verse_count = 3
+phrase_breaks = ["5:32", "9:32", "13:32"]
+optional_phrase_breaks = ["3:32", "7:32", "11:32", "15:32"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 c''8. des''16 | c''4. bes'8 c''8. bes'16 | bes'4 aes'4 g'8. aes'16 | des''4. f'8 g'8. f'16
+| ees'4~ ees'4 c''8. des''16 | c''4. bes'8 c''8. bes'16 | bes'4 aes'4 g'8. f'16 | ees'4. c''8 c''8.! bes'16
+| aes'4~ aes'4 c''8.@c c''16 | des''4. f'8 aes'8. des''16 | c''4 aes'4 ees''8. f''16 | ees''4. c''8 aes'8. c''16
+| bes'4~ bes'4 c''8. des''16 | c''4. bes'8 c''8. bes'16 | bes'4 aes'4 g'8. f'16 | ees'4.\\rit c''8 c''8.! bes'16
+| aes'4~ aes'4\\spanend s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 ees'8. f'16 | ees'4. d'8 ees'8. des'16 | des'4 c'4 des'8. ees'16 | f'4. des'8 ees'8. des'16
+| c'4~ c'4 ees'8. f'16 | ees'4. d'8 ees'8. des'16 | des'4 c'4 ees'8. des'16 | c'4. ees'8 ees'8.! des'16
+| c'4~ c'4 ees'8.@c ees'16 | f'4. des'8 f'8. f'16 | ees'4 c'4 aes'8. aes'16 | aes'4. aes'8 ees'8. aes'16
+| g'4~ g'4 ees'8. f'16 | ees'4. d'8 ees'8. des'16 | des'4 c'4 ees'8. des'16 | c'4. ees'8 ees'8.! des'16
+| c'4~ c'4 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 aes8. aes16 | aes4. aes8 aes8. aes16 | ees4 ees4 ees8. aes16 | aes4. aes8 aes8. aes16
+| aes4~ aes4 aes8. aes16 | aes4. aes8 aes8. ees16 | ees4 ees4 aes8. aes16 | aes4. aes8 aes8.! g16
+| aes4~ aes4 aes8.@c aes16 | aes4. aes8 aes8. aes16 | aes4 ees4 c'8. des'16 | c'4. c'8 ees'8. ees'16
+| ees'4~ ees'4 aes8. aes16 | aes4. aes8 aes8. aes16 | ees4 aes4 aes8. aes16 | aes4. aes8 aes8.! g16
+| aes4~ aes4 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 aes,8. aes,16 | aes,4. aes,8 aes,8. aes,16 | aes,4 aes,4 bes,8. c16 | des4. des8 des8. des16
+| aes,4~ aes,4 aes,8. aes,16 | aes,4. aes,8 aes,8. aes,16 | aes,4 aes,4 c8. des16 | ees4. ees8 ees8.! ees16
+| aes,4~ aes,4 aes8.@c aes16 | des4. des8 des8. des16 | aes,4 aes,4 aes8. aes16 | aes4. ees8 c8. aes,16
+| ees4~ ees4 aes8. aes16 | aes4. aes8 aes8. aes16 | aes,4 aes,4 c8. des16 | ees4. ees8 ees8.! ees16
+| aes,4~ aes,4 s4
+"""
+
+[lyrics.1]
+text = "I have treas -- ures in the heav -- ens, In that gold -- en cit -- y fair; I have rich -- es, far ex -- ceed -- ing All earth’s rich -- es, o -- ver there."
+
+[lyrics.2]
+text = "Oft -- en in the twi -- light gleam -- ing, Through the still -- ness of the air; Lov -- ing voic -- es gen -- tly call us From the por -- tals o -- ver there."
+
+[lyrics.3]
+text = "When we pass the cold, dark val -- ley, Pass be -- yond all earth -- ly care; Light will beam with ra -- diant glo -- ry From the por -- tals o -- ver there."
+
+[lyrics.chorus]
+text = "O -- ver there the an -- gels wait us, Soon their voic -- es we will hear; Day by day we jour -- ney on -- ward To that cit -- y o -- ver there."
