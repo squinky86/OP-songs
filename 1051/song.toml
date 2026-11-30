@@ -1,0 +1,92 @@
+title = "Go Preach the Gospel"
+copyrights = [
+  "Lyrics: Anonymous, 1924 (public domain)",
+  "Music: Austin Taylor, 1924 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "B"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 6
+phrase_breaks = ["5:48", "9:48", "13:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
+non_breaking_phrase_breaks = ["14:40"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. b'8[ cis''8] | dis''4 dis''4 dis''4 e''4 | dis''4. cis''8 b'4 dis'8[ e'8] | fis'4 gis'4 fis'4. e'8
+| dis'2. b'8[ cis''8] | dis''4 dis''4 dis''4 e''4 | dis''4. cis''8 b'4 dis'8[ e'8] | fis'4 e'4 dis'4. cis'8
+| b2. fis'4@c | b'2. ais'8 b'8 | cis''2. fis'4 | cis''2. b'8 cis''8 | dis''2. b'4
+| dis''2~ dis''8 dis''8 cis''8 dis''8 | e''2. gis'4 | fis'4( b'4) dis''4. cis''8 | b'2. s4
+| b'2(@e e''2) | dis''2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. dis'8[ e'8] | fis'4 fis'4 fis'4 gis'4 | fis'4. e'8 dis'4 dis'8[ e'8] | fis'4 gis'4 fis'4. e'8
+| dis'2. dis'8[ e'8] | fis'4 fis'4 fis'4 gis'4 | fis'4. e'8 dis'4 dis'8[ e'8] | fis'4 e'4 dis'4. cis'8
+| b2. dis'4@c | dis'2. cis'8 dis'8 | e'2. dis'4 | fis'2. fis'8 fis'8 | fis'2. dis'4
+| fis'2~ fis'8 fis'8 gis'8 gis'8 | gis'2. e'4 | dis'4( fis'4) fis'4. fis'8 | dis'2. s4
+| e'2(@e gis'2) | fis'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. fis4 | b4 b4 b4 b4 | b4. b8 fis4 dis8[ e8] | fis4 gis4 fis4. e8
+| dis2. fis4 | b4 b4 b4 b4 | b4. b8 fis4 dis8[ e8] | fis4 e4 dis4. cis8
+| b,2. r4@c | r4 fis4 fis4 r4 | r4 ais8 ais8 ais4 r4 | r4 ais4 ais4 b8 ais8 | b4 b8 b8 b4 r4
+| r4 b4 b8 b8 gis8 bis8 | cis'2. b4 | b4( dis'4) b4. fis8 | fis2. s4
+| gis2(@e b2) | b2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. b,4 | b,4 b,4 b,4 b,4 | b,4. b,8 b,4 dis8[ e8] | fis4 gis4 fis4. e8
+| dis2. b,4 | b,4 b,4 b,4 b,4 | b,4. b,8 b,4 dis8[ e8] | fis4 e4 dis4. cis8
+| b,2. r4@c | r4 b,4 b,4 r4 | r4 fis8 fis8 fis4 r4 | r4 fis4 fis4 dis8 fis8 | b4 fis8 dis8 b,4 r4
+| r4 b,4 b,8 b,8 e8 dis8 | cis2. e4 | fis2 fis4. fis8 | b,2. s4
+| e1@e | b,2. s4
+"""
+
+[lyrics.1]
+text = "Go preach the gos -- pel to the world, To men by sin en -- slaved; He that be -- lieves and is bap -- tized, Says Christ, he shall be saved."
+
+[lyrics.2]
+text = "All pow’r in heav’n and earth has He, There -- fore, go in His name, All na -- tions teach and them bap -- tize, Who turn from sin and shame."
+
+[lyrics.3]
+text = "All them con -- fess -- ing Je -- sus is The Christ, the Son of God; Bur -- y be -- neath the wa -- t’ry grave, That they may reach His blood."
+
+[lyrics.4]
+text = "In -- to the name of Fa -- ther, Son And Ho -- ly Ghost, bap -- tize, That in -- to Christ, His bod -- y, church, Ent’r -- ing, re -- deemed may rise."
+
+[lyrics.5]
+text = "In Christ and saved! re -- joice! re -- joice! As Chris -- tians on -- ly, live; And walk and work as God or -- dains, To Him all ser -- vice give."
+
+[lyrics.6]
+text = "Oh, love the Lord! oh, love His cause! His word, His church di -- vine; The world de -- ny and live for God, Sal -- va -- tion shall be thine."
+
+[lyrics.chorus]
+text = "Go preach in His name, The word He doth give, Pro -- claim it to all men, That they all may live."
+[lyrics.coda]
+text = "A -- men."
+
+
+[parts.Tenor.lyrics.chorus]
+text = "Go preach in His name, The word He doth give, He doth give, Pro -- claim it to all men, That they all may live."
+
+[parts.Bass.lyrics.chorus]
+text = "Go preach in His name, The word He doth give, He doth give, Pro -- claim it to all men, That they all may live."
