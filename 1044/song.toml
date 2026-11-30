@@ -64,40 +64,22 @@ s2. e8. e16 | e4 e8. e16 e8. e16 e8. e16 | e4 e8. e16 e4 e8. e16 | e4 e4 gis4 e4
 """
 
 [lyrics.1]
+text = "Press -- ing on to the joys a -- wait -- ing me, Press -- ing on, In the par -- a -- dise so blest; Press -- ing on to the man -- sions fair to see, Press -- ing on, Where the wea -- ry are at rest."
+
+[parts.Soprano.lyrics.1]
 text = "Press -- ing on to the joys a -- wait -- ing me, In the par -- a -- dise so blest; Press -- ing on to the man -- sions fair to see, Where the wea -- ry are at rest."
 
 [lyrics.2]
+text = "Press -- ing on, in the strength the Sav -- iour gives, Press -- ing on, To at -- tain the heav’n -- ly prize; Press -- ing on to the home where Je -- sus is, Press -- ing on, In the land be -- yond the skies."
+
+[parts.Soprano.lyrics.2]
 text = "Press -- ing on, in the strength the Sav -- iour gives, To at -- tain the heav’n -- ly prize; Press -- ing on to the home where Je -- sus is, In the land be -- yond the skies."
 
 [lyrics.3]
+text = "Press -- ing on with a pur -- pose brave and strong, Press -- ing on, With a pur -- pose true and pure, To that fair land of glad -- ness and of song, Press -- ing on, Which for -- ev -- er shall en -- dure."
+
+[parts.Soprano.lyrics.3]
 text = "Press -- ing on with a pur -- pose brave and strong, With a pur -- pose true and pure, To that fair land of glad -- ness and of song, Which for -- ev -- er shall en -- dure."
 
 [lyrics.chorus]
 text = "Press -- ing on, press -- ing on, To the goal that is be -- fore; Press -- ing on, press -- ing on, Press -- ing on to heav -- en’s door."
-
-[parts.Alto.lyrics.1]
-text = "Press -- ing on to the joys a -- wait -- ing me, Press -- ing on, In the par -- a -- dise so blest; Press -- ing on to the man -- sions fair to see, Press -- ing on, Where the wea -- ry are at rest."
-
-[parts.Alto.lyrics.2]
-text = "Press -- ing on, in the strength the Sav -- iour gives, Press -- ing on, To at -- tain the heav’n -- ly prize; Press -- ing on to the home where Je -- sus is, Press -- ing on, In the land be -- yond the skies."
-
-[parts.Alto.lyrics.3]
-text = "Press -- ing on with a pur -- pose brave and strong, Press -- ing on, With a pur -- pose true and pure, To that fair land of glad -- ness and of song, Press -- ing on, Which for -- ev -- er shall en -- dure."
-
-[parts.Tenor.lyrics.1]
-text = "Press -- ing on to the joys a -- wait -- ing me, Press -- ing on, In the par -- a -- dise so blest; Press -- ing on to the man -- sions fair to see, Press -- ing on, Where the wea -- ry are at rest."
-
-[parts.Tenor.lyrics.2]
-text = "Press -- ing on, in the strength the Sav -- iour gives, Press -- ing on, To at -- tain the heav’n -- ly prize; Press -- ing on to the home where Je -- sus is, Press -- ing on, In the land be -- yond the skies."
-
-[parts.Tenor.lyrics.3]
-text = "Press -- ing on with a pur -- pose brave and strong, Press -- ing on, With a pur -- pose true and pure, To that fair land of glad -- ness and of song, Press -- ing on, Which for -- ev -- er shall en -- dure."
-
-[parts.Bass.lyrics.1]
-text = "Press -- ing on to the joys a -- wait -- ing me, Press -- ing on, In the par -- a -- dise so blest; Press -- ing on to the man -- sions fair to see, Press -- ing on, Where the wea -- ry are at rest."
-
-[parts.Bass.lyrics.2]
-text = "Press -- ing on, in the strength the Sav -- iour gives, Press -- ing on, To at -- tain the heav’n -- ly prize; Press -- ing on to the home where Je -- sus is, Press -- ing on, In the land be -- yond the skies."
-
-[parts.Bass.lyrics.3]
-text = "Press -- ing on with a pur -- pose brave and strong, Press -- ing on, With a pur -- pose true and pure, To that fair land of glad -- ness and of song, Press -- ing on, Which for -- ev -- er shall en -- dure."
