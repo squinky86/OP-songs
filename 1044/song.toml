@@ -1,0 +1,103 @@
+title = "Pressing On"
+copyrights = [
+  "Lyrics: Elisha A. Hoffman, 1896 (public domain)",
+  "Music: A. J. Showalter, 1896 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "E"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 3
+phrase_breaks = ["5:48", "9:48", "13:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
+non_breaking_phrase_breaks = ["3:16", "7:16"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. e'8. fis'16 | gis'4 gis'8. gis'16 gis'8. fis'16 e'8. gis'16 | b'2. b'8. b'16 | cis''4 b'4 e'4 gis'4 | fis'2. e'8. fis'16
+| gis'4 gis'8. gis'16 gis'8. fis'16 e'8. gis'16 | b'2. b'8. cis''16 | b'4 e'4 gis'4 fis'4 | e'2. gis'8.@c a'16
+| b'2. e''8. dis''16 | cis''2. cis''8. cis''16 | b'4 e'4 a'4 gis'4 | fis'2. gis'8. b'16
+| e''2. cis''8. e''16 | b'2. b'8. cis''16 | b'4 e'4 gis'4 fis'4 | e'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+suppress_verses = [2, 3]
+suppress_verses_when = ["soprano"]
+notes = """
+s2. b8. b16 | e'4 e'8. e'16 e'8. dis'16 e'8. e'16 | e'4 e'8. e'16 e'4 e'8. e'16 | e'4 e'4 e'4 e'4 | dis'2. b8. b16
+| e'4 e'8. e'16 e'8. dis'16 e'8. e'16 | e'4 e'8. e'16 e'4 e'8. e'16 | e'4 e'4 e'4 dis'4 | e'2. e'8.@c fis'16
+| gis'2. gis'8. b'16 | a'2. a'8. a'16 | gis'4 e'4 dis'4 e'4 | dis'2. e'8. gis'16
+| gis'2. a'8. cis''16 | gis'2. gis'8. a'16 | gis'4 e'4 e'4 dis'4 | e'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+suppress_verses = [2, 3]
+suppress_verses_when = ["soprano"]
+notes = """
+s2. gis8. a16 | b4 b8. b16 b8. a16 gis8. b16 | gis4 gis8. gis16 gis4 gis8. gis16 | a4 gis4 b4 b4 | b2. gis8. a16
+| b4 b8. b16 b8. a16 gis8. b16 | gis4 gis8. gis16 gis4 gis8. a16 | gis4 gis4 b4 a4 | gis2. r4@c
+| r4 e'8. e'16 e'4 r4 | r4 e'8. e'16 e'4 e'8. e'16 | e'4 b4 b4 b4 | b2. r4
+| r4 b8. b16 b4 r4 | r4 e'8. e'16 e'4 e'8. e'16 | e'4 b4 b4 a4 | gis2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+suppress_verses = [2, 3]
+suppress_verses_when = ["soprano"]
+notes = """
+s2. e8. e16 | e4 e8. e16 e8. e16 e8. e16 | e4 e8. e16 e4 e8. e16 | e4 e4 gis4 e4 | b,2. e8. e16
+| e4 e8. e16 e8. e16 e8. e16 | e4 e8. e16 e4 e8. e16 | e4 cis4 b,4 b,4 | e2. r4@c
+| r4 e8. e16 e4 r4 | r4 a8. a16 a4 a8. a16 | e4 gis4 fis4 e4 | b,2. r4
+| r4 e8. e16 e4 r4 | r4 e8. e16 e4 e8. e16 | e4 gis4 gis4 b,4 | e2. s4
+"""
+
+[lyrics.1]
+text = "Press -- ing on to the joys a -- wait -- ing me, In the par -- a -- dise so blest; Press -- ing on to the man -- sions fair to see, Where the wea -- ry are at rest."
+
+[lyrics.2]
+text = "Press -- ing on, in the strength the Sav -- iour gives, To at -- tain the heav’n -- ly prize; Press -- ing on to the home where Je -- sus is, In the land be -- yond the skies."
+
+[lyrics.3]
+text = "Press -- ing on with a pur -- pose brave and strong, With a pur -- pose true and pure, To that fair land of glad -- ness and of song, Which for -- ev -- er shall en -- dure."
+
+[lyrics.chorus]
+text = "Press -- ing on, press -- ing on, To the goal that is be -- fore; Press -- ing on, press -- ing on, Press -- ing on to heav -- en’s door."
+
+[parts.Alto.lyrics.1]
+text = "Press -- ing on to the joys a -- wait -- ing me, Press -- ing on, In the par -- a -- dise so blest; Press -- ing on to the man -- sions fair to see, Press -- ing on, Where the wea -- ry are at rest."
+
+[parts.Alto.lyrics.2]
+text = "Press -- ing on, in the strength the Sav -- iour gives, Press -- ing on, To at -- tain the heav’n -- ly prize; Press -- ing on to the home where Je -- sus is, Press -- ing on, In the land be -- yond the skies."
+
+[parts.Alto.lyrics.3]
+text = "Press -- ing on with a pur -- pose brave and strong, Press -- ing on, With a pur -- pose true and pure, To that fair land of glad -- ness and of song, Press -- ing on, Which for -- ev -- er shall en -- dure."
+
+[parts.Tenor.lyrics.1]
+text = "Press -- ing on to the joys a -- wait -- ing me, Press -- ing on, In the par -- a -- dise so blest; Press -- ing on to the man -- sions fair to see, Press -- ing on, Where the wea -- ry are at rest."
+
+[parts.Tenor.lyrics.2]
+text = "Press -- ing on, in the strength the Sav -- iour gives, Press -- ing on, To at -- tain the heav’n -- ly prize; Press -- ing on to the home where Je -- sus is, Press -- ing on, In the land be -- yond the skies."
+
+[parts.Tenor.lyrics.3]
+text = "Press -- ing on with a pur -- pose brave and strong, Press -- ing on, With a pur -- pose true and pure, To that fair land of glad -- ness and of song, Press -- ing on, Which for -- ev -- er shall en -- dure."
+
+[parts.Bass.lyrics.1]
+text = "Press -- ing on to the joys a -- wait -- ing me, Press -- ing on, In the par -- a -- dise so blest; Press -- ing on to the man -- sions fair to see, Press -- ing on, Where the wea -- ry are at rest."
+
+[parts.Bass.lyrics.2]
+text = "Press -- ing on, in the strength the Sav -- iour gives, Press -- ing on, To at -- tain the heav’n -- ly prize; Press -- ing on to the home where Je -- sus is, Press -- ing on, In the land be -- yond the skies."
+
+[parts.Bass.lyrics.3]
+text = "Press -- ing on with a pur -- pose brave and strong, Press -- ing on, With a pur -- pose true and pure, To that fair land of glad -- ness and of song, Press -- ing on, Which for -- ev -- er shall en -- dure."
