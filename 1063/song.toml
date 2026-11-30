@@ -1,0 +1,112 @@
+title = "There’s a Work That You Can Do"
+copyrights = [
+  "Lyrics and Music: Austin Taylor, 1922 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "E"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "13:48", "15:48"]
+non_breaking_phrase_breaks = ["4:16", "4:44", "8:16", "8:44", "9:12", "11:16", "13:12"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. e'8. fis'16 |
+gis'8. gis'16 gis'8. gis'16 a'8. gis'16 e'8. gis'16 | cis''8. b'16 b'8. ais'16 b'4 a'8. gis'16 |
+fis'2~ fis'8. cis''16 b'8. a'16 | gis'2. e'8. fis'16 |
+gis'8. gis'16 gis'8. gis'16 a'8. gis'16 e'8. gis'16 | cis''8. b'16 b'8. ais'16 b'4 e''8. e''16 |
+dis''2~ dis''8. cis''16 b'8. a'16 | b'2~ b'4! b'8.@c a'16 |
+gis'4 fis'4 gis'8. fis'16 e'8. gis'16 | b'2. gis'8. b'16 |
+a'4 fis'4 dis'8. cis''16 b'8. a'16 | gis'2. b'8. b'16 |
+e''8. e''16 e''8. e''16 e''4 b'8. b'16 | cis''4 a'4 cis''4! cis''8. cis''16 |
+b'4 b'4 b'8. gis'16 fis'8. gis'16 | e'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. e'8. e'16 |
+e'8. e'16 e'8. e'16 e'8. e'16 e'8. e'16 | e'8. e'16 e'8. e'16 e'4 fis'8. e'16 |
+dis'2~ dis'8. a'16 gis'8. fis'16 | e'2. e'8. e'16 |
+e'8. e'16 e'8. e'16 e'8. e'16 e'8. e'16 | e'8. e'16 e'8. e'16 e'4 gis'8. gis'16 |
+fis'4 fis'8. fis'16 fis'8. e'16 dis'8. e'16 | dis'8. dis'16 dis'8. e'16 fis'4! e'8.@c e'16 |
+e'4 dis'4 e'8. e'16 e'8. e'16 | gis'4 fis'8. fis'16 e'4 e'8. e'16 |
+dis'4 dis'4 b8. a'16 gis'8. fis'16 | e'8. e'16 e'8. e'16 e'4 e'8. e'16 |
+gis'8. gis'16 gis'8. gis'16 gis'4 gis'8. gis'16 | a'4 e'4 a'4! a'8. a'16 |
+gis'4 gis'4 gis'8. e'16 dis'8. dis'16 | e'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. gis8. a16 |
+b8. b16 b8. b16 cis'8. b16 gis8. b16 | a8. gis16 gis8. fisis16 gis4 b8. b16 |
+b2~ b8. b16 b8. b16 | b2. gis8. a16 |
+b8. b16 b8. b16 cis'8. b16 gis8. b16 | a8. gis16 gis8. fisis16 gis4 b8. b16 |
+b4 b8. b16 b8. ais16 b8. cis'16 | b8. fis16 fis8. gis16 a4! gis8.@c a16 |
+b4 b4 b8. a16 gis8. b16 | b4 a8. a16 gis4 e8. gis16 |
+fis4 b4 b8. b16 b8. b16 | b8. b16 b8. b16 b4 gis8. gis16 |
+b8. b16 b8. cis'16 b4 e'8. e'16 | e'4 cis'4 e'4! e'8. e'16 |
+e'4 e'4 e'8. b16 a8. b16 | gis2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. e8. e16 |
+e8. e16 e8. e16 e8. e16 e8. e16 | e8. e16 e8. e16 e4 dis8. e16 |
+b,4 b,8. b,16 b,8. b,16 cis8. dis16 | e2. e8. e16 |
+e8. e16 e8. e16 e8. e16 e8. e16 | e8. e16 e8. e16 e4 e8. e16 |
+fis2~ fis8. fis16 fis8. fis16 | b,2~ b,4! e8.@c e16 |
+e4 b,4 e8. e16 e8. e16 | e4 b,8. b,16 e4 e8. e16 |
+b,4 b,4 b,8. b,16 cis8. dis16 | e2. e8. e16 |
+e8. e16 e8. e16 e4 e8. e16 | a4 a4 a4! a8. a16 |
+e4 e4 b8. b16 b,8. b,16 | e2. s4
+"""
+
+[lyrics.1]
+text = "There’s a work for ev -- ’ry Chris -- tian in the vine -- yard of the Lord, @s1 He has giv -- en full di -- rec -- tions, for His ser -- vants, in His Word, @s2"
+
+[lyrics.2]
+text = "Lit -- tle deeds and words of kind -- ness you can scat -- ter ev -- ’ry -- where, @s1 There are hearts of grief and sor -- row, there are homes of want and care, @s2"
+
+[lyrics.3]
+text = "You can tell the love of Je -- sus to a neigh -- bor on the road, @s1 You can cheer a lone -- ly broth -- er, you can help Him bear His load, @s2"
+
+[lyrics.4]
+text = "You can sing a song for Je -- sus and His match -- less love pro -- claim, @s1 You can live a life of hon -- or that will mag -- ni -- fy His name, @s2"
+
+[lyrics.chorus]
+text = "Let us work, work, work and serve the Lord, serve the Lord, Let us work, work, work in sweet ac -- cord; in one ac -- cord; Till our work on earth is done, and the life- -- crown won, Let us work and la -- bor for the Lord."
+[lyrics.s1]
+text = "There’s a work that you can do;"
+
+[lyrics.s2]
+text = "There’s a work There’s a work that you can do. that you can do."
+
+
+[parts.Soprano.lyrics.chorus]
+text = "Let us work, work, work and serve the Lord, Let us work, work, work in sweet ac -- cord; Till our work on earth is done, and the life- -- crown won, Let us work and la -- bor for the Lord."
+
+[parts.Soprano.lyrics.s2]
+text = "There’s a work that you can do."
+
+[parts.Bass.lyrics.chorus]
+text = "Let us work, work, work and serve the Lord, serve the Lord, Let us work, work, work in sweet ac -- cord; Till our work on earth is done, and the life- -- crown won, Let us work and la -- bor for the Lord."
+
+[parts.Bass.lyrics.s1]
+text = "There’s a work There’s a work that you can do;"
+
+[parts.Bass.lyrics.s2]
+text = "There’s a work that you can do."
