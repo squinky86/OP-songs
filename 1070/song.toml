@@ -1,0 +1,68 @@
+title = "Ho! Reapers of Life’s Harvest"
+copyrights = [
+  "Lyrics and Music: Isaac Baker Woodbury, 1859 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "C"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 104
+verse_count = 4
+phrase_breaks = ["5:48", "9:48", "13:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. g'4 | c''4. c''8 b'4 a'4 | g'4 g'2 g'4 | c''4. c''8 a'4 c''4 | g'2. g'4
+| c''4. c''8 b'4 a'4 | g'4 g'2 g'4 | a'4. d''8 c''4 b'4 | c''2. g'4
+| d''4. d''8 c''4 d''4 | e''4 c''2 g'4 | d''4. d''8 c''4 d''4 | e''2. g'4
+| c''4. c''8 b'4 a'4 | g'4 g'2 g'4 | a'4. d''8 c''4 b'4 | c''2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. e'4 | e'4. e'8 g'4 f'4 | e'4 e'2 e'4 | e'4. e'8 f'4 f'4 | e'2. e'4
+| e'4. e'8 g'4 f'4 | e'4 e'2 c'4 | f'4. f'8 e'4 d'4 | e'2. e'4
+| f'4. f'8 e'4 g'4 | g'4 e'2 e'4 | f'4. f'8 e'4 g'4 | g'2. e'4
+| e'4. e'8 g'4 f'4 | e'4 e'2 c'4 | f'4. f'8 e'4 d'4 | e'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. c'4 | g4. g8 c'4 c'4 | c'4 c'2 c'4 | g4. g8 c'4 a4 | c'2. c'4
+| g4. g8 c'4 c'4 | c'4 c'2 c'4 | c'4. a8 g4 g4 | g2. c'4
+| b4. b8 c'4 b4 | c'4 c'2 c'4 | b4. b8 c'4 b4 | c'2. c'4
+| g4. g8 c'4 c'4 | c'4 c'2 c'4 | c'4. a8 g4 g4 | g2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. c4 | c4. c8 c4 c4 | c4 c2 c4 | c4. c8 c4 c4 | c2. c4
+| c4. c8 c4 c4 | c4 c2 e4 | f4. f8 g4 g4 | c2. g4
+| g4. g8 g4 g4 | c'4 c'2 g4 | g4. g8 g4 g4 | c'2. c4
+| c4. c8 c4 c4 | c4 c2 e4 | f4. f8 g4 g4 | c2. s4
+"""
+
+[lyrics.1]
+text = "Ho! reap -- ers of life’s har -- vest, Why stand with rust -- ed blade, Un -- til the night draws round thee, And day be -- gins to fade? Why stand ye i -- dle, wait -- ing, For reap -- ers more to come? The gold -- en morn is pass -- ing, Why sit ye i -- dle, dumb?"
+
+[lyrics.2]
+text = "Thrust in your sharp -- ened sick -- le, And gath -- er in the grain, The night is fast ap -- proach -- ing, And soon will come a -- gain. The Mas -- ter calls for reap -- ers, And shall He call in vain? Shall sheaves lie there un -- gath -- ered, And waste up -- on the plain?"
+
+[lyrics.3]
+text = "Come down from hill and moun -- tain In morn -- ing’s rud -- dy glow, Nor wait un -- til the di -- al Points to the noon be -- low; And come with strong -- er sin -- ew, Nor faint in heat or cold. And pause not till the eve -- ning Draws round its wealth of gold."
+
+[lyrics.4]
+text = "Mount up the heights of Wis -- dom, And crush each er -- ror low; Keep back no words of know -- ledge That hu -- man hearts should know. Be faith -- ful to thy mis -- sion, In serv -- ice for thy Lord, And then a gold -- en chap -- let, Shall be thy just re -- ward."
