@@ -33,9 +33,6 @@ a'8 fis'4 a'8 d''8 cis''8 b'8 a'8 | b'8 g'4 b'8 e''8 d''8 cis''8 b'8 |
 a'4 d''4 a'4 e''4 | d''2. r4
 """
 
-[parts.Soprano.lyrics.chorus]
-text = "Go in -- to the field, ga -- ther in the yield; La -- bor for the Lord, gain the great re -- ward; Reap -- ers, the hours are speed -- ing, Je -- sus your help is need -- ing; Shall He call in vain? Go in -- to the field, reap the gold -- en yield; Heed His lov -- ing plea, true to Je -- sus be; Love for the Mas -- ter show -- ing, Work while the sun is glow -- ing; Ga -- ther now the grain."
-
 [parts.Alto]
 choral_type = "alto"
 clef = "treble"
@@ -54,9 +51,6 @@ g'8 g'8 g'8 g'8 g'2 | g'8 g'8 g'8 g'8 g'2 |
 fis'8 d'4 fis'8 fis'8 fis'8 fis'8 fis'8 | g'8 d'4 g'8 g'8 g'8 g'8 g'8 |
 fis'4 fis'4 g'4 g'4 | fis'4 g'8 g'8 fis'4 r4
 """
-
-[parts.Alto.lyrics.chorus]
-text = "Go in -- to the field, ga -- ther in the yield; La -- bor for the Lord, gain the great re -- ward; Reap -- ers, the hours are speed -- ing, Je -- sus your help is need -- ing; Shall He call in vain? in vain? Go in -- to the field, reap the gold -- en yield; Heed His lov -- ing plea, true to Je -- sus be; Love for the Mas -- ter show -- ing, Work while the sun is glow -- ing; Ga -- ther now the grain. gol -- den grain."
 
 [parts.Tenor]
 choral_type = "tenor"
@@ -107,6 +101,12 @@ text = "Je -- sus will re -- ward for what you do; Life’s fair crown of glo --
 
 [lyrics.chorus]
 text = "Go in -- to the field, ga -- ther in the yield; La -- bor for the Lord, gain the great re -- ward; Reap -- ers, the hours are speed -- ing, Je -- sus your help is need -- ing; Shall He call in vain? in vain? Go in -- to the field, reap the gold -- en yield; Heed His lov -- ing plea, true to Je -- sus be; Love for the Mas -- ter show -- ing, Work while the sun is glow -- ing; Ga -- ther now the grain."
+
+[parts.Soprano.lyrics.chorus]
+text = "Go in -- to the field, ga -- ther in the yield; La -- bor for the Lord, gain the great re -- ward; Reap -- ers, the hours are speed -- ing, Je -- sus your help is need -- ing; Shall He call in vain? Go in -- to the field, reap the gold -- en yield; Heed His lov -- ing plea, true to Je -- sus be; Love for the Mas -- ter show -- ing, Work while the sun is glow -- ing; Ga -- ther now the grain."
+
+[parts.Alto.lyrics.chorus]
+text = "Go in -- to the field, ga -- ther in the yield; La -- bor for the Lord, gain the great re -- ward; Reap -- ers, the hours are speed -- ing, Je -- sus your help is need -- ing; Shall He call in vain? in vain? Go in -- to the field, reap the gold -- en yield; Heed His lov -- ing plea, true to Je -- sus be; Love for the Mas -- ter show -- ing, Work while the sun is glow -- ing; Ga -- ther now the grain. gol -- den grain."
 
 [parts.Tenor.lyrics.chorus]
 text = "Go Go Reap -- ers, the hours are speed -- ing, Je -- sus your help is need -- ing; Shall He call in vain? in vain? Go Heed Love for the Mas -- ter show -- ing, Work while the sun is glow -- ing; Ga -- ther now the grain. gol -- den grain."
