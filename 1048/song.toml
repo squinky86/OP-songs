@@ -1,0 +1,74 @@
+title = "When I Enter Into Gloryland"
+copyrights = [
+  "Lyrics and Music: R. L. Powell, 1924 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 100
+verse_count = 5
+phrase_breaks = ["4:64", "8:64", "12:64"]
+optional_phrase_breaks = ["2:64", "6:64", "10:64", "14:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+g'4 d'4 g'4 a'4 | b'4 g'4 b'2 | d''4 e''4 d''8 b'8 a'8 g'8 | b'4 b'4 a'2
+| g'4 d'4 g'4 a'4 | b'4 g'4 b'2 | d''4 e''4 d''8 b'8 a'8 g'8 | b'4 a'4 g'2
+| d''4@c b'4 d''8 e''8 d''8 b'8 | g'4 a'4 b'2 | d''4 b'4 d''8 e''8 d''8 b'8 | g'4 b'4 a'2
+| g'4 d'4 g'8 a'8 b'8 d''8 | b'4 a'4 g'2 | g'4 e'4 d'8 g'8 a'8 c''8 | b'4 a'4 g'2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+d'4 b4 d'4 d'4 | g'4 d'4 g'2 | g'4 g'4 g'8 g'8 d'8 d'8 | g'4 g'4 fis'2
+| d'4 b4 d'4 d'4 | d'4 d'4 g'2 | g'4 g'4 g'8 d'8 e'8 e'8 | g'4 d'4 d'2
+| g'4@c g'4 g'8 g'8 g'8 g'8 | g'4 fis'4 g'2 | g'4 d'4 g'8 g'8 g'8 g'8 | g'4 g'4 fis'2
+| d'4 b4 d'8 d'8 d'8 g'8 | g'4 fis'4 e'2 | e'4 c'4 b8 d'8 e'8 e'8 | d'4 c'4 b2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+b4 g4 b4 c'4 | d'4 b4 d'2 | b4 c'4 b8 d'8 c'8 b8 | d'4 d'4 d'2
+| b4 g4 g4 fis4 | g4 b4 d'2 | b4 c'4 b8 d'8 c'8 b8 | d'4 c'4 b2
+| b4@c d'4 b8 c'8 b8 d'8 | d'4 d'4 d'2 | b4 g4 b8 c'8 b8 d'8 | d'4 d'4 d'2
+| b4 g4 g8 fis8 g8 b8 | d'4 c'4 b2 | c'4 g4 g8 g8 g8 g8 | g4 d4 d2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+g,4 g,4 g,4 g,4 | g,4 g,4 g,2 | g4 g4 g8 g8 g8 g8 | g4 g4 d2
+| g,4 g,4 b,4 d4 | g4 g4 g2 | g4 g4 g8 g8 e8 e8 | d4 d4 g,2
+| g4@c g4 g8 g8 g8 g8 | b,4 d4 g2 | g4 g4 g8 g8 g8 g8 | b4 g4 d2
+| g,4 g,4 b,8 d8 g8 g8 | d4 dis4 e2 | c4 c4 g,8 b,8 c8 c8 | d4 d4 g,2
+"""
+
+[lyrics.1]
+text = "There will be a crown for me, When I en -- ter in -- to glo -- ry -- land; I shall wear for -- ev -- er there, When I en -- ter in -- to glo -- ry -- land."
+
+[lyrics.2]
+text = "Prais -- es sweet I shall re -- peat, When I en -- ter in -- to glo -- ry -- land; I’ll re -- joice with heart and voice, When I en -- ter in -- to glo -- ry -- land."
+
+[lyrics.3]
+text = "By God’s grace I’ll see His face, When I en -- ter in -- to glo -- ry -- land; Sing His praise thro’ end -- less day, When I en -- ter in -- to glo -- ry -- land."
+
+[lyrics.4]
+text = "An -- gels fair will greet me there, When I en -- ter in -- to glo -- ry -- land; ’Round God’s throne will be His own, When I en -- ter in -- to glo -- ry -- land."
+
+[lyrics.5]
+text = "It will be e -- ter -- ni -- ty When I en -- ter in -- to glo -- ry -- land; I shall spend with Christ, my Friend, When I en -- ter in -- to glo -- ry -- land."
+
+[lyrics.chorus]
+text = "When I en -- ter in -- to glo -- ry -- land, There to join a might -- y cho -- rus grand; That will be a hap -- py day for me, When I en -- ter in -- to glo -- ry -- land."
