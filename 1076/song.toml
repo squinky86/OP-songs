@@ -1,0 +1,115 @@
+title = "Let Him In"
+copyrights = [
+  "Lyrics: Jonathan Bush Atchinson, 1881 (public domain)",
+  "Music: E. O. Excell, 1881 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Db"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 92
+verse_count = 4
+phrase_breaks = ["5:48", "9:48", "13:48"]
+optional_phrase_breaks = ["3:64", "7:64", "11:48", "15:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. f'8 ges'8 | aes'4 f''4 des''4 bes'4 | aes'2. r4 | aes'2. bes'4 |
+aes'2. f'8 ges'8 | aes'4 f''4 des''4 bes'4 | aes'2. r4 | aes'2. bes'8[ c''8] |
+des''2. aes'8 aes'8 | bes'4 des''4 c''4 bes'4 | aes'2. f'8 ges'8 | aes'4 des''4 c''4 des''4 |
+ees''2. f''8 ees''8 | des''4 aes'4 bes'4 bes'4 | aes'2. r4 | aes'2. bes'8[ c''8] |
+des''2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+suppress_verses = [2, 3, 4]
+suppress_verses_when = ["soprano"]
+notes = """
+s2. des'8 ees'8 | f'4 aes'4 aes'4 ges'4 | f'2. r4 | ges'8 ges'8 c'8 des'8 ees'4 r4 |
+f'8 f'8 des'8 ees'8 f'4 des'8 ees'8 | f'4 aes'4 aes'4 ges'4 | f'2. r4 | ges'8 ges'8 c'8 des'8 ees'4 r4 |
+f'8 e'8 ges'8 ges'8 f'4 f'8 f'8 | ges'4 bes'4 aes'4 ges'4 | f'2. des'8 ees'8 | f'4 f'4 aes'4 g'4 |
+aes'2. aes'8 ges'8 | f'4 f'4 ges'4 ges'4 | f'2. r4 | ges'8 ges'8 c'8 des'8 ees'4 r4 |
+f'8 e'8 ges'8 ges'8 f'4 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+suppress_verses = [2, 3, 4]
+suppress_verses_when = ["soprano"]
+notes = """
+s2. aes8 aes8 | des'4 des'4 des'4 des'4 | des'4( aes2) r4 | aes8 aes8 ees8 f8 ges4 r4 |
+aes8 aes8 f8 ges8 aes4 aes8 aes8 | des'4 des'4 des'4 des'4 | des'4( aes2) r4 | aes8 aes8 ees8 f8 ges4 r4 |
+aes8 g8 bes8 bes8 aes4 des'8 des'8 | des'4 des'4 des'4 des'4 | des'2. aes8 aes8 | des'4 aes4 aes4 bes4 |
+c'2. c'8 c'8 | des'4 des'4 des'4 des'4 | des'4( aes2) r4 | aes8 aes8 ees8 f8 ges4 r4 |
+aes8 g8 bes8 bes8 aes4 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+suppress_verses = [2, 3, 4]
+suppress_verses_when = ["soprano"]
+notes = """
+s2. des8 des8 | des4 des4 f4 ges4 | des2. r4 | aes,8 aes,8 aes,8 aes,8 aes,4 r4 |
+des8 des8 des8 des8 des4 des8 des8 | des4 des4 f4 ges4 | des2. r4 | aes,8 aes,8 aes,8 aes,8 aes,4 r4 |
+des8 des8 des8 des8 des4 des8 des8 | ges4 ges4 ges4 ges4 | des2. des8 des8 | des4 des4 ees4 ees4 |
+aes2. aes8 aes8 | des4 des4 ges4 ges4 | des2. r4 | aes,8 aes,8 aes,8 aes,8 aes,4 r4 |
+des8 des8 des8 des8 des4 s4
+"""
+
+[lyrics.1]
+text = "There’s a stran -- ger at the door, Let Him in; He has been there oft be -- fore, Let Him in; Let Him in, ere He is gone, Let Him in, the Ho -- ly One, Je -- sus Christ, the Fa -- ther’s Son, Let Him in."
+
+[parts.Alto.lyrics.1]
+text = "There’s a stran -- ger at the door, Let the Sav -- iour in, let the Sav -- iour in; He has been there oft be -- fore, Let the Sav -- iour in, let the Sav -- iour in; Let Him in, ere He is gone, Let Him in, the Ho -- ly One, Je -- sus Christ, the Fa -- ther’s Son, Let the Sav -- iour in, let the Sav -- iour in."
+
+[parts.Tenor.lyrics.1]
+text = "There’s a stran -- ger at the door, Let the Sav -- iour in, let the Sav -- iour in; He has been there oft be -- fore, Let the Sav -- iour in, let the Sav -- iour in; Let Him in, ere He is gone, Let Him in, the Ho -- ly One, Je -- sus Christ, the Fa -- ther’s Son, Let the Sav -- iour in, let the Sav -- iour in."
+
+[parts.Bass.lyrics.1]
+text = "There’s a stran -- ger at the door, Let the Sav -- iour in, let the Sav -- iour in; He has been there oft be -- fore, Let the Sav -- iour in, let the Sav -- iour in; Let Him in, ere He is gone, Let Him in, the Ho -- ly One, Je -- sus Christ, the Fa -- ther’s Son, Let the Sav -- iour in, let the Sav -- iour in."
+
+[lyrics.2]
+text = "O -- pen now to Him your heart, Let Him in; If you wait He will de -- part, Let Him in; Let Him in, He is your Friend, He your soul will sure de -- fend, He will keep you to the end, Let Him in."
+
+[parts.Alto.lyrics.2]
+text = "O -- pen now to Him your heart, Let the Sav -- iour in, let the Sav -- iour in; If you wait He will de -- part, Let the Sav -- iour in, let the Sav -- iour in; Let Him in, He is your Friend, He your soul will sure de -- fend, He will keep you to the end, Let the Sav -- iour in, let the Sav -- iour in."
+
+[parts.Tenor.lyrics.2]
+text = "O -- pen now to Him your heart, Let the Sav -- iour in, let the Sav -- iour in; If you wait He will de -- part, Let the Sav -- iour in, let the Sav -- iour in; Let Him in, He is your Friend, He your soul will sure de -- fend, He will keep you to the end, Let the Sav -- iour in, let the Sav -- iour in."
+
+[parts.Bass.lyrics.2]
+text = "O -- pen now to Him your heart, Let the Sav -- iour in, let the Sav -- iour in; If you wait He will de -- part, Let the Sav -- iour in, let the Sav -- iour in; Let Him in, He is your Friend, He your soul will sure de -- fend, He will keep you to the end, Let the Sav -- iour in, let the Sav -- iour in."
+
+[lyrics.3]
+text = "Hear you now His lov -- ing voice? Let Him in; Now, oh, now make Him your choice, Let Him in; He is stand -- ing at the door, Joy to you He will re -- store, And His name you will a -- dore, Let Him in."
+
+[parts.Alto.lyrics.3]
+text = "Hear you now His lov -- ing voice? Let the Sav -- iour in, let the Sav -- iour in; Now, oh, now make Him your choice, Let the Sav -- iour in, let the Sav -- iour in; He is stand -- ing at the door, Joy to you He will re -- store, And His name you will a -- dore, Let the Sav -- iour in, let the Sav -- iour in."
+
+[parts.Tenor.lyrics.3]
+text = "Hear you now His lov -- ing voice? Let the Sav -- iour in, let the Sav -- iour in; Now, oh, now make Him your choice, Let the Sav -- iour in, let the Sav -- iour in; He is stand -- ing at the door, Joy to you He will re -- store, And His name you will a -- dore, Let the Sav -- iour in, let the Sav -- iour in."
+
+[parts.Bass.lyrics.3]
+text = "Hear you now His lov -- ing voice? Let the Sav -- iour in, let the Sav -- iour in; Now, oh, now make Him your choice, Let the Sav -- iour in, let the Sav -- iour in; He is stand -- ing at the door, Joy to you He will re -- store, And His name you will a -- dore, Let the Sav -- iour in, let the Sav -- iour in."
+
+[lyrics.4]
+text = "Now ad -- mit the heav’n -- ly Guest, Let Him in; He will make for you a feast, Let Him in; He will speak your sins for -- giv’n, And when earth ties all are riv’n, He will take you home to Heav’n, Let Him in."
+
+[parts.Alto.lyrics.4]
+text = "Now ad -- mit the heav’n -- ly Guest, Let the Sav -- iour in, let the Sav -- iour in; He will make for you a feast, Let the Sav -- iour in, let the Sav -- iour in; He will speak your sins for -- giv’n, And when earth ties all are riv’n, He will take you home to Heav’n, Let the Sav -- iour in, let the Sav -- iour in."
+
+[parts.Tenor.lyrics.4]
+text = "Now ad -- mit the heav’n -- ly Guest, Let the Sav -- iour in, let the Sav -- iour in; He will make for you a feast, Let the Sav -- iour in, let the Sav -- iour in; He will speak your sins for -- giv’n, And when earth ties all are riv’n, He will take you home to Heav’n, Let the Sav -- iour in, let the Sav -- iour in."
+
+[parts.Bass.lyrics.4]
+text = "Now ad -- mit the heav’n -- ly Guest, Let the Sav -- iour in, let the Sav -- iour in; He will make for you a feast, Let the Sav -- iour in, let the Sav -- iour in; He will speak your sins for -- giv’n, And when earth ties all are riv’n, He will take you home to Heav’n, Let the Sav -- iour in, let the Sav -- iour in."
