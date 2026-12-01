@@ -1,0 +1,63 @@
+title = "Over the Line"
+copyrights = [
+  "Lyrics: Ellen Knight Bradford, 1878 (public domain)",
+  "Music: Edward H. Phelps, 1878 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 92
+verse_count = 4
+phrase_breaks = ["5:40", "7:40", "9:48", "13:48"]
+optional_phrase_breaks = ["3:40", "6:32", "11:48", "15:40"]
+non_breaking_phrase_breaks = ["14:40"]
+converge_verses = true
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 s8 ees'8 | c''8.-( bes'16-) aes'8 ees'8 d'8 ees'8 | f'4 des''8 c''4 ees'16-( ees'16-) | f'8.-( g'16-) aes'8 bes'4 c''8 | aes'4.~ aes'4 ees'8 | c''8.-( bes'16-) aes'8 ees'8 d'8 ees'8 | f'8-( f'8-) des''8 c''4 c''16-( c''16-) | c''8 bes'8 c''8 d''8-( c''8-) d''8 | ees''4.~ ees''4 r8
+ees'8.@c f'16 g'8 aes'8 bes'8 c''8 | des''8[ ees''8] des''8 c''4 r8 | c''8. bes'16 aes'8 aes'8 g'8 aes'8 | bes'8 aes'8 bes'8 c''4 r8 | c''8. bes'16 aes'8 ees'4 ees'8 | f'8 f'8 des''8 c''4 ees'16-( ees'16-) | f'8. g'16 aes'8 bes'4 c''8 | aes'4. aes'4 s8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 s8 ees'8 | aes'8.-( ees'16-) ees'8 c'8 b8 c'8 | des'4 f'8 ees'4 ees'16-( ees'16-) | des'8.-( des'16-) ees'8 des'4 ees'8 | c'4.~ c'4 c'8 | ees'8.-( des'16-) c'8 c'8 b8 c'8 | des'8-( des'8-) f'8 ees'4 ees'16-( ees'16-) | aes'8 g'8 aes'8 aes'8-( aes'8-) f'8 | g'4.~ g'4 r8
+ees'8.@c ees'16 des'8 c'8 ees'8 ees'8 | ees'4 ees'8 ees'4 r8 | aes'8. g'16 f'8 f'8 e'8 f'8 | f'8 f'8 f'8 e'4 r8 | ees'8. des'16 c'8 c'4 c'8 | des'8 des'8 f'8 ees'4 ees'16-( ees'16-) | des'8. des'16 ees'8 des'4 ees'8 | c'4. c'4 s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 s8 c'8 | ees'8.-( des'16-) c'8 aes8 aes8 aes8 | aes4 aes8 aes4 aes16-( aes16-) | aes8.-( bes16-) aes8 f4 ees8 | ees4.~ ees4 aes8 | aes8.-( ees16-) ees8 aes8 aes8 aes8 | aes8-( aes8-) aes8 aes4 aes16-( aes16-) | c'8 c'8 c'8 bes8-( bes8-) bes8 | bes4.~ bes4 r8
+g8.@c aes16 bes8 aes8 g8 aes8 | bes8[ c'8] bes8 aes4 r8 | c'8. c'16 c'8 c'8 c'8 c'8 | des'8 aes8 f8 g4 r8 | aes8. ees16 ees8 aes4 aes8 | aes8 aes8 aes8 aes4 aes16-( aes16-) | aes8. bes16 aes8 f4 ees8 | ees4. ees4 s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 s8 aes,8 | aes,8.-( aes,16-) aes,8 aes,8 aes,8 aes,8 | des4 des8 aes,4 c16-( c16-) | des8.-( des16-) c8 bes,4 ees8 | aes,4.~ aes,4 aes,8 | aes,8.-( aes,16-) aes,8 aes,8 aes,8 aes,8 | des8-( des8-) des8 aes,4 aes16-( aes16-) | f8 f8 f8 bes,8-( bes,8-) bes,8 | ees4.~ ees4 r8
+ees8.@c ees16 ees8 ees8 ees8 ees8 | ees4 ees8 aes4 r8 | f8. f16 f8 f8 f8 f8 | des8 des8 des8 c4 r8 | aes,8. aes,16 aes,8 aes,4 aes,8 | des8 des8 des8 aes,4 c16-( c16-) | des8. des16 c8 bes,4 ees8 | aes,4. aes,4 s8
+"""
+
+[lyrics.1]
+text = "Oh, ten -- der and sweet was the Mas -- ter’s voice, As He lov -- ing -- ly called to me, “Come o -- ver the line, it is on -- ly a step— I am wait -- ing, My child, _ for thee.” “O -- ver the line,” hear the sweet re -- frain, An -- gels are chant -- ing the heav -- en -- ly strain: “O -- ver the line,” —Why should I re -- main With a step be -- tween me and Je -- sus?"
+
+[lyrics.2]
+text = "My sins _ are ma -- ny, my faith is small; Lo! the an -- swer came quick and clear, “Thou need -- eth not trust in thy -- self _ at all, Step _ o -- ver the line, I am here.” “O -- ver the line,” hear the sweet re -- frain, An -- gels are chant -- ing the heav -- en -- ly strain: “O -- ver the line,” —Why should I re -- main With a step be -- tween me and Je -- sus?"
+
+[lyrics.3]
+text = "My flesh _ is weak, tear -- ful -- ly I said, And the way _ I can -- not see; I fear if I try I may sad -- _ -- ly fail, And _ thus may dis -- hon -- _ -- or Thee. “O -- ver the line,” hear the sweet re -- frain, An -- gels are chant -- ing the heav -- en -- ly strain: “O -- ver the line,” —Why should I re -- main With a step be -- tween me and Je -- sus?"
+
+[lyrics.4]
+text = "The world _ is cold, and I can’t go back, Press _ for -- ward I sure -- ly must; I’ll place _ my hand in His wound -- _ -- ed palm, Step _ o -- ver the line _ and trust. “O -- ver the line,” hear the sweet re -- frain, An -- gels are chant -- ing the heav -- en -- ly strain: “O -- ver the line,” I will not re -- main, I’ll _ cross it and go to Je -- sus."
