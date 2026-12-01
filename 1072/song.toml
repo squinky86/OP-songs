@@ -1,0 +1,71 @@
+title = "Let Jesus Come Into Your Heart"
+copyrights = [
+  "Lyrics and Music: Lelia N. Morris, 1898 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 90
+verse_count = 4
+phrase_breaks = ["4:48", "8:48", "12:48"]
+optional_phrase_breaks = ["2:40", "6:40", "10:48", "14:40"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+ees'8. ees'16 ees'8 ees'8 c'8 ees'8 | aes'8 bes'8 c''8 ees'4 aes'8 | g'8. g'16 g'8 g'8 aes'8 bes'8 | aes'4.( ees'4.)
+| ees'8. ees'16 ees'8 ees'8 c'8 ees'8 | aes'8 bes'8 c''8 ees'4 c''8 | bes'8. bes'16 bes'8 bes'8 aes'8 f'8 | ees'2.
+| c''4.@c aes'4 f'8 | ees'8 c'8 f'8 ees'4. | c''4. des''4 c''8 | bes'8 f'8 c''8 bes'4.
+| c''4. ees''4 ees''8 | des''8 aes'8 bes'8 c''4! des''8! | c''8. bes'16 aes'8 g'8 aes'8 bes'8 | aes'2.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+c'8. c'16 c'8 c'8 aes8 c'8 | c'8 des'8 ees'8 c'4 c'8 | des'8. des'16 des'8 des'8 ees'8 ees'8 | ees'4.( c'4.)
+| c'8. c'16 c'8 c'8 aes8 c'8 | c'8 des'8 ees'8 c'4 ees'8 | ees'8. ees'16 ees'8 d'8 d'8 d'8 | ees'2.
+| ees'4.@c c'4 des'8 | c'8 aes8 des'8 c'4. | ees'4. ees'4 ees'8 | d'8 d'8 d'8 ees'4.
+| ees'4. ges'4 ges'8 | f'8 f'8 f'8 e'4! f'8! | ees'8. g'16 ees'8 ees'8 ees'8 ees'8 | ees'2.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+aes8. aes16 aes8 aes8 ees8 aes8 | aes8 aes8 aes8 aes4 aes8 | bes8. bes16 bes8 bes8 c'8 des'8 | c'4.( aes4.)
+| aes8. aes16 aes8 aes8 ees8 aes8 | aes8 aes8 aes8 aes4 aes8 | g8. g16 g8 f8 f8 aes8 | g2.
+| aes4.@c ees4 aes8 | aes8 ees8 aes8 aes4. | aes4. bes4 aes8 | aes8 aes8 aes8 g4.
+| aes4. c'4 aes8 | aes8 aes8 f8 g4! bes8! | aes8. des'16 c'8 bes8 c'8 des'8 | c'2.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+aes,8. aes,16 aes,8 aes,8 aes,8 aes,8 | aes,8 aes,8 aes,8 aes,4 aes,8 | ees8. ees16 ees8 ees8 ees8 ees8 | aes,4.~ aes,4.
+| aes,8. aes,16 aes,8 aes,8 aes,8 aes,8 | aes,8 aes,8 aes,8 aes,4 aes,8 | bes,8. bes,16 bes,8 bes,8 bes,8 bes,8 | ees2.
+| aes,4.@c aes,4 aes,8 | aes,8 aes,8 aes,8 aes,4. | aes,4. g,4 aes,8 | bes,8 bes,8 bes,8 ees4.
+| aes4. aes4 aes8 | des8 des8 des8 c4! bes,8! | ees8. ees16 ees8 ees8 ees8 ees8 | aes,2.
+"""
+
+[lyrics.1]
+text = "If you are tired of the load of your sin, Let Je -- sus come in -- to your heart; If you de -- sire a new life to be -- gin, Let Je -- sus come in -- to your heart."
+
+[lyrics.2]
+text = "If ’tis for pu -- ri -- ty now that you sigh, Let Je -- sus come in -- to your heart; Foun -- tains for cleans -- ing are flow -- ing near by, Let Je -- sus come in -- to your heart."
+
+[lyrics.3]
+text = "If there’s a tem -- pest your voice can -- not still, Let Je -- sus come in -- to your heart; If there’s a void this world nev -- er can fill, Let Je -- sus come in -- to your heart."
+
+[lyrics.4]
+text = "If you would join the glad songs of the blest, Let Je -- sus come in -- to your heart; If you would en -- ter the man -- sions of rest, Let Je -- sus come in -- to your heart."
+
+[lyrics.chorus]
+text = "Just now, your doubt -- ings give o’er; Just now, re -- ject Him no more; Just now, throw o -- pen the door; Let Je -- sus come in -- to your heart."
