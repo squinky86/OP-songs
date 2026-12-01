@@ -1,0 +1,97 @@
+# Source: Gospel Songs Number Three (1924), No. 104, p. 106 (scan GS31924_106.jpg), seven-shape
+#   closed-score SATB. Notes and lyrics read from the plate (shapes cross-checked every pitch).
+# Lyrics: transcribed from the plate. First line: "Soul, why be contented"; refrain "’Tis a
+#   debt, my brother!" (both match hymnary's text page).
+# Plate title "Contented." Plate credits: "F. L. Eiland." (words) / "J. B. Vaughan." (music).
+# Names: hymnary's person pages give Franklin L. Eiland and John B. Vaughan (1862-1918, of
+#   Athens, Georgia; taught at Waco); the catalogue's dominant forms are "F. L. Eiland" and
+#   "John B. Vaughan". No tune name is printed (hymnary: [Soul, why be contented], J. B. Vaughan).
+# Dates: words - earliest hymnary instance is The Song Feast No. 1 (Trio Music Co., Waco, 1899,
+#   ed. F. L. Eiland and Emmett S. Dean), No. 68, text-only index. Music - earliest instance
+#   that names Vaughan's tune is Songs of Redemption (1905), No. 68; later Glad Hosannas (1906),
+#   Gospel Songs (1909), Gospel Light (1921). No year on this plate.
+# Readings to note: bars 2, 8, 14 (on "con-", "of", "for-") are a common-tone diminished chord
+#   over the tonic: Soprano B-natural4, Alto D-natural4 (naturals printed). Bar 11 Alto
+#   D-natural4 (natural printed). Bar 18 "heed:" is a C major chord (Alto E-natural4, Tenor G3,
+#   Bass C3). Bars 20 and 32 Tenor and Bass share one smudged ti head (G3), then Ab3. Bars 19,
+#   25, 26, 31 the Bass sits on Ab3 under a Tenor C4, as printed. Bars 22 and 34 "And"/"Nor"/
+#   "Oh,"/"Judg-" are slurred C5-Db5 in the Soprano and Eb4-F4 in the Alto.
+# Stanza 2 "inter-est" is printed as two syllables ("inter-est") under "tent-ed"; kept so.
+# No dynamics, fermatas or tempo printed; tempo 100 is a guess.
+title = "Contented"
+copyrights = [
+  "Lyrics: F. L. Eiland, 1899 (public domain)",
+  "Music: John B. Vaughan, 1905 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 100
+verse_count = 3
+phrase_breaks = ["6:48", "12:48", "18:48", "24:48", "30:48"]
+optional_phrase_breaks = ["3:48", "9:48", "15:48", "21:48", "27:48", "33:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+c''2 aes'4 | des''2 b'4 | c''4 aes'2 | aes'2 f'4 | aes'2 f'4 | ees'2 r4 |
+c''2 aes'4 | des''2 b'4 | c''4 aes'2 | c''2 bes'4 | bes'2 aes'4 | g'2 r4 |
+c''2 aes'4 | des''2 b'4 | c''4 aes'2 | f'2 g'4 | aes'2 bes'4 | c''2 r4 |
+ees''2 ees''4 | des''2 c''4 | bes'4 f'2 | c''4( des''4) c''4 | c''2 bes'4 | aes'2 r4 |
+ees''2@c c''4 | ees''2 c''4 | ees''4 des''2 | des''2 bes'4 | ees''2 des''4 | c''2 r4 |
+ees''2 ees''4 | des''2 c''4 | bes'4 f'2 | c''4( des''4) c''4 | c''2 bes'4 | aes'2.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+ees'2 c'4 | f'2 d'4 | ees'4 c'2 | des'2 des'4 | f'2 des'4 | c'2 r4 |
+ees'2 c'4 | f'2 d'4 | ees'4 c'2 | ees'2 ees'4 | d'2 d'4 | ees'2 r4 |
+ees'2 c'4 | f'2 d'4 | ees'4 c'2 | c'2 ees'4 | f'2 f'4 | e'2 r4 |
+aes'2 aes'4 | ees'2 ees'4 | f'4 des'2 | ees'4( f'4) ees'4 | ees'2 des'4 | c'2 r4 |
+aes'2@c aes'4 | aes'2 aes'4 | aes'4 g'2 | ees'2 ees'4 | ees'2 ees'4 | ees'2 r4 |
+aes'2 aes'4 | ees'2 ees'4 | f'4 des'2 | ees'4( f'4) ees'4 | ees'2 des'4 | c'2.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+aes2 aes4 | aes2 aes4 | aes4 ees2 | f2 aes4 | aes2 aes4 | aes2 r4 |
+aes2 aes4 | aes2 aes4 | aes4 ees2 | aes2 g4 | f2 bes4 | bes2 r4 |
+aes2 aes4 | aes2 aes4 | aes4 ees2 | aes2 des'4 | des'2 aes4 | g2 r4 |
+c'2 c'4 | bes2 aes4 | aes4 aes2 | aes2 aes4 | aes2 g4 | aes2 r4 |
+c'2@c aes4 | c'2 aes4 | c'4 bes2 | bes2 g4 | c'2 bes4 | aes2 r4 |
+c'2 c'4 | bes2 aes4 | aes4 aes2 | aes2 aes4 | aes2 g4 | aes2.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+aes,2 aes,4 | aes,2 aes,4 | aes,4 aes,2 | des2 des4 | des2 des4 | aes,2 r4
+| aes,2 aes,4 | aes,2 aes,4 | aes,4 aes,2 | ees2 ees4 | bes,2 bes,4 | ees2 r4
+| aes,2 aes,4 | aes,2 aes,4 | aes,4 aes,2 | f2 ees4 | des2 des4 | c2 r4
+| aes2 aes4 | g2 aes4 | des4 des2 | ees2 ees4 | ees2 ees4 | aes,2 r4
+| aes2@c aes4 | aes2 aes4 | ees4 ees2 | ees2 ees4 | ees2 ees4 | aes2 r4
+| aes2 aes4 | g2 aes4 | des4 des2 | ees2 ees4 | ees2 ees4 | aes,2.
+"""
+
+[lyrics.1]
+text = "Soul, why be con -- tent -- ed, Out of Christ to stay? With no hope of heav -- en, And so much to pay? Je -- sus is for -- bear -- ing, That you yet may heed:— Warn -- ing oft’ re -- peat -- ed, And se -- cure thy need."
+
+[lyrics.2]
+text = "Why neg -- lect this inter -- est? Let it pass you by? Seek -- ing aft -- er for -- tune, Which must short -- ly die? Mon -- ey will not pur -- chase You a ti -- tle, friend, To that world of glo -- ry, Nor a sol -- ace lend."
+
+[lyrics.3]
+text = "Why then be con -- tent -- ed, With thy soul ex -- posed, Till the gate of mer -- cy, Shall to thee be closed? Has -- ten then, my broth -- er, Do not long -- er wait, Soon you’ll hear with sad -- ness, Oh, poor soul, too late."
+
+[lyrics.chorus]
+text = "’Tis a debt, my broth -- er! And ’tis com -- ing due; Ques -- tion, can you meet it? Judg -- ment waits for you!"
