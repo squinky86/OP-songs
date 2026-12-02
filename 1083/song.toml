@@ -1,0 +1,61 @@
+title = "My Soul, Be on Thy Guard"
+copyrights = [
+  "Lyrics: George Heath, 1781 (public domain)",
+  "Music: 'Laban' by Lowell Mason, 1830 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "C"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 115
+verse_count = 4
+phrase_breaks = ["5:32"]
+optional_phrase_breaks = ["3:32", "8:32"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 e'4.( f'8) | g'4 g'4 g'4 c''4 | g'2 e''2 | d''4 c''4 b'4 a'4 | g'2 e'4.( f'8)
+| g'4 g'4 g'4 c''4 | b'2 c''2 | d''2 d''2 | e''4 c''4 g'4 b'4 | c''2 s2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 c'4.( d'8) | e'4 e'4 e'4 e'4 | e'2 g'2 | g'4 e'4 d'4 d'4 | d'2 c'4.( d'8)
+| e'4 e'4 e'4 g'4 | f'2 e'2 | g'2 g'2 | g'4 g'4 e'4 f'4 | e'2 s2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 c'2 | c'4 c'4 c'4 g4 | c'2 c'2 | g4 g4 g4 c'4 | b2 c'2
+| c'4 c'4 c'4 g4 | g2 g4( c'4) | b2 b2 | c'4 c'4 c'4 g4 | g2 s2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 c2 | c4 c4 c4 c4 | c2 c2 | b,4 c4 d4 d4 | g2 c2
+| c4 c4 c4 e4 | d2 c2 | g2 g2 | c'4 e4 g4 g,4 | c2 s2
+"""
+
+[lyrics.1]
+text = "My soul, be on thy guard; Ten thou -- sand foes a -- rise; The hosts of sin are press -- ing hard To draw thee from the skies."
+
+[lyrics.2]
+text = "O watch, and fight, and pray; The bat -- tle ne’er give o’er; Re -- new it bold -- ly ev -- ’ry day, And help di -- vine im -- plore."
+
+[lyrics.3]
+text = "Ne’er think the vic -- t’ry won, Nor lay thine ar -- mor down; Thy ar -- duous work will not be done, Till thou ob -- tain thy crown."
+
+[lyrics.4]
+text = "Fight on, my soul, till death Shall bring thee to thy God; He’ll take thee at thy part -- ing breath, To His di -- vine a -- bode."
