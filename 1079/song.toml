@@ -1,0 +1,104 @@
+title = "I Will Meet You Over Yonder"
+copyrights = [
+  "Lyrics and Music: Austin Taylor, 1923 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 3
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "13:48", "15:48", "17:48"]
+optional_phrase_breaks = ["2:48", "6:48"]
+non_breaking_phrase_breaks = ["9:16", "19:16"]
+optional_break_threshold_ticks = 144
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. c''8 bes'8 | aes'8 g'8 aes'8 bes'8 c''4 aes'8 g'8 | f'8 bes'8 aes'8 f'8 ees'4 ees'8 ees'8
+| aes'8 aes'8 aes'8 bes'8 c''8 c''8 bes'8 aes'8 | bes'2. c''8 bes'8
+| aes'8 g'8 aes'8 bes'8 c''4 aes'8 g'8 | f'8 bes'8 aes'8 f'8 ees'4 ees'8 ees'8
+| aes'8 aes'8 aes'8 bes'8 c''8 c''8 bes'8 bes'8 | aes'2. c''8@c des''8
+| ees''2~ ees''8 des''8 c''8 des''8 | ees''2 c''4 c''8 bes'8 | aes'2~ aes'8 bes'8 aes'8 f'8
+| ees'2. ees'8 ees'8 | aes'8 aes'8 aes'8 bes'8 c''8 c''8 bes'8 aes'8 | bes'2. c''8 bes'8
+| aes'8 g'8 aes'8 bes'8 c''4 aes'8 g'8 | f'8 bes'8 aes'8 f'8 ees'4 ees'8 ees'8
+| aes'8 aes'8 aes'8 bes'8 c''8 c''8 bes'8 bes'8 | aes'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'8 des'8 | c'8 bes8 c'8 des'8 ees'4 ees'8 ees'8 | des'8 f'8 f'8 des'8 c'4 c'8 c'8
+| ees'8 ees'8 ees'8 ees'8 ees'8 ees'8 ees'8 d'8 | ees'2. ees'8 des'8
+| c'8 bes8 c'8 des'8 ees'4 ees'8 ees'8 | des'8 f'8 f'8 des'8 c'4 c'8 c'8
+| ees'8 ees'8 ees'8 f'8 ees'8 ees'8 des'8 des'8 | c'2. aes'8@c bes'8
+| c''2~ c''8 bes'8 aes'8 bes'8 | c''2 aes'4 ees'8 ees'8 | f'2~ f'8 f'8 f'8 des'8
+| c'2. c'8 c'8 | ees'8 ees'8 ees'8 ees'8 ees'8 ees'8 ees'8 d'8 | ees'2. ees'8 des'8
+| c'8 bes8 c'8 des'8 ees'4 ees'8 ees'8 | des'8 f'8 f'8 des'8 c'4 c'8 c'8
+| ees'8 ees'8 ees'8 f'8 ees'8 ees'8 des'8 des'8 | c'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+splice_lyrics_into = "soprano"
+notes = """
+s2. aes8 aes8 | aes8 aes8 aes8 aes8 aes4 aes8 aes8 | aes8 aes8 aes8 aes8 aes4 aes8 aes8
+| c'8 c'8 aes8 g8 aes8 aes8 bes8 bes8 | g2. aes8 aes8
+| aes8 aes8 aes8 aes8 aes4 aes8 aes8 | aes8 aes8 aes8 aes8 aes4 aes8 aes8
+| c'8 c'8 aes8 aes8 aes8 aes8 g8 g8 | aes4 f8 f8 ees4 aes8@c aes8
+| aes8 aes8 aes8 aes8 aes8 r8 aes8 aes8 | aes8 aes8 aes8 aes8 aes4 aes8 aes8
+| aes8 des'8 des'8 des'8 des'8 aes8 f8 aes8
+| aes4 aes8 aes8 aes4 aes8 aes8 | c'8 c'8 aes8 g8 aes8 aes8 bes8 bes8 | g2. aes8 aes8
+| aes8 aes8 aes8 aes8 aes4 aes8 aes8 | aes8 aes8 aes8 aes8 aes4 aes8 aes8
+| c'8 c'8 aes8 aes8 aes8 aes8 g8 g8 | aes4 f8 f8 ees4 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes,8 aes,8 | aes,8 aes,8 aes,8 aes,8 aes,4 c8 c8 | des8 des8 des8 des8 aes,4 aes,8 aes,8
+| aes,8 aes,8 c8 ees8 aes8 aes8 g8 f8 | ees2. aes,8 aes,8
+| aes,8 aes,8 aes,8 aes,8 aes,4 c8 c8 | des8 des8 des8 des8 aes,4 aes,8 aes,8
+| aes,8 aes,8 c8 des8 ees8 ees8 ees8 ees8 | aes,2. aes8@c aes8
+| aes8 aes8 aes8 aes8 aes8 r8 aes8 aes8 | aes8 aes8 ees8 c8 aes,4 aes,8 c8
+| des8 des8 des8 des8 des8 des8 des8 des8
+| aes,4 c8 ees8 aes,4 aes,8 aes,8 | aes,8 aes,8 c8 ees8 aes8 aes8 g8 f8 | ees2. aes,8 aes,8
+| aes,8 aes,8 aes,8 aes,8 aes,4 c8 c8 | des8 des8 des8 des8 aes,4 aes,8 aes,8
+| aes,8 aes,8 c8 des8 ees8 ees8 ees8 ees8 | aes,2. s4
+"""
+
+[lyrics.1]
+text = "See the sun is sink -- ing low, Soon the call will come to go, I will meet you o -- ver yon -- der by and by; In the home I love so well, I am go -- ing there to dwell, I will meet you o -- ver yon -- der by and by."
+
+[lyrics.2]
+text = "With the an -- gels and the blest I am go -- ing home to rest, I will meet you o -- ver yon -- der by and by; Tears of grief will come no more, Trou -- bles then will all be o’er, I will meet you o -- ver yon -- der by and by."
+
+[lyrics.3]
+text = "Songs of tri -- umph we will sing In the pal -- ace of the King, I will meet you o -- ver yon -- der by and by; With the Sav -- iour we shall reign, Free from sor -- row, grief and pain, I will meet you o -- ver yon -- der by and by."
+
+[lyrics.chorus]
+text = "I will meet you o -- ver yon -- der, Where the soul can nev -- er die, I will meet you o -- ver yon -- der by and by; With the ones we love so well, We will nev -- er say fare -- well, I will meet you o -- ver yon -- der by and by."
+
+[parts.Tenor.lyrics.1]
+text = "See the sun is sink -- ing low, Soon the call will come to go, I will meet you o -- ver yon -- der by and by; In the home I love so well, I am go -- ing there to dwell, I will meet you o -- ver yon -- der by and by. by and by."
+
+[parts.Tenor.lyrics.2]
+text = "With the an -- gels and the blest I am go -- ing home to rest, I will meet you o -- ver yon -- der by and by; Tears of grief will come no more, Trou -- bles then will all be o’er, I will meet you o -- ver yon -- der by and by. by and by."
+
+[parts.Tenor.lyrics.3]
+text = "Songs of tri -- umph we will sing In the pal -- ace of the King, I will meet you o -- ver yon -- der by and by; With the Sav -- iour we shall reign, Free from sor -- row, grief and pain, I will meet you o -- ver yon -- der by and by. by and by."
+
+[parts.Tenor.lyrics.chorus]
+text = "I will meet you o -- ver there, o -- ver yon -- der by and by, Where the soul, im -- mor -- tal soul can nev -- er die, nev -- er die, I will meet you o -- ver yon -- der by and by; With the ones we love so well, We will nev -- er say fare -- well, I will meet you o -- ver yon -- der by and by. by and by."
+
+[parts.Bass.lyrics.chorus]
+text = "I will meet you o -- ver there, o -- ver yon -- der by and by, Where the soul, im -- mor -- tal soul can nev -- er die, nev -- er die, I will meet you o -- ver yon -- der by and by; With the ones we love so well, We will nev -- er say fare -- well, I will meet you o -- ver yon -- der by and by."
