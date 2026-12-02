@@ -1,0 +1,90 @@
+title = "What Shall It Profit?"
+copyrights = [
+  "Lyrics and Music: Flavil Hall, 1911 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Eb"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 108
+verse_count = 4
+phrase_breaks = ["5:32", "9:32", "13:32", "17:32", "21:32", "25:32", "29:32"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 bes'4 | bes'2 a'8 bes'8 | g'2 ees'8 ees'8 | ees''2 c''8 c''8
+| bes'2 ees'8[ g'8] | bes'2 bes'8 bes'8 | bes'2 f'8 f'8 | g'2 a'8 a'8
+| bes'2 ees'4 | bes'2 a'8 bes'8 | g'2 ees'8 ees'8 | ees''2 c''8 c''8
+| bes'2 ees'8[ g'8] | bes'2 bes'8 bes'8 | bes'2 aes'8 f'8 | ees'4( g'4) f'8 f'8
+| ees'2 bes'4@c | bes'2 c''8 d''8 | ees''2 d''8 f''8 | ees''2 c''8 c''8
+| bes'2 bes'4 | ees''2 ees''8 c''8 | bes'2 g'8 f'8 | ees'2 g'8 g'8
+| f'2 bes'4 | bes'2 a'8 bes'8 | g'2 ees'8 ees'8 | ees''2 c''8 c''8
+| bes'2 ees'8[ g'8] | bes'2 bes'8 bes'8 | bes'2 aes'8 f'8 | ees'4( g'4) f'8 f'8
+| ees'2 s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 ees'4 | ees'2 ees'8 ees'8 | ees'2 ees'8 ees'8 | g'2 ees'8 ees'8
+| ees'2 ees'4 | ees'2 ees'8 ees'8 | d'2 d'8 d'8 | ees'2 ees'8 ees'8
+| d'2 ees'4 | ees'2 ees'8 ees'8 | ees'2 ees'8 ees'8 | g'2 ees'8 ees'8
+| ees'2 ees'4 | ees'2 ees'8 ees'8 | ees'2 c'8 c'8 | bes4( ees'4) d'8 d'8
+| ees'2 g'4@c | g'2 aes'8 aes'8 | g'2 f'8 aes'8 | g'2 aes'8 aes'8
+| g'2 g'4 | g'2 g'8 aes'8 | g'2 ees'8 d'8 | ees'2 ees'8 ees'8
+| d'2 ees'4 | ees'2 ees'8 ees'8 | ees'2 ees'8 ees'8 | g'2 ees'8 ees'8
+| ees'2 ees'4 | ees'2 ees'8 ees'8 | ees'2 c'8 c'8 | bes4( ees'4) d'8 d'8
+| ees'2 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 g4 | g2 fis8 g8 | bes2 g8 g8 | bes2 aes8 aes8
+| g2 g8[ bes8] | g2 g8 g8 | f2 bes8 bes8 | bes2 c'8 c'8
+| bes2 g4 | g2 fis8 g8 | bes2 g8 g8 | bes2 aes8 aes8
+| g2 g8[ bes8] | g2 g8 g8 | g2 aes8 aes8 | g4( bes4) aes8 aes8
+| g2 ees'4@c | ees'2 ees'8 bes8 | bes2 bes8 bes8 | bes2 ees'8 ees'8
+| ees'2 ees'4 | bes2 bes8 ees'8 | ees'2 bes8 bes8 | bes2 bes8 bes8
+| bes2 g4 | g2 fis8 g8 | bes2 g8 g8 | bes2 aes8 aes8
+| g2 g8[ bes8] | g2 g8 g8 | g2 aes8 aes8 | g4( bes4) aes8 aes8
+| g2 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 ees4 | ees2 ees8 ees8 | ees2 ees8 ees8 | ees2 aes,8 c8
+| ees2 ees4 | ees2 ees8 ees8 | bes,2 bes,8 bes,8 | ees2 c8 f8
+| bes,2 ees4 | ees2 ees8 ees8 | ees2 ees8 ees8 | ees2 aes,8 c8
+| ees2 ees4 | ees2 ees8 ees8 | ees2 aes,8 aes,8 | bes,2 bes,8 bes,8
+| ees2 ees4@c | ees2 aes8 f8 | ees2 bes,8 bes,8 | ees2 ees8 ees8
+| ees2 ees4 | ees2 ees8 ees8 | ees2 ees8 f8 | g2 ees8 ees8
+| bes,2 ees4 | ees2 ees8 ees8 | ees2 ees8 ees8 | ees2 aes,8 c8
+| ees2 ees4 | ees2 ees8 ees8 | ees2 aes,8 aes,8 | bes,2 bes,8 bes,8
+| ees2 s4
+"""
+
+[lyrics.1]
+text = "O what shall it prof -- it a mor -- tal be -- low! To gain the whole world and then lose his own soul— Be ban -- ished to re -- gions of dark -- ness and woe, Where bil -- lows of an -- guish e -- ter -- nal -- ly roll?"
+
+[lyrics.2]
+text = "Take warn -- ing, thou cov -- et -- ous one, and be -- ware, Says Je -- sus who gave His own life for your soul; For rich -- es e -- ter -- nal in glo -- ry pre -- pare; In faith -- ful -- ness press for the heav -- en -- ly goal."
+
+[lyrics.3]
+text = "To him who doth trust in the rich -- es of earth, Comes ring -- ing in clear -- ness the mes -- sage so dire: “Thou fool -- ish and gay one, the an -- gel of death This night shalt thy soul in thy ter -- ror re -- quire.”"
+
+[lyrics.4]
+text = "Then lay up your treas -- ures in heav -- en a -- bove, Trans -- fer your af -- fec -- tions to Je -- sus the King, “Be rich in good works,” and in er -- rands of love, And ev -- er to Je -- sus glad of -- fer -- ings bring."
+
+[lyrics.chorus]
+text = "O set your af -- fec -- tions on heav -- en -- ly things! Seek hon -- ors un -- fad -- ing that God -- like -- ness brings, For what shall it prof -- it a mor -- tal be -- low To gain the whole world and then lose his own soul?"
