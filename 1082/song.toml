@@ -1,0 +1,83 @@
+title = "Scatter the Gospel Seed"
+copyrights = [
+  "Lyrics and Music: Austin Taylor, 1923 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 3
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "13:48", "15:48"]
+optional_phrase_breaks = ["2:48", "6:48", "10:48", "14:48"]
+non_breaking_phrase_breaks = ["17:12"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. {3 d'8 d'8 d'8 } | g'4 g'4 d'4 {3 g'8 g'8 g'8 } | b'4 d''4 d''4 {3 e''8 d''8 b'8 }
+| d''4 d''4 b'4 {3 b'8 a'8 g'8 } | a'2. {3 d'8 d'8 d'8 } | g'4 g'4 d'4 {3 g'8 g'8 g'8 }
+| b'4 d''4 d''4 {3 e''8 d''8 b'8 } | d''4 d''4 b'4 {3 a'8 b'8 a'8 } | g'2. {3 g'8@c a'8 b'8 }
+| c''4 c''4 e'4 {3 c''8 d''8 e''8 } | d''4 d''4 b'4 {3 g'8 a'8 b'8 } | d''4 d''4 c''4 {3 a'8 b'8 c''8 }
+| d''2. g'8 a'8 | b'8 c''8 b'8 a'8 g'4 a'8 b'8 | c''8 d''8 c''8 b'8 a'4 {3 g'8 a'8 b'8 }
+| d''4 d''4 d''8. c''16 b'8. a'16 | g'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. {3 b8 b8 b8 } | d'4 d'4 b4 {3 d'8 d'8 d'8 } | d'4 g'4 g'4 {3 g'8 g'8 g'8 }
+| g'4 g'4 g'4 {3 g'8 d'8 e'8 } | fis'2. {3 d'8 d'8 d'8 } | d'4 d'4 b4 {3 d'8 d'8 d'8 }
+| d'4 g'4 g'4 {3 g'8 g'8 g'8 } | g'4 g'4 g'4 {3 fis'8 g'8 d'8 } | d'2. {3 b8@c c'8 d'8 }
+| e'4 e'4 c'4 {3 e'8 fis'8 g'8 } | g'4 g'4 d'4 {3 g'8 g'8 g'8 } | g'4 g'4 g'4 {3 g'8 g'8 g'8 }
+| fis'2. g'8 g'8 | g'8 g'8 g'8 d'8 d'4 d'8 g'8 | fis'8 fis'8 a'8 g'8 fis'4 {3 g'8 g'8 g'8 }
+| g'4 g'4 fis'8. a'16 g'8. d'16 | d'8. d'16 e'8. e'16 d'4 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. {3 g8 g8 g8 } | b4 b4 g4 {3 b8 b8 b8 } | g4 b4 b4 {3 c'8 b8 d'8 }
+| b4 b4 d'4 {3 d'8 d'8 cis'8 } | d'2. {3 d'8 d'8 d'8 } | b4 b4 g4 {3 b8 b8 b8 }
+| g4 b4 b4 {3 c'8 b8 d'8 } | b4 b4 d'4 {3 c'8 d'8 c'8 } | b2. {3 g8@c g8 g8 }
+| g4 g4 g4 {3 g8 g8 c'8 } | b4 b4 g4 {3 b8 c'8 d'8 } | b4 b4 a4 {3 cis'8 d'8 e'8 }
+| d'2( c'4) b8 c'8 | d'8 e'8 d'8 c'8 b4 d'8 d'8 | d'8 d'8 d'8 d'8 d'4 {3 b8 c'8 d'8 }
+| b4 b4 a8. d'16 d'8. c'16 | b8. b16 c'8. c'16 b4 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. {3 g8 g8 g8 } | g4 g4 g4 {3 g8 g8 g8 } | g4 g4 g4 {3 g8 g8 g8 }
+| g4 g4 g4 {3 g8 fis8 e8 } | d2. {3 d8 d8 d8 } | g4 g4 g4 {3 g8 g8 g8 }
+| g4 g4 g4 {3 g8 g8 g8 } | g4 g4 d4 {3 d8 d8 d8 } | g,2. {3 g8@c g8 g8 }
+| c4 c4 c4 {3 c8 c8 c8 } | g4 g4 g4 {3 g8 g8 g8 } | g4 g4 e4 {3 a8 a8 a8 }
+| d2. g8 g8 | g8 g8 g8 g8 g4 fis8 g8 | d8 d8 d8 d8 d4 {3 g8 g8 g8 }
+| g4 g4 d8. d16 d8. d16 | g,2. s4
+"""
+
+[lyrics.1]
+text = "Scat -- ter the gos -- pel seed, Scat -- ter it far and wide; Scat -- ter the gos -- pel seed o -- ver the land; Sow in the morn -- ing fair, And in the e -- ven -- tide, Sow in the Sav -- iour’s name at His com -- mand."
+
+[lyrics.2]
+text = "Scat -- ter the gos -- pel seed, Seed of the king -- dom sow, Scat -- ter the seed of life, spread it a -- broad; Sow it in peace and love, Soon it will spring and grow, Wait -- ing the har -- vest time for the re -- ward."
+
+[lyrics.3]
+text = "Af -- ter the sow -- ing time, Af -- ter the sun and rains, Af -- ter the toil of years out in the field; Har -- vest -- ing time will come O -- ver the hills and plains, Bear -- ing the sheaves in bright boun -- ti -- ful yield."
+
+[lyrics.chorus]
+text = "Out in the broad high -- ways And in the dark by -- ways, Scat -- ter the gos -- pel seed that it may grow, For the reap -- ing by and by, For the gar -- ner in the sky, Scat -- ter the gos -- pel seed wher -- e’er you go."
+
+[parts.Alto.lyrics.chorus]
+text = "Out in the broad high -- ways And in the dark by -- ways, Scat -- ter the gos -- pel seed that it may grow, For the reap -- ing by and by, For the gar -- ner in the sky, Scat -- ter the gos -- pel seed wher -- e’er you go. wher -- e’er you go."
+
+[parts.Tenor.lyrics.chorus]
+text = "Out in the broad high -- ways And in the dark by -- ways, Scat -- ter the gos -- pel seed that it may grow, For the reap -- ing by and by, For the gar -- ner in the sky, Scat -- ter the gos -- pel seed wher -- e’er you go. wher -- e’er you go."
