@@ -1,0 +1,87 @@
+title = "Shall I Meet You Up There?"
+copyrights = [
+  "Lyrics and Music: John B. Vaughan, 1890 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Bb"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 90
+verse_count = 4
+phrase_breaks = ["3:40", "5:40", "7:40", "9:40", "13:40", "15:40", "19:40"]
+optional_phrase_breaks = ["11:40", "14:40", "17:40", "20:40"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 f'16-( ees'16-) | d'8 f'8 bes'8 d''4 f'16-( f'16-) | c''8 ees'8 c''8 bes'4 f'16-( g'16-)
+| f'8 d'8 ees'8 f'4 f'16 g'16 | f'8 d'8 ees'8 f'4 f'8
+| d'8 f'8 bes'8 d''4 f'16 f'16 | c''8 ees'8 c''8 bes'4 bes'8
+| c''8 bes'8 g'8 f'16 bes'8. bes'16 c''16 | d''8 f'8 c''8 bes'4! g'16@c f'16
+| d'8 f'8 bes'8 f''4.~ | f''4.~ f''4 d''16 c''16 | bes'8 g'8 bes'8 d''4.~ | d''4.~ d''4 bes'8
+| d''8 c''8 c''8 c''8 bes'8 a'16 a'16 | g'8 a'8 bes'8 c''4! g'16 f'16
+| d'8 f'8 bes'8 f''4.~ | f''4.~ f''4 d''16 c''16 | bes'8 g'8 bes'8 d''4.~ | d''4.~ d''4 bes'8
+| d''8 bes'8 g'8 f'16 bes'8.! bes'16 c''16 | d''8 f'8 c''8 bes'4! s8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 d'16-( c'16-) | bes8 d'8 f'8 f'4 f'16-( f'16-) | ees'8 c'8 ees'8 d'4 d'16-( ees'16-)
+| d'8 bes8 c'8 d'4 d'16 ees'16 | d'8 bes8 c'8 d'4 d'8
+| bes8 d'8 f'8 f'4 f'16 f'16 | ees'8 c'8 ees'8 d'4 f'8
+| ees'8 ees'8 ees'8 d'16 d'8. f'16 f'16 | f'8 d'8 ees'8 d'4! r8@c
+| r4. r4 bes'16 bes'16 | a'8 bes'8 c''8 bes'4 r8 | r4. r4 bes'16 a'16 | g'8 g'8 fis'8 g'4 d'8
+| f'8 f'8 f'8 f'8 f'8 f'16 f'16 | ees'8 ees'8 ees'8 f'4! r8
+| r4. r4 bes'16 bes'16 | a'8 bes'8 c''8 bes'4 r8 | r4. r4 bes'16 a'16 | g'8 g'8 fis'8 g'4 d'8
+| f'8 d'8 ees'8 f'16 d'8.! f'16 f'16 | f'8 d'8 ees'8 d'4! s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 bes16-( bes16-) | f8 bes8 d'8 bes4 bes16-( bes16-) | f8 f8 f8 f4 bes16-( bes16-)
+| bes8 f8 bes8 bes4 bes16 bes16 | bes8 f8 bes8 bes4 bes8
+| f8 bes8 d'8 bes4 bes16 bes16 | f8 f8 f8 f4 f8
+| g8 g8 bes8 bes16 f8. bes16 bes16 | bes8 bes8 a8 bes4! r8@c
+| r4. r4 d'16 d'16 | c'8 d'8 ees'8 d'4 r8 | r4. r4 d'16 c'16 | bes8 g8 d'8 bes4 bes8
+| bes8 a8 a8 a8 d'8 c'16 c'16 | c'8 c'8 g8 a4! r8
+| r4. r4 d'16 d'16 | c'8 d'8 ees'8 d'4 r8 | r4. r4 d'16 c'16 | bes8 g8 d'8 bes4 bes8
+| bes8 f8 bes8 d'16 f8.! bes16 bes16 | bes8 bes8 f8 f4! s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 bes,16-( bes,16-) | bes,8 bes,8 bes,8 bes,4 d16-( d16-) | f8 f8 f8 bes,4 bes,16-( bes,16-)
+| bes,8 bes,8 bes,8 bes,4 bes,16 bes,16 | bes,8 bes,8 bes,8 bes,4 bes,8
+| bes,8 bes,8 bes,8 bes4 d16 d16 | f8 f8 f8 bes,4 d8
+| ees8 ees8 ees8 bes,16 bes,8. d16 ees16 | f8 f8 f8 bes,4! r8@c
+| r4. r4 bes16 bes16 | f8 f8 f8 bes4 r8 | r4. r4 bes16 bes16 | g8 g8 d8 g4 bes,8
+| f8 f8 f8 f8 f8 f16 f16 | c8 c8 c8 f4! r8
+| r4. r4 bes16 bes16 | f8 f8 f8 bes4 r8 | r4. r4 bes16 bes16 | g8 g8 d8 g4 bes,8
+| bes,8 bes,8 bes,8 bes,16 bes,8.! d16 ees16 | f8 f8 f8 bes,4! s8
+"""
+
+[lyrics.1]
+text = "There’s a beau -- ti -- ful home far _ up in the sky, And _ man -- sions pre -- pared by our Sav -- iour on high, He wants me to live in that coun -- try so fair, And when I’m in glo -- ry, shall I meet you up there?"
+
+[lyrics.2]
+text = "In that beau -- ti -- ful land no _ sor -- row will come, We shall sing hal -- le -- lu -- jah a -- round the bright throne, A beau -- ti -- ful robe and a crown we shall wear, And live there with Je -- sus, shall I meet you up there?"
+
+[lyrics.3]
+text = "No _ night shall be there, it is one end -- less day, No _ tears will be shed, God will wipe them a -- way, No sick -- ness and dy -- ing, no pain we shall bear, No part -- ing with loved ones, shall I meet you up there?"
+
+[lyrics.4]
+text = "When my work here is done, then the an -- gels will come And _ take me a -- way to my beau -- ti -- ful home, For -- ev -- er to dwell in my Fa -- ther’s own care, With an -- gels and loved ones, shall I meet you up there?"
+
+[lyrics.chorus]
+text = "Shall I meet you up there? Shall I meet you up there? Where loved ones are wait -- ing, Shall I meet you up there? Shall I meet you up there? Shall I meet you up there? Where loved ones are wait -- ing, Shall I meet you up there?"
