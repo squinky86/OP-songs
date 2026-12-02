@@ -1,0 +1,77 @@
+title = "Jesus Christ, the Crucified"
+copyrights = [
+  "Lyrics: Johann Christoph Schwedler, 1741 (public domain)",
+  "Translation: Benjamin Hall Kennedy, 1863 (public domain)",
+  "Music: 'Hendon' by Henri Abraham César Malan, 1827 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 2
+time_sig_denominator = 4
+tempo_bpm = 72
+verse_count = 4
+phrase_breaks = ["8:32", "16:32"]
+optional_phrase_breaks = ["4:32", "12:32"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+g'4 g'4 | g'8[ d'8] g'8[ b'8] | d''4 c''4 | b'2 |
+b'4 b'4 | b'8[ a'8] c''8[ a'8] | g'4 fis'8[ a'8] | g'2 |
+b'4 b'4 | a'4 a'8[ b'8] | c''4 d''4 | c''4( b'4) |
+d''4 d''4 | e''4 d''4 | d''8[ c''8] c''8[ b'8] | b'4( a'4) |
+g'4 a'4 | b'4 c''8[ a'8] | g'4 fis'4 | g'2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+d'4 d'4 | d'4 d'4 | d'4 d'4 | d'2 |
+d'4 e'4 | e'4 e'4 | d'4 d'4 | d'2 |
+g'4 g'4 | fis'4 fis'8[ g'8] | a'4 b'4 | a'4( g'4) |
+g'4 g'4 | g'4 g'4 | a'4 g'4 | g'4( fis'4) |
+r4 fis'8/-48 fis'8/-24 | g'4 e'4 | d'4 d'4 | d'2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+b4 b4 | b4 b4 | b4 a4 | g2 |
+g4 g4 | c'4 c'4 | b4 a8[ c'8] | b2 |
+d'4 d'4 | d'4 d'4 | d'4 d'4 | d'2 |
+b4 b4 | c'4 b4 | d'4 d'4 | d'2 |
+b4 d'4 | d'4 e'8[ c'8] | b4 a4 | b2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+g4 g4 | g4 g4 | d4 d4 | g2 |
+g4 e4 | c4 a,4 | d4 d4 | g,2 |
+g4 g4 | d4 d4 | d4 d4 | g2 |
+g4 g4 | c4 g4 | fis4 g4 | d2 |
+r4 d8/-48 d8/-24 | g4 c4 | d4 d4 | g,2
+"""
+
+[lyrics.1]
+text = "Ask me what great thing I know That de -- lights and stirs me so? What the high re -- ward I win? Whose the name I glo -- ry in? @s1"
+
+[lyrics.2]
+text = "What is faith’s foun -- da -- tion strong? What a -- wakes my lips to song? He who bore my sin -- ful load, Pur -- chased for me peace with God, @s1"
+
+[lyrics.3]
+text = "Who de -- feats my fierc -- est foes? Who con -- soles my sad -- dest woes? Who re -- vives my faint -- ing heart, Heal -- ing all its hid -- den smart? @s1"
+
+[lyrics.4]
+text = "This is that great thing I know; This de -- lights and stirs me so; Faith in Him who died to save, Him who tri -- umphed o’er the grave, @s1"
+
+[lyrics.s1]
+text = "Je -- sus Christ, the Cru -- ci -- fied."
