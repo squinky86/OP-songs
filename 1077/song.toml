@@ -1,0 +1,100 @@
+title = "I Am Glory Bound"
+copyrights = [
+  "Lyrics: B. B. Edmiaston, 1923 (public domain)",
+  "Music: James W. Acuff, 1923 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "A"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 100
+verse_count = 3
+phrase_breaks = ["3:64", "5:56", "7:64", "9:64", "11:48", "13:48", "17:64", "19:48", "21:48", "23:48"]
+optional_phrase_breaks = ["14:48", "15:48", "22:48"]
+non_breaking_phrase_breaks = ["17:16"]
+optional_break_threshold_ticks = 144
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2.. e'8 | cis''8. cis''16 cis''8. e'16 fis'8 a'4 cis''8 | b'8. b'16 a'8. fis'16 e'2 |
+b'8. b'16 b'8. cis''16 b'4 gis'4 | a'8. a'16 gis'8. fis'16 e'4.! cis''8 |
+e''8. e''16 e''8. d''16 cis''8 e''4 fis''8 | e''8. cis''16 a'8. b'16 cis''2 |
+e''8. e''16 e''8. e''16 e''4 fis''8.[ e''16] | cis''8. a'16 cis''8. b'16 a'2 |
+e''2~@c e''8. e''16 cis''8. fis''16 | e''2. a'4 | cis''2~ cis''8. a'16 cis''8. b'16 | a'2. e'4 |
+fis'8. gis'16 a'8. b'16 a'4 fis'4 | e'8. e'16 a'8. b'16 cis''4 a'4 | b'8. b'16 b'8. fis'16 b'4 cis''4 | b'2.! r4 |
+e''2~ e''8. e''16 cis''8. fis''16 | e''2. a'4 | cis''2~ cis''8. a'16 cis''8. b'16 | a'2. cis''4 |
+d''8. d''16 d''8. cis''16 b'4 e''4 | cis''8. cis''16 cis''8. b'16 a'4 cis''4 |
+e''8. e''16 e''8. e''16 e''4 fis''8.[ e''16] | cis''8. a'16 cis''8. b'16 a'4.! s8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2.. cis'8 | e'8. e'16 e'8. cis'16 d'8 cis'4 e'8 | fis'8. fis'16 fis'8. d'16 cis'2
+| e'8. e'16 e'8. e'16 e'4 d'4 | cis'8. cis'16 dis'8. dis'16 e'4.! e'8
+| a'8. a'16 a'8. e'16 e'8 a'4 a'8 | a'8. e'16 e'8. e'16 e'2
+| a'8. a'16 gis'8. gis'16 a'4 a'4 | e'8. fis'16 e'8. d'16 cis'2
+| a'8.@c a'16 a'8. a'16 a'4 r4 | gis'8. gis'16 a'8. gis'16 a'4 e'4 | fis'8. fis'16 eis'8. eis'16 fis'4 r4 | cis'8. cis'16 d'8. d'16 cis'4 e'4
+| d'8. d'16 cis'8. d'16 cis'4 d'4 | cis'8. cis'16 e'8. e'16 e'4 e'4 | d'8. d'16 d'8. d'16 d'4 d'4 | e'4 dis'4 d'4! r4
+| a'8. a'16 gis'8. gis'16 a'4 r4 | gis'8. gis'16 a'8. gis'16 a'4 e'4 | fis'8. fis'16 eis'8. eis'16 fis'4 r4 | cis'8. cis'16 d'8. d'16 cis'4 e'4
+| e'8. e'16 e'8. e'16 gis'4 a'4 | e'8. e'16 e'8. d'16 cis'4 e'4
+| a'8. a'16 gis'8. gis'16 a'4 a'4 | e'8. fis'16 e'8. d'16 cis'4.! s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2.. a8 | a8. a16 a8. a16 a8 e4 a8 | a8. a16 a8. a16 a2 |
+gis8. gis16 gis8. a16 gis4 b4 | a8. a16 fis8. a16 gis4.! a8 |
+cis'8. cis'16 cis'8. b16 a8 cis'4 d'8 | cis'8. a16 a8. gis16 a2 |
+cis'8. cis'16 b8. b16 cis'4 d'8.[ cis'16] | a8. a16 a8. gis16 a2 |
+cis'8.@c cis'16 cis'8. cis'16 cis'4 r4 | b8. b16 a8. d'16 cis'4 a4 | a8. a16 gis8. gis16 a4 r4 | a8. a16 fis8. fis16 e4 a4 |
+a8. a16 a8. gis16 a4 a4 | a8. a16 a8. gis16 a4 a4 | fis8. fis16 fis8. b16 fis4 a4 | gis4 a4 b4! r4 |
+cis'8. cis'16 cis'8. cis'16 cis'4 r4 | b8. b16 a8. d'16 cis'4 a4 | a8. a16 gis8. gis16 a4 r4 | a8. a16 fis8. fis16 e4 a4 |
+gis8. gis16 b8. a16 d'4 cis'4 | a8. a16 a8. a16 a4 a4 |
+cis'8. cis'16 d'8. d'16 cis'4 d'8.[ cis'16] | a8. a16 a8. gis16 a4.! s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2.. a,8 | a,8. a,16 a,8. a,16 a,8 a,4 a,8 | d8. d16 d8. fis16 a2
+| e8. e16 e8. e16 e4 e4 | fis8. fis16 b,8. b,16 e4.! a8
+| a8. a16 a8. a16 a8 a4 a8 | a8. a16 cis8. e16 a2
+| a8. a16 e8. e16 a4 a4 | a8. d16 e8. e16 a,2
+| a8.@c a16 a8. a16 a4 r4 | e8. e16 cis8. e16 a4 cis4 | fis8. fis16 cis8. cis16 fis4 r4 | fis8. fis16 d8. d16 a,4 cis4
+| b,8. b,16 e8. eis16 fis4 d4 | a,8. a,16 cis8. e16 a4 cis4 | b,8. b,16 b,8. b,16 b,4 b,4 | e4 fis4 gis4! r4
+| a8. a16 a8. a16 a4 r4 | e8. e16 cis8. e16 a4 cis4 | fis8. fis16 cis8. cis16 fis4 r4 | fis8. fis16 d8. d16 a,4 a4
+| e8. e16 gis8. a16 b4 a4 | a8. a16 a8. a16 a4 a4
+| a8. a16 e8. e16 a4 a4 | a8. d16 e8. e16 a,4.! s8
+"""
+
+[lyrics.1]
+text = "I’m walk -- ing in the sun -- light of Je -- sus’ bound -- less love, I am glo -- ry bound, yes, I am glo -- ry bound; My hope is ful -- ly cen -- tered in Christ who reigns a -- bove, I am glo -- ry bound, yes, I am glo -- ry bound."
+
+[lyrics.2]
+text = "The world and its al -- lur -- ments, no long -- er charm my soul, I am glo -- ry bound, yes, I am glo -- ry bound; I’ll fol -- low Christ, my Sav -- iour, to heav -- en’s shin -- ing goal, I am glo -- ry bound, yes, I am glo -- ry bound."
+
+[lyrics.3]
+text = "I glad -- ly sing the prais -- es of Him who died for me, I am glo -- ry bound, yes, I am glo -- ry bound; I’ll praise Him with the an -- gels through all e -- ter -- ni -- ty, I am glo -- ry bound, yes, I am glo -- ry bound."
+
+[lyrics.chorus]
+text = "I am glo -- ry bound, There’s glad -- ness all a -- round, I left the way of sin, The new life to be -- gin, I heard the joy -- ful gos -- pel sound; Bright -- er grows the way, I’m near -- er home each day, Earth’s sor -- rows dis -- ap -- pear, As heav -- en draw -- eth near, O I am glo -- ry bound, yes, I am glo -- ry bound."
+
+[parts.Alto.lyrics.chorus]
+text = "I am glo -- ry bound, I am glo -- ry bound, There’s glad -- ness all a -- round, glad -- ness all a -- round, I left the way of sin, The new life to be -- gin, I heard the joy -- ful gos -- pel sound; sweet sound, Bright -- er grows the way, bright -- er grows the way, I’m near -- er home each day, near -- er home each day, Earth’s sor -- rows dis -- ap -- pear, As heav -- en draw -- eth near, O I am glo -- ry bound, yes, I am glo -- ry bound."
+
+[parts.Tenor.lyrics.chorus]
+text = "I am glo -- ry bound, I am glo -- ry bound, There’s glad -- ness all a -- round, glad -- ness all a -- round, I left the way of sin, The new life to be -- gin, I heard the joy -- ful gos -- pel sound; sweet sound, Bright -- er grows the way, bright -- er grows the way, I’m near -- er home each day, near -- er home each day, Earth’s sor -- rows dis -- ap -- pear, As heav -- en draw -- eth near, O I am glo -- ry bound, yes, I am glo -- ry bound."
+
+[parts.Bass.lyrics.chorus]
+text = "I am glo -- ry bound, I am glo -- ry bound, There’s glad -- ness all a -- round, glad -- ness all a -- round, I left the way of sin, The new life to be -- gin, I heard the joy -- ful gos -- pel sound; sweet sound, Bright -- er grows the way, bright -- er grows the way, I’m near -- er home each day, near -- er home each day, Earth’s sor -- rows dis -- ap -- pear, As heav -- en draw -- eth near, O I am glo -- ry bound, yes, I am glo -- ry bound."
