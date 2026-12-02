@@ -1,0 +1,64 @@
+title = "When I Can Read My Title Clear"
+copyrights = [
+  "Lyrics: Isaac Watts, 1707 (public domain)",
+  "Music: 'Pisgah' by J. C. Lowry, 1816 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["3:48", "5:48", "7:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'8.[ f'16] | aes'4 aes'4 aes'8[ bes'8] c''8[ aes'8] | f'4. aes'8 f'8[ ees'8] c'4 | ees'4 ees'4 f'4 aes'4
+| c''8.([ bes'16 aes'8 c''8] bes'4) aes'8[ c''8] | ees''4 ees''4 ees''4 f''8[ ees''8] | c''4 c''4 bes'4 aes'4
+| f'4 aes'8[ f'8] ees'4 f'8[ g'8] | aes'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. c'8.[ des'16] | c'4 c'4 c'8[ des'8] ees'8[ c'8] | des'4. des'8 des'8[ c'8] aes4 | c'4 c'4 des'4 ees'4
+| ees'2~ ees'4 c'8[ ees'8] | aes'4 aes'4 aes'4 aes'4 | ees'4 ees'4 ees'4 c'4
+| des'4 f'8[ des'8] c'8[ bes8] des'4 | c'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes4 | aes4 aes4 aes4 aes4 | aes4. f8 aes4 ees4 | aes4 aes4 aes4 aes4
+| aes8.([ g16] aes4 g4) aes4 | c'4 c'4 c'4 des'8[ c'8] | aes4 aes4 g4 aes4
+| aes4 aes4 aes8[ g8] bes4 | aes2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes,4 | aes,4 aes,4 aes,4 aes,4 | des4. des8 aes,4 aes,4 | aes,4 aes,4 des4 c4
+| aes,8.([ bes,16 c8 aes,8] ees4) aes4 | aes4 aes4 aes4 aes4 | aes4 aes4 ees4 f4
+| des4 des4 ees4 ees4 | aes,2. s4
+"""
+
+[lyrics.1]
+text = "When I can read my ti -- tle clear, To man -- sions in the skies, I’ll bid fare -- well to ev -- ’ry fear, And wipe my weep -- ing eyes."
+
+[lyrics.2]
+text = "Should earth a -- gainst my soul en -- gage, And fier -- y darts be hurled, Then I can smile at Sa -- tan’s rage, And face a frown -- ing world."
+
+[lyrics.3]
+text = "Let cares like a wild del -- uge come, And storms of sor -- row fall, I know I’ll safe -- ly reach my home, My God, my heav’n, my all."
+
+[lyrics.4]
+text = "There I can bathe my wea -- ry soul In seas of heav’n -- ly rest, And not a wave of trou -- ble roll A -- cross my peace -- ful breast."
