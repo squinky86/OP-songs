@@ -1,0 +1,100 @@
+title = "The Christian’s Welcome Home"
+copyrights = [
+  "Lyrics: Mary A. Kidder, 1862; arranged by Charles Edward Pollock, 1912 (public domain)",
+  "Music: Charles Edward Pollock, 1912 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "C"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 3
+phrase_breaks = ["5:48", "9:48", "11:48", "13:48"]
+optional_phrase_breaks = ["3:48", "7:48", "15:48"]
+non_breaking_phrase_breaks = ["3:16", "7:16", "12:16", "12:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. g'4 | c''4 g'4 g'8. f'16 e'8. f'16 | g'2. g'4 | a'4 c''4 b'4 a'4 |
+g'2. g'4 | c''4 g'4 g'8. f'16 e'8. f'16 | g'2. g'4 | a'4 d''4 c''8[ b'8] a'8[ b'8] |
+c''2. g'8.@c g'16 | c''2~ c''8. c''16 b'8. a'16 | g'2. a'4 | g'2. f'4 |
+e'2. g'8. g'16 | e''2~ e''8. d''16 c''8. a'16 | g'2. g'4 | a'4 d''4 c''8[ b'8] a'8[ b'8] |
+c''2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. e'4 | e'4 e'4 e'8. d'16 c'8. d'16 | e'2. e'4 | f'4 a'4 g'4 f'4 |
+e'2. e'4 | e'4 e'4 e'8. d'16 c'8. d'16 | e'2. e'4 | f'4 f'4 e'8[ d'8] f'4 |
+e'2. e'8.@c e'16 | e'2~ e'8. e'16 g'8. f'16 | e'2. f'4 | e'2. d'4 |
+c'2. e'8. e'16 | g'2~ g'8. f'16 e'8. f'16 | e'2. e'4 | f'4 f'4 e'8[ d'8] f'4 |
+e'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+splice_lyrics_into = "soprano"
+notes = """
+s2. c'4 | g4 c'4 c'8. g16 g8. g16 | c'4 c'8. c'16 c'4 c'4 | c'4 c'4 d'4 c'4 |
+c'2. c'4 | g4 c'4 c'8. g16 g8. g16 | c'4 c'8. c'16 c'4 c'4 | c'4 a4 g4 g4 |
+g2. r4@c | r4 g8. g16 g8. r16 r4 | r8 c'8 c'8. c'16 c'4 c'4 | c'4 c'4 c'4 g4 |
+g4 g4 g4 r4 | r4 c'8. c'16 c'8. r16 r4 | r8 c'8 c'8. c'16 c'4 c'4 | c'4 a4 g4 g4 |
+g2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+splice_lyrics_into = "soprano"
+notes = """
+s2. c4 | c4 c4 c8. c16 c8. c16 | c4 c8. c16 c4 c4 | f4 f4 f4 f4 |
+c2. c4 | c4 c4 c8. c16 c8. c16 | c4 c8. c16 c4 c4 | f4 f4 g4 g,4 |
+c2. r4@c | r4 c8. c16 c8. r16 r4 | r8 c8 c8. c16 c4 f4 | g4 g4 g,4 g,4 |
+c4 c4 c4 r4 | r4 c8. c16 c8. r16 r4 | r8 c8 c8. c16 c4 c4 | f4 f4 g4 g,4 |
+c2. s4
+"""
+
+[lyrics.1]
+text = "How sweet will be the wel -- come home, When this short life is o’er; When pain and sor -- row, grief and care, Shall troub -- le us no more."
+
+[parts.Tenor.lyrics.1]
+text = "How sweet will be the wel -- come home, (wel -- come home,) When this short life is o’er; When pain and sor -- row, grief and care, (grief and care,) Shall troub -- le us no more."
+
+[parts.Bass.lyrics.1]
+text = "How sweet will be the wel -- come home, (wel -- come home,) When this short life is o’er; When pain and sor -- row, grief and care, (grief and care,) Shall troub -- le us no more."
+
+[lyrics.2]
+text = "When we the love -- ly prom -- ised land With spi -- rit eyes shall see; We’ll join the ho -- ly an -- gel band, In praise, dear Lord, to Thee."
+
+[parts.Tenor.lyrics.2]
+text = "When we the love -- ly prom -- ised land (prom -- ised land) With spi -- rit eyes shall see; We’ll join the ho -- ly an -- gel band, (an -- gel band,) In praise, dear Lord, to Thee."
+
+[parts.Bass.lyrics.2]
+text = "When we the love -- ly prom -- ised land (prom -- ised land) With spi -- rit eyes shall see; We’ll join the ho -- ly an -- gel band, (an -- gel band,) In praise, dear Lord, to Thee."
+
+[lyrics.3]
+text = "If we are faith -- ful we shall gain, The land of prom -- ised rest; Where with the Sav -- iour we shall reign, And be for -- ev -- er blest."
+
+[parts.Tenor.lyrics.3]
+text = "If we are faith -- ful we shall gain, (safe -- ly gain,) The land of prom -- ised rest; Where with the Sav -- iour we shall reign, (we shall reign,) And be for -- ev -- er blest."
+
+[parts.Bass.lyrics.3]
+text = "If we are faith -- ful we shall gain, (safe -- ly gain,) The land of prom -- ised rest; Where with the Sav -- iour we shall reign, (we shall reign,) And be for -- ev -- er blest."
+
+[lyrics.chorus]
+text = "Wel -- come home, sweet wel -- come home, My home, sweet home, Wel -- come home, sweet wel -- come home, The Chris -- tian’s wel -- come home."
+
+[parts.Tenor.lyrics.chorus]
+text = "Wel -- come home, sweet wel -- come home, My home, my heav’n -- ly home, sweet home, Wel -- come home, sweet wel -- come home, The Chris -- tian’s wel -- come home."
+
+[parts.Bass.lyrics.chorus]
+text = "Wel -- come home, sweet wel -- come home, My home, my heav’n -- ly home, sweet home, Wel -- come home, sweet wel -- come home, The Chris -- tian’s wel -- come home."
