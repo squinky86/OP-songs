@@ -1,0 +1,91 @@
+title = "Love Made Me Free"
+copyrights = [
+  "Lyrics: James Rowe, 1922 (public domain)",
+  "Music: Austin Taylor, 1922 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 100
+verse_count = 3
+phrase_breaks = ["4:48", "8:48", "12:48", "16:48", "20:48", "24:48", "28:48"]
+non_breaking_phrase_breaks = ["26:16", "26:48", "28:16"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+b'4 ais'8 b'4 c''8 | b'4 a'8 g'4. | g'4 a'8 g'4 e'8 | g'2. |
+b'4 ais'8 b'4 c''8 | b'4 a'8 g'4. | a'4 b'8 a'4 e'8 | a'2. |
+d''4 cis''8 d''4 e''8 | d''4 c''8 b'4. | g'4 a'8 b'4 a'8 | g'2. |
+g'4 a'8 g'4 e'8 | d'4 g'8 b'4. | d''4 b'8 b'4 a'8 | g'2. |
+d''4.@c e''4 c''8 | b'2. | g'4. b'4 a'8 | g'2. |
+g'4 a'8 g'4 e'8 | d'4 g'8 b'4. | d''4. a'4 a'8 | a'2. |
+d''4. e''4 c''8 | b'2. | g'4. b'4 a'8 | g'2. |
+g'4 a'8 g'4 e'8 | d'4 g'8 b'4 e''16[ d''16] | d''4 b'8 b'4 a'8 | g'2.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+g'4 g'8 g'4 g'8 | g'4 g'8 g'4. | e'4 e'8 e'4 e'8 | d'2. |
+g'4 g'8 g'4 g'8 | g'4 g'8 g'4. | fis'4 g'8 e'4 e'8 | fis'2. |
+g'4 g'8 g'4 g'8 | g'4 d'8 d'4. | d'4 d'8 g'4 fis'8 | e'2. |
+e'4 e'8 e'4 c'8 | b4 d'8 d'4. | g'4 g'8 g'4 d'8 | d'2. |
+g'4@c g'8 g'4 g'8 | g'4 g'8 g'4. | d'4 d'8 g'4 fis'8 | e'4 e'8 e'4. |
+e'4 e'8 e'4 c'8 | b4 d'8 d'4. | d'4. d'4 cis'8 | d'4( e'8 fis'4.) |
+g'4. g'4 g'8 | g'4 g'8 g'4. | d'4. g'4 fis'8 | e'4 e'8 e'4. |
+e'4 e'8 e'4 c'8 | b4 d'8 d'4 g'8 | g'4 g'8 g'4 d'8 | d'2.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+d'4 cis'8 d'4 e'8 | d'4 c'8 b4. | c'4 c'8 c'4 c'8 | b2. |
+d'4 cis'8 d'4 e'8 | d'4 c'8 b4. | d'4 d'8 cis'4 cis'8 | c'2. |
+b4 ais8 b4 c'8 | b4 a8 g4. | b4 c'8 d'4 c'8 | b2. |
+c'4 c'8 c'4 g8 | g4 b8 g4. | b4 d'8 d'4 c'8 | b2. |
+b4.@c e'4 c'8 | d'2. | b4. d'4 c'8 | b2. |
+c'4 c'8 c'4 g8 | g4 b8 g4. | g4. fis4 e8 | fis4.( c'4.) |
+b4. c'4 e'8 | d'2. | b4. d'4 c'8 | b2. |
+c'4 c'8 c'4 g8 | g4 b8 g4 c'16[ b16] | b4 d'8 d'4 c'8 | b2.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+g4 g8 g4 g8 | g4 g8 g4. | c4 c8 c4 c8 | g,2. |
+g4 g8 g4 g8 | g4 g8 g4. | d4 d8 a4 a8 | d2. |
+g4 g8 g4 g8 | g4 g8 g4. | g4 g8 g4 d8 | e2. |
+c4 c8 c4 c8 | g,4 g,8 g,4. | g4 g8 d4 d8 | g,2. |
+g4@c g8 c4 c8 | g4 g8 g4. | g4 g8 d4 d8 | e4 e8 e4. |
+c4 c8 c4 c8 | g,4 g,8 g,4. | b,4. a,4 a,8 | d2. |
+g4. c4 c8 | g4 g8 g4. | g4. g4 d8 | e4 e8 e4. |
+c4 c8 c4 c8 | g,4 g,8 g,4 g,8 | d4 d8 d4 d8 | g,2.
+"""
+
+[lyrics.1]
+text = "I was on the down -- ward way, wea -- ry, worn and sad, But the Sav -- iour heard my plea and to -- day I’m glad; Peace and com -- fort now are mine, on a peace -- ful sea, While this hap -- py song I sing: Love has made me free."
+
+[lyrics.2]
+text = "Wea -- ry is my soul no more, for I’m go -- ing home, I am with my Sav -- iour now, nev -- er more to roam; Soon with Him in glo -- ry -- land, safe my soul will be, There for -- ev -- er I shall sing: Love has made me free."
+
+[lyrics.3]
+text = "Sin -- ner in the down -- ward road, come to Christ to -- day, He will cheer your dy -- ing soul, take your sins a -- way; Oh, if you would trust His love, hap -- py you would be, And with me with rap -- ture sing: Love has made me free."
+
+[lyrics.chorus]
+text = "Love made me free, Love made me free, I was lost and tem -- pest tost Out on the sea Some bet -- ter day, Him I shall see, And a -- dore Him ev -- er -- more, For love has made me free."
+
+[parts.Alto.lyrics.chorus]
+text = "Love has made me glad and free, Set my soul from cap -- tive free, I was lost and tem -- pest tost Out on the sea Some bet -- ter day, sweet day, Him I shall see, shall see, And a -- dore Him ev -- er -- more, For love has made me free."
+
+[parts.Bass.lyrics.chorus]
+text = "Love has made me glad and free, Set my soul from cap -- tive free, I was lost and tem -- pest tost Out on the sea Some bet -- ter day, sweet day, Him I shall see, shall see, And a -- dore Him ev -- er -- more, For love has made me free."
