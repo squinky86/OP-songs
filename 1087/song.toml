@@ -1,0 +1,95 @@
+title = "With Jesus to Guide Me, I’ll Go"
+copyrights = [
+  "Lyrics: L. E. Green, 1923 (public domain)",
+  "Music: Benjamin B. Beall, 1923 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "A"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 90
+verse_count = 3
+phrase_breaks = ["5:40", "9:40", "13:40"]
+optional_phrase_breaks = ["3:40", "7:40", "11:40", "15:40"]
+non_breaking_phrase_breaks = ["13:16", "17:8"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 e'8 | cis''8. bis'16 cis''8 b'8 a'8. e'16 | fis'4.( a'4) fis'8 |
+e'8. e'16 e'8 a'8 b'8 cis''8 | b'4.~ b'4! e'8 |
+cis''8. bis'16 cis''8 b'8 a'8. e'16 | fis'4.( a'4) fis'8 |
+e'8. e'16 e'8 gis'8 a'8 b'8 | a'4.~ a'4! cis''8@c |
+b'4.~ b'4 d''8 | cis''4.~ cis''4 cis''8 |
+e''8. e''16 e''8 cis''8 b'8 a'8 | b'4.~ b'4! e'8 |
+cis''4.~ cis''4 e''8 | d''4.~ d''4! fis'8 |
+e'8. e'16 a'8 gis'8 a'8. b'16 | a'4.~ a'4! s8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 cis'8 | e'8. dis'16 e'8 d'8 cis'8. e'16 | d'4.( fis'4) d'8
+| e'8. d'16 cis'8 cis'8 dis'8 dis'8 | e'4.~ e'4! e'8
+| e'8. dis'16 e'8 d'8 cis'8. e'16 | d'4.( fis'4) d'8
+| cis'8. cis'16 e'8 e'8 e'8 e'8 | e'4.~ e'4! e'8@c
+| e'8. e'16 dis'8 e'4 e'8 | e'8. e'16 e'8 e'4 e'8
+| e'8. e'16 e'8 e'8 e'8 dis'8 | e'4 dis'8 e'4! e'8
+| e'8. e'16 e'8 e'4 g'8 | fis'8. fis'16 fis'8 fis'4! d'8
+| cis'8. cis'16 e'8 e'8 e'8. e'16 | e'8 cis'8 fis'8 e'4! s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 a8 | a8. fis16 e8 e8 e8. a16 | a4.~ a4 a8 |
+a8. gis16 a8 a8 a8 a8 | gis4.~ gis4! gis8 |
+a8. fis16 e8 e8 e8. a16 | a4.~ a4 a8 |
+a8. a16 cis'8 b8 cis'8 d'8 | cis'4.~ cis'4! a8@c |
+gis8. gis16 a8 gis8[ a8] b8 | a8. a16 a8 a4 a8 |
+cis'8. cis'16 cis'8 a8 b8 b8 | gis4 a8 gis4! gis8 |
+a8. a16 a8 a4 a8 | a8. a16 a8 a4! a8 |
+a8. a16 cis'8 b8 cis'8. d'16 | cis'8 a8 d'8 cis'4! s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 a,8 | a,8. a,16 a,8 a,8 a,8. cis16 | d4.~ d4 d8 |
+cis8. b,16 a,8 fis8 fis8 b,8 | e4.~ e4! e8 |
+a,8. a,16 a,8 a,8 a,8. cis16 | d4.~ d4 d8 |
+e8. e16 e8 e8 e8 e8 | a,4.~ a,4! a,8@c |
+e8. e16 fis8 e8[ fis8] gis8 | a8. e16 cis8 a,4 a,8 |
+a,8. cis16 e8 a8 gis8 fis8 | e4 b,8 e4! e8 |
+a,8. cis16 e8 a4 cis8 | d8. fis16 a8 d4! d8 |
+e8. e16 e8 e8 e8. e16 | a,4.~ a,4! s8
+"""
+
+[lyrics.1]
+text = "My Sav -- iour has bid me to go, And work in His vine -- yard to -- day, And He will be with me, I know, If I will His or -- ders o -- bey."
+
+[lyrics.2]
+text = "He tells me the fields are now white, And men in the har -- vest are few; Dear souls are now lost in the night, Lord, help me be faith -- ful and true."
+
+[lyrics.3]
+text = "He bids me to take up my cross, And fol -- low till life’s sun goes down; If faith -- ful I’ll suf -- fer no loss, I’ll gain a bright beau -- ti -- ful crown."
+
+[lyrics.chorus]
+text = "I’ll go, I’ll go, My faith in His word I will show; I’ll go, I’ll go, With Je -- sus to guide me, I’ll go"
+
+[parts.Alto.lyrics.chorus]
+text = "With Je -- sus I’ll go, with Je -- sus I’ll go, My faith in His word I will show; will show; With Je -- sus I’ll go, with Je -- sus I’ll go, With Je -- sus to guide me, I’ll go yes, I’ll go."
+
+[parts.Tenor.lyrics.chorus]
+text = "With Je -- sus I’ll go, with Je -- sus I’ll go, My faith in His word I will show; will show; With Je -- sus I’ll go, with Je -- sus I’ll go, With Je -- sus to guide me, I’ll go yes, I’ll go."
+
+[parts.Bass.lyrics.chorus]
+text = "With Je -- sus I’ll go, with Je -- sus I’ll go, My faith in His word I will show; will show; With Je -- sus I’ll go, with Je -- sus I’ll go, With Je -- sus to guide me, I’ll go"
