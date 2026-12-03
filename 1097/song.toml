@@ -1,0 +1,85 @@
+title = "Heavenly Sunlight"
+copyrights = [
+  "Lyrics: Henry J. Zelley, 1899 (public domain)",
+  "Music: 'Sunlight' by George Harrison Cook, 1899 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 9
+time_sig_denominator = 8
+tempo_bpm = 110
+verse_count = 3
+phrase_breaks = ["3:48", "5:48", "9:48", "13:48"]
+optional_phrase_breaks = ["7:48", "11:48", "15:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. d'8 e'8 fis'8 | g'4. g'4. b'8 a'8 g'8 | a'4. d''4. d''8 e''8 d''8
+| b'4. g'4. b'8 a'8 g'8 | a'4.~ a'4 r8 d'8 e'8 fis'8
+| g'4. g'4. b'8 a'8 g'8 | a'4. d''4. d''8 e''8 d''8
+| b'4. g'4. a'8 b'8 a'8 | g'4.~ g'4 r8 d''8@c d''8 d''8
+| e''4. c''4. c''8 d''8 e''8 | d''4. b'4. d''8 d''8 d''8
+| d''4. b'4. b'8 a'8 g'8 | a'4.( d''4.!) d'8[ e'8] fis'8
+| g'4. g'4. b'8 a'8 g'8 | a'4. d''4. d''8 e''8 d''8
+| b'4. g'4. a'8 b'8 a'8 | g'2. s4.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. d'8 e'8 fis'8 | g'4. d'4. g'8 d'8 d'8 | fis'4. fis'4. g'8 g'8 g'8
+| g'4. d'4. g'8 g'8 g'8 | fis'4.~ fis'4 r8 d'8 e'8 fis'8
+| g'4. d'4. g'8 d'8 d'8 | fis'4. fis'4. g'8 g'8 g'8
+| g'4. d'4. fis'8 g'8 fis'8 | d'4.~ d'4 r8 g'8@c g'8 g'8
+| g'4. e'4. g'8 g'8 g'8 | g'4. g'4. g'8 g'8 g'8
+| g'4. g'4. g'8 g'8 g'8 | fis'4.~ fis'4.! d'8[ e'8] fis'8
+| g'4. d'4. g'8 d'8 d'8 | fis'4. fis'4. g'8 g'8 g'8
+| g'4. d'4. fis'8 g'8 fis'8 | d'2. s4.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. d8 e8 fis8 | g4. b4. d'8 c'8 b8 | d'4. a4. b8 c'8 b8
+| d'4. b4. cis'8 cis'8 cis'8 | d'4.~ d'4 r8 d8 e8 fis8
+| g4. b4. d'8 c'8 b8 | d'4. a4. b8 c'8 b8
+| d'4. b4. c'8 d'8 c'8 | b4.~ b4 r8 b8@c b8 b8
+| c'4. g4. c'8 b8 c'8 | b4. d'4. b8 b8 b8
+| b4. d'4. cis'8 cis'8 cis'8 | d'4.( a4.!) d8[ e8] fis8
+| g4. b4. d'8 c'8 b8 | d'4. a4. b8 c'8 b8
+| d'4. b4. c'8 d'8 c'8 | b2. s4.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. d8 e8 fis8 | g4. g4. g8 g8 g8 | d4. d4. g8 g8 g8
+| g4. g4. e8 e8 e8 | d4.~ d4 r8 d8 e8 fis8
+| g4. g4. g8 g8 g8 | d4. d4. g8 g8 g8
+| g4. g4. d8 d8 d8 | g4.~ g4 r8 g8@c g8 g8
+| c4. c4. e8 d8 c8 | g4. g4. g8 g8 g8
+| g4. g4. e8 e8 e8 | d4.~ d4.! d8[ e8] fis8
+| g4. g4. g8 g8 g8 | d4. d4. g8 g8 g8
+| g4. g4. d8 d8 d8 | <g, g>2. s4.
+"""
+
+[lyrics.1]
+text = "Walk -- ing in sun -- light all of my jour -- ney, O -- ver the moun -- tains, thro’ the deep vale, Je -- sus has said I’ll nev -- er for -- sake thee, Prom -- ise di -- vine that nev -- er can fail."
+
+[lyrics.2]
+text = "Shad -- ows a -- round me, shad -- ows a -- bove me, Nev -- er con -- ceal my Sav -- iour and Guide; He is the light, in Him is no dark -- ness, Ev -- er I’m walk -- ing close to His side."
+
+[lyrics.3]
+text = "In the bright sun -- light ev -- er re -- joic -- ing, Press -- ing my way to man -- sions a -- bove; Sing -- ing His prais -- es, glad -- ly I’m walk -- ing, Walk -- ing in sun -- light, sun -- light of love."
+
+[lyrics.chorus]
+text = "Heav -- en -- ly sun -- light, heav -- en -- ly sun -- light, Flood -- ing my soul with glo -- ry di -- vine: Hal -- le -- lu -- jah, I am re -- joic -- ing, Sing -- ing His prais -- es, Je -- sus is mine."
