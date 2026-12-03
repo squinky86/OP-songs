@@ -1,0 +1,69 @@
+title = "I Have No Mother Now"
+copyrights = [
+  "Lyrics and Music: H. N. Lincoln, 1894 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 80
+verse_count = 3
+phrase_breaks = ["5:48", "9:48", "13:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'4 | ees'4. f'8 ees'4 des'4 | c'4 ees'2 aes'4 | aes'4. bes'8 aes'4 f'4
+| ees'2. ees'4 | ees'4. f'8 ees'4 des'4 | c'4 ees'2 aes'4 | c''4. c''8 bes'4 bes'4
+| aes'2. aes'4 | bes'4. c''8 bes'4 g'4 | aes'4 ees'2 aes'4 | c''4. des''8 c''4 bes'8[ aes'8]
+| bes'2. ees'4 | ees'4. f'8 ees'4 des'4 | c'4 ees'2 aes'4 | c''4. c''8 bes'4 bes'4
+| aes'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. c'4 | c'4. des'8 c'4 bes4 | aes4 c'2 ees'4 | des'4. des'8 des'4 des'4
+| c'2. c'4 | c'4. des'8 c'4 bes4 | aes4 c'2 ees'4 | ees'4. ees'8 des'4 des'4
+| c'2. c'4 | ees'4. ees'8 des'4 des'4 | c'4 c'2 ees'4 | ees'4. f'8 ees'4 ees'8[ d'8]
+| ees'2. c'4 | c'4. des'8 c'4 bes4 | aes4 c'2 ees'4 | ees'4. ees'8 ees'4 des'4
+| c'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes4 | aes4. aes8 aes4 ees4 | ees4 ees2 ees4 | f4. f8 f4 aes4
+| aes2. aes4 | aes4. aes8 aes4 ees4 | ees4 ees2 ees4 | aes4. aes8 g4 g4
+| aes2. ees4 | g4. aes8 ees4 ees4 | ees4 aes2 aes4 | aes4. aes8 aes4 bes4
+| g2. aes4 | aes4. aes8 aes4 ees4 | ees4 aes2 ees4 | aes4. aes8 g4 g4
+| aes2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes,4 | aes,4. aes,8 aes,4 aes,4 | aes,4 aes,2 c4 | des4. des8 des4 des4
+| aes,2. aes,4 | aes,4. aes,8 aes,4 aes,4 | aes,4 aes,2 c4 | ees4. ees8 ees4 ees4
+| aes,2. aes,4 | ees4. ees8 ees4 ees4 | aes,4 aes,2 c4 | aes4. aes8 aes4 g8[ f8]
+| ees2. aes,4 | aes,4. aes,8 aes,4 aes,4 | aes,4 aes,2 c4 | ees4. ees8 ees4 ees4
+| aes,2. s4
+"""
+
+[lyrics.1]
+text = "I hear the low winds sigh -- ing A -- mong the boughs that wave; Be -- neath dear moth -- er’s ly -- ing So qui -- et in her grave. Un -- bid -- den tears have start -- ed, As by the mound I bow, I think of when we part -- ed— I have no moth -- er now."
+
+[lyrics.2]
+text = "The pale moon shines so faint -- ly, Yet I in fan -- cy see Her face so pure and saint -- ly, As when she smiled on me. Al -- tho’ she’s safe in glo -- ry, Yet care be -- clouds my brow, There’s sor -- row in my sto -- ry— I have no moth -- er now."
+
+[lyrics.3]
+text = "I feel so ver -- y lone -- ly, The fu -- ture seems so drear, My dear Re -- deem -- er on -- ly, Can make the path -- way clear, Of wounds, past mor -- tal heal -- ing, There’s few like this I trow; This sad heart- -- bro -- ken feel -- ing— I have no moth -- er now."
