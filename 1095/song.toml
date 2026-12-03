@@ -1,0 +1,68 @@
+title = "Behold the Good Shepherd"
+copyrights = [
+  "Lyrics: Edward Caswall, 1858, arranged with chorus by Civilla D. Martin, 1924 (public domain)",
+  "Music: W. Stillman Martin, 1924 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "F"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 96
+verse_count = 3
+phrase_breaks = ["3:40", "5:40", "7:40", "9:48", "11:40"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 c''8 | c''8. d''16 c''8 a'8 g'8 f'8 | g'8 a'8 bes'8 a'4 c''8 | d''8 bes'8 d''8 c''8 a'8 f'8
+| g'8 a'8 b'8 c''4 c''8 | d''8 bes'8 g'8 c''8 a'8 f'8 | a'8 g'8 f'8 g'4 c''8 | f''8. e''16 d''8 c''8 a'8 f'8
+| f'8. d'16 e'8 f'4.! | c''8@c b'16 f''8. bes'8 a'16 d''8 r16 | b'8 a'8 g'8 c''4 c''8 | f''8. e''16 d''8 c''8 a'8 f'8
+| f'8. d'16 e'8 f'4.!
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 f'8 | f'8. f'16 f'8 f'8 f'8 c'8 | e'8 f'8 g'8 f'4 f'8 | f'8 f'8 f'8 f'8 f'8 c'8
+| e'8 f'8 f'8 e'4 e'8 | d'8 d'8 d'8 c'8 c'8 c'8 | f'8 f'8 d'8 f'8[ e'8] e'8 | f'8. f'16 f'8 f'8 f'8 cis'8
+| d'8. bes16 c'8 c'4.! | f'8@c f'16 f'8. e'8 f'16 f'8 r16 | f'8 f'8 f'8 e'4 e'8 | f'8. f'16 f'8 f'8 f'8 cis'8
+| d'8. bes16 c'8 c'4.!
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 a8 | a8. bes16 a8 c'8 bes8 a8 | c'8 c'8 c'8 c'4 a8 | bes8 d'8 bes8 c'8 c'8 a8 |
+c'8 d'8 d'8 g4 g8 | fis8 g8 f8 e8 f8 a8 | b8 b8 b8 c'4 c'8 | c'8. c'16 bes8 c'8 c'8 f8 |
+f8. g16 bes8 a4.! | c'8@c d'16 b8. des'8 d'16 aes8 r16 | d'8 c'8 b8 c'4 c'8 | c'8. c'16 bes8 c'8 c'8 f8 |
+f8. g16 bes8 a4.!
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 f8 | f8. f16 f8 f8 f8 f8 | c8 c8 c8 f4 f8 | bes8 bes8 bes8 a8 f8 f8
+| g8 g8 g,8 c4 c8 | c8 c8 c8 c8 c8 c8 | d8 d8 g8 c4 bes8 | a8. a16 bes8 a8 f8 a,8
+| bes,8. g,16 c8 f4.! | a8@c aes16 aes8. g8 f16 f8 r16 | g8 g8 g8 c4 bes8 | a8. a16 bes8 a8 f8 a,8
+| bes,8. g,16 c8 f,4.!
+"""
+
+[lyrics.1]
+text = "Be -- hold the good Shep -- herd far out on the plain, As home -- ward He car -- ries His lost one a -- gain; We mar -- vel how gen -- tly this bur -- den He bears, As for His lost sheep how He ten -- der -- ly cares."
+
+[lyrics.2]
+text = "Be -- hold the good Shep -- herd, His wounds are so deep, His wounds were in -- flict -- ed thro’ sav -- ing His sheep; His rai -- ment all o -- ver with crim -- son is dyed, And what is that rent they have made in His side."
+
+[lyrics.3]
+text = "O Shep -- herd, good Shep -- herd, and this was for me, This griev -- ous af -- flic -- tion that fell up -- on Thee; Ah, then I will strive for the love Thou hast borne, To give Thee no lon -- ger oc -- ca -- sion to mourn."
+
+[lyrics.chorus]
+text = "Good Shep -- herd, my Shep -- herd, Dy -- ing for me, My heart’s ad -- o -- ra -- tion I of -- fer to Thee."
