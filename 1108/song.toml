@@ -1,0 +1,102 @@
+title = "What Would You Give in Exchange?"
+copyrights = [
+  "Lyrics: Floyd J. Berry, 1912 (public domain)",
+  "Music: James H. Carr, 1912 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["4:48", "8:48", "12:48", "16:48", "20:48", "24:48"]
+optional_phrase_breaks = ["28:48"]
+non_breaking_phrase_breaks = ["18:8", "18:48", "20:8"]
+optional_break_threshold_ticks = 193
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+d'4 g'4 b'4 | d''2 e''8 d''8 | b'4 g'4 a'4 | g'2.
+| d'4 g'4 g'4 | b'2 d''8 c''8 | b'4 a'4 g'4 | a'2.
+| d'4 g'4 b'4 | d''2 e''8 d''8 | b'4 g'4 a'4 | g'2.
+| g'4 fis'4 e'4 | d'4 g'4 b'4 | b'4. g'8 a'4 | g'2.
+| b'4@c g'4 a'4 | g'2. | d''4 cis''4 d''4 | b'2.
+| b'4 ais'4 b'4 | d''2 e''8 d''8 | b'4 g'4 e'4 | a'2.
+| b'4 d''4 b'4 | g'2 b'8 b'8 | d''4 d''4 d''4 | c''2.
+| g'4 fis'4 e'4 | d'4 g'4 b'4 | b'4. g'8 a'4 | g'2.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+d'4 d'4 d'4 | g'2 g'8 g'8 | d'4 e'4 fis'4 | g'2.
+| d'4 d'4 d'4 | g'2 b'8 a'8 | g'4 d'4 e'4 | fis'2.
+| d'4 d'4 g'4 | g'2 g'8 g'8 | d'4 e'4 fis'4 | g'2.
+| e'4 d'4 c'4 | b4 d'4 g'4 | g'4. d'8 d'4 | d'2.
+| d'4@c e'4 fis'4 | g'8 d'8 e'4 d'4 | g'4 g'4 g'4 | g'8 g'8 g'4 g'4
+| g'4 g'4 g'4 | g'2 g'8 g'8 | d'4 e'4 g'4 | fis'2.
+| g'4 g'4 g'4 | d'2 g'8 g'8 | g'4 g'4 g'4 | g'2.
+| e'4 d'4 c'4 | b4 d'4 g'4 | g'4. d'8 d'4 | d'2.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+b4 b4 d'4 | b2 c'8 b8 | g4 b4 c'4 | b2.
+| b4 b4 b4 | d'2 d'8 d'8 | d'4 d'4 cis'4 | d'2.
+| b4 b4 d'4 | b2 c'8 b8 | g4 b4 c'4 | b2.
+| c'4 c'4 g4 | g4 b4 d'4 | d'4. b8 c'4 | b2.
+| g4@c b4 c'4 | b8 b8 c'4 b4 | b4 ais4 b4 | d'8 d'8 e'4 d'4
+| d'4 cis'4 d'4 | b2 c'8 b8 | g4 b4 cis'4 | d'2.
+| d'4 b4 d'4 | b2 d'8 d'8 | f'4 f'4 f'4 | e'2.
+| c'4 c'4 g4 | g4 b4 d'4 | d'4. b8 c'4 | b2.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+g4 g4 g4 | g2 g8 g8 | g4 e4 d4 | g2.
+| g4 g4 g4 | g2 g8 g8 | g4 fis4 e4 | d2.
+| g4 g4 g4 | g2 g8 g8 | g4 e4 d4 | g2.
+| c4 c4 c4 | d4 d4 d4 | d4. d8 d4 | <g, g>2.
+| g4@c e4 d4 | g8 g8 g4 g4 | g4 g4 g4 | g8 g8 g4 g4
+| g4 g4 g4 | g2 g8 g8 | g4 e4 a4 | d2.
+| g4 g4 g4 | g2 g8 g8 | b,4 b,4 b,4 | c2.
+| c4 c4 c4 | d4 d4 d4 | d4. d8 d4 | <g, g>2.
+"""
+
+[lyrics.1]
+text = "Broth -- er a -- far from the Sav -- ior to -- day, Risk -- ing your soul for the things that de -- cay, Oh, if to -- day God should call it a -- way, @s1"
+
+[lyrics.2]
+text = "Mer -- cy is call -- ing you, won’t you give heed? Must the dear Sav -- ior still ten -- der -- ly plead? Risk not your soul, it is pre -- cious in -- deed: @s1"
+
+[lyrics.3]
+text = "More than the sil -- ver and gold of the earth,— More than all jew -- els thy spir -- it is worth! God, the Cre -- a -- tor, has giv -- en it birth! @s1"
+
+[lyrics.4]
+text = "If, when you stand at the bar by and by, When you are weighed in the bal -- ance on high, You should be sen -- tenced for -- ev -- er to die! @s1"
+
+[lyrics.chorus]
+text = "What would you give? What would you give? What would you give in ex -- change for your soul? Oh, if to -- day God should call it a -- way, What would you give in ex -- change for your soul?"
+
+[parts.Alto.lyrics.chorus]
+text = "What would you give? in ex -- change? What would you give? in ex -- change? What would you give in ex -- change for your soul? Oh, if to -- day God should call it a -- way, What would you give in ex -- change for your soul?"
+
+[parts.Tenor.lyrics.chorus]
+text = "What would you give? in ex -- change? What would you give? in ex -- change? What would you give in ex -- change for your soul? Oh, if to -- day God should call it a -- way, What would you give in ex -- change for your soul?"
+
+[parts.Bass.lyrics.chorus]
+text = "What would you give? in ex -- change? What would you give? in ex -- change? What would you give in ex -- change for your soul? Oh, if to -- day God should call it a -- way, What would you give in ex -- change for your soul?"
+
+[lyrics.s1]
+text = "What would you give in ex -- change for your soul?"
