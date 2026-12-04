@@ -1,0 +1,92 @@
+title = "Jesus Is Strong and Able to Save"
+copyrights = [
+  "Lyrics and Music: Austin Taylor, 1916 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 9
+time_sig_denominator = 8
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["3:48", "5:48", "9:48", "13:48"]
+optional_phrase_breaks = ["7:48", "11:48", "15:48"]
+non_breaking_phrase_breaks = ["9:16", "17:16"]
+non_breaking_format_resets = ["7:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4. ees'8 f'8 g'8 | aes'4. c''4. c''8 bes'8 aes'8 | f'4. ees'4. aes'8 bes'8 c''8 | ees''4. des''4. c''8 bes'8 aes'8
+| ees''4.~ ees''4. ees''8 ees''8 ees''8 | ees''4. c''4. ees''8 ees''8 ees''8 | c''4. aes'4. ees'8 ees'8 ees'8 | aes'4. c''4. bes'8 aes'8 bes'8
+| aes'4.~ aes'4. c''8@c c''8 c''8 | c''4. aes'4. ees''8 ees''8 ees''8 | ees''4. c''4. c''8 c''8 c''8 | ees''4. c''4. c''8 bes'8 aes'8
+| bes'4.~ bes'4. bes'8 c''8 ees''8 | c''4. aes'4. c''8 bes'8 aes'8 | f'4. ees'4. ees'8 ees'8 ees'8 | aes'4. c''4. bes'8 aes'8 bes'8
+| aes'4.~ aes'4. s4.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4. ees'8 d'8 des'8 | c'4. ees'4. ees'8 des'8 c'8 | b4. c'4. ees'8 ees'8 ees'8 | aes'4. ees'4. ees'8 ees'8 f'8
+| g'4.~ g'4. aes'8 aes'8 aes'8 | aes'4. ees'4. aes'8 aes'8 aes'8 | ees'4. ees'4. c'8 des'8 c'8 | c'4. ees'4. ees'8 ees'8 des'8
+| c'4 des'8 c'4. ees'8@c ees'8 ees'8 | ees'4. ees'4. g'8 aes'8 bes'8 | aes'4. ees'4. ees'8 ees'8 ees'8 | ees'4. ees'4. ees'8 ees'8 ees'8
+| ees'4.~ ees'4. ees'8 ees'8 aes'8 | ees'4. ees'4. ees'8 des'8 c'8 | b4. c'4. c'8 des'8 c'8 | c'4. ees'4. ees'8 ees'8 des'8
+| c'4 des'8 c'4. s4.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4. ees8 ees8 ees8 | ees4. aes4. aes8 aes8 aes8 | aes4. aes4. c'8 des'8 ees'8 | c'4. bes4. aes8 bes8 c'8
+| ees'4.~ ees'4. c'8 c'8 c'8 | c'4. aes4. c'8 c'8 c'8 | aes4. c'4. aes8 g8 aes8 | aes4. aes4. g8 f8 g8
+| aes4 f8 ees4. aes8@c aes8 aes8 | aes4. c'4. bes8 c'8 des'8 | c'4. aes4. aes8 aes8 aes8 | c'4. aes4. aes8 g8 aes8
+| g4.~ g4. g8 aes8 c'8 | aes4. c'4. aes8 aes8 aes8 | aes4. aes4. aes8 g8 aes8 | aes4. aes4. g8 f8 g8
+| aes4 f8 ees4. s4.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4. ees8 ees8 ees8 | aes,4. aes,4. aes,8 aes,8 aes,8 | aes,4. aes,4. aes8 aes8 aes8 | aes4. g4. aes8 g8 f8
+| ees4.~ ees4. aes8 aes8 aes8 | aes4. aes4. aes8 aes8 aes8 | aes4. aes,4. aes,8 bes,8 c8 | ees4. ees4. ees8 ees8 ees8
+| aes,4.~ aes,4. aes8@c aes8 aes8 | aes4. aes4. ees8 ees8 ees8 | aes4. aes4. aes8 aes8 aes8 | aes4. aes4. aes,8 bes,8 c8
+| ees4.~ ees4. ees8 ees8 ees8 | aes4. aes,4. aes,8 aes,8 aes,8 | aes,4. aes,4. aes,8 bes,8 c8 | ees4. ees4. ees8 ees8 ees8
+| aes,4.~ aes,4. s4.
+"""
+
+[lyrics.1]
+text = "Do the dark clouds o’er -- shad -- ow your path -- way? Have you no hope be -- yond the dark grave? Car -- ry your sins and bur -- dens to Je -- sus, @s1"
+
+[lyrics.2]
+text = "Sor -- row -- ing one, oh, flee to the Sav -- iour, Hide you from sin’s dark, tur -- bu -- lent wave; He will con -- duct you up -- ward and home -- ward, @s1"
+
+[lyrics.3]
+text = "If you are tired of liv -- ing in dark -- ness, If you to sin have long been a slave, Trust in the Lord and hum -- bly o -- bey Him, @s1"
+
+[lyrics.4]
+text = "There is sweet rest for all who are faith -- ful, Rap -- ture and joy be -- yond the dark grave— Bless -- ed as -- sur -- ance! heav -- en -- ly prom -- ise! @s1"
+
+[lyrics.chorus]
+text = "Je -- sus is will -- ing, might -- y and read -- y, Vic -- tor o’er sin and death and the grave; He can re -- deem you, par -- don and heal you, Je -- sus is strong and a -- ble to save."
+
+[parts.Alto.lyrics.chorus]
+text = "Je -- sus is will -- ing, might -- y and read -- y, Vic -- tor o’er sin and death and the grave; He can re -- deem you, par -- don and heal you, Je -- sus is strong and a -- ble to save. to save."
+
+[parts.Tenor.lyrics.chorus]
+text = "Je -- sus is will -- ing, might -- y and read -- y, Vic -- tor o’er sin and death and the grave; He can re -- deem you, par -- don and heal you, Je -- sus is strong and a -- ble to save. to save."
+
+[lyrics.s1]
+text = "Je -- sus is strong and a -- ble to save."
+
+[parts.Alto.lyrics.s1]
+text = "Je -- sus is strong and a -- ble to save. to save."
+
+[parts.Tenor.lyrics.s1]
+text = "Je -- sus is strong and a -- ble to save. to save."
