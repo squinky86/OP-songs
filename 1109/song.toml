@@ -1,0 +1,91 @@
+title = "Go by the Cross"
+copyrights = [
+  "Lyrics and Music: F. Portie Trimble, 1925 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 100
+verse_count = 3
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "13:48"]
+optional_phrase_breaks = ["11:48", "15:48"]
+non_breaking_phrase_breaks = ["4:16", "8:16", "10:16", "12:16", "16:16"]
+non_breaking_format_resets = []
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'8 ees'8 | aes'8 g'8 aes'8 bes'8 c''8 c''8 aes'8 bes'8 | c''8 aes'8 aes'8 f'8 ees'4 aes'4
+| c''2. aes'4 | bes'2. ees'8 ees'8 | aes'8 g'8 aes'8 bes'8 c''8 c''8 aes'8 bes'8 | c''8 aes'8 aes'8 f'8 ees'4 aes'4
+| c''2. bes'4 | aes'2. ees''4@c | ees''2. c''4 | c''2. bes'4 | aes'2. f'4 | aes'2. ees'8 ees'8
+| aes'8 g'8 aes'8 bes'8 c''8 c''8 aes'8 bes'8 | c''8 aes'8 aes'8 f'8 ees'4 aes'4 | c''2. bes'4 | aes'2. s4
+"""
+
+[parts.Soprano.lyrics.chorus]
+text = "Go by the cross, Go by the cross; ’Tis the on -- ly road, my broth -- er, that will ev -- er lead you home; Go by the cross."
+
+[parts.Soprano.lyrics.s1]
+text = "Go by the cross;"
+
+[parts.Soprano.lyrics.s2]
+text = "Go by the cross."
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. c'8 c'8 | c'8 des'8 ees'8 ees'8 ees'8 ees'8 ees'8 ees'8 | ees'8 ees'8 f'8 des'8 c'4 c'4
+| ees'4 e'4 f'4 d'4 | ees'4 d'8 d'8 des'4 des'8 des'8 | c'8 des'8 ees'8 ees'8 ees'8 ees'8 ees'8 ees'8 | ees'8 ees'8 f'8 des'8 c'4 c'4
+| ees'4 f'4 aes'4 ees'4 | ees'4 f'8 f'8 ees'4 aes'4@c | aes'4 g'4 aes'4 ees'4 | ees'4 ees'8 ees'8 ees'4 des'4 | c'4 f'4 c'4 des'4 | c'4 c'8 c'8 c'4 c'8 c'8
+| c'8 des'8 ees'8 ees'8 ees'8 ees'8 ees'8 ees'8 | ees'8 ees'8 f'8 des'8 c'4 c'4 | ees'4 f'4 aes'4 ees'4 | ees'4 f'8 f'8 ees'4 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes8 aes8 | ees8 ees8 aes8 g8 aes8 aes8 aes8 g8 | aes8 aes8 aes8 aes8 aes4 aes4
+| aes4 bes4 aes4 aes4 | g4 f8 aes8 g4 g8 g8 | ees8 ees8 aes8 g8 aes8 aes8 aes8 g8 | aes8 aes8 aes8 aes8 aes4 aes4
+| aes4 aes4 aes4 des'4 | c'4 des'8 des'8 c'4 c'4@c | c'4 bes4 c'4 aes4 | aes4 aes8 aes8 aes4 g4 | aes4 aes4 aes4 aes4 | aes4 aes8 aes8 aes4 aes8 aes8
+| ees8 ees8 aes8 g8 aes8 aes8 aes8 g8 | aes8 aes8 aes8 aes8 aes4 aes4 | aes4 aes4 aes4 des'4 | c'4 des'8 des'8 c'4 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes,8 aes,8 | aes,8 bes,8 c8 ees8 aes8 aes8 c8 ees8 | aes8 c8 des8 des8 aes,4 aes4
+| aes4 g4 f4 f4 | ees4 bes,8 bes,8 ees4 ees8 ees8 | aes,8 bes,8 c8 ees8 aes8 aes8 c8 ees8 | aes8 c8 des8 des8 aes,4 aes4
+| aes4 f4 ees4 ees4 | aes,2. aes4@c | aes4 ees4 aes4 aes4 | aes,4 c8 ees8 aes4 ees4 | f4 c4 f4 des4 | aes,4 c8 ees8 aes4 aes,8 aes,8
+| aes,8 bes,8 c8 ees8 aes8 aes8 c8 ees8 | aes8 c8 des8 des8 aes,4 aes4 | aes4 f4 ees4 ees4 | aes,2. s4
+"""
+
+[lyrics.1]
+text = "If you’d find the road to glo -- ry and to man -- sions bright and fair, @s1 If you’d lose your load of sor -- row and the Sav -- ior’s bless -- ings share, @s2"
+
+[lyrics.2]
+text = "If you’d fol -- low in the path -- way that the saints have gone be -- fore, @s1 If you’d join the blood- -- washed mil -- lions on the bright e -- ter -- nal shore, @s2"
+
+[lyrics.3]
+text = "When you’re called to judg -- ment, if you’d hear the Sav -- ior’s sweet “Well done,” @s1 If you’d sing and shout His prais -- es while the end -- less a -- ges run, @s2"
+
+[lyrics.chorus]
+text = "Go by the cross, the old rug -- ged cross, Go by the cross, the old rug -- ged cross; ’Tis the on -- ly road, my broth -- er, that will ev -- er lead you home; Go by the cross, the old rug -- ged cross"
+
+[parts.Bass.lyrics.chorus]
+text = "Go by the cross, the old rug -- ged cross, Go by the cross, the old rug -- ged cross; ’Tis the on -- ly road, my broth -- er, that will ev -- er lead you home; Go by the blood- -- stained cross."
+
+[lyrics.s1]
+text = "Go by the cross, the old rug -- ged cross;"
+
+[lyrics.s2]
+text = "Go by the cross, the old rug -- ged cross"
+
+[parts.Bass.lyrics.s2]
+text = "Go by the blood- -- stained cross."

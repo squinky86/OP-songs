@@ -87,16 +87,10 @@ text = "More than the sil -- ver and gold of the earth,— More than all jew -- 
 text = "If, when you stand at the bar by and by, When you are weighed in the bal -- ance on high, You should be sen -- tenced for -- ev -- er to die! @s1"
 
 [lyrics.chorus]
+text = "What would you give? in ex -- change? What would you give? in ex -- change? What would you give in ex -- change for your soul? Oh, if to -- day God should call it a -- way, What would you give in ex -- change for your soul?"
+
+[parts.Soprano.lyrics.chorus]
 text = "What would you give? What would you give? What would you give in ex -- change for your soul? Oh, if to -- day God should call it a -- way, What would you give in ex -- change for your soul?"
-
-[parts.Alto.lyrics.chorus]
-text = "What would you give? in ex -- change? What would you give? in ex -- change? What would you give in ex -- change for your soul? Oh, if to -- day God should call it a -- way, What would you give in ex -- change for your soul?"
-
-[parts.Tenor.lyrics.chorus]
-text = "What would you give? in ex -- change? What would you give? in ex -- change? What would you give in ex -- change for your soul? Oh, if to -- day God should call it a -- way, What would you give in ex -- change for your soul?"
-
-[parts.Bass.lyrics.chorus]
-text = "What would you give? in ex -- change? What would you give? in ex -- change? What would you give in ex -- change for your soul? Oh, if to -- day God should call it a -- way, What would you give in ex -- change for your soul?"
 
 [lyrics.s1]
 text = "What would you give in ex -- change for your soul?"
