@@ -1,0 +1,98 @@
+title = "In That Crowning Day"
+copyrights = [
+  "Lyrics and Music: Austin Taylor, 1911 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 100
+verse_count = 4
+phrase_breaks = ["2:64", "4:64", "6:64", "8:64", "12:64", "14:64"]
+optional_phrase_breaks = ["10:64"]
+non_breaking_phrase_breaks = ["4:16", "8:16", "12:16", "16:16"]
+non_breaking_format_resets = ["4:16"]
+optional_break_threshold_ticks = 129
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+b'8 c''8 d''8 c''8 b'4 g'4 | b'8 a'8 g'8 e'8 d'2 | b'2 a'4 g'16[ a'16] b'8 | d''2. r4
+| b'8 c''8 d''8 c''8 b'4 g'4 | b'8 a'8 g'8 e'8 d'2 | b'2 g'4 a'16[ g'16] a'8 | g'2. r4
+| b'4@c b'4 b'8 b'8 b'8 a'8 | g'2. r4 | d''4 d''4 d''8 d''8 b'8 b'8 | d''2. r4
+| d''8 d''8 d''8 c''8 b'4 g'4 | b'8 a'8 g'8 e'8 d'2 | b'2 g'4 a'16[ g'16] a'8 | g'2. r4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+d'8 d'8 g'8 g'8 d'4 d'4 | d'8 d'8 d'16[ e'16] c'8 b2 | g'4 g'4 d'8 d'8 d'8 g'8 | fis'4 a'8 g'8 fis'4 r4
+| d'8 d'8 g'8 g'8 d'4 d'4 | d'8 d'8 d'16[ e'16] c'8 b2 | d'4 e'4 d'8 d'8 d'8 d'8 | d'4 e'8 e'8 d'4 r4
+| g'4@c g'4 g'8 g'8 g'8 g'8 | d'2. r4 | g'4 g'4 g'8 g'8 g'8 g'8 | fis'4 a'8 d'8 fis'4 r4
+| g'8 g'8 g'8 g'8 d'4 d'4 | d'8 d'8 d'16[ e'16] c'8 b2 | d'4 e'4 d'8 d'8 d'8 d'8 | d'4 e'8 e'8 d'4 r4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+g8 a8 b8 a8 g4 g4 | g8 fis8 g8 e8 g2 | d'4 d'4 c'8 c'8 b16[ c'16] d'8 | d'4 c'8 b8 a4 r4
+| g8 a8 b8 a8 g4 g4 | g8 fis8 g8 e8 g2 | g4 e4 b8 b8 c'16[ b16] c'8 | b4 c'8 c'8 b4 r4
+| d'4@c d'4 d'8 d'8 d'8 c'8 | b2. r4 | b4 b4 b8 b8 g8 g8 | a4 c'8 a8 d'4 r4
+| b8 b8 b8 a8 g4 g4 | g8 fis8 g8 e8 g2 | g4 e4 b8 b8 c'16[ b16] c'8 | b4 c'8 c'8 b4 r4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+g8 g8 g8 g8 g4 b,4 | g,8 a,8 b,16[ c16] e8 g2 | g4 g4 g8 g8 g8 g8 | d2. r4
+| g8 g8 g8 g8 g4 b,4 | g,8 a,8 b,16[ c16] e8 g2 | g4 e4 g8 g8 d8 d8 | g,2. r4
+| g4@c g4 g8 g8 g8 g8 | g2. r4 | g4 g4 g8 g8 g8 g8 | d2. r4
+| g8 g8 g8 g8 g4 b,4 | g,8 a,8 b,16[ c16] e8 g2 | g4 e4 g8 g8 d8 d8 | g,2. r4
+"""
+
+[lyrics.1]
+text = "In the gold -- en cit -- y— in the home a -- bove, @s1 Friends shall meet a -- gain in high -- er realms of love, @s2"
+
+[lyrics.2]
+text = "At the great tri -- bu -- nal, where the soul is tried, @s1 Saints will there be crowned and robed and glor -- i -- fied, @s2"
+
+[lyrics.3]
+text = "O to be pre -- pared and a -- ble there to stand, @s1 And to have a wel -- come at the Lord’s right hand, @s2"
+
+[lyrics.4]
+text = "If we’ve served the Mas -- ter, true and faith -- ful been, @s1 We shall have a robe and crown of jew -- els then, @s2"
+
+[lyrics.chorus]
+text = "In that crown -- ing, crown -- ing day; In that crown -- ing, crown -- ing day; crown -- ing day; There the saints shall wear a crown of jew -- els rare, In that crown -- ing, crown -- ing day, crown -- ing day."
+
+[parts.Soprano.lyrics.chorus]
+text = "In that crown -- ing, crown -- ing day; In that crown -- ing, crown -- ing day; There the saints shall wear a crown of jew -- els rare, In that crown -- ing day."
+
+[parts.Bass.lyrics.chorus]
+text = "In that crown -- ing, crown -- ing day; In that crown -- ing, crown -- ing day; There the saints shall wear a crown of jew -- els rare, In that crown -- ing, crown -- ing day,"
+
+[lyrics.s1]
+text = "In that crown -- ing, crown -- ing day, crown -- ing day;"
+
+[parts.Soprano.lyrics.s1]
+text = "In that crown -- ing day,"
+
+[parts.Bass.lyrics.s1]
+text = "In that crown -- ing, crown -- ing day,"
+
+[lyrics.s2]
+text = "In that crown -- ing, crown -- ing day, crown -- ing day."
+
+[parts.Soprano.lyrics.s2]
+text = "In that crown -- ing day."
+
+[parts.Bass.lyrics.s2]
+text = "In that crown -- ing, crown -- ing day,"
