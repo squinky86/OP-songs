@@ -1,0 +1,93 @@
+title = "List the Saviour’s Call"
+copyrights = [
+  "Lyrics: William D. Evridge, 1907 (public domain)",
+  "Music: Emmett S. Dean, 1907 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 100
+verse_count = 4
+phrase_breaks = ["5:40", "9:40", "13:40", "17:40", "21:40"]
+optional_phrase_breaks = ["3:40", "7:40", "15:48", "23:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 c''8 | ees''4 ees''8 ees''4 c''16[ bes'16] | aes'4 f'8 aes'4 f'8 | ees'4 aes'8 c''4 aes'8 |
+bes'4.~ bes'4 c''8 | ees''4 ees''8 ees''4 c''16[ bes'16] | aes'4 f'8 aes'4 f'8 | ees'4 aes'8 c''4 bes'8 |
+aes'4.~ aes'4 c''8@c | ees''4.~ ees''8 aes'8 bes'8 | c''4.~ c''8 aes'8 bes'8 | aes'4.~ aes'8 bes'8 f'8 |
+ees'4.~ ees'4 ees'8 | aes'4.~ aes'8 ees'8 aes'8 | c''4.~ c''4 aes'8 | c''4 ees''8 ees''8 c''8 aes'8 |
+bes'4.~ bes'4 c''8 | ees''4.~ ees''8 aes'8 bes'8 | c''4.~ c''8 aes'8 bes'8 | aes'4.~ aes'8 bes'8 f'8 |
+ees'4.~ ees'4 ees'8 | aes'4.~ aes'8 ees'8 aes'8 | c''4.~ c''4 aes'8 | bes'4 aes'8 c''8 c''8 bes'8 |
+aes'4.~ aes'4 s8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 ees'8 | aes'4 aes'8 aes'4 ees'8 | f'4 des'8 f'4 des'8 | c'4 c'8 ees'4 ees'8 |
+ees'4.~ ees'4 ees'8 | aes'4 aes'8 aes'4 ees'8 | f'4 des'8 f'4 des'8 | c'4 c'8 ees'4 des'8 |
+c'4.~ c'4 ees'8@c | aes'8 aes'8 aes'8 aes'8 aes'8 aes'8 | aes'8 aes'8 aes'8 aes'8[ ees'8] ees'8 | f'8 f'8 f'8 f'8 f'8 des'8 |
+c'8 c'8 c'8 c'4 c'8 | c'8 c'8 c'8 c'8 c'8 c'8 | ees'8 ees'8 ees'8 ees'4 c'8 | ees'4 aes'8 aes'8 ees'8 ees'8 |
+ees'4.~ ees'4 ees'8 | aes'8 aes'8 aes'8 aes'8 aes'8 aes'8 | aes'8 aes'8 aes'8 aes'8[ ees'8] ees'8 | f'8 f'8 f'8 f'8 f'8 des'8 |
+c'8 c'8 c'8 c'4 c'8 | c'8 c'8 c'8 c'8 c'8 c'8 | ees'8 ees'8 ees'8 ees'4 ees'8 | ees'4 c'8 ees'8 ees'8 des'8 |
+c'4.~ c'4 s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 aes8 | c'4 c'8 c'4 aes8 | des'4 aes8 des'4 aes8 | aes4 aes8 aes4 aes8 |
+g4.~ g4 aes8 | c'4 c'8 c'4 aes8 | des'4 aes8 des'4 aes8 | aes4 aes8 aes4 g8 |
+aes4.~ aes4 aes8@c | c'8 c'8 c'8 c'8 c'8 des'8 | ees'8 ees'8 ees'8 ees'8[ c'8] aes8 | des'8 des'8 des'8 des'8 des'8 aes8 |
+aes8 aes8 aes8 aes4 aes8 | ees8 ees8 ees8 ees8 aes8 aes8 | aes8 aes8 aes8 aes4 aes8 | aes4 c'8 c'8 aes8 aes8 |
+g4.~ g4 aes8 | c'8 c'8 c'8 c'8 c'8 des'8 | ees'8 ees'8 ees'8 ees'8[ c'8] aes8 | des'8 des'8 des'8 des'8 des'8 aes8 |
+aes8 aes8 aes8 aes4 aes8 | ees8 ees8 ees8 ees8 aes8 aes8 | aes8 aes8 aes8 aes4 aes8 | g4 aes8 aes8 aes8 g8 |
+aes4.~ aes4 s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 aes8 | aes4 aes8 aes4 aes16[ c16] | des4 des8 des4 f8 | aes4 aes8 aes4 c8 |
+ees4.~ ees4 aes8 | aes4 aes8 aes4 aes16[ c16] | des4 des8 des4 f8 | aes4 f8 ees4 ees8 |
+aes,4.~ aes,4 aes8@c | aes8 aes8 aes8 aes8 aes8 aes8 | aes8 aes8 aes8 aes4 c8 | des8 des8 des8 des8 des8 des8 |
+aes,8 aes,8 aes,8 aes,4 aes,8 | aes,8 aes,8 aes,8 aes,8 aes,8 aes,8 | aes,8 c8 ees8 aes4 aes8 | aes4 aes8 aes8 aes8 c8 |
+ees4.~ ees4 aes8 | aes8 aes8 aes8 aes8 aes8 aes8 | aes8 aes8 aes8 aes4 c8 | des8 des8 des8 des8 des8 des8 |
+aes,8 aes,8 aes,8 aes,4 aes,8 | aes,8 aes,8 aes,8 aes,8 aes,8 aes,8 | aes,8 c8 ees8 aes4 c8 | ees4 f8 ees8 ees8 ees8 |
+aes,4.~ aes,4 s8
+"""
+
+[lyrics.1]
+text = "Oh, list the Sav -- iour’s lov -- ing call, From realms be -- yond the sky! He longs to save you from the fall, And yet you pass Him by!"
+
+[lyrics.2]
+text = "When all man -- kind in sin was lost, A sword of jus -- tice gleamed, He came to pay the dread -- ful cost, That we might be re -- deemed!"
+
+[lyrics.3]
+text = "He trod the shores of Gal -- i -- lee, He climbed the moun -- tain side! That He might res -- cue you and me, On Cal -- va -- ry He died!"
+
+[lyrics.4]
+text = "He in -- ter -- cedes at God’s right hand, For all the hu -- man race; Oh, let us seek the count -- less band, For -- ev -- er saved by grace!"
+
+[lyrics.chorus]
+text = "Oh, wan -- der -- er, come to the Sav -- iour to -- day! He of -- fers you par -- don full and free from your sin; Oh, wan -- der -- er, come to the Sav -- iour to -- day! A beau -- ti -- ful man -- sion, you in heav -- en may win!"
+
+[parts.Alto.lyrics.chorus]
+text = "Oh, wan -- der -- er, come to the Sav -- iour to -- day! Oh, wan -- der -- er, come to the Sav -- iour to -- day! He of -- fers you par -- don, He of -- fers you par -- don full and free from your sin; Oh, wan -- der -- er, come to the Sav -- iour to -- day! Oh, wan -- der -- er, come to the Sav -- iour to -- day! A beau -- ti -- ful man -- sion, a beau -- ti -- ful man -- sion, you in heav -- en may win!"
+
+[parts.Tenor.lyrics.chorus]
+text = "Oh, wan -- der -- er, come to the Sav -- iour to -- day! Oh, wan -- der -- er, come to the Sav -- iour to -- day! He of -- fers you par -- don, He of -- fers you par -- don full and free from your sin; Oh, wan -- der -- er, come to the Sav -- iour to -- day! Oh, wan -- der -- er, come to the Sav -- iour to -- day! A beau -- ti -- ful man -- sion, a beau -- ti -- ful man -- sion, you in heav -- en may win!"
+
+[parts.Bass.lyrics.chorus]
+text = "Oh, wan -- der -- er, come to the Sav -- iour to -- day! Oh, wan -- der -- er, come to the Sav -- iour to -- day! He of -- fers you par -- don, He of -- fers you par -- don full and free from your sin; Oh, wan -- der -- er, come to the Sav -- iour to -- day! Oh, wan -- der -- er, come to the Sav -- iour to -- day! A beau -- ti -- ful man -- sion, a beau -- ti -- ful man -- sion, you in heav -- en may win!"
