@@ -1,0 +1,71 @@
+title = "Too Late"
+copyrights = [
+  "Lyrics and Music: F. L. Eiland, 1899 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 92
+verse_count = 4
+phrase_breaks = ["5:24", "9:24", "13:24"]
+optional_phrase_breaks = ["3:24", "7:24", "11:24", "15:24"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. d'8 d'8. d'16 | g'4. d'8 g'8. a'16 | b'4. g'8 a'8. a'16 | a'4. b'8 g'8. e'16
+| d'4. d'8 d'8. d'16 | g'4. d'8 g'8. a'16 | b'4. g'8 a'8. a'16 | a'4. b'8 b'8. a'16
+| g'4. g'8@c g'8. g'16 | g'4. g'8 g'8. g'16 | d'4. g'8 a'8. a'16 | a'2 g'8[ a'8]
+| b'4. b'8 b'8. b'16 | a'4. b'8 g'8. e'16 | d'4. d'8 g'8. a'16 | b'2 a'4 | g'4. s4.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. b8 b8. b16 | b4. b8 d'8. d'16 | d'4. d'8 fis'8. fis'16 | fis'4. fis'8 e'8. c'16
+| b4. b8 b8. b16 | b4. b8 d'8. d'16 | d'4. d'8 fis'8. fis'16 | fis'4. g'8 g'8. d'16
+| d'4. e'8@c e'8. e'16 | e'4. d'8 e'8. c'16 | b4. d'8 fis'8. fis'16 | fis'2 g'8[ fis'8]
+| g'4. g'8 g'8. g'16 | fis'4. fis'8 e'8. c'16 | b4. b8 d'8. d'16 | d'2 d'4 | d'4. s4.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. g8 g8. g16 | d4. g8 g8. fis16 | g4. b8 d'8. d'16 | d'4. d'8 c'8. g16
+| g4. g8 g8. g16 | d4. g8 g8. fis16 | g4. b8 d'8. d'16 | d'4. d'8 d'8. c'16
+| b4. b8@c b8. b16 | b4. g8 c'8. g16 | g4. b8 d'8. d'16 | d'2 d'4
+| d'4. d'8 e'8. d'16 | d'4. d'8 c'8. g16 | g4. g8 g8. fis16 | g2 c'4 | b4. s4.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. g,8 g,8. g,16 | g,4. g,8 b,8. d16 | g4. g8 d8. d16 | d4. b,8 c8. e16
+| g4. g,8 g,8. g,16 | g,4. g,8 b,8. d16 | g4. g8 d8. d16 | d4. d8 d8. d16
+| <g, g>4. e8@c e8. e16 | e4. b,8 c8. e16 | g4. g8 d8. d16 | d2 b,8[ d8]
+| g4. g8 e8. g16 | d4. b,8 c8. e16 | g4. g,8 b,8. d16 | g2 d4 | g,4. s4.
+"""
+
+[lyrics.1]
+text = "Too late, ’twill be for you to cry, When mer -- cy’s day has passed you by! When sol -- emn night, of dark de -- spair, Shall come up -- on you halt -- ing there!"
+
+[lyrics.2]
+text = "Too late, when death has barred the door, Your wail -- ings can be heard no more! Re -- ject -- ed, there, thy soul will be— Shut out, thro’ all e -- ter -- ni -- ty!"
+
+[lyrics.3]
+text = "Will you not heed the voice to -- day, In -- vit -- ing you, Christ to o -- bey? And be pre -- pared to en -- ter there, A pure and spot -- less robe to wear?"
+
+[lyrics.4]
+text = "No long -- er there in sin a -- bide! This all- -- im -- por -- tant step de -- cide! Come out where Christ can touch thy soul, And at this mo -- ment be made whole!"
+
+[lyrics.chorus]
+text = "Too late, too late, poor tremb -- ling soul! Oh, will this be your fate? Too late, too late, to be made whole! Too late, too late, too late!"
