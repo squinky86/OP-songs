@@ -1,0 +1,72 @@
+title = "Tell It to Jesus"
+copyrights = [
+  "Lyrics: Jeremiah E. Rankin, 1876 (public domain)",
+  "Music: Edmund Simon Lorenz, 1876 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Bb"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 105
+verse_count = 4
+phrase_breaks = ["4:64", "8:64", "12:64"]
+optional_phrase_breaks = ["2:64", "6:64", "10:64", "14:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+bes'4 d''4 d''4 c''4 | bes'8. c''16 bes'8 g'8 f'4 bes'4 | c''4 c''8. d''16 c''4 f'4 | d''4 d''8. ees''16 d''4 bes'4 |
+bes'4 d''4 d''4 c''4 | bes'8. c''16 bes'8 g'8 f'4 bes'4 | c''4 c''8. d''16 c''4 f'8 c''8 | bes'2. r4 |
+c''4@c c''8. d''16 c''4 f'4 | d''4 d''8. ees''16 d''4 bes'4 | ees''4 ees''8. ees''16 d''4 c''8 bes'8 | c''2. r4 |
+bes'4 d''8. d''16 d''4 c''4 | bes'8. c''16 bes'8 g'8 f'4 bes'4 | c''4 c''8. d''16 c''4 f'8 c''8 | bes'2. r4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+d'4 f'4 f'4 f'4 | g'8. g'16 g'8 ees'8 d'4 d'4 | f'4 f'8. f'16 f'4 f'4 | f'4 f'8. g'16 f'4 d'4 |
+d'4 f'4 f'4 f'4 | g'8. g'16 g'8 ees'8 d'4 d'4 | ees'4 ees'8. f'16 ees'4 ees'8 ees'8 | d'2. r4 |
+f'4@c f'8. f'16 f'4 f'4 | f'4 f'8. g'16 f'4 d'4 | g'4 g'8. g'16 f'4 f'8 e'8 | f'2. r4 |
+d'4 f'8. f'16 f'4 f'4 | g'8. g'16 g'8 ees'8 d'4 d'4 | ees'4 ees'8. f'16 ees'4 ees'8 ees'8 | d'2. r4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+f4 bes4 bes4 bes4 | bes8. bes16 bes8 bes8 bes4 bes4 | a4 a8. bes16 a4 a4 | bes4 bes8. bes16 bes4 f4 |
+f4 bes4 bes4 bes4 | bes8. bes16 bes8 bes8 bes4 bes4 | a4 a8. bes16 a4 a8 f8 | f2. r4 |
+a4@c a8. bes16 a4 a4 | bes4 bes8. bes16 bes4 bes4 | bes4 bes8. bes16 bes4 c'8 c'8 | a2. r4 |
+f4 bes8. bes16 bes4 a4 | bes8. bes16 bes8 bes8 bes4 bes4 | a4 a8. a16 a4 a8 a8 | f2. r4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+bes,4 bes,4 bes,4 d4 | ees8. ees16 ees8 ees8 bes,4 bes,4 | f4 f8. f16 f4 f4 | bes,4 bes,8. bes,16 bes,4 bes,4 |
+bes,4 bes,4 bes,4 d4 | ees8. ees16 ees8 ees8 bes,4 bes,4 | f4 f8. f16 f4 f8 f8 | bes,2. r4 |
+f4@c f8. f16 f4 f4 | bes4 bes8. bes16 bes4 bes4 | ees4 ees8. g16 bes4 a8 g8 | f2. r4 |
+bes,4 bes,8. bes,16 bes,4 d4 | ees8. ees16 ees8 ees8 bes,4 bes,4 | f4 f8. f16 f4 f8 f8 | bes,2. r4
+"""
+
+[lyrics.1]
+text = "Are you wea -- ry, are you heav -- y- -- heart -- ed? Tell it to Je -- sus, Tell it to Je -- sus; Are you griev -- ing o -- ver joys de -- part -- ed? Tell it to Je -- sus a -- lone."
+
+[lyrics.2]
+text = "Do the tears flow down your cheeks un -- bid -- den? Tell it to Je -- sus, Tell it to Je -- sus; Have you sins that to men’s eyes are hid -- den? Tell it to Je -- sus a -- lone."
+
+[lyrics.3]
+text = "Do you fear the gath -- ’ring clouds of sor -- row? Tell it to Je -- sus, Tell it to Je -- sus; Are you anx -- ious what shall be to -- mor -- row? Tell it to Je -- sus a -- lone."
+
+[lyrics.4]
+text = "Are you troub -- led at the thought of dy -- ing? Tell it to Je -- sus, Tell it to Je -- sus; For Christ’s com -- ing King -- dom are you sigh -- ing? Tell it to Je -- sus a -- lone."
+
+[lyrics.chorus]
+text = "Tell it to Je -- sus, Tell it to Je -- sus, He is a friend that’s well known; You have no oth -- er such a friend or broth -- er, Tell it to Je -- sus a -- lone."
