@@ -1,0 +1,97 @@
+title = "Not Made With Hands"
+copyrights = [
+  "Lyrics and Music: E. A. Fergerson, 1902, arranged by Joseph E. Schoate, 1907 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 7
+default_verses = [2, 4, 5, 6, 7]
+phrase_breaks = ["5:48", "9:48", "13:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
+commentary = "<p>The original first two verses represent a consummational (rather than an ecclesiastical) reading and have been deselected by default with replacement lyrics provided. See <a href=\"/blog/20261022-mansions-and-dwellings\">From Mansions to Dwellings</a>.</p>"
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. g'4 | b'4 b'4 a'4 g'4 | d''8 d''8 d''8 d''8 d''4 b'4 | d''2. b'4
+| d''2. d''4 | e''4 d''8 d''8 d''4 b'4 | d''4 d''4 b'4 g'4 | b'4 b'4 b'8[ g'8] a'4
+| g'2. g'4@c | b'2. g'4 | d''2. b'4 | d''4. e''8 d''4 b'4
+| b'4 a'4 g'4 g'4 | b'2. g'4 | d''2. g'4 | b'2(~ b'8[ g'8]) a'4 | g'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+suppress_verses = [2, 3, 4, 5, 6, 7]
+suppress_verses_when = ["soprano"]
+notes = """
+s2. d'4 | g'4 g'4 d'4 d'4 | fis'8 fis'8 g'8 a'8 g'4 r4 | r4 fis'4 g'4 r4
+| r4 fis'4 g'4 g'4 | g'4 g'8 g'8 g'4 d'4 | fis'4 a'4 g'4 d'4 | d'4 e'4 g'8[ d'8] d'4
+| d'2. d'4@c | g'4 g'4 g'4 d'4 | g'4 fis'4 g'4 g'4 | g'4. g'8 g'4 g'4
+| g'4 fis'4 g'4 d'4 | g'4 g'4 g'4 d'4 | g'4 fis'4 g'4 d'4 | g'2(~ g'8[ d'8]) d'4 | d'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+suppress_verses = [2, 3, 4, 5, 6, 7]
+suppress_verses_when = ["soprano"]
+notes = """
+s2. b4 | d'4 d'4 c'4 b4 | a8 a8 c'8 c'8 b4 r4 | r4 a4 b4 r4
+| r4 a4 b4 b4 | c'4 b8 b8 b4 g4 | a4 d'4 d'4 b4 | g4 g4 g8[ b8] c'4
+| b2. b4@c | d'4 e'4 d'4 b4 | b4 a4 b4 d'4 | b4. c'8 b4 d'4
+| d'4 c'4 b4 b4 | d'4 e'4 d'4 b4 | b4 a4 b4 b4 | g4 b4 d'8[ b8] c'4 | b2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+suppress_verses = [2, 3, 4, 5, 6, 7]
+suppress_verses_when = ["soprano"]
+notes = """
+s2. g4 | g4 g4 g4 g4 | d8 d8 e8 fis8 g4 r4 | r4 d4 g4 r4
+| r4 d4 g4 g4 | g4 g8 g8 g4 g4 | d4 fis4 g4 g4 | g4 e4 d4 d4
+| g,2. g4@c | g4 e4 g4 g4 | g4 d4 g4 g4 | g4. g8 g4 g4
+| d4 d4 g4 g4 | g4 e4 g4 g4 | g4 d4 g4 g4 | g4 e4 d4 d4 | g,2. s4
+"""
+
+[lyrics.1]
+text = "My Sav -- iour’s gone a man -- sion to pre -- pare, In yon fair lands; A -- dorned it will be with jew -- els rare, Not made, not made with hands."
+
+[lyrics.2]
+text = "My Sav -- iour’s gone a man -- sion to pre -- pare, In yon fair lands; A bo -- dy of saints, u -- ni -- ted there, Not made, not made with hands."
+
+[lyrics.3]
+text = "How won -- der -- ful the sto -- ry I’ve been told, That in those lands The gates all are pearl, the streets are gold, Not made, not made with hands."
+
+[lyrics.4]
+text = "How won -- der -- ful the sto -- ry I’ve been told, That in those lands A house is pre -- pared, of joy un -- told, Not made, not made with hands."
+
+[lyrics.5]
+text = "Just o -- ver there, its splen -- dor I can see, All fair it stands; How won -- drous this dwell -- ing place for me, Not made, not made with hands."
+
+[lyrics.6]
+text = "There, all the ran -- som’d, robed in spot -- less white, Dwell in those lands, Se -- cure -- ly with -- in that home of light, Not made, not made with hands."
+
+[lyrics.7]
+text = "When life is o’er, some morn -- ing bright and fair, I’ll leave these lands; With all the re -- deemed, a crown to wear, Not made, not made with hands."
+
+[lyrics.chorus]
+text = "I know, I know, In heav’n for me a man -- sion stands; A home, a home, Not made with hands."
+
+[parts.Alto.lyrics.chorus]
+text = "I know, I know, I know, I know, In heav’n for me a man -- sion stands; A home, a home, a home, a home, Not made with hands."
+
+[parts.Tenor.lyrics.chorus]
+text = "I know, I know, I know, I know, In heav’n for me a man -- sion stands; A home, a home, a home, a home, Not made, not made with hands."
+
+[parts.Bass.lyrics.chorus]
+text = "I know, I know, I know, I know, In heav’n for me a man -- sion stands; A home, a home, a home, a home, Not made, not made with hands."
