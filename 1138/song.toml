@@ -1,0 +1,57 @@
+title = "In the Dark and Cloudy Day"
+copyrights = [
+  "Lyrics: George Rawson, 1858 (public domain)",
+  "Music: 'Gower's Litany' by John Henry Gower, 1890 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "D"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 84
+verse_count = 4
+phrase_breaks = ["4:64"]
+optional_phrase_breaks = ["2:64", "6:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+fis'4 fis'4 e'4 fis'4 | a'4. e'8 e'2 | g'4 g'4 fis'4 g'4 | b'4. a'8 a'2 | a'4 a'4 d''4 cis''4 | b'4 fis'4 a'4( g'4) | fis'4. d'8 fis'4 d'4 | e'2( d'2)
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+d'4 d'4 cis'4 d'4 | cis'4. cis'8 cis'2 | cis'4 cis'4 c'4 cis'4 | d'4. d'8 d'4( e'4) | fis'4 cis'4 d'4 e'4 | dis'4 fis'4 fis'4( e'4) | d'4. b8 cis'4 b4 | cis'2( d'2)
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+a4 a4 a4 a4 | a4. a8 a2 | a4 a4 a4 a4 | gis4. a8 a4( g4) | fis4 g4 a4 ais4 | b4 b4 c'4( b4) | a4. fis8 a4 fis4 | g2( fis2)
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+d4 fis4 g4 fis4 | a,4. a,8 e2 | e4 e4 dis4 e4 | eis4. fis8 fis4( e4) | d4 e4 fis4 fis4 | b,4 dis4 e2 | a,4. b,8 fis,4 b,4 | a,2( d2)
+"""
+
+[lyrics.1]
+text = "In the dark and cloud -- y day, When earth’s rich -- es flee a -- way, And the last hope will not stay, Sav -- ior, com -- fort me."
+
+[lyrics.2]
+text = "When the se -- cret i -- dol’s gone That my poor heart yearned up -- on— Des -- o -- late, be -- reft, a -- lone, Sav -- ior, com -- fort me!"
+
+[lyrics.3]
+text = "Thou, who wast so sore -- ly tried, In the dark -- ness cru -- ci -- fied, Bid me in Thy love con -- fide; Sav -- ior, com -- fort me!"
+
+[lyrics.4]
+text = "So it shall be good for me Much af -- flict -- ed now to be, If Thou wilt but ten -- der -- ly, Sav -- ior, com -- fort me!"
