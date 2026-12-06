@@ -1,0 +1,62 @@
+title = "Hark, the Glad Sound"
+copyrights = [
+  "Lyrics: Philip Doddridge, 1735 (public domain)",
+  "Music: 'Newbold' by George Kingsley, 1838 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 3
+time_sig_denominator = 2
+tempo_bpm = 120
+verse_count = 3
+phrase_breaks = ["5:48", "9:48"]
+optional_phrase_breaks = ["3:48", "7:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s1 d'2 | d'4 e'4 d'4 g'4 fis'4 a'4 | g'2. g'4 a'4 b'4 | c''2( e''2) d''2 | b'2. d''4 d''4 fis'4 |
+g'2. d''4 d''4 fis'4 | g'2. b'4 c''4 d''4 | e''2( a'2) b'4( a'4) | a'2. a'4 b'4 c''4 |
+d''2( g'2) a'4( g'4) | g'1 s2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s1 b2 | b4 c'4 b4 d'4 d'4 d'4 | d'2. d'4 d'4 d'4 | e'2( g'2) fis'2 | g'2. d'4 d'4 d'4 |
+d'2. d'4 d'4 d'4 | d'2. d'4 d'4 g'4 | e'1 e'2 | d'2. fis'4 g'4 a'4 |
+d'1 d'2 | d'1 s2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s1 g2 | g4 g4 g4 b4 a4 c'4 | b2. b4 c'4 d'4 | c'1 a2 | b2. b4 c'4 c'4 |
+b2. b4 c'4 c'4 | b2. g4 a4 b4 | c'1 g2 | fis2. d'4 d'4 c'4 |
+b1 c'4( b4) | b1 s2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s1 g,2 | g,4 g,4 g,4 g,4 d4 d4 | g,2. g4 fis4 f4 | e2( c2) d2 | g,2. g4 a4 a4 |
+g2. g4 a4 a4 | g2. g4 g4 g4 | c1 cis2 | d2. c'4 b4 a4 |
+g1 d2 | g,1 s2
+"""
+
+[lyrics.1]
+text = "Hark, the glad sound, the Sa -- vior comes! The Sa -- vior prom -- ised long; Let ev -- ’ry heart pre -- pare a throne, And ev -- ’ry voice a song, And ev -- ’ry voice a song."
+
+[lyrics.2]
+text = "He comes, the bro -- ken heart to bind, The bleed -- ing soul to cure; And with the treas -- ures of His grace T’en -- rich the hum -- ble poor, T’en -- rich the hum -- ble poor."
+
+[lyrics.3]
+text = "Our glad ho -- san -- nas, Prince of Peace, Thy wel -- come shall pro -- claim, And Heav’n’s e -- ter -- nal arch -- es ring With Thy be -- lov -- ed name, With Thy be -- lov -- ed name."
