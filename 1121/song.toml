@@ -1,0 +1,69 @@
+title = "Away From Earth My Spirit Turns"
+copyrights = [
+  "Lyrics: Ray Palmer, 1833 (public domain)",
+  "Music: 'Olive’s Brow' by William B. Bradbury, 1853 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 76
+verse_count = 4
+phrase_breaks = ["7:32"]
+optional_phrase_breaks = ["4:32", "10:32"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 ees'2 | ees'4 ees'4 f'4 f'4 | ees'2 ees'2 | ees'2 aes'2 |
+aes'4 aes'4 bes'4 c''4 | bes'2 bes'2 | aes'2 c''2 | bes'4 bes'4 bes'4 bes'4 |
+bes'2 aes'2 | g'2 g'2 | aes'4 aes'4 aes'4 f'4 | ees'2 ees'2 |
+ees'2 s2 |
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 c'2 | c'4 c'4 des'4 des'4 | c'2 bes2 | c'2 c'2 |
+c'4 c'4 ees'4 ees'4 | f'2 ees'4( des'4) | c'2 ees'2 | ees'4 ees'4 ees'4 ees'4 |
+d'2 f'2 | ees'2 ees'2 | ees'4 ees'4 f'4 des'4 | c'4( bes4) des'2 |
+c'2 s2 |
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 aes2 | aes4 aes4 aes4 aes4 | aes2 g2 | aes2 aes2 |
+aes4 aes4 g4 aes4 | aes2 g2 | aes2 aes2 | g4 g4 g4 g4 |
+f4( bes4) bes2 | bes2 bes2 | aes4 aes4 aes4 aes4 | aes4( g4) bes2 |
+aes2 s2 |
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 aes,2 | aes,4 aes,4 des4 des4 | ees2 ees2 | aes,2 aes,2 |
+f4 f4 ees4 aes,4 | des2 ees2 | aes,2 aes,2 | ees4 ees4 ees4 ees4 |
+bes,2 bes,2 | ees2 des2 | c4 c4 des4 des4 | ees2 ees2 |
+aes,2 s2 |
+"""
+
+[lyrics.1]
+text = "A -- way from earth my spir -- it turns— A -- way from ev -- ’ry tran -- sient good; With strong de -- sire my bos -- om burns To feast on heav’n’s di -- vin -- er food."
+
+[lyrics.2]
+text = "Thou, Sav -- ior, art the liv -- ing bread, Thou wilt my ev -- ’ry want sup -- ply; By Thee sus -- tained, and cheered, and led, I’ll press thro’ dan -- gers to the sky."
+
+[lyrics.3]
+text = "What tho’ temp -- ta -- tions oft dis -- tress, And sin as -- sails and breaks my peace; Thou wilt up -- hold, and save, and bless, And bid the storms of pas -- sion cease."
+
+[lyrics.4]
+text = "Then let me take Thy gra -- cious hand, And walk be -- side Thee on -- ward still, Till my glad feet shall safe -- ly stand, For -- ev -- er firm, on Zi -- on’s hill."
