@@ -1,0 +1,63 @@
+title = "Know, My Soul, Thy Full Salvation"
+copyrights = [
+  "Lyrics: Henry Francis Lyte, 1824 (public domain)",
+  "Music: 'Martha' by E. L. Jorgenson, 1921 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 92
+verse_count = 2
+phrase_breaks = ["4:64", "8:64", "12:64"]
+optional_phrase_breaks = ["2:64", "6:64", "10:64", "14:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+aes'4. g'8 f'4 ees'4 | des''4. c''8 c''8[ bes'8] bes'4 | aes'4 g'4 f'4 g'8[ aes'8] | bes'4 bes'4 bes'2 |
+ees''4. c''8 bes'4 aes'4 | bes'4. aes'8 aes'8[ f'8] f'4 | ees'4 aes'4 aes'4 des''8[ c''8] | c''4 bes'4 aes'2 |
+bes'4. ees'8 ees'4 ees'4 | aes'4. ees'8 ees'4 ees'4 | bes'4. ees'8 f'4 ees'4 | aes'4 des''4 c''2 |
+ees''4. c''8 bes'4 aes'4 | bes'4. aes'8 aes'8[ f'8] f'4 | ees'4 aes'4 aes'4 des''8[ c''8] | c''4 bes'4 aes'2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+c'4. ees'8 des'4 c'4 | f'4. ees'8 ees'4 ees'4 | c'4 ees'4 des'4 des'4 | d'4 d'4 ees'2 |
+aes'4. ees'8 ees'4 ees'4 | f'4. f'8 f'8[ des'8] des'4 | c'4 c'4 des'4 f'8[ ees'8] | ees'4 des'4 c'2 |
+ees'4. ees'8 des'4 des'4 | c'4. des'8 ees'4 c'4 | des'4. des'8 des'4 des'4 | ees'4 ees'4 ees'2 |
+aes'4. ees'8 ees'4 ees'4 | f'4. f'8 f'8[ des'8] des'4 | c'4 c'4 des'4 f'8[ ees'8] | ees'4 des'4 c'2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+aes4. aes8 aes4 aes4 | aes4. aes8 aes8[ g8] g4 | aes4 aes4 aes4 ees8[ aes8] | f4 aes4 g2 |
+c'4. c'8 des'4 aes4 | aes4. aes8 aes4 aes4 | aes4 aes4 f8[ g8] aes4 | aes4 g4 aes2 |
+g4. aes8 bes4 g4 | aes4. g8 aes4 aes4 | g4. bes8 aes4 g4 | ees4 g4 aes2 |
+c'4. c'8 des'4 aes4 | aes4. aes8 aes4 aes4 | aes4 aes4 f8[ g8] aes4 | aes4 g4 aes2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+aes,4. c8 des4 ees4 | aes4. aes8 ees4 ees4 | aes,4 c4 des4 ees4 | f4 bes,4 ees2 |
+aes4. aes8 aes4 c4 | des4. des8 des4 des4 | ees4 f4 des4 des8[ ees8] | ees4 ees4 aes,2 |
+ees4. ees8 ees4 ees4 | aes,4. bes,8 c4 aes,4 | ees4. ees8 ees4 ees8[ des8] | c4 ees4 aes2 |
+aes4. aes8 aes4 c4 | des4. des8 des4 des4 | ees4 f4 des4 des8[ ees8] | ees4 ees4 aes,2
+"""
+
+[lyrics.1]
+text = "Know, my soul, thy full sal -- va -- tion, Rise o’er sin, and fear, and care; Joy to find, in ev’ -- ry sta -- tion, Some -- thing still to do or bear. Think what Spir -- it dwells with -- in thee; Think what Fa -- ther’s smiles are thine; Think that Je -- sus died to win thee: Child of heav’n, canst thou re -- pine?"
+
+[lyrics.2]
+text = "Haste thee on from grace to glo -- ry, Armed by faith and winged by prayer; Heav’n’s e -- ter -- nal day’s be -- fore thee; God’s own hand shall guide thee there. Soon shall close thine earth -- ly mis -- sion, Soon shall pass thy pil -- grim days; Hope shall change to glad fru -- i -- tion, Faith to sight, and prayer to praise."
