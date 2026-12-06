@@ -1,0 +1,89 @@
+title = "Nobody Cares for My Soul"
+copyrights = [
+  "Lyrics and Music: Custer V. Cox, 1921 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 92
+verse_count = 3
+phrase_breaks = ["5:32", "8:32", "15:48", "21:48"]
+optional_phrase_breaks = ["12:32", "18:48", "24:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 d'4 |
+b'4 ais'4 c''4 | b'2 a'4 | g'4 fis'4 e'4 | d'2 d'4 |
+g'4 g'4 g'4 | g'4 a'4 b'4 | a'2 d'4 |
+b'4 ais'4 c''4 | b'2 a'4 | g'4 a'4 b'4 | c''2 c''4 |
+b'4 a'4 g'4 | a'4 e'4 fis'4 | g'2 s4 |
+b'4@c a'4 g'4 | d''4 d''4 dis''4 | e''4( b'4!) r4 |
+g'4 gis'4 a'4 | a'4 e'4 b'4 | b'2 r4 |
+b'4 a'4 g'4 | d''4 d''4 dis''4 | e''4( b'4!) r4 |
+b'4^\\rit c''4^ b'4^ | a'4^ e'4^ fis'4^ | g'2!\\spanend s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 b4 |
+d'4 cis'4 e'4 | d'2 dis'4 | e'4 d'4 c'4 | b2 b4 |
+cis'4 cis'4 cis'4 | cis'4 cis'4 cis'4 | c'2 c'4 |
+d'4 cis'4 e'4 | d'2 dis'4 | e'4 c'4 d'4 | e'2 e'4 |
+d'4 c'4 b4 | c'4 c'4 c'4 | b2 s4 |
+d'4@c c'4 b4 | g'4 g'4 a'4 | g'2! r4 |
+e'4 d'4 cis'4 | cis'4 cis'4 e'4 | dis'2 r4 |
+d'4 c'4 b4 | g'4 g'4 a'4 | g'2! r4 |
+d'4^ e'4^ d'4^ | c'4^ c'4^ c'4^ | b2! s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 g4 |
+g4 g4 g4 | g2 g4 | g4 g4 g4 | g2 g4 |
+g4 g4 g4 | e4 fis4 g4 | fis2 a4 |
+g4 g4 g4 | g2 g4 | g4 e4 gis4 | a2 fis4 |
+g4 fis4 g4 | fis4 a4 a4 | g2 s4 |
+g4@c g4 g4 | b4 b4 b4 | b4( e'4!) r4 |
+a4 e4 e4 | e4 a4 g4 | fis2 r4 |
+g4 g4 g4 | b4 b4 b4 | b4( e'4!) r4 |
+g4^ fis4^ g4^ | fis4^ a4^ a4^ | g2! s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 g,4 |
+g,4 g,4 g,4 | g,2 b,4 | c4 c4 c4 | g,2 g4 |
+e4 e4 e4 | a,4 a,4 a,4 | d2 d4 |
+g,4 g,4 g,4 | g,2 b,4 | c4 c4 b,4 | a,2 a,4 |
+d4 d4 d4 | d4 d4 d4 | g,2 s4 |
+g4@c g4 g4 | g4 g4 fis4 | e2! r4 |
+c4 b,4 a,4 | a,4 a,4 a,4 | b,2 r4 |
+g4 g4 g4 | g4 g4 fis4 | e2! r4 |
+d4^ d4^ d4^ | d4^ d4^ d4^ | g,2! s4
+"""
+
+[lyrics.1]
+text = "I’ve walked all thro’ life re -- bel -- lious ’tward God, Be -- liev -- ing that death is my goal; But soon I must go to re -- gions un -- known, And no -- bod -- y cares for my soul."
+
+[lyrics.2]
+text = "In sin and dis -- may I stand all a -- lone De -- sir -- ing that I be made whole; But doomed to my fate, I’m lost in de -- spair, For no -- bod -- y cares for my soul."
+
+[lyrics.3]
+text = "Be -- ware, oh, be -- ware, lost soul, oh, be -- ware, Lest you should be left to such fate; For God’s Spir -- it pleads, not al -- ways with man,— O, what a sad sto -- ry, “Too Late.”"
+
+[lyrics.chorus]
+text = "No -- bod -- y cares for my soul, Lost in de -- spair and in sin; No -- bod -- y cares for my soul, No -- bod -- y cares for my soul."
+
