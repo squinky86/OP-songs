@@ -1,0 +1,67 @@
+title = "Give Me the Wings of Faith, to Rise"
+copyrights = [
+  "Lyrics: Isaac Watts, 1709 (public domain)",
+  "Music: 'Materna' by Samuel Augustus Ward, 1882 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Db"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 105
+verse_count = 2
+phrase_breaks = ["5:48", "9:48", "13:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. aes'4 |
+aes'4. f'8 f'4 aes'4 | aes'4. ees'8 ees'4 f'4 | ges'4 aes'4 bes'4 c''4 | aes'2. aes'4 |
+aes'4. f'8 f'4 aes'4 | aes'4. ees'8 ees'4 ees''4 | d''4 ees''4 f''4 bes'4 | ees''2. aes'4 |
+f''4. f''8 ees''4 des''4 | des''4. c''8 c''4 des''4 | ees''4 c''4 bes'4 aes'4 | des''2. des''4 |
+des''4. bes'8 bes'4 des''4 | des''4. aes'8 aes'4 aes'4 | bes'4 des''4 aes'4 ees''4 | des''2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. f'4 |
+f'4. des'8 des'4 f'4 | ees'4. c'8 c'4 c'4 | ees'4 ees'4 ges'4 ges'4 | f'2( ges'4) ees'4 |
+f'4. des'8 des'4 f'4 | ees'4. ees'8 ees'4 aes'4 | aes'4 aes'4 g'4 g'4 | aes'4( g'4 ges'4) aes'4 |
+aes'4. aes'8 aes'4 f'4 | ges'4. aes'8 aes'4 aes'4 | aes'4 aes'4 ges'4 ges'4 | f'2( ges'4) aes'4 |
+ges'4. ges'8 ges'4 ges'4 | f'4. f'8 f'4 aes'4 | bes'4 des''4 aes'4 ges'4 | f'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. des'4 |
+des'4. aes8 aes4 des'4 | c'4. aes8 aes4 aes4 | c'4 c'4 ees'4 ees'4 | des'4( b4 c'4) c'4 |
+des'4. aes8 aes4 des'4 | c'4. c'8 c'4 c'4 | c'4 c'4 des'4 des'4 | c'4( des'4 ees'4) aes4 |
+des'4. des'8 des'4 des'4 | ees'4. ees'8 ees'4 des'4 | c'4 c'4 des'4 ees'4 | des'4( aes4 bes4) ces'4 |
+bes4. bes8 bes4 bes4 | aes4. des'8 des'4 aes4 | bes4 des'4 aes4 c'4 | des'2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. des4 |
+des4. des8 des4 aes,4 | ees4. ees8 ees4 aes,4 | ees4 ees4 aes,4 aes,4 | des4( d4 ees4) aes,4 |
+des4. des8 des4 bes,4 | ees4. ees8 ees4 ees4 | ees4 ees4 ees4 bes4 | aes4( bes4 c'4) aes4 |
+aes4. f8 f4 aes4 | aes4. ees8 ees4 f4 | ges4 aes4 bes4 c'4 | des'4( des2) des4 |
+ges4. ges8 ges4 ees4 | aes4. aes8 aes4 aes4 | bes4 des'4 aes4 aes,4 | des2. s4
+"""
+
+[lyrics.1]
+text = "Give me the wings of faith, to rise With -- in the veil, and see The saints a -- bove, how great their joys, How bright their glo -- ries be. I ask them whence their vict’ -- ry came: They, with u -- nit -- ed breath, As -- cribe their con -- quest to the Lamb, Their tri -- umph to His death."
+
+[lyrics.2]
+text = "They marked the foot -- steps that He trod, His zeal in -- spired their breast; And, fol -- l’wing their in -- car -- nate God, Pos -- sess the prom -- ised rest. Our glo -- rious Lead -- er claims our praise For His own pat -- tern giv’n; While the long cloud of wit -- ness -- es Show the same path to heav’n."
