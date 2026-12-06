@@ -1,0 +1,74 @@
+title = "I Saw One Hanging on a Tree"
+copyrights = [
+  "Lyrics: John Newton, 1779 (public domain)",
+  "Refrain: Anonymous, 1917 (public domain)",
+  "Music: E. O. Excell, 1917 (public domain)",
+  "Courtesy of the [Cyber Hymnal™](http://www.hymntime.com/tch)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "D"
+time_sig_numerator = 6
+time_sig_denominator = 4
+tempo_bpm = 132
+verse_count = 4
+phrase_breaks = ["5:80", "9:80", "13:80"]
+optional_phrase_breaks = ["3:80", "7:80", "11:80", "15:80"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s1 s4 d'4 | fis'2 fis'4 fis'2 e'4 | e'2 d'4 d'2 fis'4 | a'2 a'4 a'2 g'4 | fis'2.~ fis'2 d'4 |
+fis'2 fis'4 fis'2 e'4 | e'2 d'4 d'2 fis'4 | e'2 cis''4 cis''2 b'4 | a'2.~ a'2 a'4@c |
+cis''2 b'4 a'2 g'4 | fis'2 b'4 a'2 fis'4 | a'2 e'4 fis'2 g'4 | fis'2.~ fis'2 d''4 |
+d''2 cis''4 cis''2 b'4 | b'2 a'4 a'2 d'4 | fis'2 fis'4 fis'2 e'4 | d'2.~ d'2 s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s1 s4 a4 | d'2 d'4 d'2 a4 | a2 a4 a2 d'4 | fis'2 fis'4 fis'2 e'4 | d'2.~ d'2 a4 |
+d'2 d'4 d'2 a4 | a2 a4 a2 d'4 | cis'2 e'4 e'2 d'4 | cis'2.~ cis'2 g'4@c |
+g'2 g'4 fis'2 e'4 | d'2 g'4 fis'2 d'4 | fis'2 cis'4 d'2 e'4 | d'2.~ d'2 d'4 |
+b'2 a'4 a'2 g'4 | g'2 fis'4 fis'2 d'4 | d'2 d'4 d'2 cis'4 | d'2.~ d'2 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s1 s4 fis4 | a2 a4 a2 g4 | g2 fis4 fis2 a4 | a2 a4 a2 a4 | a2.~ a2 fis4 |
+a2 a4 a2 g4 | g2 fis4 fis2 a4 | a2 a4 a2 gis4 | a2.~ a2 a4@c |
+a2 a4 a2 cis'4 | d'2 d'4 d'2 a4 | a2 a4 a2 a4 | a2.~ a2 a4 |
+d'2 d'4 d'2 d'4 | d'2 d'4 d'2 a4 | a2 a4 a2 g4 | fis2.~ fis2 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s1 s4 d4 | d2 d4 a,2 a,4 | d2 d4 d2 d4 | a,2 a,4 a,2 a,4 | d2.~ d2 d4 |
+d2 d4 a,2 a,4 | d2 d4 d2 d4 | e2 e4 e2 e4 | a,2.~ a,2 a,4@c |
+a,2 a,4 a,2 a,4 | d2 d4 d2 d4 | a,2 a,4 a,2 a,4 | d2.~ d2 fis4 |
+g2 g4 g2 g4 | d2 d4 d2 fis4 | a2 a,4 a,2 a,4 | d2.~ d2 s4
+"""
+
+[lyrics.1]
+text = "I saw One hang -- ing on a tree, In ag -- o -- ny and blood; He fixed His lan -- guid eyes on me, As near His cross I stood."
+
+[lyrics.2]
+text = "O nev -- er, till my lat -- est breath, Shall I for -- get that look! It seemed to charge me with His death, Though not a word He spoke."
+
+[lyrics.3]
+text = "A sec -- ond look He gave, which said, “I free -- ly all for -- give; This blood is for thy ran -- som paid; I die that thou may’st live.”"
+
+[lyrics.4]
+text = "Thus, while His death my sin dis -- plays In all its black -- est hue; Such is the mys -- ter -- y of grace, It seals my par -- don too."
+
+[lyrics.chorus]
+text = "O, can it be, up -- on a tree, The Sav -- ior died for me? My soul is thrilled, my heart is filled, To think He died for me!"
