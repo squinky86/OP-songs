@@ -1,0 +1,83 @@
+title = "The Ninety and Nine"
+copyrights = [
+  "Lyrics: Elizabeth Cecilia Clephane, 1868 (public domain)",
+  "Music: Ira D. Sankey, 1874 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 66
+verse_count = 5
+phrase_breaks = ["3:40", "5:40", "7:40", "9:40", "11:40", "13:40"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 ees'16-( ees'16-) | aes'8.-( aes'16-) aes'8 aes'4 aes'8 | g'8-( g'8-) g'8 aes'4 aes'16 aes'16 |
+c''4 c''16~ c''16 aes'4 aes'8 | bes'4. r4 ees'16-( ees'16-) |
+aes'8-( aes'8-) aes'8 aes'4 aes'16-( aes'16-) | c''4 c''8 aes'4 aes'16-( aes'16-) |
+bes'4 bes'16-( bes'16-) g'8~ g'8 g'16-( g'16-) | aes'4. r4 aes'16-( aes'16-) |
+c''8.-( c''16-) c''8 aes'8-( aes'8-) aes'8 | c''4 c''8 aes'4 ees''16-( ees''16-) |
+ees''8.-( ees''16-) ees''8 ees''8-( c''8-) aes'8 | bes'8-( aes'8-) bes'8 c''4 ees''16-( ees''16-) |
+ees''8.-( ees''16-) f''8 ees''8-( c''8-) aes'8 | bes'8-( c''8!-) bes'8 aes'4! s8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 c'16-( c'16-) | ees'8.-( ees'16-) ees'8 ees'4 ees'8 | ees'8-( ees'8-) ees'8 ees'4 ees'16 ees'16 |
+aes'4 aes'16~ aes'16 ees'4 ees'8 | g'4. r4 ees'16-( ees'16-) |
+ees'8-( ees'8-) ees'8 ees'4 ees'16-( ees'16-) | aes'4 aes'8 ees'4 ees'16-( ees'16-) |
+f'4 f'16-( f'16-) ees'8~ ees'8 des'16-( des'16-) | c'4. r4 c'16-( c'16-) |
+ees'8.-( ees'16-) ees'8 f'8-( f'8-) f'8 | ees'4 ees'8 f'4 ees'16-( ees'16-) |
+aes'8.-( aes'16-) aes'8 aes'8-( aes'8-) aes'8 | g'8-( f'8-) g'8 aes'4 aes'16-( aes'16-) |
+aes'8.-( aes'16-) aes'8 aes'8-( ees'8-) d'8 | des'8-( ees'8!-) des'8 c'4! s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 aes16-( aes16-) | c'8.-( c'16-) c'8 c'4 c'8 | bes8-( bes8-) bes8 c'4 c'16 c'16 |
+ees'4 ees'16~ ees'16 c'4 c'8 | ees'4. r4 des'16-( des'16-) |
+c'8-( c'8-) c'8 c'4 c'16-( c'16-) | ees'4 ees'8 c'4 aes16-( aes16-) |
+aes4 des'16-( des'16-) bes8~ bes8 bes16-( bes16-) | aes4. r4 aes16-( aes16-) |
+g8.-( g16-) c'8 c'8-( c'8-) c'8 | c'4 c'8 c'4 bes16-( bes16-) |
+c'8.-( c'16-) c'8 c'8-( ees'8-) ees'8 | ees'8-( ees'8-) ees'8 ees'4 c'16-( c'16-) |
+c'8.-( c'16-) des'8 c'8-( aes8-) bes8 | g8-( aes8!-) g8 aes4! s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 aes,16-( aes,16-) | aes8.-( aes16-) aes8 aes4 aes8 | ees8-( ees8-) ees8 aes4 aes16 aes16 |
+aes4 aes16~ aes16 aes4 aes8 | ees4. r4 g16-( g16-) |
+aes8-( aes8-) aes8 aes4 aes16-( aes16-) | aes4 aes8 aes4 c16-( c16-) |
+des4 des16-( des16-) ees8~ ees8 ees16-( ees16-) | aes,4. r4 f16-( f16-) |
+c8.-( c16-) c8 f8-( f8-) f8 | c4 c8 f4 g16-( g16-) |
+aes8.-( aes16-) aes8 aes8-( aes8-) c8 | ees8-( ees8-) ees8 aes4 aes16-( aes16-) |
+aes8.-( aes16-) aes8 aes8-( aes8-) f8 | ees8-( ees8!-) ees8 aes,4! s8
+"""
+
+[lyrics.1]
+text = "There were nine -- ty and nine that safe -- _ -- ly lay In the shel -- ter of the fold, But _ one _ was out on the hills a -- way, Far _ off from the gates of _ gold;— A -- _ -- way on the moun -- _ -- tains wild and bare, A -- way from _ the ten -- _ -- der Shep -- _ -- herd’s care, A -- way from _ the ten -- _ -- der Shep -- _ -- herd’s care."
+
+[lyrics.2]
+text = "“Lord, _ Thou _ hast here Thy nine -- ty and nine; Are they not e -- nough for Thee?” But the Shep -- herd made an -- swer: _ “One of mine Has _ wan -- der’d a -- way from _ me, And al -- though _ the road _ be rough and steep, I _ go to the des -- ert to find _ my sheep, I _ go to the des -- ert to find _ my sheep.”"
+
+[lyrics.3]
+text = "But none of _ the ran -- som’d ev -- _ -- er knew How deep were the wa -- ters cross’d; Nor how dark was the night that the Lord pass’d thro’ Ere He found His _ sheep that was lost, Far _ out in the des -- ert He heard its cry,— 'Twas _ sick _ and help -- less, and read -- y to die, 'Twas _ sick _ and help -- less, and read -- y to die."
+
+[lyrics.4]
+text = "“Lord, _ whence _ are these blood- -- drops all the way That mark out the moun -- tain’s track?” “They were shed _ for one who had gone a -- stray, Ere the Shep -- herd _ could bring him back.” “Lord, _ why _ are Thy hands so rent and torn?” “They _ are pierc’d to- -- night by man -- y _ a thorn,” “They _ are pierc’d to- -- night by man -- y _ a thorn.”"
+
+[lyrics.5]
+text = "But _ all through the moun -- tains, thun -- der- -- riv -- en, And up from the rock -- y steep, There _ rose _ a cry to the gate of heav’n, “Re -- _ -- joice, I have found my _ sheep!” And the an -- _ -- gels sang _ a -- round the throne, “Re -- _ -- joice for the Lord _ brings back _ His own!” “Re -- _ -- joice for the Lord _ brings back _ His own!”"
