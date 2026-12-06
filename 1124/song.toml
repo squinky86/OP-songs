@@ -1,0 +1,66 @@
+title = "From the Cross the Blood Is Falling"
+copyrights = [
+  "Lyrics: Horatius Bonar, 1866 (public domain)",
+  "Music: 'Stabat Mater', traditional melody, 1884 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "F"
+time_sig_numerator = 6
+time_sig_denominator = 4
+tempo_bpm = 120
+verse_count = 3
+phrase_breaks = ["4:96", "7:96", "11:96"]
+optional_phrase_breaks = ["2:96", "9:96"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+a'2 a'4 g'2 a'4 | bes'2 a'4 a'2 g'4 | a'2 a'4 g'2 a'4 | bes'2 a'4 a'2 g'4 |
+f'2 f'4 g'2 g'4 | a'2. b'2. | c''1. |
+c''2 a'4 g'2 a'4 | bes'2 d''4 c''2 a'4 | c''2 a'4 g'2 a'4 | bes'2 d''4 c''2 a'4 |
+d''2 d''4 c''2 f'4 | a'2. g'2. | f'1.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+f'2 f'4 e'2 f'4 | f'2 f'4 f'2 e'4 | f'2 f'4 e'2 f'4 | f'2 f'4 f'2 e'4 |
+d'2 d'4 e'2 e'4 | f'2. f'2. | e'1. |
+f'2 f'4 e'2 f'4 | f'2 f'4 f'2 f'4 | f'2 f'4 e'2 f'4 | f'2 f'4 f'2 f'4 |
+f'2 f'4 f'2 f'4 | f'2. e'2. | f'1.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+c'2 c'4 c'2 c'4 | d'2 d'4 c'2 c'4 | c'2 c'4 c'2 c'4 | d'2 d'4 c'2 c'4 |
+a2 a4 c'2 c'4 | c'2. g2. | g1. |
+a2 c'4 c'2 c'4 | bes2 bes4 a2 c'4 | a2 c'4 c'2 c'4 | bes2 bes4 a2 c'4 |
+bes2 bes4 a2 d'4 | c'2. c'2( bes4) | a1.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+f2 f4 c2 f4 | bes,2 b,4 c2 c4 | f2 f4 c2 f4 | bes,2 b,4 c2 c4 |
+d2 d4 c2 c4 | f2. d2. | c1. |
+f2 f4 c2 f4 | d2 bes,4 f2 f4 | f2 f4 c2 f4 | d2 bes,4 f2 f4 |
+bes,2 d4 f2 bes,4 | c2. c2. | f1.
+"""
+
+[lyrics.1]
+text = "From the cross the blood is fall -- ing, And to us a voice is call -- ing, Like a trump -- et sil -- ver -- clear; ’Tis the voice an -- nounc -- ing par -- don, “It is fin -- ished,” is its bur -- den, Par -- don to the far and near."
+
+[lyrics.2]
+text = "Peace that pre -- cious blood is seal -- ing, All our wounds for -- ev -- er heal -- ing, And re -- mov -- ing ev -- ’ry load; Words of peace that voice has spo -- ken, Peace that shall no more be bro -- ken, Peace be -- tween the soul and God."
+
+[lyrics.3]
+text = "God is love;— we read the writ -- ing Traced so deep -- ly in the smit -- ing Of the glo -- rious Sure -- ty there. God is Light;— we see it beam -- ing, Like a heav’n -- ly day -- spring gleam -- ing, So di -- vine -- ly sweet and fair."
