@@ -1,0 +1,60 @@
+title = "Jesus, in Thy Transporting Name"
+copyrights = [
+  "Lyrics: Anne Steele, 1760 (public domain)",
+  "Music: 'Arlington' by Thomas Augustine Arne, 1762 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 3
+time_sig_denominator = 2
+tempo_bpm = 108
+verse_count = 5
+phrase_breaks = ["5:64"]
+optional_phrase_breaks = ["3:64", "7:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s1 g'2 | b'4. b'8 b'2 a'2 | g'4. g'8 g'2 a'2 | b'4 d''4 c''2 b'2 | b'2( a'2) c''2 | b'4. b'8 b'2 e''2 | d''4. d''8 d''2 g'2 | a'4 c''4 b'2 a'2 | g'1 s2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s1 g'2 | g'4. g'8 g'2 fis'2 | e'4. e'8 e'2 fis'2 | g'4 g'4 fis'2 g'2 | g'2( fis'2) a'2 | g'4. g'8 g'2 g'2 | g'4. g'8 g'2 d'2 | e'4 a'4 g'2 fis'2 | g'1 s2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s1 b2 | d'4. d'8 d'2 c'2 | b4. b8 b2 d'2 | d'4 d'4 d'2 d'2 | d'1 d'2 | d'4. d'8 d'2 c'2 | b4. b8 b2 d'2 | c'4 e'4 d'2 c'2 | b1 s2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s1 g2 | g4. g8 g2 d2 | e4. e8 e2 d2 | g4 b4 a2 g2 | d1 d2 | g4. g8 g2 g2 | g4. g8 g2 b,2 | c4 a,4 d2 d2 | g1 s2
+"""
+
+[lyrics.1]
+text = "Je -- sus, in Thy trans -- port -- ing name, What bliss -- ful glo -- ries rise— Je -- sus, the an -- gels’ sweet -- est theme, The won -- der of the skies!"
+
+[lyrics.2]
+text = "Well might the skies with won -- der view A love so strange as Thine; No tho’t of an -- gels ev -- er knew Com -- pas -- sion so di -- vine."
+
+[lyrics.3]
+text = "Je -- sus, and didst Thou leave the sky To bear our sins and woes? And didst Thou bleed and groan and die, For vile, re -- bel -- lious foes?"
+
+[lyrics.4]
+text = "Vic -- to -- rious love! can lan -- guage tell The won -- ders of Thy pow’r, Which con -- quered all the force of hell In that tre -- men -- dous hour!"
+
+[lyrics.5]
+text = "What glad re -- turn can I im -- part For fa -- vors so di -- vine? O take this heart, this worth -- less heart, And make it on -- ly Thine!"
