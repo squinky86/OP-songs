@@ -1,0 +1,69 @@
+title = "Christ, Thou Alone"
+copyrights = [
+  "Lyrics: Anonymous (Swedish) (public domain)",
+  "Translation: E. L. Jorgenson, 1921 (public domain)",
+  "Music: 'Canary Wharf' by Anonymous, c. 1921 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 84
+verse_count = 4
+phrase_breaks = ["2:64", "4:64", "6:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+aes'4 aes'8. aes'16 aes'4 ees'8. aes'16 | c''4 c''8. c''16 c''8.[ bes'16] aes'4 |
+ees''4 ees''8. ees''16 ees''4 c''8. aes'16 | c''4 bes'8. bes'16 bes'2 |
+des''4 des''8. des''16 des''4 bes'8. des''16 | c''4 c''8. c''16 c''8.[ bes'16] aes'4 |
+bes'4 bes'8. bes'16 bes'8[ g'8] ees'8 g'8 | bes'4 aes'8. aes'16 aes'2!
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+ees'4 ees'8. ees'16 ees'4 ees'8. ees'16 | ees'4 ees'8. ees'16 ees'8.[ des'16] c'4 |
+aes'4 aes'8. aes'16 aes'4 aes'8. aes'16 | aes'4 aes'8. aes'16 g'2 |
+g'4 g'8. g'16 g'4 g'8. g'16 | ees'4 ees'8. ees'16 ees'8.[ des'16] c'4 |
+f'4 f'8. f'16 ees'4 ees'8 ees'8 | des'4 c'8. c'16 c'2!
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+c'4 c'8. c'16 c'4 c'8. c'16 | aes4 aes8. aes16 aes4 ees4 |
+c'4 c'8. c'16 c'4 ees'8. c'16 | d'4 d'8. d'16 ees'2 |
+bes4 bes8. bes16 bes4 des'8. bes16 | aes4 aes8. aes16 aes4 ees4 |
+f4 bes8. bes16 g8[ bes8] des'8 bes8 | g4 aes8. ees16 ees2!
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+aes4 aes8. aes16 aes8[ ees8] c8. aes,16 | aes,4 aes,8. aes,16 aes,4 aes,4 |
+aes4 aes8. aes16 aes4 aes8. aes16 | f4 bes8. bes16 ees2 |
+ees4 ees8. ees16 ees4 ees8. ees16 | aes4 aes,8. aes,16 aes,4 aes,4 |
+des4 des8. des16 ees4 ees8 ees8 | ees4 aes,8. aes,16 aes,2!
+"""
+
+[lyrics.1]
+text = "Christ, Thou a -- lone art my Lord, and no oth -- er Shall, on the throne of my heart, ri -- val Thee; Strong -- er Thy love than the love of a moth -- er, Deep -- er Thy peace than the depths of the sea."
+
+[lyrics.2]
+text = "Christ, Thou a -- lone dost from bond -- age de -- liv -- er, Bring -- ing me free -- dom and bless -- ed re -- lease; Crush -- ing the heart— then re -- stor -- ing for -- ev -- er, Pour -- ing in -- to it the balm of Thy peace."
+
+[lyrics.3]
+text = "Christ, Thou a -- lone shalt be Mas -- ter and own -- er: Thou art the bride -- groom and we are the bride; Faith -- ful to Thee, to o -- bey and to hon -- or, Robed as a queen we shall reign at Thy side."
+
+[lyrics.4]
+text = "Christ, Thou a -- lone in -- to har -- bor shall guide me, Aft -- er the jour -- ney for -- ev -- er is o’er; Safe in Thy glo -- ry, no shad -- ow to hide Thee, Sor -- row and sigh -- ing shall end ev -- er -- more."
