@@ -1,0 +1,93 @@
+title = "How Shall I My Savior Set Forth?"
+copyrights = [
+  "Lyrics: James Maxwell, 1792 (public domain)",
+  "Music: J. W. McGarvey, Jr., 1887 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 90
+verse_count = 4
+phrase_breaks = ["5:40", "9:40", "13:40"]
+optional_phrase_breaks = ["3:40", "7:40", "15:40"]
+non_breaking_phrase_breaks = ["14:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 d'8 | b'8. c''16 b'8 a'8. b'16 a'8 | g'4.( d'4) g'8 |
+b'8. a'16 b'8 d''8. c''16 b'8 | a'4.~ a'4 d'8 |
+b'8. a'16 b'8 d''8. c''16 b'8 | a'4.( e'4) c''8 |
+b'8. a'16 g'8 a'8 e'8 fis'8 | g'4.~ g'4 d'8@c |
+a'2 b'8 a'8 | g'4.( d'4) d'8 | c''2 d''8 e''8 | d''4.( b'4) b'8 |
+d''4.~ d''8. c''16 b'8 | a'8. gis'16 a'8 c''4! a'8 |
+g'8[ fis'8] g'8 b'4 a'8 | g'4.~ g'4 s8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 d'8 | d'8. d'16 d'8 d'8. d'16 d'8 | d'4.( b4) d'8 |
+g'8. fis'16 g'8 g'8. fis'16 g'8 | fis'4.~ fis'4 d'8 |
+g'8. fis'16 g'8 b'8. a'16 g'8 | e'4.( c'4) e'8 |
+d'8. d'16 d'8 d'8 d'8 d'8 | d'4.~ d'4 d'8@c |
+fis'2 fis'8 d'8 | d'4.~ d'4 d'8 | a'2 b'8 c''8 | b'4.( g'4) g'8 |
+b'4.~ b'8. a'16 g'8 | e'8. e'16 e'8 a'4! e'8 |
+d'4 d'8 fis'4 fis'8 | g'4.~ g'4 s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 d8 | g8. a16 b8 c'8. d'16 c'8 | b4.( g4) b8 |
+d'8. d'16 d'8 d'8. d'16 d'8 | d'4.~ d'4 d'8 |
+d'8. d'16 d'8 d'8. d'16 d'8 | c'4.( g4) g8 |
+g8. a16 b8 c'8 c'8 c'8 | b4.~ b4 b8@c |
+c'8. c'16 c'8 c'8[ d'8] c'8 | b8. b16 b8 b4 r8 |
+d'8. d'16 d'8 d'4 d'8 | d'8. d'16 d'8 d'4 r8 |
+d'8. d'16 d'8 d'8. d'16 d'8 | c'8. b16 c'8 e'4! c'8 |
+b8[ a8] b8 d'4 c'8 | b4.~ b4 s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 d8 | g8. g16 g8 g8. g16 g8 | g4.~ g4 g8 |
+g8. g16 g8 b8. a16 g8 | d4.~ d4 d8 |
+g8. g16 g8 g,8. a,16 b,8 | c4.~ c4 c8 |
+d8. d16 d8 d8 d8 d8 | g,4.~ g,4 g8@c |
+d8. d16 d8 d4 d8 | g8. g16 g8 g4 r8 |
+d8. d16 d8 d4 d8 | g8. g16 g8 g4 r8 |
+g8. g16 g8 g8. g16 g8 | c8. c16 c8 a,4! a,8 |
+d4 d8 d4 d8 | g,4.~ g,4 s8
+"""
+
+[lyrics.1]
+text = "How shall I my Sav -- ior set forth? How shall I His beau -- ties de -- clare? Or how shall I speak of His worth, Or what His chief dig -- ni -- ties are?"
+
+[lyrics.2]
+text = "Tho’ once He was nailed to the cross, Vile reb -- els like me to set free, His glo -- ry sus -- tain -- ed no loss, E -- ter -- nal His king -- dom shall be."
+
+[lyrics.3]
+text = "O sin -- ners! be -- lieve and a -- dore This Sav -- ior, so rich to re -- deem; No crea -- ture can ev -- er ex -- plore The treas -- ure of good -- ness in Him."
+
+[lyrics.4]
+text = "Come, all ye who see your -- selves lost, And feel your -- selves bur -- dened with sin, Draw near while with ter -- ror you’re tossed, O -- bey and your peace shall be -- gin."
+
+[lyrics.chorus]
+text = "O won -- der -- ful love! O won -- der -- ful love! O won -- der -- ful, won -- der -- ful love, My Sav -- ior showed to me."
+
+[parts.Tenor.lyrics.chorus]
+text = "O won -- der -- ful love! O won -- der -- ful love! Won -- der -- ful love! O won -- der -- ful love! Won -- der -- ful, won -- der -- ful, won -- der -- ful love, My Sav -- ior showed to me."
+
+[parts.Bass.lyrics.chorus]
+text = "O won -- der -- ful love! O won -- der -- ful love! Won -- der -- ful love! O won -- der -- ful love! Won -- der -- ful, won -- der -- ful, won -- der -- ful love, My Sav -- ior showed to me."
