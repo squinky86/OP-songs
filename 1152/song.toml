@@ -1,0 +1,88 @@
+title = "Saved to the Uttermost"
+copyrights = [
+  "Lyrics and Music: William J. Kirkpatrick, 1875 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "F"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["2:48", "4:48", "6:48", "8:48", "12:48"]
+optional_phrase_breaks = ["10:48", "14:48"]
+optional_break_threshold_ticks = 128
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+a'8 a'8 a'8 a'8. g'16 f'8 | f'8 e'8 f'8 g'4. |
+bes'8 bes'8 bes'8 bes'8. a'16 g'8 | a'8 a'8 bes'8 c''4. |
+c''8 c''8 c''8 c''8. bes'16 a'8 | d''8 d''8 d''8 c''4. |
+f'8 g'8 a'8 bes'8. a'16 g'8 | g'8 f'8 e'8 f'4. |
+c''4.@c d''4. | c''8 a'8 bes'8 c''8. a'16 f'8 |
+g'4. c''4 c''8 | b'8 a'8 b'8 c''4. |
+c''4. d''4. | c''8 a'8 bes'8 c''8. a'16 f'8 |
+bes'8. a'16 g'8 a'8 a'8 g'8 | f'4.~ f'4 r8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+f'8 f'8 f'8 f'8. c'16 c'8 | c'8 c'8 c'8 e'4. |
+e'8 e'8 e'8 e'8. e'16 e'8 | f'8 f'8 g'8 a'4. |
+f'8 f'8 f'8 f'8. g'16 f'8 | f'8 f'8 f'8 f'4. |
+f'8 e'8 ees'8 d'8. d'16 d'8 | e'8 c'8 c'8 c'4. |
+f'4.@c f'4. | f'8 f'8 g'8 a'8. f'16 c'8 |
+e'4. e'4 e'8 | d'8 f'8 f'8 e'4. |
+f'4. f'4. | f'8 f'8 g'8 a'8. f'16 f'8 |
+f'8. f'16 f'8 f'8 f'8 e'8 | f'4.~ f'4 r8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+c'8 c'8 c'8 c'8. bes16 a8 | a8 bes8 a8 c'4. |
+g8 g8 g8 g8. g16 c'8 | c'8 c'8 c'8 c'4. |
+a8 a8 a8 a8. bes16 c'8 | bes8 bes8 bes8 a4. |
+a8 bes8 c'8 d'8. c'16 bes8 | bes8 a8 g8 a4. |
+a4.@c bes4. | a8 c'8 c'8 c'8. c'16 a8 |
+c'4. g4 g8 | g8 g8 g8 g4. |
+a4. bes4. | a8 c'8 c'8 c'8. c'16 a8 |
+d'8. d'16 d'8 c'8 c'8 bes8 | a4.~ a4 r8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+f8 f8 f8 f8. f16 f8 | f8 f8 f8 c4. |
+c8 c8 c8 c8. c16 c8 | f8 f8 f8 f4. |
+f8 f8 f8 f8. f16 f8 | bes,8 bes,8 bes,8 f4. |
+f8 f8 f8 bes,8. bes,16 bes,8 | c8 c8 c8 f4. |
+f4.@c f4. | f8 f8 f8 f8. f16 f8 |
+c4. c4 c8 | g8 g8 g8 c4. |
+f4. f4. | f8 f8 f8 f8. f16 f8 |
+bes,8. bes,16 bes,8 c8 c8 c8 | <f, f>4.~ <f, f>4 r8
+"""
+
+[lyrics.1]
+text = "Saved to the ut -- ter -- most: I am the Lord’s; Je -- sus my Sav -- ior sal -- va -- tion af -- fords; Gives me His Spir -- it a wit -- ness with -- in, Whisp’ -- ring of par -- don, and sav -- ing from sin."
+
+[lyrics.2]
+text = "Saved to the ut -- ter -- most: Je -- sus is near; Keep -- ing me safe -- ly, He cast -- eth out fear; Trust -- ing His prom -- is -- es, how I am blest; Lean -- ing up -- on Him, how sweet is my rest."
+
+[lyrics.3]
+text = "Saved to the ut -- ter -- most: this I can say, Once all was dark -- ness, but now it is day; Beau -- ti -- ful vi -- sions of glo -- ry I see, Je -- sus in bright -- ness re -- vealed un -- to me."
+
+[lyrics.4]
+text = "Saved to the ut -- ter -- most: cheer -- ful -- ly sing Loud hal -- le -- lu -- jahs to Je -- sus my King! Ran -- somed and par -- doned, re -- deemed by His blood, Cleansed from un -- right -- eous -- ness, glo -- ry to God."
+
+[lyrics.chorus]
+text = "Saved, saved, saved to the ut -- ter -- most: Saved, saved by pow -- er di -- vine; Saved, saved, saved to the ut -- ter -- most: Je -- sus the Sav -- ior is mine."
