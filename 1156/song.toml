@@ -1,0 +1,79 @@
+title = "Silently the Shades of Evening"
+copyrights = [
+  "Lyrics: Christopher C. Cox, 1847 (public domain)",
+  "Music: Carey Boggess, 1886 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Bb"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 84
+verse_count = 3
+phrase_breaks = ["4:64", "8:64", "12:64"]
+optional_phrase_breaks = ["2:48", "6:48", "10:64", "14:64"]
+non_breaking_phrase_breaks = ["10:32", "12:32", "14:32"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+f'8. f'16 bes'4. a'8 bes'8. c''16 | bes'4 a'4 r4 f'8. f'16 | a'4 g'4 a'4 f'4 | bes'2. r4 |
+f'8. f'16 bes'4. a'8 bes'8. c''16 | bes'4 a'4 r4 f'8. f'16 | a'4 g'4 a'4 f'4 | bes'2. r4 |
+d''4.@c c''8 bes'8. c''16 d''8. ees''16 | d''4 c''4 r2 | c''4.%mf bes'8 a'8. bes'16 c''8. d''16 | c''4 bes'4 r2 |
+bes'4.%mf a'8 c''8. bes'16 d''8. c''16 | ees''4 g'4 r2 | f'4.%mf bes'8 a'8. g'16 a'8. f'16 | bes'2. r4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+d'8. d'16 d'4. d'8 d'8. d'16 | ees'4 ees'4 r4 d'8. d'16 | ees'4 ees'4 ees'4 ees'4 | d'2. r4 |
+d'8. d'16 d'4. d'8 d'8. d'16 | ees'4 ees'4 r4 d'8. d'16 | ees'4 ees'4 ees'4 ees'4 | d'2. r4 |
+f'4.@c ees'8 d'8. ees'16 f'8. g'16 | f'4 ees'4 a'8.%p g'16 a'4 | a'4.%mf f'8 f'8. f'16 f'8. f'16 | f'4 f'4 d'8.%p cis'16 d'4 |
+d'4.%mf c'8 ees'8. d'16 f'8. ees'16 | g'4 ees'4 f'8.%p ees'16 ees'4 | d'4.%mf d'8 ees'8. ees'16 ees'8. ees'16 | d'2. r4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+bes8. bes16 f4. f8 f8. f16 | f4 c'4 r4 bes8. bes16 | c'4 bes4 c'4 a4 | bes2. r4 |
+bes8. bes16 f4. f8 f8. f16 | f4 c'4 r4 bes8. bes16 | c'4 bes4 c'4 a4 | bes2. r4 |
+bes4@c bes4 f4 bes4 | bes4 a4 ees'8.%p ees'16 ees'4 | ees'4.%mf d'8 c'8. d'16 ees'8. f'16 | ees'4 d'4 f8.%p e16 f4 |
+f4.%mf f8 f8. f16 bes8. bes16 | bes4 bes4 a8.%p g16 g4 | bes4.%mf bes8 c'8. bes16 c'8. a16 | f2. r4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+bes,8. bes,16 bes,4. bes,8 bes,8. bes,16 | c4 f4 r4 f8. f16 | f4 f4 f4 f4 | bes,2. r4 |
+bes,8. bes,16 bes,4. bes,8 bes,8. bes,16 | c4 f4 r4 f8. f16 | f4 f4 f4 f4 | bes,2. r4 |
+bes,4@c bes,4 bes,4 bes,4 | f4 f4 f8.%p f16 f4 | f4.%mf f8 f8. f16 f8. f16 | bes,4 bes,4 bes,8.%p bes,16 bes,4 |
+bes,4.%mf bes,8 bes,8. bes,16 bes,8. bes,16 | ees4 ees4 ees8.%p ees16 ees4 | f4.%mf f8 f8. f16 f8. f16 | bes,2. r4
+"""
+
+[lyrics.1]
+text = "Si -- lent -- ly the shades of eve -- ning Gath -- er ’round my low -- ly door; Si -- lent -- ly they bring be -- fore me, Fa -- ces I shall see no more."
+
+[lyrics.2]
+text = "Oh, the lost, the un -- for -- got -- ten, Tho’ the world be oft for -- got! Oh, the shroud -- ed and the lone -- ly, In our hearts they per -- ish not."
+
+[lyrics.3]
+text = "How such ho -- ly mem’ -- ries clus -- ter, Like the stars when storms are past, Point -- ing up to that fair heav -- en, We may hope to gain at last."
+
+[lyrics.chorus]
+text = "Come the si -- lent shades of eve -- ning, Ho -- ly mem’ -- ries clus -- ter round me, Point -- ing up to that fair heav -- en, We may hope to gain at last."
+
+[parts.Alto.lyrics.chorus]
+text = "Come the si -- lent shades of eve -- ning, si -- lent -- ly, Ho -- ly mem’ -- ries clus -- ter round me, si -- lent -- ly, Point -- ing up to that fair heav -- en, si -- lent -- ly, We may hope to gain at last."
+
+[parts.Tenor.lyrics.chorus]
+text = "Come the shades of eve -- ning si -- lent -- ly, Ho -- ly mem’ -- ries clus -- ter round me, si -- lent -- ly, Point -- ing up to that fair heav -- en, si -- lent -- ly, We may hope to gain at last."
+
+[parts.Bass.lyrics.chorus]
+text = "Come the shades of eve -- ning si -- lent -- ly, Ho -- ly mem’ -- ries clus -- ter round me, si -- lent -- ly, Point -- ing up to that fair heav -- en, si -- lent -- ly, We may hope to gain at last."
