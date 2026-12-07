@@ -1,0 +1,68 @@
+title = "Seek Ye First"
+copyrights = [
+  "Lyrics: Georgiana M. Taylor, 1899 (public domain)",
+  "Music: Thomas Cairns, 1899 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "D"
+time_sig_numerator = 3
+time_sig_denominator = 2
+tempo_bpm = 144
+verse_count = 5
+phrase_breaks = ["5:64"]
+optional_phrase_breaks = ["3:64", "7:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s1 fis'4. fis'8 | fis'2. fis'4 g'4. g'8 | g'4 fis'2. a'4. a'8 | a'2. a'4 b'4. gis'8
+| b'4 a'2. a'4. a'8 | d''2. d''4 d''4. d''8 | cis''4 b'2. a'4. b'8 | a'2.( e'4) a'4. b'8
+| a'1 s2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s1 d'4. d'8 | d'2. d'4 e'4. e'8 | e'4 d'2. fis'4. fis'8 | e'2. cis'4 e'4. e'8
+| e'4 e'2. a'4. a'8 | fis'2. fis'4 g'4. a'8 | a'4 g'2. fis'4. g'8 | e'1 g'4. g'8
+| fis'1 s2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s1 a4. a8 | a2. a4 a4. a8 | a4 a2. d'4. d'8 | cis'2. a4 gis4. b8
+| d'4 cis'2. a4. a8 | a2. a4 a4. d'8 | d'4 d'2. d'4. d'8 | cis'1 cis'4. cis'8
+| d'1 s2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s1 d4. d8 | d2. d4 cis4. cis8 | d4 d2. d4. d8 | e2. e4 e4. e8
+| a,4 a,2. a4. a8 | d2. d4 e4. fis8 | g4 g2. a4. a8 | a1 a,4. a,8
+| d1 s2
+"""
+
+[lyrics.1]
+text = "Seek ye first, not earth -- ly pleas -- ure, Fad -- ing joy and fail -- ing treas -- ure, But the love that knows no meas -- ure, Seek ye first, Seek ye first."
+
+[lyrics.2]
+text = "Seek ye first God’s peace and bless -- ing; Ye have all if this pos -- sess -- ing; Come, your need and sin con -- fess -- ing, Seek Him first, Seek Him first."
+
+[lyrics.3]
+text = "Seek this first— Be pure and ho -- ly, Like the Mas -- ter, meek and low -- ly; Yield -- ed to His serv -- ice whol -- ly, Seek this first, Seek this first."
+
+[lyrics.4]
+text = "Seek the glo -- ry of His king -- dom; Seek the souls a -- round, to win them, Seek to Je -- sus Christ to bring them: Seek this first, Seek this first."
+
+[lyrics.5]
+text = "Seek this first, His prom -- ise try -- ing, It is sure— all need sup -- ply -- ing— Heav’n -- ly things— on Him re -- ly -- ing— Seek ye first, Seek ye first."
