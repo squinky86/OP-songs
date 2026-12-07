@@ -1,0 +1,98 @@
+title = "Lifetime Is Working Time"
+copyrights = [
+  "Lyrics: Carrie E. Breck, 1905 (public domain)",
+  "Music: Edmund Simon Lorenz, 1905 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "D"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 100
+verse_count = 3
+phrase_breaks = ["2:64", "4:64", "6:64", "9:64", "11:64", "13:64"]
+optional_phrase_breaks = ["1:64", "3:64", "5:64", "8:64", "10:64", "12:64", "15:64"]
+optional_break_threshold_ticks = 129
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+fis'4 fis'8. fis'16 g'8 fis'8 fis'4 | a'8. a'16 b'8 fis'8 g'4 r4 |
+e'4 e'8. e'16 fis'8 e'8 e'4 | g'8. g'16 a'8 e'8 fis'4 r4 |
+a'8. a'16 a'8. a'16 b'8 a'8 a'4 | b'8. b'16 d''8 b'8 cis''2 |
+d''4 a'8. g'16 fis'4 d'4 | e'2 d'4 r4 |
+r1@c | d''4 cis''8. b'16 a'4 b'4 | fis'4 fis'4 fis'2 |
+d''4 cis''8. b'16 a'4 b'4 | g'4 g'4 g'2 |
+e'8. fis'16 g'8. a'16 cis''4 b'4 | a'8. b'16 cis''8. d''16 fis''4 e''4 |
+d''4 a'8. g'16 fis'4 d'4 | e'2 d'4 r4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+d'4 d'8. d'16 d'8 d'8 d'4 | d'8. d'16 dis'8 dis'8 e'4 r4 |
+cis'4 cis'8. cis'16 d'8 cis'8 cis'4 | cis'8. cis'16 cis'8 cis'8 d'4 r4 |
+fis'8. fis'16 fis'8. fis'16 g'8 fis'8 fis'4 | fis'8. fis'16 fis'8 d'8 fis'4( g'4) |
+fis'4 d'8. e'16 d'4 d'4 | cis'2 d'4 r4 |
+fis'4@c fis'4 fis'4 fis'4 | fis'4 fis'4 fis'4 d'4 | d'4 d'4 d'4 d'4 |
+fis'4 fis'4 fis'4 d'4 | cis'4 cis'4 cis'4 cis'4 |
+cis'8. d'16 e'8. fis'16 a'4 g'4 | fis'8. fis'16 fis'8. fis'16 g'4 g'4 |
+fis'4 d'8. d'16 d'4 d'4 | cis'2 d'4 r4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+a4 a8. a16 b8 a8 a4 | fis8. fis16 fis8 b8 b4 r4 |
+a4 a8. a16 a8 a8 a4 | e8. e16 e8 a8 a4 r4 |
+d'8. d'16 d'8. d'16 d'8 d'8 d'4 | d'8. d'16 b8 b8 ais4( a4) |
+a4 a8. b16 a4 fis4 | g2 fis4 r4 |
+a4@c a4 a4 a4 | a4 a4 a4 fis4 | a4 a4 a4 a4 |
+a4 a4 a4 fis4 | a4 a4 a4 a4 |
+a8. a16 a8. a16 a4 cis'4 | d'8. d'16 a8. a16 b4 b4 |
+a4 a8. b16 a4 fis4 | g2 fis4 r4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+d4 d8. d16 d8 d8 d4 | d8. d16 b,8 b,8 e4 r4 |
+a,4 a,8. a,16 a,8 a,8 a,4 | a,8. a,16 a,8 a,8 d4 r4 |
+d8. d16 d8. d16 d8 d8 d4 | b,8. b,16 b,8 b,8 fis4( e4) |
+d4 fis8. g16 a4 a,4 | a,2 d4 r4 |
+d4@c d4 d4 d4 | d4 d4 d4 d4 | d4 d4 d4 d4 |
+d4 d4 d4 d4 | e4 e4 e4 e4 |
+a,8. a,16 a,8. a,16 a,4 a,4 | d8. d16 d8. d16 g4 g4 |
+a4 fis8. g16 a4 a,4 | a,2 d4 r4
+"""
+
+[lyrics.1]
+text = "Life -- time is work -- ing time, Spend no i -- dle days; Je -- sus is call -- ing thee On to har -- vest ways. Work -- ing with a will -- ing hand, Sing a song of praise; @s1"
+
+[lyrics.2]
+text = "​Life -- time is work -- ing time, Learn where du -- ty lies; Grasp ev’ -- ry pass -- ing day As a pre -- cious prize, Glad to help the sor -- row -- ing, Glad to sym -- pa -- thize; @s1"
+
+[lyrics.3]
+text = "​​Life -- time is work -- ing time, Do thy hon -- est part; Tho’ in dis -- cour -- age -- ments Bear a cheer -- ful heart. Trust -- ing Je -- sus as thy Friend, Ne’er from Him de -- part; @s1"
+
+[lyrics.chorus]
+text = "Swift -- ly the hours of la -- bor fly; Freight -- ed with love let each pass by! There is joy in la -- bor for the strug -- gling neigh -- bor; Work, ev -- er work for Je -- sus!"
+
+[parts.Alto.lyrics.chorus]
+text = "Work, work, work, work! Work, work, work, work! Work, work, work, work! Work, work, work, work! Work, work, work, work! There is joy in la -- bor for the strug -- gling neigh -- bor; Work, ev -- er work for Je -- sus!"
+
+[parts.Tenor.lyrics.chorus]
+text = "Work, work, work, work! Work, work, work, work! Work, work, work, work! Work, work, work, work! Work, work, work, work! There is joy in la -- bor for the strug -- gling neigh -- bor; Work, ev -- er work for Je -- sus!"
+
+[parts.Bass.lyrics.chorus]
+text = "Work, work, work, work! Work, work, work, work! Work, work, work, work! Work, work, work, work! Work, work, work, work! There is joy in la -- bor for the strug -- gling neigh -- bor; Work, ev -- er work for Je -- sus!"
+
+[lyrics.s1]
+text = "Work, ev -- er work for Je -- sus!"
