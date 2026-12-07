@@ -1,0 +1,86 @@
+title = "On What Are You Building?"
+copyrights = [
+  "Lyrics: Henry Robert Trickett, 1878 (public domain)",
+  "Music: J. H. Rosecrans, 1878 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Eb"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 88
+verse_count = 2
+phrase_breaks = ["5:48", "7:48", "9:64", "13:64"]
+optional_phrase_breaks = ["3:48", "11:64", "15:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'8[ f'8] |
+g'4 g'8. g'16 aes'4 aes'8 aes'8 | bes'8 ees''4. r4 ees'8[ f'8] |
+g'4 g'8. g'16 c''4 bes'8. g'16 | f'2. ees'8 f'8 |
+g'4 g'8. g'16 aes'4 aes'8 aes'8 | bes'4 bes'8. bes'16 c''4! ees''8 c''8 |
+bes'4 ees'8 f'8 g'4 f'8. f'16 | ees'2. r4 |
+f'8@c f'8 g'4 aes'8 aes'4 aes'8 | g'4 g'8. aes'16 bes'2 |
+f'8 f'8 g'4 aes'4. aes'8 | g'4 g'8. aes'16 bes'2 |
+c''4 c''8. c''16 ees''4 d''8 c''8 | c''8[ bes'8] bes'8 g'8 bes'2 |
+c''4 ees''8. c''16 bes'4 ees'8[ aes'8] | g'8 g'8 f'4 ees'2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'4 |
+ees'4 ees'8. ees'16 d'4 d'8 d'8 | ees'8 g'4. r4 ees'4 |
+ees'4 ees'8. ees'16 ees'4 ees'8. ees'16 | d'2. ees'8 ees'8 |
+ees'4 ees'8. ees'16 d'4 d'8 d'8 | ees'4 ees'8. ees'16 ees'4! ees'8 aes'8 |
+g'4 ees'8 ees'8 ees'4 d'8. d'16 | ees'2. r4 |
+d'8@c d'8 ees'4 f'8 f'4 f'8 | ees'4 ees'8. f'16 g'2 |
+d'8 d'8 ees'4 f'4. f'8 | ees'4 ees'8. f'16 g'2 |
+aes'4 aes'8. aes'16 aes'4 aes'8 aes'8 | aes'8[ g'8] g'8 ees'8 g'2 |
+aes'4 aes'8. aes'16 g'4 ees'4 | ees'8 ees'8 d'4 ees'2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. g8[ aes8] |
+bes4 bes8. bes16 bes4 bes8 bes8 | bes8 bes4. r4 g8[ aes8] |
+bes4 bes8. bes16 aes4 g8. bes16 | bes2. g8 aes8 |
+bes4 bes8. bes16 bes4 bes8 bes8 | ees'4 ees'8. ees'16 ees'4! c'8 ees'8 |
+ees'4 bes8 c'8 bes4 aes8. aes16 | g2. r4 |
+bes8@c bes8 bes4 bes8 bes4 bes8 | bes4 bes8. bes16 ees'2 |
+bes8 bes8 bes4 bes4. bes8 | bes4 bes8. bes16 ees'2 |
+ees'4 ees'8. ees'16 c'4 c'8 ees'8 | ees'4 ees'8 bes8 ees'2 |
+ees'4 c'8. ees'16 ees'4 g8[ c'8] | bes8 bes8 aes4 g2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. ees4 |
+ees4 ees8. ees16 f4 f8 f8 | g8 ees4. r4 ees4 |
+ees4 ees8. ees16 ees4 ees8. ees16 | bes,2. ees8 ees8 |
+ees4 ees8. ees16 f4 f8 f8 | g4 g8. g16 aes4! aes8 aes8 |
+ees4 g8 aes8 bes4 bes,8. bes,16 | ees2. r4 |
+bes,8@c bes,8 bes,4 bes,8 bes,4 bes,8 | ees4 ees8. ees16 ees2 |
+bes,8 bes,8 bes,4 bes,4. bes,8 | ees4 ees8. ees16 ees2 |
+aes4 aes8. aes16 aes4 aes8 aes8 | ees4 ees8 ees8 ees2 |
+aes4 aes8. aes16 ees4 ees8[ aes,8] | bes,8 bes,8 bes,4 ees2
+"""
+
+[lyrics.1]
+text = "On what are you build -- ing, my broth -- er, Your hopes of an e -- ter -- nal home? Is it loose, shift -- ing sand, or the firm sol -- id rock, You are trust -- ing for a -- ges to come?"
+
+[lyrics.2]
+text = "Your Sav -- ior has warned you, my broth -- er; I pray you, give heed to His voice: There is life on the rock, but there’s death on the sand— O my broth -- er, pray tell me your choice."
+
+[lyrics.chorus]
+text = "Hear -- ing and do -- ing, we build on the rock; Hear -- ing a -- lone, we build on the sand; Both will be tried by the storm and the flood— On -- ly the rock the tri -- al will stand."
