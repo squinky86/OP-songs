@@ -1,0 +1,89 @@
+title = "Some Day We Shall Be Satisfied"
+copyrights = [
+  "Lyrics and Music: Frank M. Davis, 1895 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 92
+verse_count = 3
+phrase_breaks = ["3:48", "5:48", "7:48", "9:64", "13:48"]
+optional_phrase_breaks = ["11:40", "15:48"]
+non_breaking_phrase_breaks = ["3:64", "5:8", "7:64", "9:8"]
+interleave_verse_lyrics = true
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'4 | c''4. c''8 bes'8 aes'8 g'8 f'8 | ees'2. aes'4 | g'4. aes'8 bes'8 des''8 c''8 bes'8 |
+aes'2. ees'4 | ees''4. ees''8 des''8 c''8 bes'8 aes'8 | f'2. aes'4 | bes'4. c''8 bes'8 aes'8 g'8 f'8 |
+ees'2.! r4 |
+c''4.@c bes'8 aes'8 ees'8 f'8 ees'8 | des''4. c''8 bes'8 ees'8 f'8 ees'8 | ees''4. des''8 c''4 aes'4 | bes'2. bes'4 |
+c''4. c''8 des''8 c''8 bes'8 aes'8 | f'2. aes'4 | aes'4. g'8 bes'4. aes'8 | aes'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. r4 | r2 r8 f'8 ees'8 des'8 | c'8 bes8 aes8 des'8 c'4 ees'4 | ees'2 ees'2 |
+ees'8 ees'8 g'8 f'8 ees'4 r4 | r2 r8 ees'8 ees'8 ees'8 | des'8 des'8 des'8 des'8 des'4 ees'4 | ees'2 d'2 |
+ees'8 ees'8 bes8 c'8 des'4! r4 |
+ees'4.@c des'8 c'8 r8 r4 | ees'4. ees'8 ees'8 r8 r4 | ees'4. ees'8 ees'4 ees'4 | ees'2. ees'4 |
+ees'4. ees'8 f'8 ees'8 ees'8 f'8 | des'2. f'4 | ees'4. ees'8 ees'4. ees'8 | ees'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. r4 | r2 r8 aes8 aes8 aes8 | aes8 g8 aes8 g8 aes4 c'4 | bes4. c'8 des'8 bes8 ees'8 des'8 |
+c'4 ees'8 des'8 c'4 r4 | r2 r8 aes8 g8 aes8 | aes8 aes8 aes8 aes8 aes4 aes4 | g4. g8 aes8 aes8 bes8 aes8 |
+g8 g8 g8 aes8 bes4! r4 |
+aes4.@c ees8 ees8 r8 r4 | bes4. aes8 g8 r8 r4 | c'4. bes8 aes4 aes4 | g2. g4 |
+aes4. aes8 aes8 aes8 g8 aes8 | aes2( bes4) b4 | c'4. bes8 des'4. c'8 | c'2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. r4 | r2 r8 des8 des8 des8 | ees8 des8 c8 bes,8 aes,4 aes,4 | ees2 ees2 |
+aes,8 aes,8 aes,8 aes,8 aes,4 r4 | r2 r8 aes,8 bes,8 c8 | des8 des8 des8 des8 des4 c4 | bes,2 bes,2 |
+ees8 ees8 ees8 ees8 ees4! r4 |
+aes,4.@c aes,8 aes,8 r8 r4 | ees4. ees8 ees8 r8 r4 | aes4. aes8 aes4 c4 | ees8 d8 ees8 f8 ees8[ des8] c8[ bes,8] |
+aes,4. aes,8 aes,8 aes,8 bes,8 c8 | des2. d4 | ees4. ees8 ees4. ees8 | aes,2. s4
+"""
+
+[lyrics.1]
+text = "Some day we shall be sat -- is -- fied, When in His like -- ness we ap -- pear, Shall know each oth -- er as we’re known, When all that’s dark shall be made clear."
+
+[parts.Tenor.lyrics.1]
+text = "Some day we shall be sat -- is -- fied, When in His like -- ness we ap -- pear, we ap -- pear, Shall know each oth -- er as we’re known, When all that’s dark shall be made clear. shall be made clear."
+
+[lyrics.2]
+text = "Some day we shall be sat -- is -- fied, When we shall meet Him face to face, And sing with an -- gels round the throne, We’re saved, we’re saved from sin by grace."
+
+[parts.Tenor.lyrics.2]
+text = "Some day we shall be sat -- is -- fied, When we shall meet Him face to face, face to face, And sing with an -- gels round the throne, We’re saved, we’re saved from sin by grace. from sin by grace."
+
+[lyrics.3]
+text = "Some day we shall be sat -- is -- fied, When all our bur -- dens are laid down, When we shall stand be -- fore the King, And there re -- ceive the prom -- ised crown."
+
+[parts.Tenor.lyrics.3]
+text = "Some day we shall be sat -- is -- fied, When all our bur -- dens are laid down, are laid down, When we shall stand be -- fore the King, And there re -- ceive the prom -- ised crown. the prom -- ised crown."
+
+[lyrics.chorus]
+text = "Sat -- is -- fied, sat -- is -- fied, shall be sat -- is -- fied; When in His like -- ness we ap -- pear, We shall be sat -- is -- fied."
+
+[parts.Soprano.lyrics.chorus]
+text = "Sat -- is -- fied, we shall be sat -- is -- fied, Some day we shall be sat -- is -- fied; When in His like -- ness we ap -- pear, We shall be sat -- is -- fied."
+
+[parts.Bass.lyrics.chorus]
+text = "Sat -- is -- fied, sat -- is -- fied, shall be sat -- is -- fied; be sat -- is -- fied; When in His like -- ness we ap -- pear, We shall be sat -- is -- fied."
