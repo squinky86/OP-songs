@@ -88,13 +88,10 @@ text = "The tem -- pest may rage and the hur -- ri -- cane roar, Yea, the wind a
 text = "The king -- dom of God is now o -- pen to all, E’en the vil -- est may now en -- ter in; There’s a wel -- come for all who will turn to the Lord, Full sal -- va -- tion and par -- don for sin."
 
 [lyrics.chorus]
+text = "It shall stand, It shall stand, For -- ev -- er and ev -- er and ev -- er, It shall stand, It shall stand, It shall stand, It shall stand, It shall stand, For -- ev -- er and ev -- er. A -- men and A -- men."
+
+[parts.Soprano.lyrics.chorus]
 text = "It shall stand, It shall stand, For -- ev -- er and ev -- er and ev -- er, It shall stand, It shall stand, For -- ev -- er and ev -- er. A -- men and A -- men."
 
 [parts.Alto.lyrics.chorus]
 text = "It shall stand, It shall stand, For -- ev -- er and ev -- er and ev -- er, It shall stand, It shall stand, It shall stand, It shall stand, For -- ev -- er and ev -- er. A -- men and A -- men."
-
-[parts.Tenor.lyrics.chorus]
-text = "It shall stand, It shall stand, For -- ev -- er and ev -- er and ev -- er, It shall stand, It shall stand, It shall stand, It shall stand, It shall stand, For -- ev -- er and ev -- er. A -- men and A -- men."
-
-[parts.Bass.lyrics.chorus]
-text = "It shall stand, It shall stand, For -- ev -- er and ev -- er and ev -- er, It shall stand, It shall stand, It shall stand, It shall stand, It shall stand, For -- ev -- er and ev -- er. A -- men and A -- men."
