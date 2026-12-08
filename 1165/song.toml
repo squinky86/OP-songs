@@ -1,0 +1,64 @@
+title = "The Starry Firmament"
+subtitle = "The Enduring Word"
+copyrights = [
+  "Lyrics: Robert Grant, 1839 (public domain)",
+  "Music: 'Duke Street' by John Hatton, 1793 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "D"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 6
+phrase_breaks = ["8:64"]
+optional_phrase_breaks = ["4:64", "12:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+d'2 fis'4 g'4 | a'2 b'4( cis''4) | d''2 cis''4( b'4) | a'1 | a'2 a'4 a'4 | b'2 a'2 | g'2 fis'2 | e'1 | fis'2 fis'4 e'4 | d'4( fis'4) a'4( d''4) | b'4( a'4) g'4( fis'4) | e'1 | a'2 b'4 cis''4 | d''2. g'4 | fis'2 e'2 | d'1
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+d'2 d'4 cis'4 | d'2 d'4( e'4) | fis'2 e'4( d'4) | cis'1 | d'2 d'4 d'4 | d'2 d'4( a4) | b4( cis'4) d'2 | cis'1 | d'2 d'4 cis'4 | a4( d'4) d'2 | d'2 cis'4( d'4) | cis'1 | d'2 d'4 e'4 | fis'4.( e'8 d'4) e'4 | d'2 cis'2 | d'1
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+fis2 a4 a4 | a2 g2 | fis4( a4) a4( gis4) | a1 | fis2 fis4 a4 | g2 a4( fis4) | g4( a4) a2 | a1 | a2 a4 g4 | fis4( a4) a2 | b4( d'4) a2 | a1 | a2 g4 g4 | fis4.( g8 a4) b4 | a2 a4( g4) | fis1
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+d2 d4 e4 | fis2 g4( e4) | d2 e2 | a,1 | d2 d4 fis4 | g2 fis2 | e2 d2 | a,1 | d2 d4 a,4 | d2 fis2 | g4( fis4) e4( d4) | a,1 | fis2 g4 e4 | d4.( e8 fis4) g4 | a2 a,2 | d1
+"""
+
+[lyrics.1]
+text = "The star -- ry fir -- ma -- ment on high, And all the glo -- ries of the sky, Yet shine not to Thy praise, O Lord, So bright -- ly as Thy writ -- ten word."
+
+[lyrics.2]
+text = "The hopes that  ho -- ly Word sup -- plies, Its ruth Di -- vine and pre -- cepts wise—  In each a hea -- v'nly beam I see, And ev -- ry beam con -- ducts to Thee."
+
+[lyrics.3]
+text = "When taught by pain -- ful proof to know That all is va -- ni -- ty be -- low, The sin -- ner roams from com -- fort far, And looks in vain ffor sun or star."
+[lyrics.4]
+text = "Soft glea -- ming then those lights Di -- vine, Through all the cheer -- less dark -- ness shine, And sweet -- ly to his ra -- vished eye Dis -- close the Day -- spring from on high."
+
+[lyrics.5]
+text = "Al -- might -- y Lord, the sun shall fail, The moon for -- get her night -- ly tale, And deep -- est si -- lence hush on high The ra -- diant cho -- rus of the sky."
+
+[lyrics.6]
+text = "But, fixed for ev -- er -- last -- ing years, Un -- moved a -- mid the wreck of spheres, Thy word shall shine in cloud -- less day, When heav’n and earth have passed a -- way."
+
