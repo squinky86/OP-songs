@@ -1,0 +1,76 @@
+title = "The Lord Is My Shepherd"
+copyrights = [
+  "Lyrics: James Montgomery, 1822 (public domain)",
+  "Music: 'Poland' by Thomas Koschat, 1862 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["5:32", "9:40", "13:32", "17:32"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 d'8.-( d'16-) |
+b'4 b'4 b'4 | b'4 g'4. g'8 | b'4 b'4 b'4 | c''2 d'4 |
+c''4 c''4 c''4 | c''4 c''4. c''8 | c''4 c''4 c''4 | c''4( b'4) r8 d'8 |
+b'4 b'4 b'4 | b'4 g'4. d'8 | b'4 b'4 b'4 | b'4( a'4) e'8.-( e'16-) |
+e''4 e''4 e''4 | e''4 d''4. d'8 | c''4 b'4 a'4 | g'2 g'8.-(%ff g'16-) |
+e''4 e''4 e''4 | e''4\\> d''4.\\! d'8\\rit | c''4%p b'4 a'4 | g'2\\spanend s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 d'8.-( d'16-) |
+g'4 fis'4 e'4 | d'4 b4. b8 | d'8[ b8] e'8[ d'8] b8[ g'8] | fis'2 d'4 |
+g'4 fis'4 e'4 | d'4 a4. b8 | c'8[ d'8] e'4 fis'4 | e'4( d'4) r8 d'8 |
+g'4 fis'4 e'4 | d'4 b4. d'8 | g'4 fis'4 f'4 | e'2 e'8.-( e'16-) |
+g'4 g'4 g'4 | g'4 g'4. d'8 | fis'4 fis'4 fis'4 | g'2 g'8.-(%ff g'16-) |
+g'4 gis'4 a'4 | g'4\\> g'4.\\! d'8 | fis'4%p fis'4 fis'4 | g'2 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 d8.-( d16-) |
+d4 d4 g4 | g4 g4. d8 | g4 d4 d4 | d2 d4 |
+a4 a4 g4 | fis4 fis4. g8 | a8[ fis8] g4 a4 | g2 r8 d8 |
+d4 d4 g4 | g4 g4. b8 | d'4 d'4 d'4 | c'2 c'8.-( c'16-) |
+c'4 g4 a4 | b4 b4. b8 | a4 d'4 c'4 | b2 b8.-(%ff b16-) |
+c'4 d'4 c'4 | b4\\> b4.\\! b8 | e'4%p d'4 c'4 | b2 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 d8.-( d16-) |
+g,4 g,4 g,4 | g,4 g,4. g,8 | g,4 g,4 g,4 | a,2 d4 |
+d4 d4 d4 | d4 d4. d8 | d4 d4 d4 | g,2 r8 d8 |
+g,4 g,4 g,4 | g,4 g,4. g8 | g4 g4 gis4 | a2 a8.-( a16-) |
+c4 c4 cis4 | d4 d4. d8 | d4 d4 dis4 | e2 g8.-(%ff g16-) |
+c4 b,4 a,4 | d4\\> d4.\\! d8 | d4%p d4 d4 | g,2 s4
+"""
+
+[lyrics.1]
+text = "The _ Lord is my Shep -- herd, no want shall I know; I feed in green pas -- tures, safe -- fold -- ed I rest; He lead -- eth my soul where the still wa -- ters flow, Re -- _ -- stores me when wand’ -- ring, re -- deems when op -- pressed, Re -- _ -- stores me when wand’ -- ring, re -- deems when op -- pressed."
+
+[lyrics.2]
+text = "Thro’ the val -- ley and shad -- ow of death tho’ I stray, Since Thou art my Guard -- ian, no e -- vil I fear; Thy rod shall de -- fend me, Thy staff be my stay; No _ harm can be -- fall, with my Com -- fort -- er near, No _ harm can be -- fall, with my Com -- fort -- er near."
+
+[lyrics.3]
+text = "In the midst of af -- flic -- tion my ta -- ble is spread; With bless -- ings un -- meas -- ured my cup run -- neth o’er; With per -- fume and oil Thou a -- noint -- est my head: O _ what shall I ask of Thy prov -- i -- dence more? O _ what shall I ask of Thy prov -- i -- dence more?"
+
+[lyrics.4]
+text = "Let _ good -- ness and mer -- cy, my boun -- ti -- ful God, Still fol -- low my steps till I meet Thee a -- bove; I seek by the path which my fore -- fa -- thers trod, Thro’ the land of their so -- journ, Thy king -- dom of love, Thro’ the land of their so -- journ, Thy king -- dom of love."
