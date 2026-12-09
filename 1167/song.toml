@@ -1,0 +1,73 @@
+title = "The Trials That Often Have Hindered"
+copyrights = [
+  "Lyrics and Music: Edward C. Avis, 1901 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Eb"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 92
+verse_count = 3
+phrase_breaks = ["3:56", "5:56", "7:56", "9:48", "13:48", "15:56"]
+optional_phrase_breaks = ["11:56"]
+optional_break_threshold_ticks = 137
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2.. bes'8 | bes'4 g'8 aes'8 bes'4 c''8. bes'16 | bes'4 aes'8. g'16 aes'4. aes'8 | aes'4 f'8 g'8 aes'4 bes'8. aes'16 |
+g'2. r8 bes'8 | bes'4 g'8 aes'8 bes'4 ees''8 d''8 | d''4 c''8. b'16 c''4. c''8 | bes'4 ees'8 f'8 g'4 f'8. f'16 |
+ees'2. ees'4@c | c''4 c''8 c''8 ees''8 ees''8 d''8 c''8 | c''4 bes'8. a'16 bes'4. bes'8 | bes'4 f'8 g'8 aes'8 aes'8 bes'8. aes'16 |
+g'2. ees'4 | c''4 c''8 c''8 ees''8 ees''8 d''8 c''8 | c''4 bes'8. a'16 bes'4. bes'8 | ees''4^ g'8 aes'8 g'8 g'8 f'8. f'16 |
+ees'2. r8 s8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2.. g'8 | g'4 ees'8 f'8 g'4 aes'8. g'16 | g'4 f'8. ees'16 f'4. f'8 | f'4 d'8 ees'8 f'4 d'8. f'16 |
+ees'2. r8 g'8 | g'4 ees'8 f'8 g'4 g'8 bes'8 | bes'4 aes'8. aes'16 aes'4. fis'8 | g'4 ees'8 ees'8 ees'4 d'8. d'16 |
+ees'2. ees'4@c | ees'4 ees'8 ees'8 ees'8 ees'8 bes'8 aes'8 | aes'4 g'8. fis'16 g'4. ees'8 | d'4 d'8 ees'8 f'8 f'8 g'8. f'16 |
+ees'2. ees'4 | ees'4 ees'8 ees'8 ees'8 ees'8 bes'8 aes'8 | aes'4 g'8. fis'16 g'4. g'8 | g'4^ ees'8 ees'8 ees'8 ees'8 d'8. d'16 |
+ees'2. r8 s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2.. ees'8 | ees'4 bes8 bes8 ees'4 ees'8. ees'16 | ees'4 d'8. ees'16 d'4. d'8 | d'4 bes8 bes8 bes4 bes8. bes16 |
+bes2. r8 ees'8 | ees'4 bes8 bes8 ees'4 ees'8 ees'8 | ees'4 ees'8. ees'16 ees'4. ees'8 | ees'4 g8 c'8 bes4 aes8. aes16 |
+g2. g4@c | aes4 aes8 aes8 c'8 c'8 ees'8 ees'8 | ees'4 ees'8. ees'16 ees'4. g8 | f4 bes8 bes8 bes8 bes8 bes8. bes16 |
+bes2. g4 | aes4 aes8 aes8 c'8 c'8 ees'8 ees'8 | ees'4 ees'8. ees'16 ees'4. ees'8 | bes4^ bes8 c'8 bes8 bes8 aes8. aes16 |
+g2. r8 s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2.. ees8 | ees4 ees8 ees8 ees4 ees8. ees16 | bes,4 bes,8. bes,16 bes,4. bes,8 | bes,4 bes,8 bes,8 bes,4 bes,8. bes,16 |
+ees2. r8 ees8 | ees4 ees8 ees8 ees4 ees8 g8 | aes4 aes8. aes16 aes4. a8 | bes4 bes,8 bes,8 bes,4 bes,8. bes,16 |
+ees2. ees4@c | aes4 aes8 aes8 aes8 aes8 aes8 aes8 | ees4 ees8. ees16 ees4. ees8 | bes,4 bes,8 bes,8 bes,8 bes,8 bes,8. bes,16 |
+ees2. ees4 | aes4 aes8 aes8 aes8 aes8 aes8 aes8 | ees4 ees8. ees16 ees4. ees8 | ees4^ ees8 aes,8 bes,8 bes,8 bes,8. bes,16 |
+ees2. r8 s8
+"""
+
+[lyrics.1]
+text = "The tri -- als that oft -- en have hin -- dered my way, Have nev -- er ex -- ceed -- ed His grace; The shad -- ows which oft -- en have dark -- ened the day, Have hid not my dear Sav -- ior’s face."
+
+[lyrics.2]
+text = "When man -- y the cross -- es, and heav -- y to bear, Temp -- ta -- tions are press -- ing me sore, The great -- er the tri -- umphs of faith do I share, His grace I’ve a -- bun -- dant -- ly more."
+
+[lyrics.3]
+text = "The light of His grace shin -- eth bright -- er each day, My heart with His love more doth fill; And gen -- tly He leads me each step of my way, And tells me yet more of His will."
+
+[lyrics.chorus]
+text = "The cross is not great -- er than the grace of my Lord, His grace is suf -- fi -- cient ev -- ’ry day, And sin is not strong -- er than the pow’r of His blood, And Christ gives me vict -- ’ry all the way."
