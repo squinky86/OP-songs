@@ -90,13 +90,7 @@ text = "The voi -- ces of friends gone be -- fore, Come float -- ing from re -- 
 text = "O who to him -- self will be true, Of all whom these voi -- ces in -- vite? Who an -- swers, my broth -- er, do you? “I am com -- ing to Je -- sus to -- night.”"
 
 [lyrics.chorus]
+text = "Are you com -- ing to Je -- sus to -- night? to -- night? Are you com -- ing to Je -- sus to -- night? to -- night? The Bride and the Spir -- it in -- vite, Are you com -- ing to Je -- sus to -- night?"
+
+[parts.Soprano.lyrics.chorus]
 text = "Are you com -- ing to Je -- sus to -- night? Are you com -- ing to Je -- sus to -- night? The Bride and the Spir -- it in -- vite, Are you com -- ing to Je -- sus to -- night?"
-
-[parts.Alto.lyrics.chorus]
-text = "Are you com -- ing to Je -- sus to -- night? to -- night? Are you com -- ing to Je -- sus to -- night? to -- night? The Bride and the Spir -- it in -- vite, Are you com -- ing to Je -- sus to -- night?"
-
-[parts.Tenor.lyrics.chorus]
-text = "Are you com -- ing to Je -- sus to -- night? to -- night? Are you com -- ing to Je -- sus to -- night? to -- night? The Bride and the Spir -- it in -- vite, Are you com -- ing to Je -- sus to -- night?"
-
-[parts.Bass.lyrics.chorus]
-text = "Are you com -- ing to Je -- sus to -- night? to -- night? Are you com -- ing to Je -- sus to -- night? to -- night? The Bride and the Spir -- it in -- vite, Are you com -- ing to Je -- sus to -- night?"
