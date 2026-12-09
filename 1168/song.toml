@@ -1,0 +1,102 @@
+title = "The Voice of the Savior Says, “Come”"
+subtitle = "Are You Coming to Jesus Tonight?"
+copyrights = [
+  "Lyrics: Jessie Brown Pounds, 1889 (public domain)",
+  "Music: James E. Hawes, 1889 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "E"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 5
+phrase_breaks = ["5:56", "9:48", "13:56"]
+optional_phrase_breaks = ["3:56", "7:48", "11:48", "15:48"]
+non_breaking_phrase_breaks = ["11:16", "13:16"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2.. b'8 | b'4 gis'8 fis'8 e'4 gis'8 cis''8 | b'2. r8 b'8 |
+b'4 gis'8 fis'8 e'4 gis'8 gis'8 | fis'2. r8 b'8 |
+b'4 gis'8 fis'8 e'4 gis'8 b'8 | cis''2. cis''8. cis''16 |
+b'8 b'4 b'8 gis'4 fis'8. e'16 | e'2. b'8.@c b'16 |
+b'4 gis'8 fis'8 e'4 gis'8 cis''8 | b'2. b'8. b'16 |
+b'4 gis'8 fis'8 e'4 gis'8. gis'16 | fis'2. r8 b'8 |
+b'4 gis'8 fis'8 e'4 gis'8 b'8 | cis''2( e''4!) dis''8. cis''16 |
+b'8 b'4 b'8 gis'4 fis'8. e'16 | e'2. r8 s8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2.. gis'8 | gis'4 e'8 e'8 e'4 e'8 e'8 | e'2. r8 e'8 |
+e'4 e'8 e'8 e'4 e'8 e'8 | dis'2. r8 e'8 |
+e'4 e'8 e'8 e'4 e'8 e'8 | e'2. e'8. e'16 |
+e'8 e'4 e'8 e'4 dis'8. e'16 | e'2. e'8.@c e'16 |
+e'4 e'8 e'8 e'4 e'8 e'8 | e'4 e'4 e'4 e'8. e'16 |
+e'4 e'8 e'8 e'4 e'8. e'16 | dis'4 dis'4 dis'4 r8 e'8 |
+e'4 e'8 e'8 e'4 e'8 gis'8 | a'2~ a'4! a'8. a'16 |
+gis'8 gis'4 gis'8 e'4 dis'8. b16 | b2. r8 s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2.. b8 | b4 b8 a8 gis4 b8 a8 | gis2. r8 gis8 |
+gis4 b8 a8 gis4 b8 b8 | b2. r8 gis8 |
+gis4 b8 a8 gis4 b8 gis8 | a2. a8. a16 |
+gis8 gis4 gis8 b4 a8. gis16 | gis2. gis8.@c gis16 |
+gis4 b8 a8 gis4 b8 a8 | gis4 gis4 gis4 gis8. gis16 |
+gis4 b8 a8 gis4 b8. b16 | b4 b4 b4 r8 gis8 |
+gis4 b8 a8 gis4 b8 e'8 | e'2( cis'4!) dis'8. e'16 |
+e'8 e'4 e'8 b4 a8. gis16 | gis2. r8 s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2.. e8 | e4 e8 e8 e4 e8 e8 | e2. r8 e8 |
+e4 e8 e8 e4 e8 e8 | b,2. r8 e8 |
+e4 e8 e8 e4 e8 e8 | a2. a,8. a,16 |
+b,8 b,4 b,8 b,4 b,8. e16 | e2. e8.@c e16 |
+e4 e8 e8 e4 e8 e8 | e4 e4 e4 e8. e16 |
+e4 e8 e8 e4 e8. e16 | b,4 b,4 b,4 r8 e8 |
+e4 e8 e8 e4 e8 e8 | a2~ a4! a,8. a,16 |
+b,8 b,4 b,8 b,4 b,8. e16 | e2. r8 s8
+"""
+
+[lyrics.1]
+text = "The voice of the Sav -- ior says “Come,” The cross where He died is in sight; E’en now at the cross there is room, Are you com -- ing to Je -- sus to -- night?"
+
+[lyrics.2]
+text = "The voice of the Fa -- ther im -- plores, From mer -- cy’s most won -- der -- ful height; His love in that call He out -- pours, Are you com -- ing to Je -- sus to -- night?"
+
+[lyrics.3]
+text = "The voi -- ces of loved ones en -- treat: You know in your heart they are right; Then list, for the mo -- ments are fleet! Are you com -- ing to Je -- sus to -- night?"
+
+[lyrics.4]
+text = "The voi -- ces of friends gone be -- fore, Come float -- ing from re -- gions of light; They ten -- der -- ly say, o’er and o’er, Are you com -- ing to Je -- sus to -- night?"
+
+[lyrics.5]
+text = "O who to him -- self will be true, Of all whom these voi -- ces in -- vite? Who an -- swers, my broth -- er, do you? “I am com -- ing to Je -- sus to -- night.”"
+
+[lyrics.chorus]
+text = "Are you com -- ing to Je -- sus to -- night? Are you com -- ing to Je -- sus to -- night? The Bride and the Spir -- it in -- vite, Are you com -- ing to Je -- sus to -- night?"
+
+[parts.Alto.lyrics.chorus]
+text = "Are you com -- ing to Je -- sus to -- night? to -- night? Are you com -- ing to Je -- sus to -- night? to -- night? The Bride and the Spir -- it in -- vite, Are you com -- ing to Je -- sus to -- night?"
+
+[parts.Tenor.lyrics.chorus]
+text = "Are you com -- ing to Je -- sus to -- night? to -- night? Are you com -- ing to Je -- sus to -- night? to -- night? The Bride and the Spir -- it in -- vite, Are you com -- ing to Je -- sus to -- night?"
+
+[parts.Bass.lyrics.chorus]
+text = "Are you com -- ing to Je -- sus to -- night? to -- night? Are you com -- ing to Je -- sus to -- night? to -- night? The Bride and the Spir -- it in -- vite, Are you com -- ing to Je -- sus to -- night?"
