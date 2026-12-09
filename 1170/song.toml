@@ -1,0 +1,117 @@
+title = "There Stands a Rock"
+copyrights = [
+  "Lyrics: Anonymous, 1871; refrain by T. C. O’Kane, 1872 (public domain)",
+  "Music: T. C. O’Kane, 1872 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 100
+verse_count = 3
+phrase_breaks = ["4:64", "8:64", "10:64", "12:64"]
+optional_phrase_breaks = ["2:56", "6:56", "14:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+b'4 b'8. c''16 b'4 r8 a'8 |
+g'4 g'8[ a'8] g'4. e'8 |
+d'4 g'4 g'8[ a'8] b'4 |
+a'4 d''4 d''4( c''4) |
+b'4 b'8. c''16 b'4 r8 a'8 |
+g'4 g'8[ a'8] g'4. e'8 |
+d'4 g'4 b'4. a'8 |
+g'4 fis'4 g'2 |
+d''4@c d''8. cis''16 d''4 e''8. d''16 |
+d''8 c''8 c''8 b'8 c''4 r4 |
+c''4 c''8. b'16 c''4 d''8. c''16 |
+c''8 b'8 b'8 ais'8 b'4 r4 |
+d''4 d''8. c''16 b'4 b'8. a'16 |
+g'8 g'8 g'8[ fis'8] e'2 |
+c''4 b'8. a'16 g'4 fis'4 |
+a'2 g'2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+d'4 d'8. e'16 d'4 r8 dis'8 |
+e'4 e'8[ fis'8] e'4. c'8 |
+d'4 d'4 d'4 g'4 |
+fis'4 fis'4 fis'2 |
+d'4 d'8. e'16 d'4 r8 dis'8 |
+e'4 e'8[ fis'8] e'4. c'8 |
+d'4 d'4 d'4. e'8 |
+d'4 c'4 b2 |
+g'4@c g'8. g'16 g'4 g'8. g'16 |
+fis'8 fis'8 fis'8 fis'8 fis'4 r4 |
+fis'4 fis'8. fis'16 fis'4 fis'8. d'16 |
+e'8 d'8 d'8 cis'8 d'4 r4 |
+g'4 b'8. a'16 g'4 g'8. d'16 |
+d'8 d'8 d'4 c'2 |
+e'4 g'8. e'16 d'4 d'4 |
+c'2 b2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+g4 g8. g16 g4 r8 fis8 |
+e4 g4 c'4. g8 |
+g4 b4 b8[ c'8] d'4 |
+d'4 a4 a2 |
+g4 g8. g16 g4 r8 fis8 |
+e4 g4 c'4. g8 |
+g4 b4 g8[ fis8 g8] c'8 |
+b4 a4 g2 |
+b4@c b8. ais16 b4 c'8. b16 |
+b8 a8 a8 gis8 a4 r4 |
+a4 a8. gis16 a4 b8. a16 |
+g8 g8 g8 g8 g4 r4 |
+b4 d'8. d'16 d'4 d'8. c'16 |
+b8 b8 g4 g2 |
+a4 d'8. c'16 b4 a4 |
+fis2 g2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+g4 g8. g16 g4 r8 b,8 |
+c4 c4 c4. c8 |
+b,4 g,4 g4 g4 |
+d4 d4 d2 |
+g4 g8. g16 g4 r8 b,8 |
+c4 c4 c4. c8 |
+b,4 g,4 g,8[ a,8 b,8] c8 |
+d4 d4 g,2 |
+g4@c g8. g16 g4 g8. g16 |
+d8 d8 d8 d8 d4 r4 |
+d4 d8. d16 d4 d8. d16 |
+g,8 g,8 g,8 g,8 g,4 r4 |
+g4 g8. g16 g4 g8. g16 |
+g8 g8 b,4 c2 |
+a,4 b,8. c16 d4 d4 |
+d2 g,2
+"""
+
+[lyrics.1]
+text = "There stands a Rock, on shores of time, That rears to heav’n its head sub -- lime; That Rock is cleft, and they are blest Who find with -- in this cleft a rest."
+
+[lyrics.2]
+text = "That Rock’s a cross, its arms out -- spread, Ce -- les -- tial glo -- ry bathes its head; To its firm base my all I bring, And to the Cross of A -- ges cling."
+
+[lyrics.3]
+text = "That Rock’s a tow’r, whose loft -- y height, Il -- lumed with heav’n’s un -- cloud -- ed light, Opes wide its gates be -- neath the dome, Where saints find rest with Christ at home."
+
+[lyrics.chorus]
+text = "Some build their hopes on the ev -- er- -- drift -- ing sand, Some on their fame or their treas -- ure or their land; Mine’s on the Rock that for -- ev -- er shall stand, Je -- sus the “Rock of A -- ges.”"
