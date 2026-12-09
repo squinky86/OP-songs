@@ -1,0 +1,94 @@
+title = "The Statutes of the Lord Are Right"
+subtitle = "O How Love I Thy Law"
+copyrights = [
+  "Lyrics: Psalm 19, Scottish Psalter, 1650, alt.; refrain Psalm 119:97 (public domain)",
+  "Music: 'Kinsman' by James McGranahan, 1897 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "F"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 90
+verse_count = 5
+phrase_breaks = ["5:40", "9:40", "13:48", "17:48", "21:48"]
+optional_phrase_breaks = ["3:40", "7:40", "11:48", "19:48"]
+non_breaking_phrase_breaks = ["24:24"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 c'8 | c'8[ f'8] a'8 a'4 bes'8 | a'4 g'8 g'4 c'8 | c'8[ e'8] g'8 bes'4 bes'8 | bes'4.( a'4) c'8 |
+c'8[ f'8] a'8 c''4 c''8 | c''4 bes'8 a'4 g'8 | f'8[ e'8] f'8 a'4 g'8 | g'4.( f'4) r8@c |
+c''4. c''4. | c''8 b'8 c''8 a'4. | a'4. a'4. | a'8 gis'8 a'8 f'4. |
+f'8 f'8 f'8 e'4 d'8 | e'4. g'4. | c''4.~ c''8[ d''8] b'8 | c''4.~ c''4. |
+c''4. c''4. | c''8 b'8 c''8 a'4. | a'4. f'4. | g'8 g'8 d'8 d'4. |
+c'8 c'8 c'8 f'4 g'8 | a'4 f'8 g'4\\rit f'8 | f'4.~ f'4.~ | f'4.~ f'4\\spanend s8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 c'8 | c'4 f'8 f'4 f'8 | f'4 e'8 e'4 c'8 | c'4 e'8 e'8[ f'8] g'8 | g'4.( f'4) c'8 |
+c'4 f'8 f'4 ees'8 | d'4 d'8 d'4 d'8 | c'4 c'8 c'4 c'8 | c'4.~ c'4 r8@c |
+a'4. a'4. | a'8 gis'8 a'8 f'4. | f'4. f'4. | f'8 f'8 f'8 c'4. |
+d'8 d'8 d'8 c'4 b8 | c'4. e'4. | e'4.~ e'8[ f'8] d'8 | e'4.~ e'4. |
+f'4. f'4. | f'8 f'8 f'8 f'4. | ees'4. d'4. | d'8 d'8 bes8 bes4. |
+a8 a8 a8 c'4 f'8 | f'4 c'8 c'4 c'8 | c'4. c'8[ ees'8] d'8 | c'4.~ c'4 s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 a8 | a4 c'8 c'4 d'8 | c'4 c'8 c'4 c8 | e8[ g8] bes8 g4 c'8 | c'4.~ c'4 a8 |
+a4 c'8 a4 f8 | f4 f8 f4 bes8 | a8[ g8] a8 c'4 bes8 | bes4.( a4) r8@c |
+r2. | r2. | c'4. c'4. | c'8 b8 c'8 a4. |
+a8 a8 a8 g4 g8 | g4. c'4. | r4. g4/-72 g8 | g4.( bes4.) |
+a4. a4. | a8 gis8 a8 c'4. | c'4. c'4. | bes8 bes8 f8 f4. |
+f8 f8 f8 a4 bes8 | c'4 a8 bes4 a8 | a4. a8[ c'8] bes8 | a4.~ a4 s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 f8 | f4 f8 f4 f8 | c4 c8 c4 c8 | c4 c8 c8[ d8] e8 | f4.~ f4 f8 |
+f4 f8 f4 a,8 | bes,4 bes,8 bes,4 bes,8 | c4 c8 c4 c8 | f4.~ f4 r8@c |
+r2. | r2. | f4. f4. | f8 f8 f8 f4. |
+d8 d8 d8 g4 g8 | c4. c4. | r4. g4/-72 g8 | c4.~ c4. |
+f4. f4. | f8 f8 f8 f4. | f4. a,4. | bes,8 bes,8 bes,8 bes,4. |
+c8 c8 c8 c4 c8 | c4 c8 c4 c8 | f4.~ f4.~ | f4.~ f4 s8
+"""
+
+[lyrics.1]
+text = "The stat -- utes of the Lord are right, And do re -- joice the heart; The Lord’s com -- mand is pure, and doth Light to the eyes im -- part."
+
+[lyrics.2]
+text = "Un -- spot -- ted is the fear of God, And ev -- er doth en -- dure; The judg -- ments of the Lord are truth, And right -- eous -- ness most pure."
+
+[lyrics.3]
+text = "They more than gold, yea, much fine gold, To be de -- sir -- ed are; Than hon -- ey, from the hon -- ey -- comb That drop -- peth— sweet -- er far."
+
+[lyrics.4]
+text = "More -- o -- ver, they Thy serv -- ant warn How he his life should frame; A great re -- ward pro -- vid -- ed is For them that keep the same."
+
+[lyrics.5]
+text = "O do not suf -- fer sin to have Do -- min -- ion o -- ver me; I shall be right -- eous, then, and from The great trans -- gres -- sion free."
+
+[lyrics.chorus]
+text = "“O how love I Thy law, O how love I Thy law; It is my med -- i -- ta -- tion all the day; O how love I Thy law, O how love I Thy law; It is my med -- i -- ta -- tion all the day.”"
+
+[parts.Alto.lyrics.chorus]
+text = "“O how love I Thy law, O how love I Thy law; It is my med -- i -- ta -- tion all the day; O how love I Thy law, O how love I Thy law; It is my med -- i -- ta -- tion all the day.” (all the day.)"
+
+[parts.Tenor.lyrics.chorus]
+text = "O how love I Thy law; It is my med -- i -- ta -- tion all the day; O how love I Thy law, O how love I Thy law; It is my med -- i -- ta -- tion all the day.” (all the day.)"
+
+[parts.Bass.lyrics.chorus]
+text = "O how love I Thy law; It is my med -- i -- ta -- tion all the day; O how love I Thy law, O how love I Thy law; It is my med -- i -- ta -- tion all the day.”"
