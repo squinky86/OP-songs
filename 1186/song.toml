@@ -1,0 +1,81 @@
+title = "Just Because He Loved Me So"
+copyrights = [
+  "Lyrics: Lizzie DeArmond, 1919 (public domain)",
+  "Music: James M. Black, 1919 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 88
+verse_count = 3
+phrase_breaks = ["5:32", "9:32", "13:32", "17:32", "21:32"]
+optional_phrase_breaks = ["3:32", "7:32", "11:32", "15:32", "19:32", "23:32"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 ees'8. ees'16 | aes'4 aes'4 aes'8. bes'16 | c''4 c''4 c''8. bes'16 | aes'4 bes'4 aes'8. f'16
+| ees'2 aes'8. aes'16 | bes'4 ees'4 g'8. bes'16 | des''4 des''4 c''8. bes'16 | aes'4 aes'4 bes'8. c''16
+| bes'2 c''8. des''16 | ees''4 ees''4 ees''8. des''16 | c''4 c''4 ees'8. ees'16 | f'4 aes'4 des''8. des''16
+| c''2 c''8. des''16 | ees''4 c''4 bes'8. aes'16 | bes'4 aes'4 aes'8. bes'16 | c''8. des''16 c''4 bes'4
+| aes'2 c''8.@c des''16 | ees''8. des''16 c''4 des''4 | ees''2 c''8. bes'16 | aes'8. aes'16 f'4 aes'4
+| ees'2 ees'8. ees'16 | aes'4 g'4 aes'8. bes'16 | c''4 ees''4! aes'8. bes'16 | c''8. des''16 c''4 bes'4
+| aes'2 s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 c'8. c'16 | c'4 c'4 ees'8. ees'16 | ees'4 ees'4 ees'8. ees'16 | f'4 f'4 f'8. des'16
+| c'2 c'8. c'16 | des'4 des'4 des'8. ees'16 | g'4 g'4 g'8. g'16 | f'4 f'4 d'8. d'16
+| ees'2 ees'8. ees'16 | aes'4 aes'4 aes'8. ees'16 | ees'4 ees'4 c'8. c'16 | des'4 f'4 f'8. f'16
+| ees'2 ees'8. ees'16 | ees'4 ees'4 ees'8. ees'16 | des'4 f'4 f'8. fes'16 | ees'8. f'16 ees'4 des'4
+| c'2 ees'8.@c ees'16 | ees'8. ees'16 ees'4 ees'4 | ees'2 ees'8. ees'16 | f'8. f'16 des'4 des'4
+| c'2 c'8. c'16 | c'4 des'4 ees'8. ees'16 | ees'4 ees'4! ees'8. f'16 | ees'8. f'16 ees'4 des'4
+| c'2 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 aes8. aes16 | aes4 aes4 aes8. g16 | aes4 aes4 aes8. aes16 | des'4 des'4 des'8. aes16
+| aes2 aes8. aes16 | g4 g4 ees8. g16 | bes4 bes4 ees'8. des'16 | c'4 c'4 bes8. aes16
+| g2 aes8. bes16 | c'4 c'4 c'8. bes16 | aes4 aes4 aes8. aes16 | aes4 des'4 aes8. aes16
+| aes2 aes8. bes16 | c'4 aes4 g8. aes16 | f4 aes4 aes8. aes16 | aes8. aes16 aes4 g4
+| aes2 aes8.@c bes16 | c'8. bes16 aes4 bes4 | c'2 aes8. aes16 | des'8. des'16 aes4 aes4
+| aes2 aes8. aes16 | ees4 ees4 aes8. g16 | aes4 c'4! aes8. aes16 | aes8. aes16 aes4 g4
+| aes2 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 aes,8. aes,16 | aes,4 aes,4 c8. ees16 | aes4 aes4 aes,8. c16 | des4 des4 des8. des16
+| aes,2 aes,8. aes,16 | ees4 ees4 ees8. ees16 | ees4 ees4 ees8. ees16 | f4 f4 bes,8. bes,16
+| ees2 aes8. aes16 | aes4 aes4 aes8. aes16 | aes4 aes4 aes,8. aes,16 | des4 des4 des8. des16
+| aes,2 aes8. aes16 | aes4 aes,4 bes,8. c16 | des4 des4 des8. des16 | ees8. ees16 ees4 ees4
+| aes,2 aes8.@c aes16 | aes8. aes16 aes4 aes4 | aes2 aes,8. c16 | des8. des16 des4 f4
+| aes,2 aes,8. aes,16 | aes,4 bes,4 c8. ees16 | aes4 aes4! c8. des16 | ees8. ees16 ees4 ees4
+| aes,2 s4
+"""
+
+[lyrics.1]
+text = "I was friend -- less, weak and lone -- ly, Till my bless -- ed Sav -- iour came, Now with joy my heart is sing -- ing, Prais -- es to His bless -- ed name; In the mire of sin He found me, Saved my soul from end -- less woe, I have left the world for Je -- sus, Just be -- cause He loved me so."
+
+[lyrics.2]
+text = "All my path is filled with sun -- shine, Since His grace has made me free, From my soul the bur -- den’s lift -- ed, Thro’ the Christ of Cal -- va -- ry; Nev -- er, friend so dear, so pre -- cious, Heav’n -- ly gifts He doth be -- stow, Tho’ un -- wor -- thy of His bless -- ings, Just be -- cause He loved me so."
+
+[lyrics.3]
+text = "O how won -- der -- ful His good -- ness, That my Lord His life should give Will -- ing -- ly, in free sur -- rend -- er, Thro’ His death my soul doth live; I’ve a man -- sion up in glo -- ry, When my race is run be -- low, Face to face I’ll see my Sav -- iour, Just be -- cause He loved me so."
+
+[lyrics.chorus]
+text = "Just be -- cause He loved me so, Just be -- cause He loved me so, On the cross He died to save me, Just be -- cause He loved me so."
