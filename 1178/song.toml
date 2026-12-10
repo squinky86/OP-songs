@@ -1,0 +1,107 @@
+title = "Though the Way We Journey"
+subtitle = "We Shall See the King Someday"
+copyrights = [
+  "Lyrics and Music: Lewis E. Jones, 1906 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Db"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 105
+verse_count = 4
+phrase_breaks = ["2:64", "4:64", "6:64", "8:64", "10:64", "12:64", "14:64"]
+optional_phrase_breaks = ["13:48"]
+non_breaking_phrase_breaks = ["4:16", "10:16", "12:16"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+aes'8. bes'16 aes'8. ges'16 f'4 aes'4 | aes'8. ges'16 ges'8. f'16 ges'2 |
+c''8. b'16 c''8. bes'16 aes'4 bes'4 | aes'2. r4 |
+aes'8. bes'16 aes'8. ges'16 f'4 aes'4 | des''8. ees''16 des''8. c''16 bes'2 |
+c''8. b'16 c''8. bes'16 aes'4 ees''4 | des''2. r4 |
+f'8.@c ges'16 aes'8. bes'16 aes'4 des''4 | c''2. r4 |
+ees'8. f'16 ges'8. aes'16 bes'4 c''4 | aes'2. r4 |
+des''8. ees''16 des''8. bes'16 aes'4 f'4 | bes'8. bes'16 bes'8. c''16 des''2! |
+c''8. b'16 c''8. bes'16 aes'4 ees''4 | des''2. r4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+splice_lyrics_into = "soprano"
+notes = """
+f'8. ges'16 f'8. ees'16 des'4 f'4 | f'8. ees'16 ees'8. d'16 ees'2 |
+ges'8. ges'16 ges'8. ges'16 ges'4 ges'4 | f'4 des'8[ ees'8] f'4 r4 |
+f'8. ges'16 f'8. ees'16 des'4 f'4 | des'8. des'16 des'8. aes'16 ges'2 |
+ges'8. ges'16 ges'8. ges'16 ges'4 ges'4 | f'2. r4 |
+des'8.@c ees'16 f'8. ges'16 f'4 f'4 | ges'4 ges'4 ges'4 r4 |
+c'8. des'16 ees'8. f'16 ges'4 ges'4 | f'4 des'8[ ees'8] f'4 r4 |
+f'8. ges'16 f'8. ges'16 f'4 des'4 | des'8. des'16 des'8. des'16 ges'2! |
+ges'8. ges'16 ges'8. ges'16 ges'4 ges'4 | f'2. r4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+splice_lyrics_into = "soprano"
+notes = """
+des'8. des'16 des'8. aes16 aes4 des'4 | des'8. aes16 aes8. aes16 c'2 |
+aes8. aes16 ees'8. des'16 c'4 c'4 | des'4 f8[ aes8] des'4 r4 |
+des'8. des'16 des'8. aes16 aes4 des'4 | aes8. aes16 aes8. des'16 des'2 |
+aes8. aes16 ees'8. des'16 c'4 aes4 | aes2. r4 |
+aes8.@c aes16 des'8. des'16 des'4 aes4 | aes4 aes4 ees'4 r4 |
+aes8. aes16 aes8. aes16 c'4 ees'4 | des'4 f8[ aes8] des'4 r4 |
+aes8. aes16 aes8. c'16 des'4 aes4 | ges8. ges16 ges8. aes16 bes2! |
+aes8. aes16 ees'8. des'16 c'4 aes4 | aes2. r4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+splice_lyrics_into = "soprano"
+notes = """
+des8. des16 des8. des16 des4 des4 | aes,8. aes,16 aes,8. aes,16 aes,2 |
+aes8. aes16 aes8. aes16 aes4 aes,4 | des4 des4 des4 r4 |
+des8. des16 des8. des16 des4 des4 | f8. f16 f8. f16 ges2 |
+aes8. aes16 aes8. aes16 aes4 aes,4 | des2. r4 |
+des8.@c des16 des8. des16 des4 des4 | ees4 ees4 aes4 r4 |
+aes,8. aes,16 aes,8. aes,16 aes,4 aes,4 | des4 des4 des4 r4 |
+des8. des16 des8. des16 des4 des4 | ges8. ges16 ges8. ges16 ges2! |
+aes8. aes16 aes8. aes16 aes4 aes,4 | des2. r4
+"""
+
+[lyrics.1]
+text = "Tho’ the way we jour -- ney may be oft -- en drear, We shall see the King some day; (some day;) On that bless -- ed morn -- ing clouds will dis -- ap -- pear; We shall see the King some day."
+
+[parts.Soprano.lyrics.1]
+text = "Tho’ the way we jour -- ney may be oft -- en drear, We shall see the King some day; On that bless -- ed morn -- ing clouds will dis -- ap -- pear; We shall see the King some day."
+
+[lyrics.2]
+text = "Aft -- er pain and an -- guish, aft -- er toil and care, We shall see the King some day; (some day;) Thro’ the end -- less a -- ges joy and bless -- ing share, We shall see the King some day."
+
+[parts.Soprano.lyrics.2]
+text = "Aft -- er pain and an -- guish, aft -- er toil and care, We shall see the King some day; Thro’ the end -- less a -- ges joy and bless -- ing share, We shall see the King some day."
+
+[lyrics.3]
+text = "Aft -- er foes are con -- quered, aft -- er bat -- tles won, We shall see the King some day; (some day;) Aft -- er strife is o -- ver, aft -- er set of sun, We shall see the King some day."
+
+[parts.Soprano.lyrics.3]
+text = "Aft -- er foes are con -- quered, aft -- er bat -- tles won, We shall see the King some day; Aft -- er strife is o -- ver, aft -- er set of sun, We shall see the King some day."
+
+[lyrics.4]
+text = "There with all the loved ones who have gone be -- fore, We shall see the King some day; (some day;) Sor -- row past for -- ev -- er, on that peace -- ful shore, We shall see the King some day."
+
+[parts.Soprano.lyrics.4]
+text = "There with all the loved ones who have gone be -- fore, We shall see the King some day; Sor -- row past for -- ev -- er, on that peace -- ful shore, We shall see the King some day."
+
+[lyrics.chorus]
+text = "We shall see the King some day, (some day,) We will shout and sing some day; (some day;) Gath -- ered ’round the throne, When He shall call His own, We shall see the King some day."
+
+[parts.Soprano.lyrics.chorus]
+text = "We shall see the King some day, We will shout and sing some day; Gath -- ered ’round the throne, When He shall call His own, We shall see the King some day."
