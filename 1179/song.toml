@@ -1,0 +1,71 @@
+title = "When I Shall Wake in That Fair Morn"
+copyrights = [
+  "Lyrics: Horatius Bonar, 1877 (public domain)",
+  "Music: E. L. Jorgenson, 1921 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 72
+verse_count = 4
+phrase_breaks = ["2:64", "4:64", "6:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+c''4 c''8 bes'8 aes'4 ees'4 | ees'8. aes'16 c''8 bes'8 aes'4( ees'4) |
+des''4 des''8 c''8 bes'4 ees'4 | c''8 bes'8 aes'8 c''8 ees''2 |
+ees''4 ees''8 des''8 c''4 aes'4 | aes'8 aes'8 g'8 ges'8 f'2 |
+aes'4@c g'8 f'8 ees'8 aes'8 des''8! c''8 | c''4 bes'4 aes'2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+ees'4 ees'8 des'8 c'4 c'4 | c'8. c'16 ees'8 des'8 c'2 |
+ees'4 g'8 aes'8 g'4 ees'4 | ees'8 ees'8 d'8 aes'8 g'2 |
+aes'4 aes'8 ees'8 ees'4 ees'4 | f'8 ees'8 ees'8 ees'8 des'2 |
+f'4@c ees'8 des'8 c'8 c'8 f'8! ees'8 | ees'4 des'4 c'2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+aes4 aes8 g8 aes4 aes4 | aes8. aes16 aes8 g8 ees4( aes4) |
+g4 bes8 c'8 des'4 bes4 | aes8 bes8 bes8 c'8 bes2 |
+c'4 c'8 bes8 aes4 aes4 | aes8 aes8 des'8 aes8 aes2 |
+aes4@c aes8 aes8 aes8 aes8 aes8! aes8 | aes4 g4 aes2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+aes,4 ees8 ees8 aes,4 aes,4 | aes,8. aes,16 ees8 ees8 aes,2 |
+ees4 ees8 ees8 ees4 g4 | aes8 g8 f8 ees8 ees2 |
+aes4 ees8 ees8 aes,4 c4 | des8 c8 bes,8 c8 des2 |
+des4@c des8 des8 ees8 f8 des8! ees8 | ees4 ees4 aes,2
+"""
+
+[lyrics.1]
+text = "When I shall wake in that fair morn of morns, Aft -- er whose dawn -- ing nev -- er night re -- turns, And with whose glo -- ry day e -- ter -- nal burns,"
+
+[lyrics.2]
+text = "When I shall see Thy glo -- ry face to face, When in Thine arms Thou wilt Thy child em -- brace, When Thou shalt o -- pen all Thy store of grace,"
+
+[lyrics.3]
+text = "When I shall meet with those that I have loved, Clasp in my arms the dear ones, long re -- moved, And find how faith -- ful Thou to me hast proved,"
+
+[lyrics.4]
+text = "When I shall gaze up -- on the face of Him Who died for me, with eyes no lon -- ger dim, And praise Him in the ev -- er -- last -- ing hymn,"
+
+[lyrics.chorus]
+text = "I shall be sat -- is -- fied, be sat -- is -- fied."
