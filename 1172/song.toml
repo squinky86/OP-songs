@@ -1,24 +1,3 @@
-# Source: scan of Great Songs of the Church (E. L. Jorgenson, 1921), No. 334,
-#   round notes, closed-score SATB; notes and all lyrics read off the plate.
-#   Plate header: "COPYRIGHT, 1894, BY E. O. EXCELL."
-#   Bylines "E. E. Hewitt." (words) and "E. O. Excell." (music), the catalog forms.
-#   Earlier books title it "'Tis for You and Me" (Triumphant Songs No. 4, 1894, #75).
-# Lyrics: E. E. Hewitt (Eliza Edmunds Hewitt), 1894: hymnary's text authority
-#   dates the text 1894, and its earliest instances are Triumphant Songs No. 4
-#   (1894) #75 and Nos. 3 and 4 Combined (1894) #250. Her pen name Lidie H.
-#   Edmunds is not used on this hymn.
-# Music: E. O. Excell, composed for these words; plate copyright 1894. Hymnary
-#   gives the tune only as "[There's a pardon full and sweet]", so no tune name.
-# Elision as printed: "ev'ry" (stanza 2).
-# Tempo: none printed; 96 is a guess.
-# Plate layout: 3/4 with a one-beat pickup. Each strain's last bar ("me;",
-#   "-ceive;", "me.") is two beats, completed by the next system's pickup.
-# Chorus "-ceive;" (bar 13): Soprano D#5 and Bass B3 hold half notes. Alto
-#   (F#4-A4) and Tenor (D#4-F#4) move in slurred quarters, with the fermata on
-#   the second quarter. The fermata on "all" (bar 16) is printed once per staff
-#   and is written here in all four parts.
-# Bass sings B3 at "-ceive;" and at the chorus's last "you," (rising
-#   G#3-A3-B3), as printed.
 title = "There’s a Pardon Full and Sweet"
 copyrights = [
   "Lyrics: E. E. Hewitt, 1894 (public domain)",
