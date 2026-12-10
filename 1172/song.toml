@@ -1,0 +1,90 @@
+# Source: scan of Great Songs of the Church (E. L. Jorgenson, 1921), No. 334,
+#   round notes, closed-score SATB; notes and all lyrics read off the plate.
+#   Plate header: "COPYRIGHT, 1894, BY E. O. EXCELL."
+#   Bylines "E. E. Hewitt." (words) and "E. O. Excell." (music), the catalog forms.
+#   Earlier books title it "'Tis for You and Me" (Triumphant Songs No. 4, 1894, #75).
+# Lyrics: E. E. Hewitt (Eliza Edmunds Hewitt), 1894: hymnary's text authority
+#   dates the text 1894, and its earliest instances are Triumphant Songs No. 4
+#   (1894) #75 and Nos. 3 and 4 Combined (1894) #250. Her pen name Lidie H.
+#   Edmunds is not used on this hymn.
+# Music: E. O. Excell, composed for these words; plate copyright 1894. Hymnary
+#   gives the tune only as "[There's a pardon full and sweet]", so no tune name.
+# Elision as printed: "ev'ry" (stanza 2).
+# Tempo: none printed; 96 is a guess.
+# Plate layout: 3/4 with a one-beat pickup. Each strain's last bar ("me;",
+#   "-ceive;", "me.") is two beats, completed by the next system's pickup.
+# Chorus "-ceive;" (bar 13): Soprano D#5 and Bass B3 hold half notes. Alto
+#   (F#4-A4) and Tenor (D#4-F#4) move in slurred quarters, with the fermata on
+#   the second quarter. The fermata on "all" (bar 16) is printed once per staff
+#   and is written here in all four parts.
+# Bass sings B3 at "-ceive;" and at the chorus's last "you," (rising
+#   G#3-A3-B3), as printed.
+title = "There’s a Pardon Full and Sweet"
+copyrights = [
+  "Lyrics: E. E. Hewitt, 1894 (public domain)",
+  "Music: E. O. Excell, 1894 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "E"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 3
+phrase_breaks = ["5:32", "9:32", "13:32"]
+optional_phrase_breaks = ["3:32", "7:32", "11:32", "15:32"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 b'8. b'16 | b'4. gis'8 gis'8. fis'16 | e'2 e'8. dis'16 | fis'2 fis'8. e'16
+| gis'2 b'8. b'16 | b'4. gis'8 gis'8. fis'16 | e'2 fis'8. a'16 | gis'2 fis'4
+| e'2 b'8.@c gis'16 | e''4. dis''8 cis''8. b'16 | b'2 b'8. b'16 | b'4. b'8 cis''8. cis''16
+| dis''2! e''8. dis''16 | cis''4. b'8 cis''8. e''16 | b'2 e'8. fis'16 | gis'2 gis'8.! fis'16 | e'2 s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 e'8. e'16 | e'4. e'8 dis'8. b16 | b2 b8. b16 | b2 b8. b16
+| e'2 e'8. e'16 | e'4. e'8 dis'8. b16 | b2 cis'8. fis'16 | e'2 dis'4
+| e'2 e'8.@c e'16 | gis'4. b'8 a'8. gis'16 | gis'2 gis'8. gis'16 | fis'4. fis'8 fis'8. fis'16
+| fis'4( a'4!) gis'8. b'16 | a'4. gis'8 gis'8. gis'16 | gis'2 e'8. e'16 | e'2 dis'8.! b16 | b2 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 gis8. gis16 | gis4. b8 b8. a16 | gis2 gis8. fis16 | a2 a8. gis16
+| b2 gis8. gis16 | gis4. b8 b8. a16 | gis2 a8. cis'16 | b2 a4
+| gis2 gis8.@c b16 | b4. e'8 e'8. e'16 | e'2 e'8. e'16 | dis'4. dis'8 e'8. e'16
+| dis'4( fis'4!) e'8. e'16 | e'4. e'8 e'8. e'16 | e'2 b8. cis'16 | b2 b8.! a16 | gis2 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 e8. e16 | e4. e8 b,8. b,16 | e2 b,8. b,16 | b,2 e8. e16
+| e2 e8. e16 | e4. e8 b,8. b,16 | e2 a,8. a,16 | b,2 b,4
+| e2 e8.@c e16 | e4. e8 e8. e16 | e2 e8. e16 | fis4. fis8 fis8. fis16
+| b2! e8. e16 | e4. e8 e8. e16 | e2 gis8. a16 | b2 b,8.! b,16 | e2 s4
+"""
+
+[lyrics.1]
+text = "There’s a par -- don full and sweet, ’Tis for you, ’tis for me; Bless -- ed rest at Je -- sus’ feet, ’Tis for you and me."
+
+[lyrics.2]
+text = "There’s a help for ev -- ’ry day, ’Tis for you, ’tis for me; Joy and bless -- ing by the way, ’Tis for you and me."
+
+[lyrics.3]
+text = "There’s a robe of snow -- y white, ’Tis for you, ’tis for me; There’s a home of glo -- ry bright, ’Tis for you and me."
+
+[lyrics.chorus]
+text = "All for you, if you be -- lieve, If sal -- va -- tion you’ll re -- ceive; There’s a wel -- come, warm and true, All for you, all for me."
