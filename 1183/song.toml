@@ -1,0 +1,55 @@
+title = "The Lord Is in His Holy Temple"
+copyrights = [
+  "Lyrics: Habakkuk 2:20 (public domain)",
+  "Music: William J. Kirkpatrick, 1921 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license"
+]
+key_signature = "D"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 88
+verse_count = 1
+phrase_breaks = ["7:32"]
+optional_phrase_breaks = ["4:32", "9:32"]
+non_breaking_phrase_breaks = ["8:32", "8:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 d'8[ e'8] | fis'4. fis'8 fis'8 fis'8 | a'4( g'4) fis'4 | fis'4 e'4! e'8[ fis'8] | g'4. g'8 g'8 g'8 | b'4 a'4 g'4 | g'4 fis'4! a'4%f | d''4 d''4! fis'4%p | b'4 b'4! e'4\\rall | e'4 fis'4 g'4 | g'4 fis'4!\\spanend s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 d'4 | d'4. d'8 d'8 d'8 | fis'4( e'4) d'4 | d'4 cis'4! cis'8[ d'8] | e'4. e'8 e'8 e'8 | g'4 fis'4 e'4 | e'4 d'4! fis'4%f | fis'4 fis'4! d'4%p | g'4 g'4! d'4 | cis'4 d'4 e'4 | e'4 d'4! s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 fis8[ g8] | a4. d'8 cis'8 b8 | a2 a4 | a4 a4! a4 | cis'4. b8 a8 b8 | a4 a4 a4 | a4 a4! a4%f | b4 b4! r4%p | d'4 d'4! b4 | a4 a4 a4 | a4 a4! s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 d4 | d4. d8 d8 d8 | d2 d4 | a,4 a,4! a,4 | a,4. a,8 a,8 a,8 | a,4 a,4 b,8[ cis8] | d4 d4! d4%f | b,4 b,4! r4%p | g,4 g,4! g,4 | a,4 a,4 a,4 | d4 d4! s4
+"""
+
+[lyrics.1]
+text = "The Lord is in His ho -- ly tem -- ple: Let all the earth keep si -- lence be -- fore Him; Keep si -- lence, keep si -- lence, Keep si -- lence be -- fore Him."
+
+[parts.Tenor.lyrics.1]
+text = "The Lord is in His ho -- ly tem -- ple: Let all the earth keep si -- lence be -- fore Him; Keep si -- lence, si -- lence, Keep si -- lence be -- fore Him."
+
+[parts.Bass.lyrics.1]
+text = "The Lord is in His ho -- ly tem -- ple: Let all the earth keep si -- lence be -- fore Him; Keep si -- lence, si -- lence, Keep si -- lence be -- fore Him."
