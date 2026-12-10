@@ -1,0 +1,94 @@
+title = "If You Will"
+copyrights = [
+  "Lyrics: Alfred Barratt, 1919 (public domain)",
+  "Music: James M. Black, 1919 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Eb"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 92
+verse_count = 4
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "13:48", "15:48"]
+optional_phrase_breaks = ["2:48", "4:48", "6:48", "8:48", "14:48", "16:48"]
+non_breaking_phrase_breaks = ["10:16", "10:48", "11:16", "13:16", "16:16", "17:16"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. g'8. aes'16 | bes'8. bes'16 c''8. bes'16 g'8. g'16 f'8. ees'16 | aes'4 aes'8. c''16 ees''4 d''8. c''16
+| bes'8. bes'16 a'8. bes'16 c''8. bes'16 g'8. ees'16 | f'2. g'8. aes'16
+| bes'8. bes'16 c''8. bes'16 g'4 f'8. ees'16 | aes'8. aes'16 aes'8. c''16 ees''4 d''8. c''16
+| bes'8. ees''16 g'8. aes'16 bes'4 f'8. g'16 | ees'2. ees'8.@c ees'16
+| ees''2. d''8. c''16 | bes'2. bes'8. ees''16 | d''8. d''16 aes'8. aes'16 d''4 f'8. c''16
+| bes'2. bes'8. aes'16 | g'8. f'16 g'8. aes'16 bes'8. bes'16 bes'8. g'16
+| aes'8. g'16 aes'8. bes'16 c''8. ees''16 d''8. c''16 | bes'2. f'8. g'16 | ees'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'8. f'16 | g'8. g'16 aes'8. g'16 ees'8. ees'16 d'8. ees'16 | ees'4 ees'8. aes'16 aes'4 aes'8. aes'16
+| g'8. g'16 fis'8. g'16 a'8. g'16 ees'8. ees'16 | d'2. ees'8. f'16
+| g'8. g'16 aes'8. g'16 ees'4 d'8. ees'16 | ees'8. ees'16 ees'8. aes'16 aes'4 aes'8. aes'16
+| g'8. g'16 ees'8. f'16 g'4 d'8. d'16 | ees'2. ees'8.@c ees'16
+| c''4 c''8. c''16 c''4 bes'8. aes'16 | g'4 aes'8. aes'16 g'4 g'8. g'16 | aes'8. aes'16 f'8. f'16 aes'4 d'8. d'16
+| ees'4 ees'8. f'16 g'4 g'8. f'16 | ees'8. d'16 ees'8. f'16 g'8. g'16 g'8. ees'16
+| ees'8. ees'16 ees'8. ees'16 ees'8. ees'16 ees'8. ees'16 | ees'4 ees'8. ees'16 d'4 d'8. d'16 | ees'4 c'8. c'16 bes4 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. bes8. bes16 | ees'8. ees'16 ees'8. ees'16 bes8. bes16 bes8. bes16 | c'4 c'8. ees'16 c'4 c'8. ees'16
+| ees'8. ees'16 ees'8. ees'16 ees'8. ees'16 bes8. a16 | bes2. bes8. bes16
+| ees'8. ees'16 ees'8. ees'16 bes4 bes8. bes16 | c'8. c'16 c'8. ees'16 c'4 c'8. ees'16
+| ees'8. bes16 bes8. bes16 bes4 aes8. bes16 | g2. ees8.@c ees16
+| ees'4 ees'8. ees'16 ees'4 ees'8. ees'16 | ees'4 d'8. d'16 ees'4 ees'8. bes16 | bes8. bes16 d'8. d'16 f'4 bes8. bes16
+| g4 bes8. bes16 ees'4 ees'8. ees'16 | bes8. bes16 bes8. bes16 ees'8. ees'16 bes8. bes16
+| aes8. c'16 aes8. g16 aes8. c'16 bes8. aes16 | g4 g8. g16 f4 aes8. bes16 | g4 aes8. aes16 g4 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. ees8. ees16 | ees8. ees16 ees8. ees16 ees8. ees16 f8. g16 | aes4 aes8. aes16 aes4 aes8. aes16
+| ees8. ees16 ees8. ees16 ees8. ees16 ees8. c16 | bes,2. ees8. ees16
+| ees8. ees16 ees8. ees16 ees4 f8. g16 | aes8. aes16 aes8. aes16 aes4 aes,8. aes,16
+| bes,8. bes,16 bes,8. bes,16 bes,4 bes,8. bes,16 | ees2. ees8.@c ees16
+| aes,4 aes8. aes16 aes4 aes8. aes16 | ees4 bes,8. bes,16 ees4 ees8. ees16 | f8. f16 bes,8. bes,16 bes4 bes,8. bes,16
+| ees4 g8. bes16 ees4 ees8. ees16 | ees8. bes,16 ees8. ees16 ees8. ees16 ees8. des16
+| c8. c16 c8. bes,16 aes,8. aes,16 aes,8. aes,16 | bes,4 bes,8. bes,16 bes,4 bes,8. bes,16 | ees2. s4
+"""
+
+[lyrics.1]
+text = "You can make the mo -- ments bright -- er, If you will, If you will, You can make the dark days light -- er, If you will; You can help to right the wrong, Make the weak and wea -- ry strong, Fill the world with joy and song, If you will."
+
+[lyrics.2]
+text = "You can ban -- ish grief and sad -- ness, If you will, If you will, You can scat -- ter heav -- en’s glad -- ness, If you will; There are ma -- ny in de -- spair, All their sor -- rows you can share, And their bur -- dens you can bear, If you will."
+
+[lyrics.3]
+text = "You can win some way -- ward sin -- ner, If you will, If you will, Striv -- ing thus to be a win -- ner, If you will; There are souls in sin and shame, Who need pi -- ty more than blame, You can win them in His name, If you will."
+
+[lyrics.4]
+text = "You can tell re -- demp -- tion’s sto -- ry, If you will, If you will, And be saved to share His glo -- ry, If you will; You can win the joys un -- told, In that peace -- ful, shelt’ -- ring fold, And the Sav -- iour’s face be -- hold, If you will."
+
+[lyrics.chorus]
+text = "If you will If you will; There is much that you can do, If you will; There are wrongs that you may right -- en, There are skies that you may bright -- en, If you will, If you will."
+
+[parts.Alto.lyrics.chorus]
+text = "If you will If you will, If you will; If you will; There is much that you can do, If you will; If you will: There are wrongs that you may right -- en, There are skies that you may bright -- en, If you will, If you will, If you will. If you will."
+
+[parts.Tenor.lyrics.chorus]
+text = "If you will If you will, If you will; If you will; There is much that you can do, If you will; If you will: There are wrongs that you may right -- en, There are skies that you may bright -- en, If you will, If you will, If you will. If you will."
+
+[parts.Bass.lyrics.chorus]
+text = "If you will If you will, If you will; If you will; There is much that you can do, If you will; If you will: There are wrongs that you may right -- en, There are skies that you may bright -- en, If you will, If you will, If you will."
