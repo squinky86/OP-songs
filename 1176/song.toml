@@ -1,0 +1,69 @@
+title = "Thou Didst Leave Thy Throne"
+copyrights = [
+  "Lyrics: Emily E. S. Elliott, 1864 (public domain)",
+  "Music: 'Margaret' Timothy Richard Matthews, 1876 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "D"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48"]
+optional_phrase_breaks = ["11:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. d'8 e'8 | fis'4 fis'4 g'4 fis'8 e'8 | d'4 e'4 fis'4 fis'8 gis'8
+| a'4 a'8 a'8 fis'4 d'4 | e'2. e'8 e'8 | fis'4 fis'4 gis'4 gis'8 gis'8
+| a'4 a'4 b'4 b'8-( b'8-) | cis''4 a'8 a'8 b'4. cis''8/-24 | a'2. a'4
+| a'4 fis'8 g'8 a'4 d''4 | d''2 cis''4 b'8 b'8 | a'4 d'8 e'8 fis'4 e'4 | d'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. d'8 d'8 | d'4 d'4 b4 cis'8 cis'8 | d'4 b4 cis'4 d'8 d'8
+| cis'4 e'8 e'8 d'4 d'4 | cis'2. cis'8 cis'8 | d'4 fis'4 fis'4 eis'8 eis'8
+| cis'4 d'4 d'4 d'8-( d'8-) | cis'4 e'8 e'8 e'4 d'4 | cis'2. cis'4
+| d'4 d'8 d'8 d'4 fis'4 | g'2 a'4 e'8 e'8 | fis'4 d'8 d'8 d'4 cis'4 | d'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. fis8 g8 | a4 b4 g4 a8 g8 | fis4 b4 ais4 b8 b8
+| e4 a8 a8 a4 a4 | a2. a8 a8 | a4 a4 b4 b8 b8
+| a4 a4 a4 gis8-( gis8-) | a4 a8 a8 a4 gis4 | a2. g4
+| fis4 a8 a8 a4 a4 | e'2 e'4 cis'8 cis'8 | d'4 gis8 gis8 a4 a8[ g8] | fis2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. d8 d8 | d4 b,4 e4 a,8 a,8 | b,4 g,4 fis,4 b,8 b,8
+| a,4 cis8 cis8 d4 fis4 | a2. a,8 a,8 | d4 d4 cis4 cis8 cis8
+| fis4 f4 e4 e8-( e8-) | a,4 cis8 cis8 e4 e4 | a,2. a,4
+| d4 d8 e8 fis4 d4 | e2 e4 g8 g8 | fis4 b,8 b,8 a,4 a,4 | d2. s4
+"""
+
+[lyrics.1]
+text = "Thou didst leave Thy throne and Thy king -- ly crown, When Thou cam -- est to earth for me; But in Beth -- le’m’s home was there found no room For Thy ho -- ly na -- tiv -- i -- ty: O come to my heart, Lord Je -- sus, There is room in my heart for Thee."
+
+[lyrics.2]
+text = "Heav -- en’s arch -- es rang when the an -- gels sang, In pro -- claim -- ing Thy high de -- gree; But in low -- ly birth didst Thou come to earth, And in deep -- est hu -- mil -- i -- ty: O come to my heart, Lord Je -- sus, There is room in my heart for Thee."
+
+[lyrics.3]
+text = "Thou didst come, O Lord, with the liv -- ing word, That should set all Thy peo -- ple free; But with mock -- ing scorn, and with crown of thorn, They _ bore Thee to Cal -- va -- ry: O come to my heart, Lord Je -- sus, There is room in my heart for Thee."
+
+[lyrics.4]
+text = "Heav -- en’s arch shall ring, and her choirs shall sing, At Thy com -- ing to vic -- to -- ry, Call -- ing, “Come— come home,” say -- ing, “There is room, There is room at My side for thee:” My heart shall re -- joice, Lord Je -- sus, When Thou com -- est in vic -- to -- ry."
