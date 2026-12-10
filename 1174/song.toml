@@ -1,0 +1,73 @@
+title = "Thou Art Coming, O My Savior"
+copyrights = [
+  "Lyrics: Frances Ridley Havergal, 1873 (public domain)",
+  "Music: 'Beverley' by William H. Monk, 1875 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "D"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 92
+verse_count = 4
+phrase_breaks = ["4:64", "8:64", "12:64"]
+optional_phrase_breaks = ["2:64", "6:64", "10:64", "14:64", "16:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+a'4 a'4 d''4 a'4 | g'4 fis'4 e'4 d'4 | a'4 g'4 fis'4 fis'4 | e'4 d'4 a'2
+| a'4 a'4 d''4 a'4 | d''4 e''4 fis''4 d''4 | fis'4 fis'4 b'4 fis'4 | b'4 cis''4 d''4 b'4
+| cis''4 d''4 cis''4 a'4 | b'4 cis''4 a'2 | a'4. a'8 b'4 a'4 | b'4 cis''4 d''2
+| d''4. d''8 d''4 d''4 | d''4 c''4 b'2 | b'4 b'4 a'4 d''4 | fis''4 e''4 d''2
+| cis''4 b'4 a'4 d''4 | b'4 cis''4 d''2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+a'4 a'4 d'4 d'4 | cis'4 d'4 cis'4 d'4 | e'4 e'4 d'4 d'4 | e'4 b4 cis'2
+| a'4 cis'4 d'4 a'4 | a'4 g'4 fis'4 a'4 | fis'4 fis'4 fis'4 fis'4 | fis'4 fis'4 fis'4 fis'4
+| e'4 d'4 e'4 cis'4 | fis'4 d'4 cis'2 | cis'4. e'8 g'4 d'4 | g'4 g'4 fis'2
+| fis'4. fis'8 g'4 fis'4 | g'4 fis'4 g'2 | d'4 d'4 e'4 a'4 | a'4 g'4 fis'2
+| a'4 g'4 fis'4 a'4 | g'4 g'4 fis'2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+a4 a4 a4 fis4 | g4 a4 g4 fis4 | a4 a4 a4 a4 | a4. gis8/-24 a2
+| a4 a4 a4 a8[ b8] | a4 cis'4 d'4 d'4 | fis4 ais4 b4 ais4 | b4 ais4 b4 b4
+| ais4 b4 a4 a4 | a4 gis4 a2 | a4. cis'8 d'4 a4 | g4 g4 a2
+| d'4. d'8 d'4 d'4 | d'4 d'4 d'2 | d'4 b4 cis'4 d'4 | d'4 cis'4 d'2
+| d'4 d'4 d'4 fis'4 | e'4 e'4 d'2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+a4 g4 fis4 fis4 | e4 d4 a,4 b,4 | cis4 cis4 d4 d4 | cis4 b,4 a,2
+| a4 g4 fis4 fis8[ g8] | fis4 e4 d4 fis4 | fis4 e4 d4 fis8[ e8] | d4 cis4 b,4 d4
+| fis4 b,4 cis4 fis4 | d4 e4 a,2 | a4. a8 g4 fis4 | e4 e4 d2
+| d'4. c'8 b4 c'4 | b4 a4 g2 | g4 g4 g4 fis8[ g8] | a4 ais4 b2
+| fis4 g4 a4 a4 | a4 a4 d2
+"""
+
+[lyrics.1]
+text = "Thou art com -- ing, O my Sav -- ior! Thou art com -- ing, O my King! In Thy beau -- ty all re -- splen -- dent, In Thy glo -- ry all tran -- scend -- ent, Well may we re -- joice and sing; Com -- ing: in the op -- ’ning east, Her -- ald bright -- ness slow -- ly swells; Com -- ing, O Thou Great High Priest! As Thy ho -- ly word fore -- tells."
+
+[lyrics.2]
+text = "Thou art com -- ing, Thou art com -- ing! We shall meet Thee on Thy way; We shall see Thee, we shall know Thee, We shall bless Thee, we shall show Thee All our hearts could nev -- er say; What an an -- them that will be! Mu -- sic rap -- tur -- ous -- ly sweet, Pour -- ing out our love to Thee, At Thine own all- -- glo -- rious feet."
+
+[lyrics.3]
+text = "Thou art com -- ing: at Thy ta -- ble We are wit -- ness -- es for this; While re -- mem -- b’ring hearts Thou meet -- est In com -- mun -- ion clear -- est, sweet -- est, Ear -- nest of our com -- ing bliss; Show -- ing not Thy death a -- lone, And Thy love ex -- ceed -- ing great, But Thy com -- ing, and Thy throne, All for which we long and wait."
+
+[lyrics.4]
+text = "O the joy to see Thee reign -- ing, Thee, our own be -- lov -- ed Lord! Ev -- ’ry tongue Thy name con -- fess -- ing, Wor -- ship, hon -- or, glo -- ry, bless -- ing, Bro’t to Thee with one ac -- cord; Thee, our Mas -- ter, and our Friend, Vin -- di -- ca -- ted and en -- throned, Un -- to earth’s re -- mot -- est end, Glo -- ri -- fied, a -- dored and owned."
