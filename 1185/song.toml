@@ -1,0 +1,90 @@
+title = "I Want to Be a Worker"
+copyrights = [
+  "Lyrics and Music: Isaiah Baltzell, 1880 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "13:48", "15:48"]
+optional_phrase_breaks = ["6:48", "14:48"]
+non_breaking_phrase_breaks = ["13:16"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'4 | aes'8 aes'8 aes'8 bes'8 c''8 c''8 bes'8 aes'8 | bes'2. ees'4
+| bes'8 bes'8 bes'8 c''8 des''8 des''8 c''8 bes'8 | c''2. c''8[ des''8]
+| ees''8 ees''8 c''8 bes'8 aes'4 bes'8-( c''8-) | des''8 des''8 f'8 f'8 bes'4 aes'8 f'8
+| ees'4 aes'4 c''4 bes'4 | aes'2. ees''8.@c des''16
+| c''2. ees''8. c''16 | aes'2. aes'8. bes'16 | c''8 c''8 c''8 c''8 ees''8 c''8 bes'8 aes'8
+| bes'2. c''8. des''16 | ees''4 c''8. bes'16 aes'4 bes'8 c''8
+| des''8 des''8 f'8 f'8 bes'4 aes'8 f'8 | ees'4 aes'4 c''4 bes'4 | aes'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. c'4 | c'8 c'8 c'8 ees'8 ees'8 ees'8 des'8 c'8 | ees'2. ees'4
+| ees'8 ees'8 ees'8 ees'8 ees'8 ees'8 ees'8 ees'8 | ees'2. aes'4
+| aes'8 aes'8 ees'8 des'8 c'4 des'8-( ees'8-) | f'8 f'8 des'8 des'8 f'4 f'8 des'8
+| c'4 ees'4 aes'4 ees'4 | ees'2. aes'8.@c f'16
+| ees'2. aes'8. aes'16 | ees'2. c'8. des'16 | ees'8 ees'8 ees'8 ees'8 ees'8 ees'8 ees'8 f'8
+| g'2. aes'8. aes'16 | aes'4 ees'8. des'16 c'4 des'8 ees'8
+| f'8 f'8 des'8 des'8 f'4 f'8 des'8 | c'4 ees'4 aes'4 ees'4 | ees'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes4 | aes8 aes8 aes8 aes8 aes8 aes8 aes8 aes8 | g2. g4
+| g8 g8 g8 aes8 bes8 bes8 aes8 g8 | aes2. aes8[ bes8]
+| c'8 c'8 aes8 aes8 aes4 aes8-( aes8-) | aes8 aes8 aes8 aes8 des'4 des'8 aes8
+| aes4 c'4 ees'4 des'4 | c'2. c'8.@c aes16
+| aes4 aes4 aes4 c'8. ees'16 | c'4 c'4 c'4 aes8. aes16 | aes8 aes8 aes8 aes8 c'8 aes8 bes8 c'8
+| ees'4 ees'8. ees'16 ees'4 aes8. bes16 | c'4 aes8. aes16 aes4 aes8 aes8
+| aes8 aes8 aes8 aes8 des'4 des'8 aes8 | aes4 c'4 ees'4 des'4 | c'2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes4 | aes8 aes8 aes8 aes8 aes8 aes8 aes8 aes8 | ees2. ees4
+| ees8 ees8 ees8 ees8 ees8 ees8 ees8 ees8 | aes2. aes4
+| aes8 aes8 aes8 aes8 aes4 aes8-( aes8-) | des8 des8 des8 des8 des4 des8 des8
+| ees4 ees4 ees4 ees4 | aes,2. aes8.@c aes16
+| aes4 aes4 aes4 aes8. aes16 | aes4 aes4 aes4 aes8. aes16 | aes8 aes8 aes8 aes8 aes8 aes8 g8 f8
+| ees4 ees8. ees16 ees4 aes8. aes16 | aes4 aes8. aes16 aes4 aes8 aes8
+| des8 des8 des8 des8 des4 des8 des8 | ees4 ees4 ees4 ees4 | aes,2. s4
+"""
+
+[lyrics.1]
+text = "I want to be a work -- er for the Lord, I want to love and trust His ho -- ly word, I want to sing and pray, and be bus -- y ev -- ’ry day, In the vine -- yard of the Lord."
+
+[lyrics.2]
+text = "I want to be a work -- er ev -- ’ry day, I want to lead the err -- ing in the way That leads to heav’n a -- bove, where _ all is peace and love, In the king -- dom of the Lord."
+
+[lyrics.3]
+text = "I want to be a work -- er, strong and brave, I want to trust in Je -- sus’ pow’r to save, All who will tru -- ly come shall _ find a hap -- py home In the king -- dom of the Lord."
+
+[lyrics.4]
+text = "I want to be a work -- er, help me, Lord, To lead the lost and err -- ing to Thy word That points to joys on high, where _ pleas -- ures nev -- er die, In the king -- dom of the Lord."
+
+[lyrics.chorus]
+text = "I will work, I will pray, In the vine -- yard, in the vine -- yard of the Lord; I will work, I will pray, I will la -- bor ev -- ’ry day, In the vine -- yard of the Lord."
+
+[parts.Tenor.lyrics.chorus]
+text = "I will work and pray, I will work and pray, In the vine -- yard, in the vine -- yard of the Lord; (of the Lord;) I will work, I will pray, I will la -- bor ev -- ’ry day, In the vine -- yard of the Lord."
+
+[parts.Bass.lyrics.chorus]
+text = "I will work and pray, I will work and pray, In the vine -- yard, in the vine -- yard of the Lord; (of the Lord;) I will work, I will pray, I will la -- bor ev -- ’ry day, In the vine -- yard of the Lord."
