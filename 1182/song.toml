@@ -1,0 +1,88 @@
+title = "Who Will Follow Jesus?"
+copyrights = [
+  "Lyrics: E. E. Hewitt, 1892 (public domain)",
+  "Music: William J. Kirkpatrick, 1892 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "D"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["2:64", "4:64", "6:64", "8:64", "10:64", "12:64", "14:64"]
+optional_phrase_breaks = ["1:64", "3:64", "5:64", "7:64", "9:64", "11:64", "13:64", "15:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+a'8. a'16 a'8. b'16 a'4 fis'4 | fis'8. fis'16 fis'8. e'16 d'2 |
+b'8. b'16 b'8. cis''16 d''4 b'4 | a'8. a'16 a'8. fis'16 e'2 |
+e'8. e'16 e'8. fis'16 g'4 e'4 | fis'8. fis'16 fis'8. g'16 a'2 |
+b'8. d''16 cis''8. b'16 a'4 d''4 | e'8. g'16 fis'8. e'16 d'2 |
+a'8.@c a'16 a'8. b'16 a'4 fis'4 | d''8. d''16 d''8. b'16 a'2 |
+g'8. g'16 g'8. a'16 g'4 e'4 | cis''8. b'16 a'8. g'16 fis'2 |
+a'8. a'16 a'8. b'16 a'4 fis'4 | d''8. d''16 d''8. b'16 a'2 |
+d'8. e'16 fis'8. g'16 a'4 d''4! | e'8. g'16 fis'8. e'16 d'2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+fis'8. fis'16 fis'8. g'16 fis'4 d'4 | d'8. d'16 d'8. cis'16 d'2 |
+d'8. d'16 d'8. d'16 d'4 g'4 | fis'8. fis'16 fis'8. d'16 cis'2 |
+cis'8. cis'16 cis'8. d'16 e'4 cis'4 | d'8. d'16 d'8. e'16 fis'2 |
+g'8. g'16 g'8. g'16 fis'4 fis'4 | cis'8. e'16 d'8. cis'16 d'2 |
+fis'8.@c fis'16 fis'8. g'16 fis'4 d'4 | fis'8. fis'16 fis'8. g'16 fis'2 |
+e'8. e'16 e'8. e'16 e'4 cis'4 | g'8. g'16 fis'8. e'16 d'2 |
+fis'8. fis'16 fis'8. g'16 fis'4 d'4 | fis'8. fis'16 fis'8. g'16 fis'2 |
+d'8. e'16 fis'8. g'16 a'4 fis'4! | e'8. e'16 d'8. cis'16 d'2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+d'8. d'16 d'8. d'16 d'4 a4 | a8. a16 a8. g16 fis2 |
+g8. g16 g8. a16 b4 d'4 | d'8. d'16 d'8. a16 a2 |
+a8. a16 a8. a16 a4 a4 | a8. a16 a8. a16 d'2 |
+d'8. b16 cis'8. d'16 d'4 a4 | a8. a16 a8. g16 fis2 |
+d'8.@c d'16 d'8. d'16 d'4 a4 | a8. a16 a8. d'16 d'2 |
+cis'8. cis'16 cis'8. cis'16 cis'4 a4 | e'8. e'16 a8. a16 a2 |
+d'8. d'16 d'8. d'16 d'4 a4 | a8. a16 a8. d'16 d'2 |
+d8. e16 fis8. g16 a4 a4! | b8. b16 a8. g16 fis2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+d8. d16 d8. d16 d4 d4 | a8. a16 a,8. a,16 d2 |
+g8. g16 g8. g16 g4 g4 | d8. d16 d8. d16 a,2 |
+a,8. a,16 a,8. a,16 a,4 a,4 | d8. d16 d8. d16 d2 |
+g8. g16 g8. g16 a4 a4 | a,8. a,16 a,8. a,16 d2 |
+d8.@c d16 d8. d16 d4 d4 | d8. d16 d8. d16 d2 |
+a,8. a,16 a,8. a,16 a,4 a,4 | a,8. a,16 a,8. a,16 d2 |
+d8. d16 d8. d16 d4 d4 | d8. d16 d8. d16 d2 |
+d8. e16 fis8. g16 a4 d4! | g,8. g,16 a,8. a,16 d2
+"""
+
+[lyrics.1]
+text = "Who will fol -- low Je -- sus, Stand -- ing for the right, Hold -- ing up His ban -- ner, In the thick -- est fight? Lis -- t’ning for His or -- ders, Read -- y to o -- bey, Who will fol -- low Je -- sus, Serv -- ing Him to -- day?"
+
+[lyrics.2]
+text = "Who will fol -- low Je -- sus In life’s bus -- y ways, Work -- ing for the Mas -- ter, Giv -- ing Him the praise? Ear -- nest in His vine -- yard, Hon -- or -- ing His laws, Faith -- ful to His coun -- sel, Watch -- ful for His cause?"
+
+[lyrics.3]
+text = "Who will fol -- low Je -- sus When the tempt -- er charms, Flee -- ing then for safe -- ty To the Sav -- ior’s arms? Trust -- ing in His mer -- cy, Trust -- ing in His pow’r, Seek -- ing fresh re -- new -- als Of His grace each hour?"
+
+[lyrics.4]
+text = "Who will fol -- low Je -- sus In His work of love, Lead -- ing oth -- ers to Him, Lift -- ing prayers a -- bove? Cour -- age, faith -- ful serv -- ant, In His word we see, On our side for -- ev -- er Will this Sav -- ior be."
+
+[lyrics.chorus]
+text = "Who will fol -- low Je -- sus? Who will make re -- ply, “I am on the Lord’s side, Mas -- ter, here am I”? Who will fol -- low Je -- sus? Who will make re -- ply, “I am on the Lord’s side, Mas -- ter, here am I”?"
