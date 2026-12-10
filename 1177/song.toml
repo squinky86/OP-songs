@@ -1,0 +1,60 @@
+title = "Thou, My Lord, Art All to Me"
+copyrights = [
+  "Lyrics: Anonymous paraphrase of Psalm 73:25–26, 1921 (public domain)",
+  "Music: E. L. Jorgenson, 1921 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "F"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 80
+verse_count = 1
+phrase_breaks = ["8:48"]
+optional_phrase_breaks = ["4:48", "12:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+c''2 a'4 | a'2 g'4 | g'2 f'4 | a'2. |
+c''2 a'4 | a'2 g'4 | g'2 f'4 | a'2. |
+c''2 a'4 | a'2 g'4 | g'2 f'4 | f'2 d'4 |
+c'2 f'4 | a'2 g'4 | f'2.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+f'2 f'4 | f'2 e'4 | e'2 c'4 | f'2. |
+f'2 f'4 | f'2 e'4 | e'2 d'4 | e'2. |
+f'2 f'4 | f'2 e'4 | e'2 d'4 | d'2 bes4 |
+a2 c'4 | f'2 e'4 | c'2.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+a2 c'4 | c'2 bes4 | bes2 a4 | c'2. |
+a2 c'4 | c'2 bes4 | bes2 a4 | cis'2. |
+a2 c'4 | c'2 bes4 | bes2 a4 | bes2 f4 |
+f2 a4 | c'2 bes4 | a2.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+f2 f4 | f2 c4 | c2 f4 | f2. |
+a2 f4 | f2 c4 | cis2 d4 | a,2. |
+f2 f4 | f2 c4 | cis2 d4 | bes,2 bes,4 |
+c2 c4 | c2 c4 | <f f,>2.
+"""
+
+[lyrics.1]
+text = "Thou, my Lord, art all to me: Life and Light and Vic -- to -- ry; “Whom on earth have I be -- side Thee? Whom in heav’n but Thee?”"
