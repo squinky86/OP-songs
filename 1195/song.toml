@@ -1,0 +1,79 @@
+title = "Forth to the Harvest Field"
+copyrights = [
+  "Lyrics and Music: Austin Taylor, 1919 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Bb"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 3
+phrase_breaks = ["2:64", "4:64", "6:64", "8:64", "12:64"]
+optional_phrase_breaks = ["10:64", "14:64"]
+non_breaking_phrase_breaks = ["9:48", "10:8", "11:48", "12:40"]
+optional_break_threshold_ticks = 129
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+f'4 f'8 g'8 f'4 bes'8 c''8 | d''4 d''4 c''8 bes'4. | bes'4 g'8 a'8 bes'4 c''8 c''8 | bes'4 g'4 f'2
+| f'4 f'8 g'8 f'4 bes'8 c''8 | d''4 d''4 c''8 bes'4. | f'4 bes'8 c''8 d''4 bes'8 d''8 | c''8 c''4. bes'2
+| d''2.@c bes'8 c''8 | d''2. r4 | d''2. bes'8 bes'8 | d''8 d''4. c''4 r4
+| d''4 d''8 ees''8 d''4 bes'4 | g'16 bes'8. bes'8 bes'8 g'8 f'4. | f'4 bes'8 c''8 d''4 bes'8 d''8 | c''8 c''4. bes'2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+d'4 d'8 ees'8 d'4 d'8 ees'8 | f'4 f'4 ees'8 d'4. | ees'8[ g'8] ees'8 f'8 g'4 g'8 g'8 | g'4 ees'4 d'2 |
+d'4 d'8 ees'8 d'4 d'8 ees'8 | f'4 f'4 ees'8 d'4. | d'4 f'8 g'8 f'4 d'8 f'8 | f'8 ees'4. d'2 |
+f'4@c f'4 f'4 d'8 ees'8 | f'8 f'8 f'8 f'8 f'4 r4 | g'4 g'4 g'4 d'8 d'8 | e'8 e'4. f'4 r4 |
+f'4 f'8 g'8 f'4 f'4 | ees'16 g'8. g'8 g'8 ees'8 d'4. | d'4 f'8 g'8 f'4 d'8 f'8 | f'8 ees'4. d'2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+bes4 bes8 bes8 bes4 f8 f8 | bes4 bes4 f8 f4. | g8[ bes8] bes8 bes8 bes4 bes8 bes8 | bes4 bes4 bes2 |
+bes4 bes8 bes8 bes4 f8 f8 | bes4 bes4 f8 f4. | bes4 bes8 bes8 bes4 f8 bes8 | a8 a4. bes2 |
+bes4@c bes4 bes4 bes8 bes8 | bes8 bes8 bes8 bes8 bes4 r4 | bes4 bes4 bes4 bes8 bes8 | bes8 g4. a4 r4 |
+bes4 bes8 bes8 bes4 bes4 | bes16 bes8. bes8 bes8 bes8 bes4. | bes4 bes8 bes8 bes4 f8 bes8 | a8 a4. bes2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+bes,4 bes,8 bes,8 bes,4 bes,8 bes,8 | bes,4 bes,4 bes,8 bes,4. | ees4 ees8 ees8 ees4 ees8 ees8 | ees4 ees4 bes,2
+| bes,4 bes,8 bes,8 bes,4 bes,8 bes,8 | bes,4 bes,4 bes,8 bes,4. | bes,4 d8 ees8 f4 f8 f8 | f8 f4. <bes, f>2
+| bes4@c bes4 bes4 bes8 bes8 | bes8 f8 d8 f8 bes,4 r4 | g4 g4 g4 g8 g8 | c8 c4. f8 f8 a8 f8
+| bes4 bes8 bes8 bes4 d4 | ees16 ees8. ees8 ees8 bes,8 bes,4. | bes,4 d8 ees8 f4 f8 f8 | f8 f4. <bes, f>2
+"""
+
+[lyrics.1]
+text = "Forth to the field, lo, the grain is read -- y, Ripe for the sheaf when the reap -- ers come; Forth to the field in the ear -- ly morn -- ing, Gath -- er the sheaves for the Har -- vest Home."
+
+[lyrics.2]
+text = "Rich -- ly the Lord will re -- ward His reap -- ers, Stars in their crown will out -- shine the sun; Men, faith -- ful men, for the work is need -- ed, Haste to the field till the work is done."
+
+[lyrics.3]
+text = "O -- ver the field hear the reap -- ers sing -- ing, Toil -- ing in love thru the morn -- ing fair; When eve has come they will come re -- joic -- ing, Bring -- ing the sheaves they have gath -- ered there."
+
+[lyrics.chorus]
+text = "Forth to the field, Forth to the harv -- est field; Ripe is the grain and read -- y for the gar -- ner, Forth to the field, to the harv -- est field."
+
+[parts.Alto.lyrics.chorus]
+text = "Forth, go forth, to the field, the harv -- est field, Forth, go forth, to the harv -- est field; Ripe is the grain and read -- y for the gar -- ner, Forth to the field, to the harv -- est field."
+
+[parts.Tenor.lyrics.chorus]
+text = "Forth, go forth, to the field, the harv -- est field, Forth, go forth, to the harv -- est field; Ripe is the grain and read -- y for the gar -- ner, Forth to the field, to the harv -- est field."
+
+[parts.Bass.lyrics.chorus]
+text = "Forth, go forth, to the field, the harv -- est field, Forth, go forth, to the harv -- est field; there wait -- ing Ripe is the grain and read -- y for the gar -- ner, Forth to the field, to the harv -- est field."
