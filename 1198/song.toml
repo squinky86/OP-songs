@@ -1,0 +1,81 @@
+title = "I’ll Be There"
+copyrights = [
+  "Lyrics: Tice Elkins, 1919 (public domain)",
+  "Music: Tillit S. Teddlie, 1919 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "C"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 3
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "13:48", "15:48"]
+optional_phrase_breaks = ["12:48", "16:48"]
+non_breaking_phrase_breaks = ["17:16"]
+commentary = "<p>This song may contain an archaic meaning of the word \"mansion\" or reflect a misunderstanding of its translation. See <a href=\"/blog/20261022-mansions-and-dwellings\">From Mansions to Dwellings</a>.</p>"
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. e'8 f'8 | g'4 a'8 a'8 g'4 e'8 f'8 | g'4 a'8 a'8 g'4 b'8 c''8 | d''4 d''8 d''8 d''4 c''8 d''8 |
+e''2. e'8 f'8 | g'4 a'8 a'8 g'4 e'8 f'8 | g'4 a'8 a'8 g'4 c''8 d''8 | e''4 c''8 a'8 g'4 b'8 b'8 |
+c''2. c'8.@c e'16 | g'2. e'8. g'16 | c''2. b'8 c''8 | d''8 d''8 d''8 d''8 d''8 g'8 a'8 b'8 |
+c''8 c''8 c''8 c''8 c''4 e''8. d''16 | c''2. a'8. c''16 | g'2. c''8 d''8 | e''8 e''8 c''8 a'8 g'16 e''8. d''8. d''16 |
+c''2~ c''4 s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. c'8 d'8 | e'4 f'8 f'8 e'4 c'8 d'8 | e'4 f'8 f'8 e'4 f'8 e'8 | g'4 g'8 g'8 g'4 g'8 g'8 |
+g'2. c'8 d'8 | e'4 f'8 f'8 e'4 c'8 d'8 | e'4 f'8 f'8 e'4 g'8 g'8 | g'4 a'8 f'8 e'4 f'8 f'8 |
+e'2. r4@c | r4 e'8 e'8 e'4 r4 | r4 e'8 e'8 e'4 f'8 e'8 | g'8 g'8 g'8 g'8 g'8 f'8 f'8 f'8 |
+e'8 e'8 f'8 f'8 e'4 r4 | r4 e'8 e'8 e'4 r4 | r4 e'8 e'8 e'4 g'8 g'8 | g'8 g'8 g'8 f'8 e'16 g'8. f'8. f'16 |
+e'4 e'8 e'8 e'4 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. g8 g8 | c'4 c'8 c'8 c'4 g8 g8 | c'4 c'8 c'8 c'4 g8 g8 | b4 b8 b8 b4 c'8 b8 |
+c'2. g8 g8 | c'4 c'8 c'8 c'4 g8 g8 | c'4 c'8 c'8 c'4 c'8 b8 | c'4 c'8 c'8 c'4 g8 g8 |
+g2. r4@c | r4 c'8 c'8 c'4 r4 | r4 g8 g8 g4 g8 c'8 | b8 b8 b8 b8 b8 b8 d'8 d'8 |
+c'8 g8 a8 a8 g4 r4 | r4 g8 g8 g4 r4 | r4 c'8 c'8 c'4 c'8 b8 | c'8 c'8 c'8 c'8 c'16 c'8. b8. b16 |
+c'4 a8 a8 g4 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. c8 c8 | c4 c8 c8 c4 c8 c8 | c4 f8 f8 c4 d8 c8 | g4 g8 g8 g8[ f8] e8 g8 |
+c'2. c8 c8 | c4 c8 c8 c4 c8 c8 | c4 f8 f8 c4 e8 g8 | c'4 e8 f8 g4 g8 g8 |
+c2. r4@c | r4 c8 c8 c4 r4 | r4 c8 c8 c4 g8 g8 | g8 g8 d8 d8 g8 g8 g8 g8 |
+c8 c8 c8 c8 c4 r4 | r4 c8 c8 c4 r4 | r4 c8 c8 c4 e8 g8 | c'8 c'8 e8 f8 g16 g8. g8. g16 |
+c2~ c4 s4
+"""
+
+[lyrics.1]
+text = "There’s a man -- sion of rest for the good and the blest, Christ our Sav -- iour has gone to pre -- pare; I’m an heir to His grace, and His love I em -- brace; When He calls for His own I’ll be there."
+
+[lyrics.2]
+text = "Je -- sus bore all the shame, but He died not in vain, For His love lift -- ed me from de -- spair; To a bright liv -- ing way, grow -- ing bright -- er each day, And I sing of the home o -- ver there."
+
+[lyrics.3]
+text = "Ma -- ny loved ones have gone to that bright, hap -- py home, And their glad songs of praise I would share; When my soul flies a -- way from this tem -- ple of clay May we meet in that home o -- ver there."
+
+[lyrics.chorus]
+text = "I’ll be there, I’ll be there, With the great and might -- y num -- ber Who shall meet Him in the air; I’ll be there, I’ll be there, With the saved of God for -- ev -- er, I’ll be there."
+
+[parts.Alto.lyrics.chorus]
+text = "I’ll be there, I’ll be there, With the great and might -- y num -- ber Who shall meet Him in the air; I’ll be there, I’ll be there, With the saved of God for -- ev -- er, I’ll be there. I’ll be there."
+
+[parts.Tenor.lyrics.chorus]
+text = "I’ll be there, I’ll be there, With the great and might -- y num -- ber Who shall meet Him in the air; I’ll be there, I’ll be there, With the saved of God for -- ev -- er, I’ll be there. I’ll be there."
