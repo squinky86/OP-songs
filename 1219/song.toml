@@ -1,0 +1,82 @@
+title = "Jesus Is All In All"
+copyrights = [
+  "Lyrics and Music: Austin Taylor, 1919 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "A"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["4:48", "8:48", "12:48"]
+optional_phrase_breaks = ["2:48", "6:48", "10:48", "14:48"]
+non_breaking_phrase_breaks = ["12:16", "16:16"]
+commentary = "<p>This song may contain an archaic meaning of the word \"mansion\" or reflect a misunderstanding of its translation. See <a href=\"/blog/20261022-mansions-and-dwellings\">From Mansions to Dwellings</a>.</p>"
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+e'8 fis'8 e'8 cis'8 e'8 a'8 | cis''4. a'4. | fis'8 gis'8 a'8 b'8 a'8 fis'8 | e'2. |
+e'8 fis'8 e'8 cis'8 e'8 a'8 | cis''4. a'4. | b'8 cis''8 b'8 fis'8-( gis'8-) a'8 | b'4.( d''4.!) |
+cis''4.@c a'4. | fis'4. e'4. | cis''8 b'8 a'8 e'4 fis'8 | gis'2. |
+d''4. b'4. | e''4. cis''4 a'8 | e'4 a'16[ b'16] cis''4! b'8! | a'2.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+cis'8 d'8 cis'8 a8 cis'8 cis'8 | e'4. cis'4. | d'8 e'8 fis'8 fis'8 fis'8 d'8 | cis'2. |
+cis'8 d'8 cis'8 a8 cis'8 cis'8 | e'4. e'4. | d'8 d'8 d'8 d'8-( d'8-) d'8 | e'4.( gis'4.!) |
+e'4.@c cis'4. | d'4. cis'4. | e'8 d'8 cis'8 cis'4 cis'8 | d'4 d'8 e'4. |
+b'4. gis'4. | a'4. e'4 e'8 | cis'4 e'16[ fis'16] e'8[ a'8!] e'8! | e'4 fis'8 e'4.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+a8 a8 a8 e8 e8 e8 | a4. a4. | a8 a8 a8 d'8 d'8 a8 | a2. |
+a8 a8 a8 e8 e8 e8 | a4. a4. | fis8 gis8 fis8 a8-( gis8-) fis8 | gis4.( b4.!) |
+a4.@c e4. | a4. a4. | a8 a8 e8 a4 e8 | e4 gis8 b4. |
+e'4. e'4. | a4. a4 cis'8 | a4 a8 a8[ e'8!] d'8! | cis'4 d'8 cis'4.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+a,8 a,8 a,8 a,8 a,8 a,8 | a,4. a,4. | d8 d8 d8 d8 d8 d8 | a,2. |
+a,8 a,8 a,8 a,8 a,8 a,8 | a,4. cis4. | b,8 b,8 b,8 b,8-( b,8-) b,8 | e4.~ e4.! |
+a,4.@c a,4. | a,4. a,4. | a,8 a,8 a,8 a,4 ais,8 | b,4 b,8 e4. |
+e4. e4. | cis4. a,4 a,8 | a,4 cis16[ d16] e4! e,8! | a,2.
+"""
+
+[lyrics.1]
+text = "I have a pre -- cious Re -- deem -- er, Je -- sus, who died on the tree; All the day long I am sing -- ing— Prais -- ing His love _ for me."
+
+[lyrics.2]
+text = "Je -- sus is reign -- ing in glo -- ry, An -- gels at -- tend -- ing Him there; He is pre -- par -- ing a man -- sion— Man -- sion for me _ so fair."
+
+[lyrics.3]
+text = "When I am called to cross o -- ver, O -- ver the dark roll -- ing sea, Je -- sus has prom -- ised to lead me— Won -- der -- ful love _ for me!"
+
+[lyrics.4]
+text = "Why should I ev -- er grow wea -- ry, Fal -- ter and wan -- der in sin, When I’ve a Sav -- iour to help me O -- ver my con -- flict to win?"
+
+[lyrics.chorus]
+text = "Je -- sus! Je -- sus! Je -- sus, my song shall be! Je -- sus! Je -- sus! Is all in all to me!"
+
+[parts.Alto.lyrics.chorus]
+text = "Je -- sus! Je -- sus! Je -- sus, my song shall be! shall be! Je -- sus! Je -- sus! Is all in all to me! to me!"
+
+[parts.Tenor.lyrics.chorus]
+text = "Je -- sus! Je -- sus! Je -- sus, my song shall be! shall be! Je -- sus! Je -- sus! Is all in all to me! to me!"
+
+[parts.Bass.lyrics.chorus]
+text = "Je -- sus! Je -- sus! Je -- sus, my song shall be! shall be! Je -- sus! Je -- sus! Is all in all to me!"
