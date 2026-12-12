@@ -1,0 +1,69 @@
+title = "Draw Me Higher"
+copyrights = [
+  "Lyrics: Tillit S. Teddlie, 1919 (public domain)",
+  "Music: Haskell Keasler Meacham, 1919 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "B"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 88
+verse_count = 3
+phrase_breaks = ["4:64", "8:64", "12:64"]
+optional_phrase_breaks = ["2:64", "6:64", "10:64", "14:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+fis'4. e'8 dis'8. e'16 fis'8 b'8 | dis''2 b'2 | gis'4. gis'8 cis''8. b'16 ais'8 gis'8 | fis'2. r4 |
+fis'4. e'8 dis'8. e'16 fis'8 b'8 | dis''2 b'4. r8 | cis''4. b'8 dis''8. cis''16 b'8 ais'8 | b'2. r4 |
+b'4.@c b'8 cis''8. b'16 ais'8 gis'8 | fis'2 b'2 | gis'4. gis'8 cis''8. b'16 ais'8 gis'8 | fis'2. r4 |
+fis'4. e'8 dis'8. e'16 fis'8 b'8 | dis''2 b'4. r8 | cis''4. b'8 dis''8. cis''16 b'8 ais'8 | b'2. r4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+dis'4. cis'8 b8. cis'16 dis'8 dis'8 | fis'2 dis'4.( fis'8) | e'4. dis'8 e'8. fis'16 eis'8 e'8 | fis'2( e'4) r4 |
+dis'4. cis'8 b8. cis'16 dis'8 dis'8 | fis'2 dis'4. r8 | e'4. dis'8 fis'8. e'16 dis'8 cis'8 | dis'2. r4 |
+dis'4.@c fis'8 e'8. dis'16 e'8 e'8 | dis'2 dis'4.( fis'8) | e'4. dis'8 e'8. fis'16 eis'8 e'8 | fis'2( e'4) r4 |
+dis'4. cis'8 b8. cis'16 dis'8 dis'8 | fis'2 dis'4. r8 | e'4. dis'8 fis'8. e'16 dis'8 cis'8 | dis'2. r4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+b4. b8 fis8. fis16 b8 fis8 | b2 b2 | b4. b8 ais8. b16 cis'8 b8 | ais2. r4 |
+b4. b8 fis8. fis16 b8 fis8 | b2 b4. r8 | ais4. b8 b8. ais16 b8 fis8 | fis2. r4 |
+fis4.@c b8 ais8. b16 cis'8 ais8 | b2 b2 | b4. b8 ais8. b16 cis'8 b8 | ais2. r4 |
+b4. b8 fis8. fis16 b8 fis8 | b2 b4. r8 | ais4. b8 b8. ais16 b8 fis8 | fis2. r4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+b,4. b,8 b,8. b,16 b,8 b,8 | b,2 b,4.( dis8) | e4. eis8 fis8. dis16 cis8 cis8 | fis2. r4 |
+b,4. b,8 b,8. b,16 b,8 b,8 | b,2 gis4. r8 | fis4. gis8 fis8. fis16 fis8 fis8 | b,2. r4 |
+b,4.@c dis8 fis8. fis16 fis8 fis8 | b,2 b,4.( dis8) | e4. eis8 fis8. dis16 cis8 cis8 | fis2. r4 |
+b,4. b,8 b,8. b,16 b,8 b,8 | b,2 gis4. r8 | fis4. gis8 fis8. fis16 fis8 fis8 | b,2. r4
+"""
+
+[lyrics.1]
+text = "Draw me high -- er, bless -- ed Je -- sus, By Thy great and ten -- der love, Till my soul shall feel the rap -- ture And the glo -- ry from a -- bove."
+
+[lyrics.2]
+text = "Lift me high -- er, bless -- ed Je -- sus, Leave me not in sin to stay; Let me view the bliss of heav -- en, As I pass the home -- ward way."
+
+[lyrics.3]
+text = "Grant to draw me by Thy Spir -- it, Then up -- hold me by Thy grace; Till I pass with -- in the por -- tals, There to see Thee face to face."
+
+[lyrics.chorus]
+text = "Draw me high -- er, bless -- ed Je -- sus! Grant that all my life shall be Full of love and hid com -- plete -- ly In the One who died for me."
