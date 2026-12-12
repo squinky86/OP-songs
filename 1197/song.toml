@@ -1,0 +1,91 @@
+title = "Some Day We’re Going Home"
+copyrights = [
+  "Lyrics: Alfred Barratt, 1919 (public domain)",
+  "Music: James M. Black, 1919 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 88
+verse_count = 3
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "13:48"]
+optional_phrase_breaks = ["14:48", "15:48"]
+optional_break_threshold_ticks = 145
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'8. ees'16 | aes'8. aes'16 aes'8. bes'16 c''8. c''16 c''8. bes'16 | aes'8. bes'16 aes'8. f'16 ees'4 aes'8.[ c''16]
+| ees''4 c''4 aes'4 c''4 | bes'2. ees'8. ees'16
+| aes'8. aes'16 aes'8. bes'16 c''8. c''16 c''8. bes'16 | aes'8. bes'16 aes'8. f'16 ees'4 aes'8.[ c''16]
+| ees''4 c''4 aes'4 bes'4 | aes'2. ees'8.@c ees'16
+| c''2. c''8. des''16 | ees''2. c''8.[ bes'16] | aes'4 aes'4 bes'4 c''4 | bes'2. ees'8. ees'16
+| c''8. c''16 c''8. b'16 c''4 c''8. bes'16 | aes'8. bes'16 aes'8. f'16 ees'4 aes'8.[ c''16]
+| ees''4 c''4 aes'4 bes'4 | aes'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. c'8. c'16 | c'8. c'16 c'8. des'16 ees'8. ees'16 ees'8. ees'16 | f'8. f'16 f'8. des'16 c'4 ees'4
+| ees'4 ees'4 ees'4 ees'4 | ees'2. ees'8. des'16
+| c'8. c'16 c'8. des'16 ees'8. ees'16 ees'8. ees'16 | f'8. f'16 f'8. des'16 ees'4 ees'4
+| ees'4 ees'4 ees'4 ees'4 | ees'2. c'8.@c c'16
+| c'8. ees'16 aes'8. f'16 ees'4 ees'8. ees'16 | aes'8. aes'16 aes'8. aes'16 aes'4 ees'8.[ des'16] | c'4 c'4 d'4 d'4 | ees'2. ees'8. des'16
+| ees'8. ees'16 ees'8. d'16 ees'4 ees'8. ees'16 | f'8. f'16 f'8. des'16 c'4 ees'4
+| ees'4 ees'4 ees'4 ees'4 | ees'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes8. aes16 | ees8. ees16 ees8. ees16 aes8. aes16 aes8. aes16 | des'8. des'16 des'8. aes16 aes4 aes4
+| c'4 aes4 aes4 aes4 | g2. aes8. g16
+| ees8. ees16 ees8. ees16 aes8. aes16 aes8. aes16 | des'8. des'16 des'8. aes16 aes4 aes4
+| c'4 aes4 c'4 des'4 | c'2. aes8.@c aes16
+| aes8. aes16 c'8. c'16 aes4 aes8. bes16 | c'8. c'16 c'8. c'16 c'4 aes8.[ g16] | aes4 aes4 f4 aes4 | g2. aes8. g16
+| aes8. aes16 aes8. aes16 aes4 aes8. aes16 | des'8. des'16 des'8. aes16 aes4 aes4
+| c'4 aes4 c'4 des'4 | c'2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes,8. aes,16 | aes,8. aes,16 aes,8. aes,16 aes,8. aes,16 aes,8. c16 | des8. des16 des8. des16 aes,4 c8.[ ees16] |
+aes4 aes4 c4 aes,4 | ees2~ ees8.[ des16] c8. bes,16 |
+aes,8. aes,16 aes,8. aes,16 aes,8. aes,16 aes,8. c16 | des8. des16 des8. des16 aes,4 c4 |
+ees4 ees4 ees4 ees4 | aes,2. aes,8.@c aes,16 |
+aes,8. aes,16 aes,8. aes,16 aes,4 aes,8. aes,16 | aes8. aes16 aes8. aes16 aes4 ees4 | f4 f4 bes,4 bes,4 | ees2~ ees8.[ des16] c8. bes,16 |
+aes,8. aes,16 aes,8. aes,16 aes,4 aes,8. c16 | des8. des16 des8. des16 aes,4 c4 |
+ees4 ees4 ees4 ees4 | aes,2. s4
+"""
+
+[lyrics.1]
+text = "We are trav -- ’ling on life’s jour -- ney, o -- ver -- shad -- owed by His pow’r, @s1 Then what mat -- ters joy or sor -- row, or how dark the clouds may lower, @s2"
+
+[lyrics.2]
+text = "We are ev -- er in His keep -- ing, in His love we will con -- fide, @s1 From all dan -- ger we are shield -- ed, He is al -- ways by our side, @s2"
+
+[lyrics.3]
+text = "Tho’ the en -- e -- my as -- sails us, and our hearts are sore op -- prest, @s1 Je -- sus is our lov -- ing ref -- uge, in His might -- y pow’r we rest, @s2"
+
+[lyrics.chorus]
+text = "We are go -- ing, go -- ing home, we are go -- ing, go -- ing home, Some day we’re go -- ing home; We will glad -- ly la -- bor on Till the crown of life is won, Some day we’re go -- ing home."
+
+[parts.Soprano.lyrics.chorus]
+text = "Go -- ing home, go -- ing home, Some day we’re go -- ing home; We will glad -- ly la -- bor on Till the crown of life is won, Some day we’re go -- ing home."
+
+[lyrics.s1]
+text = "Some day we’re go -- ing home;"
+
+[lyrics.s2]
+text = "Some day we’re go -- ing home."
