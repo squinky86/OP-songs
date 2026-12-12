@@ -1,0 +1,108 @@
+title = "Beautiful Home Somewhere"
+copyrights = [
+  "Lyrics and Music: John B. Vaughan, 1909 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "E"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 96
+verse_count = 3
+phrase_breaks = ["4:48", "8:48", "10:48", "12:40", "14:48", "18:48", "22:40"]
+optional_phrase_breaks = ["2:48", "6:48", "16:48", "20:48"]
+non_breaking_phrase_breaks = ["24:16"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+b'8. cis''16 b'8 gis'4 a'8 | b'4. gis'4 r8 | b'8. cis''16 b'8 gis'8 a'8 b'8 | a'4.~ a'4 r8
+| a'8. gis'16 a'8 fis'8 gis'8 a'8 | cis''4. b'4 r8 | b'8. cis''16 b'8 a'4 b'8 | gis'4.~ gis'4 r8
+| b'8. cis''16 b'8 gis'4 a'8 | b'4. gis'4 r8 | b'8. ais'16 b'8 dis''8 d''8 cis''8
+| e''8 dis''8 cis''8 b'4 e''8 | b'8. a'16 gis'8 a'4 b'8 | gis'4.~ gis'4 r8
+| b'4.@c gis'4 a'8 | b'4. gis'4 r8 | b'8. a'16 gis'8 a'4 b'8 | gis'4.~ gis'4 r8
+| e''4.~ e''4.~ | e''4.~ e''4 r8 | b'8 gis'8 cis''8 b'8 gis'8 cis''8 | b'4.~ b'4 e''8
+| b'8 cis''8 gis'8 fis'8 e'8 fis'8 | e'4.~ e'4 r8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+gis'8. a'16 gis'8 e'4 fis'8 | gis'4. e'4 r8 | gis'8. a'16 gis'8 e'8 fis'8 gis'8 | fis'4.~ fis'4 r8
+| fis'8. eis'16 fis'8 dis'8 e'8 fis'8 | a'4. gis'4 r8 | gis'8. a'16 gis'8 fis'4 gis'8 | e'4.~ e'4 r8
+| gis'8. a'16 gis'8 e'4 fis'8 | gis'4. e'4 r8 | gis'8. f'16 gis'8 b'8 b'8 a'8
+| cis''8 b'8 a'8 gis'4 gis'8 | gis'8. fis'16 e'8 fis'4 gis'8 | e'4.~ e'4 r8
+| gis'4.@c e'4 fis'8 | gis'8 gis'8 gis'8 e'4 r8 | gis'8. fis'16 e'8 fis'4 gis'8 | e'8 e'8 e'8 e'4 r8
+| gis'8 a'8 gis'8 gis'8 a'8 gis'8 | gis'8 a'8 gis'8 gis'4 r8 | r2. | gis'8 gis'8 gis'8 gis'4 gis'8
+| gis'8 a'8 e'8 dis'8 e'8 b8 | b4 cis'8 b4 r8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4. | s4. s4. | s4. s4. | s4. s4.
+| s4. s4. | s4. s4. | s4. s4. | s4. s4.
+| s4. s4. | s4. s4. | s4. s4.
+| s4. s4. | s4. s4. | s4. s4.
+| e'4.@c b4 b8 | e'8 e'8 e'8 b4 r8 | b8. b16 b8 b4 b8 | b8 b8 b8 b4 r8
+| e'8 cis'8 b8 e'8 cis'8 b8 | e'8 cis'8 b8 b4 r8 | r2. | e'8 e'8 e'8 e'4 b8
+| e'8 e'8 b8 a8 gis8 a8 | gis4 a8 gis4 r8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4. | s4. s4. | s4. s4. | s4. s4.
+| s4. s4. | s4. s4. | s4. s4. | s4. s4.
+| s4. s4. | s4. s4. | s4. s4.
+| s4. s4. | s4. s4. | s4. s4.
+| e4.@c e4 e8 | e8 e8 e8 e4 r8 | b,8. b,16 b,8 b,4 b,8 | e8 e8 e8 e4 r8
+| e8 e8 e8 e8 e8 e8 | e8 e8 e8 e4 r8 | r2. | e8 e8 e8 e4 e8
+| e8 e8 e8 b,8 b,8 b,8 | e4.~ e4 r8
+"""
+
+[lyrics.1]
+text = "Oft -- en I’ve heard of heav -- en, won -- der -- ful coun -- try some -- where, Beau -- ti -- ful sto -- ry of glo -- ry, land of de -- light so fair; E -- den sweet home up yon -- der, Je -- sus has gone to pre -- pare us a home, Sweet home, I shall soon be there."
+
+[parts.Tenor.lyrics.1]
+text = ""
+
+[parts.Bass.lyrics.1]
+text = ""
+
+[lyrics.2]
+text = "Oft -- en we sing the sto -- ry, beau -- ti -- ful sto -- ry so sweet, Oft -- en we hear of its glo -- ry,— where the re -- deem’d ones meet, Wait -- ing till Je -- sus calls me, then I shall rest with the good and the blest, My glo -- ry will be com -- plete."
+
+[parts.Tenor.lyrics.2]
+text = ""
+
+[parts.Bass.lyrics.2]
+text = ""
+
+[lyrics.3]
+text = "Oft -- en I dream of glo -- ry, vis -- ions so love -- ly and fair, I am so hap -- py in Je -- sus, long -- ing to be up there; Bless -- ed Re -- deem -- er’s com -- ing, then I shall go to that beau -- ti -- ful shore, For -- ev -- er at home some -- where."
+
+[parts.Tenor.lyrics.3]
+text = ""
+
+[parts.Bass.lyrics.3]
+text = ""
+
+[lyrics.chorus]
+text = "Home o -- ver yon -- der, Beau -- ti -- ful home some -- where, Oh, beau -- ti -- ful, beau -- ti -- ful home, Some day I shall reach my sweet home."
+
+[parts.Alto.lyrics.chorus]
+text = "Home o -- ver yon -- der some -- where, Won -- der -- ful home my beau -- ti -- ful home, Beau -- ti -- ful, won -- der -- ful, beau -- ti -- ful home, beau -- ti -- ful home, Some day I shall reach my sweet home. sweet home."
+
+[parts.Tenor.lyrics.chorus]
+text = "Home o -- ver yon -- der some -- where, Won -- der -- ful home my beau -- ti -- ful home, Beau -- ti -- ful, won -- der -- ful, beau -- ti -- ful home, beau -- ti -- ful home, Some day I shall reach my sweet home. sweet home."
+
+[parts.Bass.lyrics.chorus]
+text = "Home o -- ver yon -- der some -- where, Won -- der -- ful home my beau -- ti -- ful home, Beau -- ti -- ful, won -- der -- ful, beau -- ti -- ful home, beau -- ti -- ful home, Some day I shall reach my sweet home."
