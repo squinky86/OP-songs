@@ -1,0 +1,71 @@
+title = "Around the Throne of God"
+copyrights = [
+  "Lyrics: Anne H. Shepherd, 1835 (public domain)",
+  "Music: 'Children's Praises' by Henry E. Matthews, 1841 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 100
+verse_count = 5
+phrase_breaks = ["5:48", "9:32"]
+optional_phrase_breaks = ["3:48", "7:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. d'4 | g'4 g'4 fis'4 g'4 | a'4 a'4 g'4 a'4 | b'4 a'4 b'4 c''4 | d''2. d''4
+| e''4 d''4 c''4 b'4 | c''4 b'4 a'4 g'4 | a'4. g'8 fis'4 e'4 | d'4( e'4) fis'4@c d'4
+| g'2 g'4 r4 | a'2 a'4 r4 | b'4. c''8 d''4 c''4 | b'2 a'2 | g'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. d'4 | d'4 d'4 d'4 d'4 | fis'4 fis'4 d'4 fis'4 | g'4 a'4 g'4 g'4 | g'2. g'4
+| g'4 g'4 g'8[ fis'8] g'4 | a'4 d'4 e'8[ fis'8] g'4 | d'4. e'8 d'4 cis'4 | d'2 d'4@c d'4
+| d'2 d'4 r4 | fis'2 fis'4 r4 | g'4. g'8 g'4 a'4 | g'2 fis'2 | d'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. b4 | b4 b4 a4 b4 | c'4 c'4 b4 d'4 | d'4 d'4 d'4 d'4 | d'2. b4
+| c'4 d'4 d'4 d'4 | d'4 d'4 c'4 b4 | a4. b8 a4 g4 | fis4( g4) a4@c c'4
+| b2 b4 r4 | d'2 d'4 r4 | d'4. c'8 b4 e'4 | d'2 d'4( c'4) | b2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. g4 | g4 g4 g4 g4 | d4 d4 d4 d4 | g4 fis4 g4 a4 | b2. g4
+| c'4 b4 a4 g4 | fis4 g4 d4 e4 | fis4. g8 a4 a,4 | d2 d4@c d4
+| g,2 g4 r4 | d2 d4 r4 | g4. e8 b,4 c4 | d2 d2 | g,2. s4
+"""
+
+[lyrics.1]
+text = "A -- round the throne of God in heav’n Thou -- sands of chil -- dren stand, Chil -- dren whose sins are all for -- giv’n, A ho -- ly, hap -- py band,"
+
+[lyrics.2]
+text = "In flow -- ing robes of spot -- less white See ev -- ’ry one ar -- rayed; Dwell -- ing in ev -- er -- last -- ing light And joys that nev -- er fade,"
+
+[lyrics.3]
+text = "What brought them to that world a -- bove, That heav’n so bright and fair; Where all is peace, and joy, and love; How came those chil -- dren there?"
+
+[lyrics.4]
+text = "Be -- cause the Sav -- iour shed His blood To wash a -- way their sin; Bathed in that pure and pre -- cious flood, Be -- hold them white and clean,"
+
+[lyrics.5]
+text = "On earth they sought the Sav -- iour’s grace, On earth they loved His name; So now they see His bless -- ed face, And stand be -- fore the Lamb,"
+
+[lyrics.chorus]
+text = "Sing -- ing, “Glo -- ry, Glo -- ry, Glo -- ry be to God on high.”"
