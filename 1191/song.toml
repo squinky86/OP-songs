@@ -84,13 +84,10 @@ text = "A feast of per -- fect love is mine each day, Since Je -- sus leads me i
 text = "From sin’s de -- struc -- tive snares we here have rest, In this, the glo -- rious way of ho -- li -- ness; There hap -- py pil -- grims sing with all their might, @s1"
 
 [lyrics.chorus]
+text = "My soul is dwell -- ing in the light, the heav’n -- ly light, Where nev -- er com -- eth shades of night, the dread -- ed night, For Je -- sus drives all dark’ -- ning clouds a -- way— No won -- der that the way is bright! so bright!"
+
+[parts.Soprano.lyrics.chorus]
 text = "My soul is dwell -- ing in the light, Where nev -- er com -- eth shades of night, For Je -- sus drives all dark’ -- ning clouds a -- way— No won -- der that the way is bright!"
-
-[parts.Alto.lyrics.chorus]
-text = "My soul is dwell -- ing in the light, the heav’n -- ly light, Where nev -- er com -- eth shades of night, the dread -- ed night, For Je -- sus drives all dark’ -- ning clouds a -- way— No won -- der that the way is bright! so bright!"
-
-[parts.Tenor.lyrics.chorus]
-text = "My soul is dwell -- ing in the light, the heav’n -- ly light, Where nev -- er com -- eth shades of night, the dread -- ed night, For Je -- sus drives all dark’ -- ning clouds a -- way— No won -- der that the way is bright! so bright!"
 
 [parts.Bass.lyrics.chorus]
 text = "My soul is dwell -- ing in the light, the heav’n -- ly light, Where nev -- er com -- eth shades of night, the dread -- ed night, For Je -- sus drives all dark’ -- ning clouds a -- way— No won -- der that the way is bright!"

@@ -1,0 +1,89 @@
+title = "Shepherd of Israel"
+copyrights = [
+  "Lyrics: Adelaide A. Pollard, 1905 (public domain)",
+  "Music: George C. Stebbins, 1905 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Bb"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 113
+verse_count = 4
+phrase_breaks = ["4:48", "8:48", "12:48", "16:48", "24:48"]
+optional_phrase_breaks = ["20:48", "28:48"]
+optional_break_threshold_ticks = 193
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+f'4 d'4 bes'4 | a'4. g'8 a'4 | c''4 g'4 a'4 | g'2( f'4) |
+f'4 g'4 a'4 | bes'4.-( a'8-) bes'4 | d''4 g'4 c''4 | c''2( f'4) |
+f'4 d'4 bes'4 | a'4. g'8 a'4 | ees''4 g'4 a'4 | g'2( f'4) |
+bes'4 c''4 d''4 | g'4. a'8 bes'4 | c''4 f'4 c''4 | bes'2. |
+d''4@c d''4 d''4 | ees''4. a'8 a'4 | c''4 c''4 c''4 | bes'2. |
+bes'4 a'4 bes'4 | f'4. bes'8 d''4 | d''4 g'4 c''4 | c''2. |
+d''4 d''4 d''4 | ees''4. a'8 a'4 | c''4 c''4 d''4 | bes'2. |
+bes'4 a'4 bes'4 | f'4. bes'8 d''4 | d''4 f'4 c''4 | bes'2.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+d'4 bes4 d'4 | ees'4. ees'8 ees'4 | ees'4 ees'4 ees'4 | e'2( f'4) |
+f'4 ees'4 ees'4 | d'4.-( ees'8-) f'4 | e'4 e'4 e'4 | ees'2. |
+d'4 bes4 f'4 | ees'4. ees'8 ees'4 | ees'4 ees'4 ees'4 | e'2( f'4) |
+f'4 f'4 f'4 | ees'4. ees'8 ees'4 | ees'4 ees'4 ees'4 | d'2. |
+f'4@c g'4 bes'4 | a'4. f'8 f'4 | a'4 a'4 a'4 | g'2. |
+g'4 fis'4 g'4 | f'4. f'8 f'4 | e'4 e'4 e'4 | ees'2. |
+f'4 g'4 bes'4 | a'4. f'8 f'4 | a'4 a'4 a'4 | g'2. |
+g'4 g'4 g'4 | f'4. f'8 f'4 | f'4 d'4 ees'4 | d'2.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+bes4 f4 f4 | f4. f8 f4 | a4 bes4 c'4 | cis'2( d'4) |
+bes4 bes4 f4 | f4.-( f8-) bes4 | bes4 bes4 bes4 | a2. |
+bes4 f4 d'4 | c'4. bes8 c'4 | a4 bes4 c'4 | cis'2( d'4) |
+bes4 a4 bes4 | bes4. bes8 bes4 | a4 a4 a4 | bes2. |
+bes4@c d'4 d'4 | c'4. ees'8 ees'4 | ees'4 ees'4 ees'4 | d'2. |
+ees'4 c'4 bes4 | bes4. bes8 bes4 | bes4 bes4 bes4 | a2. |
+bes4 d'4 d'4 | c'4. ees'8 ees'4 | ees'4 ees'4 d'4 | d'2. |
+cis'4 cis'4 cis'4 | d'4. bes8 bes4 | bes4 bes4 a4 | bes2.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+bes,4 bes,4 bes,4 | c4. c8 c4 | f4 f4 f4 | bes,2. |
+d4 ees4 c4 | bes,4.-( c8-) d4 | g4 g4 g4 | f2( f,4) |
+bes,4 bes,4 bes,4 | f4. f8 f4 | f4 f4 f4 | bes,2. |
+d4 c4 bes,4 | ees4. f8 g4 | f4 f4 f4 | bes,2. |
+bes4@c bes4 bes4 | f4. f8 f4 | f4 f4 fis4 | g2. |
+ees4 ees4 ees4 | d4. d8 bes,4 | c4 c4 c4 | f2. |
+bes4 bes4 bes4 | f4. f8 f4 | f4 f4 fis4 | g2. |
+e4 e4 e4 | f4. d8 bes,4 | f4 f4 f4 | bes,2.
+"""
+
+[lyrics.1]
+text = "Shep -- herd of Is -- ra -- el, keep -- ing Thy sheep— Nev -- er for -- get -- ting in slum -- ber or sleep; Fold -- ing them gen -- tly when night com -- eth on, Go -- ing be -- fore them at break of the dawn!"
+
+[lyrics.2]
+text = "Shep -- herd of Is -- ra -- el, true to Thine own When the false hire -- _ -- ling ser -- vant hath flown; Lay -- ing Thy life down their par -- don to win, Shed -- ding Thy blood to re -- deem them from sin!"
+
+[lyrics.3]
+text = "Shep -- herd of Is -- ra -- el! strong is Thine arm, Shield -- ing Thy flock from each threat -- en -- ing harm; Gath’ -- ring the lambs as they fal -- ter and fall, Safe in Thy bo -- som en -- fold -- ing them all!"
+
+[lyrics.4]
+text = "Shep -- herd of Is -- ra -- el, soon to ap -- pear, Soon to de -- liv -- er Thy “lit -- tle flock” here! Just to be -- hold Thee their rich -- est re -- ward— Shep -- herd of Is -- ra -- el, Je -- sus, their Lord!"
+
+[lyrics.chorus]
+text = "Shep -- herd of Is -- ra -- el! Shep -- herd of love! Watch -- ing Thy flock from the glo -- ry a -- bove! Know -- ing how wea -- ry their wil -- der -- ness way; Pray -- ing for them— ev -- er liv -- ing to pray!"
