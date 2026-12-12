@@ -1,0 +1,77 @@
+title = "Peace Is Mine"
+copyrights = [
+  "Lyrics and Music: Austin Taylor, 1919 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 90
+verse_count = 3
+phrase_breaks = ["4:48", "8:48", "12:48"]
+optional_phrase_breaks = ["2:48", "6:48", "14:48"]
+non_breaking_phrase_breaks = ["12:16"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+b'8 a'8 g'8 d'8 e'8 fis'8 | g'4 a'8 b'4. | b'8 a'8 g'8 a'8 g'8 fis'8 | g'4.~ g'4. |
+b'8 a'8 g'8 d'8 e'8 fis'8 | g'4 a'8 b'4. | a'8 b'8 a'8 g'8 fis'8 e'8 | fis'4( g'8 a'4.) |
+b'8@c b'8 b'8 b'4. | d''8 d''8 d''8 d''4. | b'8 b'8 b'8 a'4 b'8 | a'4.~ a'4. |
+b'4. g'4. | g'8 a'8 b'8 c''4. | e'8 g'8 c''8 b'4 a'8 | g'4.~ g'4.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+splice_lyrics_into = "soprano"
+notes = """
+d'8 c'8 b8 b8 c'8 c'8 | b4 c'8 d'4. | d'8 c'8 b8 c'8 b8 c'8 | b4.~ b4. |
+d'8 c'8 b8 b8 c'8 c'8 | b4 c'8 d'4. | cis'8 cis'8 cis'8 cis'8 cis'8 cis'8 | d'4( g'8 fis'4.) |
+g'8@c g'8 g'8 g'4. | g'8 g'8 g'8 g'4. | g'8 fis'8 e'8 cis'4 cis'8 | d'4 e'8 fis'4. |
+d'4. d'4. | e'8 e'8 e'8 e'4. | c'8 e'8 g'8 g'4 d'8 | d'4.~ d'4.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+splice_lyrics_into = "soprano"
+notes = """
+g8 g8 g8 g8 g8 g8 | d4 d8 g4. | g8 fis8 g8 fis8 g8 a8 | g4.~ g4. |
+g8 g8 g8 g8 g8 g8 | d4 d8 g4. | g8 g8 g8 e8 a8 a8 | a4( b8 c'4.) |
+d'8@c d'8 d'8 d'4. | b8 b8 b8 b4. | g8 g8 g8 g4 e8 | fis4 g8 a4. |
+g4. g4. | g8 g8 gis8 a4. | g8 c'8 e'8 d'4 c'8 | b4.~ b4.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+g,8 g,8 g,8 g,8 g,8 g,8 | g,4 g,8 g,4. | d8 d8 d8 d8 d8 d8 | g,4.~ g,4. |
+g,8 g,8 g,8 g,8 g,8 g,8 | g,4 g,8 g,4. | a,8 a,8 a,8 a,8 a,8 a,8 | d4.~ d4. |
+g,8@c b,8 d8 g4. | g8 d8 b,8 g,4. | e8 e8 e8 a,4 a,8 | d4.~ d4. |
+g4. b,4. | c8 c8 b,8 a,4. | c8 c8 c8 d4 d8 | g,4.~ g,4.
+"""
+
+[lyrics.1]
+text = "Won -- der -- ful, won -- der -- ful peace is mine, Peace from the Fa -- ther a -- bove; Brought by the giv -- er of life di -- vine, Won -- der -- ful gift of God’s love!"
+
+[lyrics.2]
+text = "Cov -- ered with peace is my soul to -- day, Peace that the world can -- not give; Trust -- ing in Je -- sus, my hope, my stay, O what a glo -- ry to live!"
+
+[lyrics.3]
+text = "Beau -- ti -- ful mel -- o -- dies, songs of peace, Rise in the deep of my soul; Prais -- es for Je -- sus will nev -- er cease While end -- less a -- ges shall roll."
+
+[lyrics.chorus]
+text = "Won -- der -- ful peace, won -- der -- ful peace, won -- der -- ful peace di -- vine; Peace, peace, peace from a -- bove, Won -- der -- ful peace is mine."
+
+[parts.Alto.lyrics.chorus]
+text = "Won -- der -- ful peace, won -- der -- ful peace, won -- der -- ful peace di -- vine; di -- vine; Peace, peace, peace from a -- bove, Won -- der -- ful peace is mine."
+
+[parts.Tenor.lyrics.chorus]
+text = "Won -- der -- ful peace, won -- der -- ful peace, won -- der -- ful peace di -- vine; di -- vine; Peace, peace, peace from a -- bove, Won -- der -- ful peace is mine."
