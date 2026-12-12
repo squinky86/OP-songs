@@ -1,0 +1,76 @@
+title = "Prepare to Meet Thy God"
+copyrights = [
+  "Lyrics: Austin Taylor, 1911 (public domain)",
+  "Music: Charles H. Gabriel, 1911 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 88
+verse_count = 3
+phrase_breaks = ["5:40", "9:40", "13:40"]
+optional_phrase_breaks = ["3:40", "7:40", "11:40", "15:40"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 s8 d'8 | b'8. ais'16 b'4. g'8 | g'8. a'16 g'8 e'4 g'8 | d'8. g'16 b'4. d''8
+| d''8. b'16 a'4. d'8 | b'8. ais'16 b'4. g'8 | g'8. a'16 g'8 e'4 g'8 | d'8 g'16[ b'16] d''4.! b'8
+| a'8. a'16 g'4. b'8@c | d''8. d''16 d''4. d''8 | e''8. e''16 d''4. b'8 | d''8. d''16 d''4. b'8
+| b'8. g'16 b'8 a'4 b'8 | d''8. d''16 d''4. d''8 | e''8. e''16 d''4. b'8 | d''4.! b'8\\rit a'8. a'16
+| g'2\\spanend r8 s8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 s8 b8 | d'8. cis'16 d'4. d'8 | e'8. e'16 e'8 c'4 c'8 | b8. b16 d'4. d'8
+| g'8. d'16 d'4. d'8 | d'8. cis'16 d'4. f'8 | e'8. e'16 e'8 c'4 c'8 | b8 d'16[ g'16] g'4.! g'8
+| fis'8. d'16 d'4. d'8@c | g'8. g'16 g'4. g'8 | g'8. g'16 g'4. g'8 | g'8. fis'16 g'4. g'8
+| g'8. d'16 g'8 fis'4 g'8 | g'8. g'16 g'4. g'8 | g'8. g'16 g'4. g'8 | g'4.! g'8 fis'8. d'16
+| d'2 r8 s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 s8 g8 | g8. g16 g4. g8 | c'8. c'16 c'8 g4 g8 | g8. g16 g4. b8
+| b8. g16 fis4. fis8 | g8. g16 g4. g8 | c'8. c'16 c'8 g4 g8 | g8 b16[ d'16] b4.! d'8
+| c'8. c'16 b4. g8@c | b8. b16 b4. b8 | c'8. c'16 b4. d'8 | b8. c'16 d'4. d'8
+| d'8. b16 d'8 d'4 d'8 | b8. b16 b4. b8 | c'8. c'16 b4. d'8 | b4.! d'8 c'8. c'16
+| b2 r8 s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 s8 g,8 | g,8. g,16 g,4. b,8 | c8. c16 c8 c4 e8 | g8. g16 g4. g8
+| g8. g16 d4. d8 | g,8. g,16 g,4. g,8 | c8. c16 c8 c4 e8 | g8 g8 g4.! g8
+| d8. d16 g,4. g8@c | g8. g16 g4. g8 | g8. g16 g4. g8 | g8. a16 b4. g8
+| g8. g16 d8 d4 g8 | g8. g16 g4. g8 | c8. c16 g4. g8 | d4.! d8 d8. d16
+| g,2 r8 s8
+"""
+
+[lyrics.1]
+text = "We see the grass and flow -- ers fad -- ing, The ten -- der leaf -- lets blight and nod, We hear the mes -- sage o’er the mead -- ow, @s1"
+
+[lyrics.2]
+text = "The hoar -- y heads and fur -- rowed fa -- ces, The loved ones bur -- ied ’neath the sod, Re -- sound the sol -- emn words of warn -- ing, @s1"
+
+[lyrics.3]
+text = "We hear the ho -- ly Son en -- treat -- ing, We see the path that He hath trod, We hear Je -- ho -- vah’s lov -- ing warn -- ing, @s1"
+
+[lyrics.s1]
+text = "Pre -- pare, pre -- pare to meet thy God."
+
+[lyrics.chorus]
+text = "Pre -- pare, pre -- pare to meet thy God, For soon will come the judg -- ment morn -- ing; O turn a -- way from sin to -- day, Pre -- pare to meet thy God."

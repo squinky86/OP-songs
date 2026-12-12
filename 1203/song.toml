@@ -96,13 +96,10 @@ text = ""
 text = ""
 
 [lyrics.chorus]
+text = "Home o -- ver yon -- der some -- where, Won -- der -- ful home my beau -- ti -- ful home, Beau -- ti -- ful, won -- der -- ful, beau -- ti -- ful home, beau -- ti -- ful home, Some day I shall reach my sweet home. sweet home."
+
+[parts.Soprano.lyrics.chorus]
 text = "Home o -- ver yon -- der, Beau -- ti -- ful home some -- where, Oh, beau -- ti -- ful, beau -- ti -- ful home, Some day I shall reach my sweet home."
-
-[parts.Alto.lyrics.chorus]
-text = "Home o -- ver yon -- der some -- where, Won -- der -- ful home my beau -- ti -- ful home, Beau -- ti -- ful, won -- der -- ful, beau -- ti -- ful home, beau -- ti -- ful home, Some day I shall reach my sweet home. sweet home."
-
-[parts.Tenor.lyrics.chorus]
-text = "Home o -- ver yon -- der some -- where, Won -- der -- ful home my beau -- ti -- ful home, Beau -- ti -- ful, won -- der -- ful, beau -- ti -- ful home, beau -- ti -- ful home, Some day I shall reach my sweet home. sweet home."
 
 [parts.Bass.lyrics.chorus]
 text = "Home o -- ver yon -- der some -- where, Won -- der -- ful home my beau -- ti -- ful home, Beau -- ti -- ful, won -- der -- ful, beau -- ti -- ful home, beau -- ti -- ful home, Some day I shall reach my sweet home."
