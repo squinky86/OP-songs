@@ -1,0 +1,96 @@
+title = "I’m a Soldier of the Cross"
+copyrights = [
+  "Lyrics: F. L. Eiland, 1905 (public domain)",
+  "Music: J. B. Treat, 1905 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 100
+verse_count = 3
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "13:48", "15:48", "19:48"]
+optional_phrase_breaks = ["2:48", "6:48", "11:48", "17:48"]
+commentary = "<p>To battle go for Jesus,<br />\nA soldier, brave, to be;<br />\nGo, boldly, sin to conquer,<br />\nTill thou hast victory.</p>"
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. aes'8. bes'16 | c''8. c''16 c''8. bes'16 aes'4 aes'8. g'16 | f'8. g'16 aes'8. f'16 ees'4 ees'8. ees'16
+| aes'8. aes'16 bes'8. bes'16 c''8. c''16 d''8. d''16 | ees''2. ees''8. des''16
+| c''8. c''16 c''8. bes'16 aes'4 aes'8. g'16 | f'8. g'16 aes'8. f'16 ees'4 ees'8. ees'16
+| aes'8. aes'16 des''8. des''16 c''8. c''16 bes'8. bes'16 | aes'2. c''4@c
+| ees''2. ees''4 | c''2. c''4 | aes'2. des''4 | c''2. ees'8. ees'16
+| aes'8. aes'16 bes'8. bes'16 c''8. c''16 d''8. d''16 | ees''2. c''4
+| ees''2. ees''4 | c''2. c''4 | aes'2. des''4 | c''2. ees'8. ees'16
+| aes'8. aes'16 des''8. des''16 c''8. c''16 bes'8. bes'16 | aes'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. c'8. des'16 | ees'8. ees'16 ees'8. des'16 c'4 c'8. ees'16 | des'8. ees'16 f'8. des'16 c'4 c'8. c'16
+| ees'8. ees'16 ees'8. ees'16 aes'8. aes'16 aes'8. aes'16 | g'2. g'8. g'16
+| aes'8. ees'16 ees'8. des'16 c'4 c'8. ees'16 | des'8. ees'16 f'8. des'16 c'4 c'8. c'16
+| c'8. c'16 f'8. f'16 ees'8. ees'16 des'8. des'16 | c'2. ees'4@c
+| aes'2. aes'4 | ees'2. ges'4 | f'2. f'4 | ees'2. c'8. c'16
+| ees'8. ees'16 ees'8. ees'16 aes'8. aes'16 aes'8. aes'16 | g'2. ees'4
+| aes'2. aes'4 | ees'2. ges'4 | f'2. f'4 | ees'2. c'8. c'16
+| c'8. c'16 f'8. f'16 ees'8. ees'16 des'8. des'16 | c'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. ees8. ees16 | aes8. aes16 aes8. aes16 ees4 aes8. aes16 | aes8. aes16 aes8. aes16 aes4 aes8. aes16
+| c'8. c'16 bes8. bes16 aes8. aes16 bes8. bes16 | bes2. bes8. bes16
+| aes8. aes16 aes8. aes16 ees4 aes8. aes16 | aes8. aes16 aes8. aes16 aes4 aes8. aes16
+| aes8. aes16 aes8. aes16 aes8. aes16 g8. g16 | aes2. aes4@c
+| c'8. c'16 c'8. c'16 c'4 c'4 | aes8. aes16 aes8. aes16 aes4 aes4
+| aes8. aes16 des'8. des'16 des'4 aes4 | aes8. aes16 aes8. aes16 aes4 aes8. aes16
+| c'8. c'16 bes8. bes16 aes8. aes16 bes8. bes16 | bes2. aes4
+| c'8. c'16 c'8. c'16 c'4 c'4 | aes8. aes16 aes8. aes16 aes4 aes4
+| aes8. aes16 des'8. des'16 des'4 aes4 | aes8. aes16 aes8. aes16 aes4 aes8. aes16
+| aes8. aes16 aes8. aes16 aes8. aes16 g8. g16 | aes2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes,8. aes,16 | aes,8. aes,16 aes,8. aes,16 aes,4 aes,8. c16 | des8. des16 des8. f16 aes4 aes8. aes16
+| aes8. aes16 g8. g16 f8. f16 bes8. bes16 | ees2. ees8. ees16
+| aes,8. aes,16 aes,8. aes,16 aes,4 aes,8. c16 | des8. des16 des8. f16 aes4 aes8. aes16
+| f8. f16 des8. des16 ees8. ees16 ees8. ees16 | aes,2. aes4@c
+| aes8. aes16 aes8. aes16 aes4 aes,4 | aes,8. aes,16 aes,8. aes,16 aes,4 c4
+| des8. des16 des8. des16 des4 f4 | aes8. aes16 aes8. aes16 aes4 aes8. aes16
+| aes8. aes16 g8. g16 f8. f16 bes8. bes16 | ees2. aes4
+| aes8. aes16 aes8. aes16 aes4 aes,4 | aes,8. aes,16 aes,8. aes,16 aes,4 c4
+| des8. des16 des8. des16 des4 f4 | aes8. aes16 aes8. aes16 aes4 aes8. aes16
+| f8. f16 des8. des16 ees8. ees16 ees8. ees16 | aes,2. s4
+"""
+
+[lyrics.1]
+text = "It is now my soul’s de -- light, Since I’ve joined the glo -- rious fight, I’m a sol -- dier, I’m a sol -- dier of the cross,— I will work with all my might Guid -- ed by His ho -- ly light,— I’m a sol -- dier, I’m a sol -- dier of the cross."
+
+[lyrics.2]
+text = "I will turn the hearts of men, From the wick -- ed ways of sin,— In the ar -- my, in the ar -- my of the Lord! And each bat -- tle I be -- gin, I will pray, for strength to win, In the ar -- my, in the ar -- my of the Lord!"
+
+[lyrics.3]
+text = "Tho’ there may not ma -- ny be, Who shall turn, from sin, by me,— I’m a sol -- dier, I’m a sol -- dier of the cross, Yet, the bat -- tle, I will press, Thro’ my Sav -- ior’s right -- eous -- ness, I’m a sol -- dier, I’m a sol -- dier of the cross."
+
+[lyrics.chorus]
+text = "My soul’s de -- light is here, to fight, In the ar -- my, in the ar -- my of the Lord; I’ll hold the light, and press the fight, In the ar -- my, in the ar -- my of the Lord."
+
+[parts.Tenor.lyrics.chorus]
+text = "My hum -- ble soul’s de -- light, my hum -- ble soul’s de -- light, is here be -- low to fight, is here be -- low to fight, In the ar -- my, in the ar -- my of the Lord; I’ll hold the bless -- ed light, I’ll hold the bless -- ed light, and press the glo -- rious fight, and press the glo -- rious fight, In the ar -- my, in the ar -- my of the Lord."
+
+[parts.Bass.lyrics.chorus]
+text = "My hum -- ble soul’s de -- light, my hum -- ble soul’s de -- light, is here be -- low to fight, is here be -- low to fight, In the ar -- my, in the ar -- my of the Lord; I’ll hold the bless -- ed light, I’ll hold the bless -- ed light, and press the glo -- rious fight, and press the glo -- rious fight, In the ar -- my, in the ar -- my of the Lord."
