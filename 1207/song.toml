@@ -1,0 +1,84 @@
+title = "Jesus Cares"
+copyrights = [
+  "Lyrics: James Wells, 1918 (public domain)",
+  "Music: J. P. Denton, 1918 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "D"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["5:40", "9:40", "11:40", "13:40", "15:40"]
+optional_phrase_breaks = ["3:40", "7:40"]
+non_breaking_phrase_breaks = ["12:8", "12:40", "13:8", "16:8", "16:40", "17:8"]
+non_breaking_format_resets = ["13:8", "17:8"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 s8 a'8 b'8 a'8 | d''2~ d''8 fis'8 e'8 fis'8 | g'2~ g'8 g'8 fis'8 g'8 | cis''2~ cis''8 b'8 a'8 g'8 |
+fis'2~ fis'8 a'8 b'8 a'8 | d''2~ d''8 fis'8 g'8 a'8 | b'2~ b'8 d''8 cis''8 b'8 | a'2~ a'8 d''8 d''8 cis''8 |
+d''2~ d''8 a'8@c b'8 a'8 | cis''2~ cis''8 a'8 b'8 a'8 | d''2~ d''8 cis''8 b'8 b'8 | e''2~ e''8 d''8 cis''8 b'8 |
+a'2~ a'8 a'8 b'8 a'8 | d''2~ d''8 fis'8 g'8 a'8 | b'2~ b'8 d''8 cis''8 b'8 | a'2~ a'8 d''8 d''8 cis''8 |
+d''2~ d''8 s8 s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 s8 fis'8 g'8 fis'8 | fis'2~ fis'8 d'8 cis'8 d'8 | cis'2~ cis'8 e'8 dis'8 e'8 | a'2~ a'8 g'8 fis'8 e'8 |
+d'2~ d'8 fis'8 g'8 fis'8 | fis'2~ fis'8 d'8 cis'8 d'8 | d'2~ d'8 b'8 a'8 g'8 | fis'2~ fis'8 fis'8 g'8 g'8 |
+fis'2~ fis'8 r8@c r4 | r8 e'8 e'8 fis'8 g'8 r8 r4 | r8 fis'8 a'8 g'8 fis'8 r8 r4 | r8 gis'8 gis'8 gis'8 gis'8 gis'8 gis'8 gis'8 |
+a'8 e'8 e'8 fis'8 g'8 r8 r4 | r8 fis'8 fis'8 fis'8 fis'8 r8 r4 | r8 g'8 g'8 a'8 gis'8 r8 r4 | r8 fis'8 fis'8 fis'8 fis'8 fis'8 g'8 g'8 |
+fis'8 fis'8 g'8 g'8 fis'8 s8 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 s8 d'8 d'8 d'8 | a2~ a8 a8 a8 a8 | a2~ a8 a8 a8 a8 | a2~ a8 a8 a8 a8 |
+a2~ a8 d'8 d'8 d'8 | a2~ a8 a8 a8 a8 | g2~ g8 d'8 d'8 d'8 | d'2~ d'8 a8 a8 a8 |
+a2~ a8 r8@c r4 | r8 a8 a8 a8 a8 r8 r4 | r8 a8 cis'8 b8 a8 r8 r4 | r8 b8 b8 b8 b8 e'8 e'8 d'8 |
+cis'8 cis'8 cis'8 d'8 e'8 r8 r4 | r8 a8 a8 a8 a8 r8 r4 | r8 d'8 d'8 dis'8 e'8 r8 r4 | r8 d'8 d'8 d'8 d'8 a8 a8 a8 |
+a8 a8 b8 b8 a8 s8 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 s8 d8 d8 d8 | d2~ d8 a8 g8 fis8 | e2~ e8 a,8 a,8 a,8 | a,2~ a,8 a,8 b,8 cis8 |
+d2~ d8 d8 d8 d8 | d2~ d8 d8 e8 fis8 | g2~ g8 g8 g8 g8 | d2~ d8 d8 a,8 a,8 |
+d2~ d8 r8@c r4 | r8 a,8 a,8 a,8 a,8 r8 r4 | r8 d8 d8 d8 d8 r8 r4 | r8 e8 e8 e8 e8 e8 e8 e8 |
+a,2~ a,8 r8 r4 | r8 d8 d8 d8 d8 r8 r4 | r8 g8 g8 fis8 e8 r8 r4 | r8 d8 d8 fis8 a8 a8 a,8 a,8 |
+d2~ d8 s8 s4
+"""
+
+[lyrics.1]
+text = "Tho’ dark the cloud, the tem -- pest sweeps, And dark -- ness all a -- round me creeps, I know there’s One my vig -- il shares, I do not fear, for Je -- sus cares."
+
+[lyrics.2]
+text = "Tho’ clouds may oft ob -- scure the day, And drear -- y show the mists of gray, I have a Friend who with me fares, He goes be -- fore, for Je -- sus cares."
+
+[lyrics.3]
+text = "When -- e’er the dark -- ness and the gloom Sur -- round me as if in a tomb, I go to Je -- sus in my pray’rs, And peace is mine, for Je -- sus cares."
+
+[lyrics.4]
+text = "My life on earth is filled with joy, I have a peace none may de -- stroy, For Je -- sus all my troub -- le bears, For He is mine, and Je -- sus cares."
+
+[lyrics.chorus]
+text = "Yes, Je -- sus cares, I know He cares, And Je -- sus all my per -- il shares, my per -- il shares, I shall not fear for He is near, I feel se -- cure, for Je -- sus cares. I know He cares."
+
+[parts.Soprano.lyrics.chorus]
+text = "Yes, Je -- sus cares, I know He cares, And Je -- sus all my per -- il shares, I shall not fear for He is near, I feel se -- cure, for Je -- sus cares."
+
+[parts.Bass.lyrics.chorus]
+text = "Yes, Je -- sus cares, I know He cares, And Je -- sus all my per -- il shares, I shall not fear for He is near, I feel se -- cure, for Je -- sus cares."
