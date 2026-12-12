@@ -1,0 +1,69 @@
+title = "One By One"
+copyrights = [
+  "Lyrics and Music: Austin Taylor, 1919 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "F"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 84
+verse_count = 3
+phrase_breaks = ["4:64", "8:64", "12:64"]
+optional_phrase_breaks = ["2:64", "6:64", "10:64", "14:64"]
+commentary = "<p>The passing of so many friends and loved ones to the great beyond during the recent war and influenza epidemic suggested this song, and to those who sorrow for their departed loved ones, it is dedicated.</p>"
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+f'8. f'16 f'8. f'16 f'8. g'16 a'8 bes'8 | c''4 c''4 a'4 r4 | bes'4 bes'4 g'4 r4 | c''4 c''4 a'4 r4 |
+f'8. f'16 f'8. f'16 f'8. g'16 a'8 bes'8 | c''4 c''4 a'4 r4 | bes'4 bes'4 g'4 r4 | a'4 g'4 f'4 r4 |
+d''8.@c d''16 d''8. d''16 d''8. c''16 bes'8 bes'8 | d''4 c''4 c''4 r4 | c''8 c''8 d''8 d''8 c''4 a'4 | a'4 g'4 g'4! r4 |
+a'8. a'16 a'8. a'16 a'8. g'16 f'8 f'8 | d''4 d''4 c''4 r4 | c''8 c''8 f'8 bes'8 a'4 g'4 | f'2. r4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+c'8. c'16 c'8. c'16 c'8. c'16 f'8 f'8 | f'4 f'4 f'4 r4 | g'4 g'4 e'4 r4 | a'4 a'4 f'4 r4 |
+c'8. c'16 c'8. c'16 c'8. c'16 f'8 f'8 | f'4 f'4 f'4 r4 | f'4 f'4 e'4 r4 | f'4 c'4 c'4 r4 |
+f'8.@c f'16 f'8. f'16 f'8. e'16 d'8 f'8 | f'4 f'4 f'4 r4 | f'8 f'8 f'8 f'8 f'4 f'4 | f'4 e'4 e'4! r4 |
+f'8. f'16 f'8. f'16 f'8. e'16 d'8 d'8 | f'4 f'4 f'4 r4 | f'8 f'8 f'8 f'8 f'4 c'4 | c'2. r4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+a8. a16 a8. a16 a8. bes16 c'8 d'8 | a4 a4 c'4 r4 | c'4 c'4 c'4 r4 | c'4 c'4 a4 r4 |
+a8. a16 a8. a16 a8. bes16 c'8 d'8 | a4 a4 c'4 r4 | d'4 d'4 c'4 r4 | c'4 bes4 a4 r4 |
+bes8.@c bes16 bes8. bes16 bes8. f16 f8 bes8 | bes4 a4 a4 r4 | c'8 c'8 bes8 bes8 c'4 c'4 | c'4 c'4 c'4! r4 |
+c'8. c'16 c'8. c'16 c'8. bes16 a8 a8 | bes4 bes4 a4 r4 | c'8 c'8 d'8 d'8 c'4 bes4 | a2. r4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+f8. f16 f8. f16 f8. f16 f8 f8 | f4 f4 f4 r4 | c4 c4 c4 r4 | a4 a4 f4 r4 |
+f8. f16 f8. f16 f8. f16 f8 f8 | f4 f4 f4 r4 | bes,4 bes,4 c4 r4 | c4 c4 f4 r4 |
+bes,8.@c bes,16 bes,8. bes,16 bes,8. bes,16 bes,8 d8 | f4 f4 f4 r4 | a8 a8 bes8 bes8 a4 f4 | c4 c4 c4! r4 |
+f8. f16 f8. f16 f8. c16 d8 d8 | bes,4 d4 f4 r4 | a8 a8 bes8 bes8 c'4 c4 | f2. r4
+"""
+
+[lyrics.1]
+text = "Friends are pass -- ing o -- ver to the oth -- er shore, One by one, one by one; Count -- less is the num -- ber that has gone be -- fore, One by one, one by one."
+
+[lyrics.2]
+text = "Slow -- ly we are wend -- ing to our long, long home, One by one, one by one; Young and old are pass -- ing thru the vale of gloom, One by one, one by one."
+
+[lyrics.3]
+text = "Thru the val -- ley Je -- sus safe -- ly leads His own, One by one, one by one; Go -- ing up to live with Him a -- round the throne, One by one, one by one."
+
+[lyrics.chorus]
+text = "There will be a meet -- ing in that home, so fair, Meet -- ing ’round the throne of God, up there, There we’ll live for -- ev -- er and its glo -- ry share, O -- ver in the sun- -- bright land."
