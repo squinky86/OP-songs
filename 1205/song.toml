@@ -1,0 +1,73 @@
+title = "Adoration"
+copyrights = [
+  "Lyrics: Adalyn Evilsizer, 1900 (public domain)",
+  "Music: A. J. Showalter, 1900 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 9
+time_sig_denominator = 8
+tempo_bpm = 96
+verse_count = 3
+phrase_breaks = ["5:48", "9:48", "13:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4. b'8 a'8 g'8 | e'4. d'4. b'8 a'8 g'8 | e'4. d'4. b'8 a'8 g'8 | d''4. b'4. e''8 d''8 b'8 |
+a'4.~ a'4. b'8 a'8 g'8 | e'4. d'4. b'8 a'8 g'8 | e'4. d'4. d''8 d''8 d''8 | d''4. g'4. b'8 b'8 a'8 |
+g'4.~ g'4. d''8@c d''8 d''8 | d''4. b'4. e''8 e''8 e''8 | e''4. c''4. c''8 d''8 e''8 | d''4. b'4. e''8 d''8 b'8 |
+a'4.~ a'4. b'8 a'8 g'8 | e'4. d'4. b'8 a'8 g'8 | e'4. d'4. d''8 d''8 d''8 | d''4. g'4. b'8 b'8 a'8 |
+g'4.~ g'4. s4.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4. d'8 c'8 b8 | c'4. b4. d'8 c'8 b8 | c'4. b4. d'8 c'8 b8 | g'4. g'4. g'8 g'8 g'8 |
+fis'4.~ fis'4. d'8 c'8 b8 | c'4. b4. d'8 c'8 b8 | c'4. b4. fis'8 g'8 a'8 | g'4. g'4. g'8 g'8 fis'8 |
+g'4.~ g'4. fis'8@c fis'8 fis'8 | g'4. d'4. gis'8 gis'8 gis'8 | a'4. e'4. fis'8 fis'8 fis'8 | g'4. g'4. g'8 g'8 g'8 |
+fis'4.~ fis'4. d'8 c'8 b8 | c'4. b4. d'8 c'8 b8 | c'4. b4. fis'8 g'8 a'8 | g'4. g'4. g'8 g'8 fis'8 |
+g'4.~ g'4. s4.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4. g8 g8 g8 | g4. g4. g8 g8 g8 | g4. g4. g8 g8 g8 | b4. d'4. c'8 b8 d'8 |
+d'4.~ d'4. g8 g8 g8 | g4. g4. g8 g8 g8 | g4. g4. a8 b8 c'8 | b4. b4. d'8 d'8 c'8 |
+b4.~ b4. a8@c a8 a8 | b4. g4. b8 b8 b8 | c'4. a4. a8 a8 c'8 | b4. d'4. c'8 b8 d'8 |
+d'4.~ d'4. g8 g8 g8 | g4. g4. g8 g8 g8 | g4. g4. a8 b8 c'8 | b4. b4. d'8 d'8 c'8 |
+b4.~ b4. s4.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4. g,8 g,8 g,8 | g,4. g,4. g,8 g,8 g,8 | g,4. g,4. g8 g8 g8 | g4. g4. g8 g8 g8 |
+d4.~ d4. g8 g8 g8 | g4. g4. g8 g8 g8 | g4. g4. d8 d8 d8 | g4. e4. d8 d8 d8 |
+g4.~ g4. d8@c d8 d8 | g4. g4. e8 e8 e8 | a4. a4. d8 d8 d8 | g4. g4. g8 g8 g8 |
+d4.~ d4. g8 g8 g8 | g4. g4. g8 g8 g8 | g4. g4. d8 d8 d8 | g4. e4. d8 d8 d8 |
+g,4.~ g,4. s4.
+"""
+
+[lyrics.1]
+text = "Je -- sus, I love Thee; Ser -- aphs a -- bove me Share in no rap -- ture sweet -- er than this! Just to be near Thee, See and re -- vere Thee, Fill -- eth my soul with heav -- en -- ly bliss."
+
+[lyrics.2]
+text = "Christ, I a -- dore Thee, Pros -- trate be -- fore Thee, Here at Thy feet my all I re -- sign; What are life’s cross -- es, Pleas -- ures or loss -- es, If I but know Thy fa -- vor is mine?"
+
+[lyrics.3]
+text = "O Thou di -- vine One! Great and be -- nign One! Tho’ I’m un -- wor -- thy, let me a -- bide, Lov -- ing Thee ev -- er, Leav -- ing Thee nev -- er, Kept thro’ Thy mer -- cy, close by Thy side!"
+
+[lyrics.chorus]
+text = "Sav -- iour all- -- glo -- rious! Christ, the vic -- to -- rious! King -- doms and crowns are cast at Thy feet; O Thou most ho -- ly, Tho’ I am low -- ly, I would a -- proach Thy great mer -- cy seat."
