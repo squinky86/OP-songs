@@ -1,0 +1,96 @@
+title = "Be a Light for Jesus"
+copyrights = [
+  "Lyrics and Music: B. F. Sims, 1909 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "E"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 100
+verse_count = 4
+phrase_breaks = ["3:48", "5:48", "9:48", "13:48"]
+optional_phrase_breaks = ["7:48", "11:48", "15:48"]
+non_breaking_phrase_breaks = ["10:48", "13:16", "14:48", "14:64"]
+non_breaking_format_resets = ["13:16"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. e'8. fis'16 | gis'4 gis'4 fis'8 e'8 e'8 gis'8 | b'4 cis''4 b'4 e'8. fis'16 |
+gis'4 gis'4 e'8 e'8 e'8 e'8 | fis'2. e'8. fis'16 | gis'4 gis'4 fis'8 e'8 e'8 gis'8 |
+b'4 cis''4 b'4 e'8. fis'16 | gis'4 gis'4 fis'8 e'8 gis'8 fis'8 | e'2. e'8.@c fis'16 |
+gis'2. gis'8. fis'16 | e'2. e'8. fis'16 | gis'4 gis'4 b'8 gis'8 fis'8 cis''8 |
+b'2. gis'8. b'16 | e''2. dis''8. cis''16 | b'2. cis''8. cis''16 |
+b'4 gis'4 fis'8 e'8 gis'8 fis'8 | e'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. e'8. e'16 | e'4 e'4 e'8 e'8 e'8 e'8 | e'4 e'4 e'4 e'8. e'16 |
+e'4 e'4 b8 b8 cis'8 cis'8 | dis'2. e'8. e'16 | e'4 e'4 e'8 e'8 e'8 e'8 |
+e'4 e'4 e'4 e'8. e'16 | e'4 e'4 e'8 e'8 e'8 dis'8 | e'2. r4@c |
+e'4 e'8. e'16 e'4 r4 | e'4 cis'8. cis'16 b4 e'8. e'16 | e'4 e'4 e'8 e'8 dis'8 e'8 |
+dis'2. r4 | gis'4 b'8. a'16 gis'4 b'8. a'16 | gis'8 gis'8 fis'8. a'16 gis'4 a'8. a'16 |
+gis'4 e'4 e'8 e'8 e'8 dis'8 | e'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. gis8. a16 | b4 b4 a8 gis8 gis8 b8 | gis4 a4 gis4 gis8. a16 |
+b4 b4 gis8 gis8 gis8 gis8 | b2. gis8. a16 | b4 b4 a8 gis8 gis8 b8 |
+gis4 a4 gis4 gis8. a16 | b4 b4 a8 gis8 b8 a8 | gis2. r4@c |
+b4 cis'8. cis'16 b4 r4 | gis4 a8. a16 gis4 gis8. a16 | b4 b4 gis8 b8 b8 ais8 |
+b4 b8. a16 fis4 r4 | b4 d'8. cis'16 b4 r4 | e'8 e'8 dis'8. fis'16 e'4 e'8. e'16 |
+e'4 b4 a8 gis8 b8 a8 | gis2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. e8. e16 | e4 e4 e8 e8 e8 e8 | e4 e4 e4 e8. e16 |
+e4 e4 e8 e8 cis8 cis8 | b,2. e8. e16 | e4 e4 e8 e8 e8 e8 |
+e4 e4 e4 e8. e16 | e4 e4 e8 e8 b,8 b,8 | e2. r4@c |
+e4 cis8. cis16 e4 r4 | cis4 a,8. a,16 e4 e8. e16 | e4 e4 e8 e8 fis8 fis8 |
+b,2. r4 | e4 e8. e16 e4 r4 | e8 e8 b,8. b,16 e4 a8. a16 |
+e4 e4 e8 e8 b,8 b,8 | e2. s4
+"""
+
+[lyrics.1]
+text = "O, ye Chris -- tian sol -- diers, as you march a -- long, @s1 Keep His ban -- ner hoist -- ed all the whole day long, @s2"
+
+[lyrics.2]
+text = "Keep your lamps trimmed, burn -- ing so that all may see, @s1 Let the world see Je -- sus and from sin be free, @s2"
+
+[lyrics.3]
+text = "Thou -- sands grope in dark -- ness that can nev -- er see, @s1 Un -- til we point them up to Mount Cal -- va -- ry, @s2"
+
+[lyrics.4]
+text = "Keep the light bright, shin -- ing all the world a -- round, @s1 ’Till, re -- leased from dark -- ness, all the Lord have found, @s2"
+
+[lyrics.chorus]
+text = "Be a light, be a light, Be a light for Je -- sus ev -- ’ry day, Be a light, be a light, Be a light for Je -- sus ev -- ’ry day."
+
+[parts.Alto.lyrics.chorus]
+text = "Bright, shin -- ing light, bright, shin -- ing light Be a light for Je -- sus ev -- ’ry day, Bright, shin -- ing light, be a be a shin -- ing light, Be a light for Je -- sus ev -- ’ry day."
+
+[parts.Tenor.lyrics.chorus]
+text = "Bright, shin -- ing light, bright, shin -- ing light Be a light for Je -- sus ev -- ’ry day, ev -- ’ry day, Bright, shin -- ing light, be a shin -- ing light, Be a light for Je -- sus ev -- ’ry day."
+
+[parts.Bass.lyrics.chorus]
+text = "Bright, shin -- ing light, bright, shin -- ing light Be a light for Je -- sus ev -- ’ry day, Bright, shin -- ing light, be a shin -- ing light, Be a light for Je -- sus ev -- ’ry day."
+
+[lyrics.s1]
+text = "Be a light for Je -- sus ev -- ’ry day;"
+
+[lyrics.s2]
+text = "Be a light for Je -- sus ev -- ’ry day."
