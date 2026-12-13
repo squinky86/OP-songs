@@ -1,0 +1,68 @@
+title = "Be Thou Faithful Unto Death"
+copyrights = [
+  "Lyrics and Music: Austin Taylor, 1919 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "D"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 3
+phrase_breaks = ["4:64", "8:64", "12:64"]
+optional_phrase_breaks = ["2:64", "6:64", "10:64", "14:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+fis'4 fis'4 fis'4 a'4 | b'4 a'4 b'4 a'4 | a'4 b'4 a'4 fis'4 | e'4 d'4 e'2 |
+fis'4 fis'4 fis'4 a'4 | b'4 a'4 b'4 a'4 | d'4 g'4 fis'4 e'4 | d'4 e'4 d'2 |
+a'4@c a'4 d''4 d''4 | e''4 d''4 d''4 a'4 | d''4 d''4 cis''4 d''8 d''8 | cis''4 b'4 a'2 |
+fis'4 fis'4 fis'4 a'4 | b'4 a'4 b'4 a'4 | d'4 g'4 fis'4 e'4 | d'4 e'4 d'2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+d'4 d'4 d'4 fis'4 | g'4 fis'4 g'4 fis'4 | d'4 d'4 d'4 d'4 | a4 b4 cis'2 |
+d'4 d'4 d'4 fis'4 | g'4 fis'4 g'4 fis'4 | d'4 d'4 d'4 cis'4 | d'4 cis'4 d'2 |
+fis'4@c fis'4 fis'4 fis'4 | g'4 g'4 g'4 fis'4 | fis'4 fis'4 g'4 a'8 a'8 | e'4 d'4 cis'2 |
+d'4 d'4 d'4 fis'4 | g'4 fis'4 g'4 fis'4 | d'4 d'4 d'4 cis'4 | b4 cis'4 d'2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+a4 a4 a4 d'4 | d'4 d'4 d'4 d'4 | a4 g4 a4 a4 | a4 gis4 a2 |
+a4 a4 a4 d'4 | d'4 d'4 d'4 d'4 | a4 b4 a4 g4 | fis4 g4 fis2 |
+d'4@c d'4 a4 a4 | b4 b4 d'4 d'4 | a4 a4 a4 a8 a8 | a4 gis4 a2 |
+a4 a4 a4 d'4 | d'4 d'4 d'4 d'4 | fis4 b4 a4 g4 | fis4 g4 fis2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+d4 d4 d4 d4 | g4 d4 g4 d4 | fis4 g4 fis4 d4 | cis4 b,4 a,2 |
+d4 d4 d4 d4 | g4 d4 g4 d4 | d4 g,4 a,4 a,4 | b,4 a,4 d2 |
+d4@c d4 d4 d4 | g,4 g,4 b,4 d4 | d4 d4 e4 fis8 fis8 | e4 e4 a,2 |
+d4 d4 d4 d4 | g4 d4 g4 d4 | d4 g,4 a,4 a,4 | b,4 a,4 d2
+"""
+
+[lyrics.1]
+text = "Would you wear a crown of glo -- ry? Be thou faith -- ful un -- to death; Would you gain a home in heav -- en? Be thou faith -- ful un -- to death."
+
+[lyrics.2]
+text = "Peace and joy will be your por -- tion, Be thou faith -- ful un -- to death; O -- ver -- com -- ing ev -- ’ry tri -- al, Be thou faith -- ful un -- to death."
+
+[lyrics.3]
+text = "God will help you when you stum -- ble, Be thou faith -- ful un -- to death; He will give you life e -- ter -- nal, Be thou faith -- ful un -- to death."
+
+[lyrics.chorus]
+text = "Tho’ the road seem long and wea -- ry, Fol -- low on in the steps of faith; Heed the Spir -- it’s ten -- der plead -- ing, Be thou faith -- ful un -- to death."
