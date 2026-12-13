@@ -1,0 +1,92 @@
+title = "We Have an Anchor"
+subtitle = "Will your Anchor Hold"
+copyrights = [
+  "Lyrics: Priscilla J. Owens, 1882, alt. (public domain)",
+  "Music: William J. Kirkpatrick, 1882 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "F"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 9
+default_verses = [1, 2, 3, 4]
+phrase_breaks = ["3:48", "5:48", "7:48", "9:64", "11:64", "13:64", "15:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. f'8. g'16 | a'4 f'4 d'4 g'8. g'16 | f'4 e'4 f'4 a'8.-( a'16-) | g'8-( g'8-) g'4 c''4 g'8-( f'8-) |
+e'4 d'4 c'4! c'8. c'16 | f'4 a'4 g'4 c'8. c'16 | g'4 bes'4 a'4 f'8. a'16 | c''4 c''4 c''8[ bes'8] f'8-( g'8-) |
+a'4 g'4 f'2 | c''4@c c''8. c''16 c''8 c''4 c''8 | d''4 c''4 c''2 | a'4 a'8 a'8 c''4 c''8. a'16 |
+f'4 a'4 g'2 | c''8 c''8 c''8. c''16 c''4 a'4 | bes'4 c''4 d''2 | c''8 c''8 a'8 f'8 c'4 bes'8. bes'16 |
+a'4 g'4 f'4! s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. c'8. c'16 | f'4 c'4 d'4 d'8. d'16 | c'4 c'4 c'4 f'8.-( f'16-) | g'8-( g'8-) f'4 e'4 e'8-( d'8-) |
+c'4 b4 c'4! c'8. c'16 | c'4 f'4 e'4 c'8. c'16 | e'4 g'4 f'4 c'8. f'16 | f'4 ees'4 d'4 f'8-( f'8-) |
+f'4 e'4 c'2 | f'4@c f'8. f'16 f'8 f'4 f'8 | f'4 f'4 f'2 | f'4 f'8 f'8 a'4 a'8. f'16 |
+f'4 f'4 e'2 | f'8 f'8 f'8. f'16 f'4 f'4 | f'4 f'4 f'2 | c''8 c''8 a'8 f'8 c'4 g'8. g'16 |
+f'4 e'4 c'4! s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. a8. bes16 | c'4 a4 f4 bes8. bes16 | a4 g4 a4 c'8.-( c'16-) | c'8-( c'8-) g4 g4 g8-( a8-) |
+g4 f4 e4! bes8. bes16 | a4 c'4 c'4 c'8. c'16 | c'4 c'4 c'4 a8. c'16 | a4 a4 f4 d'8-( d'8-) |
+c'4 bes4 a2 | a4@c a8. a16 a8 a4 a8 | bes4 a4 a2 | c'4 c'8 c'8 c'4 c'8. c'16 |
+c'4 c'4 c'2 | a8 a8 a8. a16 a4 c'4 | bes4 a4 bes2 | c'8 c'8 a8 f8 c4 d'8. d'16 |
+c'4 bes4 a4! s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. f8. f16 | f4 f4 bes,4 bes,8. bes,16 | c4 c4 f4 f8.-( f16-) | e8-( e8-) d4 c4 e8-( f8-) |
+g4 g,4 c4! e8. e16 | f4 f4 c4 c8. c16 | c4 c4 f4 f8. f16 | f4 f4 bes,4 bes,8-( bes,8-) |
+c4 c4 f2 | f4@c f8. f16 f8 f4 f8 | f4 f4 f2 | f4 f8 f8 f4 f8. f16 |
+a4 f4 c2 | f8 f8 f8. f16 f4 ees4 | d4 c4 bes,2 | c8 c8 a,8 f,8 c4 bes,8. bes,16 |
+c4 c4 <f, f>4! s4
+"""
+
+[lyrics.1]
+text = "Will your an -- chor hold in the storms of life, When the clouds _ un -- fold their _ wings of strife? When the strong tides lift, and the ca -- bles strain, Will your an -- chor drift, or _ firm re -- main?"
+
+[lyrics.2]
+text = "It is safe -- ly moored, 'twill the storm with -- stand, For 'tis well _ se -- cured by the Sav -- ior's hand; And the ca -- bles, passed from His heart to mine, Can de -- fy the blast, through _ strength di -- vine."
+
+[lyrics.3]
+text = "It will firm -- ly hold in the straits of fear, When the break -- ers have told the _ reef is near; Tho' the temp -- pest rage and the wild winds blow, Not an an -- gry wave shall our bark o'er -- flow"
+
+[lyrics.4]
+text = "When our eyes be -- hold through the gath -- 'ring night The _ cit -- y of gold, our _ har -- bor bright, We shall an -- chor fast by the heav'n -- ly shore, With the storms all past for -- _ -- ev -- er -- more."
+
+[lyrics.5]
+text = "What a hope we have! it is strong and sure, Tho’ the bil -- _ -- lows roar, it will still en -- dure! ’Tis the hope that rests, wheth -- er shade or shine, On the Word of God, Rock of truth di -- vine!"
+
+[lyrics.6]
+text = "Firm this an -- chor holds in the rag -- ing storm, For the prom -- _ -- ise- -- pledge will the Lord per -- form; He will keep the soul that will trust His care, Till the voyage shall end in the ha -- ven fair."
+
+[lyrics.7]
+text = "To the Sav -- iour cling! in the tem -- pest shock, Let your an -- _ -- chor down to the liv -- ing Rock; Tides may rise and fall, it will still hold fast, Till with joy you sing, “safe at home at last!”"
+
+[lyrics.8]
+text = "Will your an -- chor hold in the straits of fear, When the break -- _ -- ers roar and the reef is near? While the sur -- ges rage, and the wild winds blow, Shall the an -- gry waves, then your bark o'er -- flow?"
+
+[lyrics.9]
+text = "Will your an -- chor hold in the floods of death, When the wat -- ers cold chill your _ lat -- est breath? On the ris -- ing tide you can nev -- er fail, While your an -- chor holds with -- _ -- in the veil."
+
+[lyrics.chorus]
+text = "We have an an -- chor that keeps the soul Stead -- fast and sure while the bil -- lows roll; Fas -- tened to the Rock which can not move, Ground -- ed firm and deep in the Sav -- iour’s love."
