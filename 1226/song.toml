@@ -1,0 +1,76 @@
+title = "O How He Loves"
+copyrights = [
+  "Lyrics and Music: George B. Blanchard, 1919 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 96
+verse_count = 3
+phrase_breaks = ["4:48", "8:48", "12:48", "16:48", "20:48"]
+optional_phrase_breaks = ["2:48", "6:48", "10:48", "14:48", "18:48", "22:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+c''4%mf c''8 c''8[ bes'8] aes'8 | ees'4 f'8 f'4 ees'8 | aes'4. aes'8[ g'8] aes'8 | bes'2.
+| c''4 c''8 c''8[ bes'8] aes'8 | ees'4 f'8 f'4 ees'8 | aes'4. bes'8[ c''8] bes'8 | aes'2.
+| bes'4%f bes'8 bes'8[ c''8] des''8 | des''8[ c''8] bes'8 c''4 des''8 | ees''4. des''4 c''8 | bes'2.
+| bes'4 bes'8 bes'8[ c''8] des''8 | des''8[ c''8] bes'8 c''4 des''8 | ees''4. d''8[ c''8] d''8 | ees''2.
+| c''4@c%f c''8 c''8[ bes'8] aes'8 | ees'4 f'8 f'4 ees'8 | c''4%ff c''8 c''8[ bes'8] aes'8 | ees'4 f'8 f'4 ees'8
+| c''4%fff c''8 c''8[ bes'8] c''8 | des''4 f'8 c''4 bes'8 | aes'4. g'8[ f'8] g'8 | aes'2.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+ees'4%mf ees'8 ees'8[ des'8] c'8 | c'4 c'8 des'4 des'8 | ees'4. d'4 d'8 | ees'2.
+| ees'4 ees'8 ees'8[ des'8] c'8 | c'4 c'8 des'4 des'8 | ees'4. des'8[ ees'8] des'8 | c'2.
+| ees'4%f ees'8 ees'4 ees'8 | ees'4 ees'8 ees'4 g'8 | aes'4. g'4 aes'8 | g'2.
+| g'4 g'8 g'8[ aes'8] bes'8 | bes'8[ aes'8] g'8 aes'4 aes'8 | aes'4. aes'4 aes'8 | g'2.
+| ees'4@c%f ees'8 ees'8[ des'8] c'8 | c'4 c'8 des'4 des'8 | ees'4%ff ees'8 ees'8[ des'8] c'8 | c'4 c'8 des'4 des'8
+| ees'4%fff ees'8 ees'4 ees'8 | des'4 des'8 f'4 f'8 | ees'4. des'4 des'8 | c'2.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+aes4%mf aes8 aes4 aes8 | aes4 aes8 g4 g8 | aes4. bes4 aes8 | g2.
+| aes4 aes8 aes4 aes8 | aes4 aes8 g4 g8 | c'4. g4 g8 | aes2.
+| g4%f g8 g8[ aes8] bes8 | bes8[ aes8] g8 aes4 ees'8 | ees'4. ees'4 ees'8 | ees'2.
+| ees'4 ees'8 ees'4 ees'8 | ees'4 ees'8 ees'4 bes8 | c'4. bes4 bes8 | bes2.
+| aes4@c%f aes8 aes4 aes8 | aes4 aes8 g4 g8 | aes4%ff aes8 aes4 aes8 | aes4 aes8 g4 g8
+| aes4%fff aes8 c'8[ des'8] aes8 | aes4 aes8 ees'4 des'8 | c'4. bes8[ aes8] bes8 | aes2.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+aes,4%mf aes,8 aes,4 aes,8 | aes,4 aes,8 bes,4 bes,8 | c4. f4 f8 | ees2.
+| aes,4 aes,8 aes,4 aes,8 | aes,4 aes,8 bes,4 bes,8 | c4. ees4 ees8 | aes,2.
+| ees4%f ees8 ees4 ees8 | ees4 ees8 aes4 bes8 | c'4. bes4 aes8 | ees2.
+| ees4 ees8 ees4 ees8 | ees4 ees8 aes4 aes8 | aes4. f4 bes,8 | ees2.
+| aes,4@c%f aes,8 aes,4 aes,8 | aes,4 aes,8 bes,4 bes,8 | aes,4%ff aes,8 aes,4 aes,8 | aes,4 aes,8 bes,4 bes,8
+| aes,4%fff aes,8 aes4 ges8 | f4 f8 des4 des8 | ees4. ees4 ees8 | aes,2.
+"""
+
+[lyrics.1]
+text = "Down the years a song comes ring -- ing, O how He loves! Wake, my soul, and join the sing -- ing; O how He loves! Like a might -- y heal -- ing riv -- er, O how He loves! Love flows on tri -- umph -- ant ev -- er, O how He loves!"
+
+[lyrics.2]
+text = "God, the Lord of all cre -- a -- tion, O how He loves! Gave His Son for our sal -- va -- tion; O how He loves! Now that we may be for -- giv -- en, O how He loves! Je -- sus pleads our cause in heav -- en, O how He loves!"
+
+[lyrics.3]
+text = "Come, O come, what -- e’er your sta -- tion, O how He loves! Bring each tri -- al and temp -- ta -- tion; O how He loves! Love will give you joy for glad -- ness, O how He loves! Turn your mourn -- ing in -- to glad -- ness, O how He loves!"
+
+[lyrics.chorus]
+text = "“God is Love!” sang a -- ges hoar -- y; “God is Love!” our sweet -- est sto -- ry; “God is Love!” we’ll sing in glo -- ry: O how He loves!"
