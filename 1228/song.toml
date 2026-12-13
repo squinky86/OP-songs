@@ -1,0 +1,87 @@
+title = "In the Sweetness of the Savior’s Love"
+copyrights = [
+  "Lyrics: Juliette E. Perry, 1909 (public domain)",
+  "Music: William J. Kirkpatrick, 1909 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Db"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 3
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "13:48"]
+optional_phrase_breaks = ["15:48"]
+optional_break_threshold_ticks = 145
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. f'8. ges'16 | aes'4 des''4 des''4 c''8. bes'16 | aes'4 f'4 aes'4 bes'8. aes'16 |
+ges'4 f'4 ges'4 aes'8. ges'16 | f'4 e'4 f'4! f'8. ges'16 | aes'4 des''4 des''4 aes'8. aes'16 |
+bes'4 des''4 des''4! des'8 ees'8 | f'8 ges'8 aes'8 bes'8 f'4 ees'4 | des'2. aes'8.@c bes'16 |
+aes'2 f'4 aes'8. bes'16 | aes'4 ges'4 ges'4 ges'8. ges'16 | ees''2 c''4 bes'8. c''16 |
+bes'4 aes'4 aes'4 aes'8 aes'8 | f''4 ees''4 des''4 aes'8 aes'8 | bes'4 des''4 des''4! des'8 ees'8 |
+f'8 ges'8 aes'8 bes'8 f'4 ees'4 | des'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. des'8. ees'16 | f'4 f'4 f'4 aes'8. ges'16 | f'4 des'4 f'4 ges'8. f'16 |
+ees'4 d'4 ees'4 c'8. c'16 | des'4 des'4 des'4! des'8. ees'16 | f'4 f'4 f'4 f'8. f'16 |
+ges'4 ges'4 f'4! des'8 des'8 | des'8 ees'8 f'8 ges'8 des'4 c'4 | des'2. f'8.@c ges'16 |
+f'2 des'4 f'8. ges'16 | f'4 ees'4 ees'4 ees'8. ees'16 | ges'2 ges'4 ges'8. ges'16 |
+f'4 f'4 f'4 aes'8 aes'8 | aes'4 ges'4 f'4 aes'8 aes'8 | ges'4 ges'4 f'4! des'8 des'8 |
+des'8 ees'8 f'8 ges'8 des'4 c'4 | des'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes8. aes16 | des'4 aes4 aes4 aes8. aes16 | des'4 aes4 des'4 aes8. aes16 |
+aes4 aes4 aes4 aes8. aes16 | aes4 g4 aes4! aes8. aes16 | des'4 aes4 aes4 des'8. des'16 |
+des'4 bes4 aes4! aes8 bes8 | aes8 aes8 des'8 des'8 aes4 ges4 | f2. des'8.@c des'16 |
+des'8 des'8 des'8 des'8 aes4 aes8. aes16 | aes8 aes8 aes8 aes8 c'4 c'8. c'16 | c'8 c'8 c'8 c'8 ees'8 ees'8 c'8. c'16 |
+des'4 des'4 des'4 aes8 aes8 | des'4 c'4 des'4 des'8 des'8 | des'4 bes4 aes4! aes8 bes8 |
+aes8 aes8 des'8 des'8 aes4 ges4 | f2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. des8. des16 | des4 des4 des4 des8. des16 | des4 des4 des4 des8. des16 |
+aes,4 aes,4 aes,4 aes,8. aes,16 | des4 des4 des4! des8. des16 | des4 des4 des4 des8. des16 |
+ges4 ges4 des4! f8 ges8 | aes8 aes8 aes8 aes8 aes,4 aes,4 | des2. des8.@c des16 |
+des8 des8 des8 des8 des4 des8. des16 | aes,8 aes,8 aes,8 aes,8 aes,4 aes8. aes16 | aes8 aes8 aes8 aes8 aes8 aes8 aes8. aes16 |
+des4 des4 des4 des8 des8 | des'4 aes4 bes4 f8 f8 | ges4 ges4 des4! f8 ges8 |
+aes8 aes8 aes8 aes8 aes,4 aes,4 | des2. s4
+"""
+
+[lyrics.1]
+text = "There is heal -- ing balm for the soul dis -- tressed, There is sweet re -- lief for the wear -- y breast; There’s a -- bid -- ing peace for the heart op -- pressed, @s1"
+
+[lyrics.2]
+text = "There’s a well of joy and a fount of praise That is flow -- ing free to the heart al -- ways, Bring -- ing strength di -- vine thro’ the pass -- ing days, @s1"
+
+[lyrics.3]
+text = "There’s a shelt’ -- ring rock on the des -- ert bare, And a cov -- ert safe from the temp -- ter’s snare; There’s a ref -- uge sure in a Fa -- ther’s care, @s1"
+
+[lyrics.chorus]
+text = "In the sweet -- ness of the Sav -- iour’s love, In the sweet -- ness of the Sav -- iour’s love; There is joy un -- told, all the heart can hold, In the sweet -- ness of the Sav -- iour’s love."
+
+[parts.Tenor.lyrics.chorus]
+text = "In the sweet -- ness of His love, In the sweet -- ness of His love, In the sweet -- ness, in the sweet -- ness of the Sav -- iour’s love; There is joy un -- told, all the heart can hold, In the sweet -- ness of the Sav -- iour’s love."
+
+[parts.Bass.lyrics.chorus]
+text = "In the sweet -- ness of His love, In the sweet -- ness of His love, In the sweet -- ness, in the sweet -- ness of the Sav -- iour’s love; There is joy un -- told, all the heart can hold, In the sweet -- ness of the Sav -- iour’s love."
+
+[lyrics.s1]
+text = "In the sweet -- ness of the Sav -- iour’s love."
