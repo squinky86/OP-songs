@@ -199,10 +199,12 @@ These are renderer defaults, not per-song choices; every example or score image 
 Follow the [canonical file organization](song-toml-format.md#canonical-file-organization)
 in the format reference, including its exact field order:
 
-1. Put all song-level fields before any table: title and optional metadata,
-   copyrights, musical settings, verse settings, the three adjacent phrase-break
+1. Put all song-level fields before any table: title and optional metadata
+   (subtitle, then headnote), copyrights, musical settings, verse settings, the three adjacent phrase-break
    fields, optional break threshold, commentary, and verse convergence. Omit an
-   empty `subtitle`.
+   empty `subtitle` or `headnote`. A dedication, inscription, source line or
+   epigraph printed with the title goes in `headnote`, verbatim, never in
+   `commentary`.
 2. Put `[[time_sig_changes]]` entries next, followed by **all** `[parts.Name]`
    definitions in voice order (SATB or TTBB as appropriate). Put each part's
    role, clef, staff, and lyric-control fields before its `notes`.

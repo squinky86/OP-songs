@@ -15,7 +15,7 @@ playback order. All top-level keys must precede the first table header, or TOML
 will assign them to that table instead of the song.
 
 1. **Top-level fields**, omitting optional fields that are not needed:
-   `title`, `subtitle`, `language`, `active`, `copyrights`, `key_signature`,
+   `title`, `subtitle`, `headnote`, `language`, `active`, `copyrights`, `key_signature`,
    `time_sig_numerator`, `time_sig_denominator`, `tempo_bpm`, `verse_count`,
    `default_verses`, `phrase_breaks`, `optional_phrase_breaks`,
    `non_breaking_phrase_breaks`, `non_breaking_format_resets`, `optional_break_threshold_ticks`, `commentary`,
@@ -104,6 +104,7 @@ optional_phrase_breaks = ["2:64", "6:64", "10:64"]
 |---|---|---|---|
 | `title` | string | yes | Full song title |
 | `subtitle` | string | no | Subtitle, meter, or tune name; omit when empty |
+| `headnote` | string | no | Text the author printed with the title — a dedication, inscription, source line ("From a sermon by …") or epigraph. **Plain text, not HTML**; `\n` forces a line break. Shown in italics under the title and subtitle on the song page, the PDF/SVG score, the slide and PPTX title slides, and the MusicXML credits (not on the social card). Copy it exactly as printed — spelling, commas and capitalization unchanged, with no typo fixes — and without wrapping quotation marks. A translation overlay inherits it, or restates it in its own language. |
 | `language` | string | no | Base song language (BCP-47 code); defaults to `en`. Translation language comes from the `song_{lang}.toml` filename (see [Translations](#translations)). |
 | `active` | boolean | no | If `false`, song is not loaded into the database. Defaults to `true`. |
 | `copyrights` | string array | no | Copyright lines displayed in the PDF footer (see [Copyright Format](#copyright-format)) |
@@ -118,7 +119,7 @@ optional_phrase_breaks = ["2:64", "6:64", "10:64"]
 | `non_breaking_phrase_breaks` | string array | no | `"M:T"` entries used only as phrase boundaries for cross-voice lyric deduplication — they never break the poetry line or the layout (see [Phrase Breaks](#phrase-breaks)) |
 | `non_breaking_format_resets` | string array | no | `"M:T"` positions enabling reuse of printed lyric rows between voices; no line break ([details](#non-breaking-lyric-row-resets)) |
 | `optional_break_threshold_ticks` | integer | no | Line length, in ticks (quarter = 16), at which an optional phrase break is taken in the sheet music/slides. Omit it to let OpenPsalm calculate the length (see [Optional Break Threshold](#optional-break-threshold)) |
-| `commentary` | string | no | HTML-formatted text displayed below the sheet music on the song's detail page (historical context, musical notes, etc.) |
+| `commentary` | string | no | The maintainer's editorial notes, as HTML, displayed below the sheet music on the song's detail page (historical context, musical notes, etc.). Text the author printed with the title belongs in `headnote` instead. |
 | `converge_verses` | boolean | no | When `true`, any phrase sung identically by every verse is printed once in the PDF (kept in verse 1, skipped in later verses) instead of stacked in each numbered row. Defaults to `true` when the song uses shared lyric sections (`[lyrics.sN]`), otherwise `false` — ordinary hymns whose verses intentionally repeat a tag line keep the repeat (see [Converged Verses](#converged-verses-shared-lyric-sections)). |
 | `interleave_verse_lyrics` | boolean | no | Sheet-score lyric row order. `false` (default) stacks surviving rows voice by voice; `true` stacks them verse by verse — each verse's lead row, then that verse's response rows. Changes only the PDF/SVG/LilyPond score (see [Interleaved Verse Lyrics](#interleaved-verse-lyrics)). |
 | `time_sig_changes` | array of tables | no | Mid-song time signature changes (see [Time Signature Changes](#time-signature-changes)) |
@@ -1216,7 +1217,7 @@ song's title, so both editions credit Grant Colfax Tullar directly.
 
 | Construct | Rule |
 |---|---|
-| Top-level scalar/array (`title`, `subtitle`, `key_signature`, `tempo_bpm`, `verse_count`, `default_verses`, `phrase_breaks`, `commentary`, `converge_verses`, `interleave_verse_lyrics`, `active`, …) | Present → **replaces** the inherited value. Absent → inherited. |
+| Top-level scalar/array (`title`, `subtitle`, `headnote`, `key_signature`, `tempo_bpm`, `verse_count`, `default_verses`, `phrase_breaks`, `commentary`, `converge_verses`, `interleave_verse_lyrics`, `active`, …) | Present → **replaces** the inherited value. Absent → inherited. |
 | `copyrights` | Replaces the whole list. A translation should always set this: the credits are written in the translation's language, and the translator line belongs beside the original lyricist rather than appended at the end. |
 | `[parts.X]` | **Field-wise merge** with the base part `X`, so `notes = """…"""` alone overrides the notation and keeps `clef`, `choral_type`, `staff_number`. |
 | `[parts.X]` not in the base | Added as a new part; must be complete. |

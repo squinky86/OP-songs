@@ -1,4 +1,5 @@
 title = "The Savior’s Return"
+headnote = "Written for, and tenderly inscribed to Miss Winnie Adair, D. C. H. and W. W. S."
 copyrights = [
   "Lyrics: D. Clinton Hamilton, 1928 (public domain)",
   "Music: Will W. Slater, 1928 (public domain)",
@@ -11,7 +12,6 @@ tempo_bpm = 84
 verse_count = 3
 phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "13:48", "15:48"]
 non_breaking_phrase_breaks = ["9:12", "10:12", "11:12", "12:12", "12:44", "17:12"]
-commentary = "<p>Written for, and tenderly inscribed to Miss Winnie Adair, D. C. H. and W. W. S.</p>"
 
 [parts.Soprano]
 choral_type = "soprano"

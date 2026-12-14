@@ -1,4 +1,5 @@
 title = "I’m a Soldier of the Cross"
+headnote = "To battle go for Jesus,\nA soldier, brave, to be;\nGo, boldly, sin to conquer,\nTill thou hast victory."
 copyrights = [
   "Lyrics: F. L. Eiland, 1905 (public domain)",
   "Music: J. B. Treat, 1905 (public domain)",
@@ -11,7 +12,6 @@ tempo_bpm = 100
 verse_count = 3
 phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "13:48", "15:48", "19:48"]
 optional_phrase_breaks = ["2:48", "6:48", "11:48", "17:48"]
-commentary = "<p>To battle go for Jesus,<br />\nA soldier, brave, to be;<br />\nGo, boldly, sin to conquer,<br />\nTill thou hast victory.</p>"
 
 [parts.Soprano]
 choral_type = "soprano"

@@ -1,4 +1,5 @@
 title = "Sailing On Life’s Ship"
+headnote = "From a sermon by Rev. McDougal, Kossuth, Miss."
 copyrights = [
   "Lyrics: Mrs. F. T. Mullikin, 1921 (public domain)",
   "Music: F. T. Mullikin, 1921 (public domain)",
@@ -13,7 +14,6 @@ phrase_breaks = ["5:48", "9:48", "13:48"]
 optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
 non_breaking_phrase_breaks = ["10:16", "10:44", "12:16", "12:44", "12:64", "14:16", "14:44", "16:44", "17:12"]
 non_breaking_format_resets = ["16:44"]
-commentary = "<p>From a sermon by Rev. McDougal, Kossuth, Miss.</p>"
 
 [parts.Soprano]
 choral_type = "soprano"

@@ -1,4 +1,5 @@
 title = "One By One"
+headnote = "The passing of so many friends and loved ones to the great beyond during the recent war and influenza epidemic suggested this song, and to those who sorrow for their departed loved ones, it is dedicated."
 copyrights = [
   "Lyrics and Music: Austin Taylor, 1919 (public domain)",
   "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
@@ -10,7 +11,6 @@ tempo_bpm = 84
 verse_count = 3
 phrase_breaks = ["4:64", "8:64", "12:64"]
 optional_phrase_breaks = ["2:64", "6:64", "10:64", "14:64"]
-commentary = "<p>The passing of so many friends and loved ones to the great beyond during the recent war and influenza epidemic suggested this song, and to those who sorrow for their departed loved ones, it is dedicated.</p>"
 
 [parts.Soprano]
 choral_type = "soprano"
