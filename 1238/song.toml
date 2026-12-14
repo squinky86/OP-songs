@@ -1,0 +1,76 @@
+title = "Jesus Is Dearer than All"
+copyrights = [
+  "Lyrics: Johnson Oatman, Jr., 1912 (public domain)",
+  "Music: A. A. Baldwin, 1912 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "C"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["5:40", "9:48", "13:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 g'8 | g'8 g'8 g'8 e'8 f'8 g'8 | a'8 a'8 a'8 g'4. | b'8 b'8 b'8 b'8 a'8 g'8 |
+c''4.!~ c''4 g'8 | g'8 g'8 g'8 e'8 f'8 g'8 | a'8 a'8 a'8 g'4. | b'8 b'8 b'8 b'8 a'8 g'8 |
+c''4.!~ c''4 r8 | e''8@c e''8 e''8 e''8 d''8 c''8 | a'4 c''8 c''4. | d''8 d''8 d''8 d''8 c''8 b'8 |
+c''4 c''8 g'4. | a'8 a'8 a'8 c''8 b'8 a'8 | g'4 g'8 c''4. | b'8 b'8 b'8 b'8 a'8 g'8 |
+c''4.!~ c''4 s8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 e'8 | e'8 e'8 e'8 c'8 d'8 e'8 | f'8 f'8 f'8 e'4. | f'8 f'8 f'8 f'8 f'8 f'8 |
+e'4.!~ e'4 e'8 | e'8 e'8 e'8 c'8 d'8 e'8 | f'8 f'8 f'8 e'4. | f'8 f'8 f'8 f'8 f'8 f'8 |
+e'4.!~ e'4 r8 | g'8@c g'8 g'8 g'8 g'8 g'8 | f'4 f'8 e'4. | f'8 f'8 f'8 f'8 e'8 d'8 |
+e'4 e'8 e'4. | f'8 f'8 f'8 a'8 g'8 f'8 | e'4 e'8 g'4. | f'8 f'8 f'8 f'8 f'8 f'8 |
+e'4.!~ e'4 s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 c'8 | c'8 c'8 c'8 g8 g8 c'8 | c'8 c'8 c'8 c'4. | d'8 d'8 d'8 d'8 c'8 b8 |
+c'4.!~ c'4 c'8 | c'8 c'8 c'8 g8 g8 c'8 | c'8 c'8 c'8 c'4. | d'8 d'8 d'8 d'8 c'8 b8 |
+c'4.!~ c'4 r8 | c'8@c c'8 c'8 c'8 c'8 c'8 | c'4 a8 g4. | b8 b8 b8 b8 g8 g8 |
+g4 g8 c'4. | c'8 c'8 c'8 c'8 c'8 c'8 | c'4 c'8 e'4. | d'8 d'8 d'8 d'8 c'8 b8 |
+c'4.!~ c'4 s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 c8 | c8 c8 c8 c8 c8 c8 | f8 f8 f8 c4. | g8 g8 g8 g8 g8 g8 |
+c4.!~ c4 c8 | c8 c8 c8 c8 c8 c8 | f8 f8 f8 c4. | g8 g8 g8 g8 g8 g8 |
+c4.!~ c4 r8 | c8@c c8 c8 c8 d8 e8 | f4 f8 c4. | g8 g8 g8 g8 g8 g8 |
+c4 c8 c4. | f8 f8 f8 f8 f8 f8 | c4 c8 c4. | g8 g8 g8 g8 g8 g8 |
+c4.!~ c4 s8
+"""
+
+[lyrics.1]
+text = "Al -- though to my heart I hold ma -- ny things dear, Je -- sus is dear -- er than all; Tho’ ma -- ny great bless -- ings have come to me here, Je -- sus is dear -- er than all."
+
+[lyrics.2]
+text = "No mat -- ter which friends are held up to my view, Je -- sus is dear -- er than all; Tho’ faith -- ful and earn -- est, kind- -- heart -- ed and true, Je -- sus is dear -- er than all."
+
+[lyrics.3]
+text = "The world may at -- tract with her sil -- ver and gold, Je -- sus is dear -- er than all; May of -- fer her smiles and her hon -- ors un -- told, Je -- sus is dear -- er than all."
+
+[lyrics.4]
+text = "And when I’ve reached glo -- ry I’ll sing this same song, “Je -- sus is dear -- er than all;” And thro’ end -- less ag -- es this cho -- rus pro -- long, Je -- sus is dear -- er than all."
+
+[lyrics.chorus]
+text = "Dear -- er than all in this world to me, Dear -- er than a -- ny -- thing else can be, Ei -- ther in time or e -- ter -- ni -- ty, Je -- sus is dear -- er than all."
