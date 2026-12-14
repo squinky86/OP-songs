@@ -89,13 +89,10 @@ text = "Tho’ sown in tears thro’ wea -- ry years, The seed will sure -- ly l
 text = "The har -- vest- -- home of God will come, And aft -- er toil and care, With joy un -- told your sheaves of gold Will all be gar -- nered there."
 
 [lyrics.chorus]
+text = "Then day by day, a -- long your way, The seeds of prom -- ise cast, the seeds of prom -- ise cast, That rip -- ened grain from hill and plain, Be gath -- ered home at last, be gath -- ered home at last."
+
+[parts.Soprano.lyrics.chorus]
 text = "Then day by day, a -- long your way, The seeds of prom -- ise cast, That rip -- ened grain from hill and plain, Be gath -- ered home at last."
-
-[parts.Alto.lyrics.chorus]
-text = "Then day by day, a -- long your way, The seeds of prom -- ise cast, the seeds of prom -- ise cast, That rip -- ened grain from hill and plain, Be gath -- ered home at last, be gath -- ered home at last."
-
-[parts.Tenor.lyrics.chorus]
-text = "Then day by day, a -- long your way, The seeds of prom -- ise cast, the seeds of prom -- ise cast, That rip -- ened grain from hill and plain, Be gath -- ered home at last, be gath -- ered home at last."
 
 [parts.Bass.lyrics.chorus]
 text = "Then day by day, a -- long your way, The seeds of prom -- ise cast, the seeds of prom -- ise cast, That rip -- ened grain from hill and plain, Be gath -- ered home at last."
