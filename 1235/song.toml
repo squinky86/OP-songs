@@ -1,0 +1,102 @@
+title = "It Shineth More and More"
+copyrights = [
+  "Lyrics: Johnson Oatman, Jr., 1914 (public domain)",
+  "Music: Charles H. Gabriel, 1914 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Db"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["5:24", "9:24", "13:24", "17:24", "21:24", "25:24", "29:24"]
+optional_phrase_breaks = ["3:24", "7:24", "11:24", "15:24", "19:24", "23:24", "26:48", "30:48"]
+non_breaking_phrase_breaks = ["31:40"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. des'4 ees'8 | f'4 f'8 f'4 f'8 | f'4 ees'8 des'4 f'8 | aes'4 aes'8 aes'4 bes'8 |
+aes'4. aes'4 aes'8 | bes'4 bes'8 bes'4 c''8 | des''4. c''4 bes'8 | aes'4 bes'8 aes'4 f'8 |
+ees'4. des'4 ees'8 | f'4 f'8 f'4 f'8 | f'4 ees'8 des'4 f'8 | aes'4 aes'8 aes'4 bes'8 |
+aes'4. aes'4 aes'8 | g'4 aes'8 bes'4 c''8 | des''4. ees''4 des''8 | c''8 c''8 c''8 bes'4 bes'8 |
+aes'4. aes'8[@c bes'8] c''8 | des''4 c''8 des''4 ees''8 | des''4. des''8[ c''8] bes'8 | aes'4 g'8 aes'4 bes'8 |
+aes'4. des''4 des''8 | c''4 c''8 c''4 bes'8 | ges'4. c''4 bes'8 | aes'4 aes'8 aes'4 ges'8 |
+f'4. aes'8[ bes'8] c''8 | des''4 c''8 des''4 ees''8 | des''4 aes'8 g'4 aes'8 | c''4 bes'8 a'4 bes'8 |
+ees''4.! des''4 des''8 | c''4 bes'8 aes'4 bes'8 | c''8 bes'8 aes'8 bes'4 c''8 | des''2.~ |
+des''4.! s4.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. des'4 des'8 | des'4 des'8 des'4 des'8 | des'4 des'8 des'4 des'8 | f'4 f'8 f'4 ges'8 |
+f'4. f'4 f'8 | ges'4 ges'8 ges'4 aes'8 | bes'4. aes'4 ges'8 | f'4 ges'8 f'4 des'8 |
+c'4. des'4 des'8 | des'4 des'8 des'4 des'8 | des'4 des'8 des'4 des'8 | f'4 f'8 f'4 ges'8 |
+f'4. f'4 f'8 | ees'4 ees'8 ees'4 ees'8 | ees'4. ees'4 ees'8 | ees'8 ees'8 ees'8 ees'4 ees'8 |
+ees'4. ges'4@c ges'8 | f'4 f'8 f'4 ges'8 | f'4. aes'4 ges'8 | f'4 e'8 f'4 ges'8 |
+f'4. f'4 f'8 | ges'4 ges'8 ges'4 ges'8 | ees'4. ges'4 ges'8 | f'4 f'8 f'4 ees'8 |
+des'4. ges'4 ges'8 | f'4 f'8 f'4 ges'8 | f'4 f'8 e'4 f'8 | ges'4 ges'8 ges'4 ges'8 |
+g'4.! g'4 g'8 | ges'4 ges'8 ges'4 ges'8 | ges'8 ges'8 ges'8 ges'4 ges'8 | f'8 f'8 f'8 f'4 ges'8 |
+f'4.! s4.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. f4 ges8 | aes4 aes8 aes4 aes8 | aes4 ges8 f4 aes8 | des'4 des'8 des'4 des'8 |
+des'4. des'4 des'8 | des'4 des'8 des'4 des'8 | des'4. des'4 des'8 | des'4 des'8 des'4 aes8 |
+aes4( ges8) f4 ges8 | aes4 aes8 aes4 aes8 | aes4 ges8 f4 aes8 | des'4 des'8 des'4 des'8 |
+des'4. des'4 des'8 | des'4 c'8 g4 aes8 | bes4. bes4 bes8 | aes8 aes8 aes8 des'4 des'8 |
+c'4. c'4@c aes8 | aes4 aes8 aes4 aes8 | aes4. des'4 des'8 | des'4 des'8 des'4 des'8 |
+des'4. aes4 aes8 | ees'4 ees'8 ees'4 des'8 | c'4. ees'4 c'8 | des'4 des'8 des'4 aes8 |
+aes4. aes4 aes8 | aes4 aes8 aes4 aes8 | aes4 des'8 des'4 des'8 | des'4 des'8 c'4 des'8 |
+des'4.! bes4 ees'8 | ees'4 des'8 c'4 des'8 | ees'8 des'8 c'8 ees'4 aes8 | aes8 aes8 aes8 aes4 bes8 |
+aes4.! s4.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. des4 des8 | des4 des8 des4 des8 | des4 des8 des4 des8 | des4 des8 des4 des8 |
+des4. des4 des8 | ges4 ges8 ges4 ges8 | ges4. ges4 ges8 | des4 des8 des4 des8 |
+aes,4. des4 des8 | des4 des8 des4 des8 | des4 des8 des4 des8 | des4 des8 des4 des8 |
+des4. des4 des8 | ees4 ees8 ees4 ees8 | ees4. ees4 ees8 | ees8 ees8 ees8 ees4 ees8 |
+aes,4. aes4@c aes8 | des4 des8 des4 des8 | des4. f4 ges8 | des4 des8 des4 des8 |
+des4. des4 des8 | aes,4 aes,8 aes,4 aes,8 | aes,4. aes,4 aes,8 | des4 des8 des4 des8 |
+des4. aes4 aes8 | des4 des8 des4 des8 | des4 des8 des4 des8 | ges4 ges8 ges4 ges8 |
+ees4.! ees4 ees8 | aes4 aes8 aes4 aes8 | aes8 aes8 aes8 aes4 aes8 | des8 des8 des8 des4 des8 |
+des4.! s4.
+"""
+
+[lyrics.1]
+text = "There’s no cloud can cast a shad -- ow to en -- tire -- ly hide the way, @s1 For up -- on the Pil -- grim path -- way shines the light of per -- fect day @s2"
+
+[lyrics.2]
+text = "O, how ma -- ny hap -- py Chris -- tians dai -- ly in the way we meet, @s1 And we find the way de -- light -- ful for our fel -- low -- ship is sweet @s2"
+
+[lyrics.3]
+text = "What tho’ dan -- gers are a -- round us? yet the Lord pro -- tects His own, @s1 Walk -- ing hand in hand with Je -- sus, for we nev -- er walk a -- lone @s2"
+
+[lyrics.4]
+text = "Thro’ faith’s clear and o -- pen vis -- ion we can see the jas -- per walls @s1 There we’ll dwell in light for -- ev -- er when the bless -- ed Mas -- ter calls @s2"
+
+[lyrics.chorus]
+text = "O, it shin -- eth more and more, Shin -- eth bright -- ly on be -- fore, If we’re walk -- ing in the light, if we’re walk -- ing in the light, Grow -- ing bright -- er ev -- ’ry mo -- ment till it reach -- es per -- fect day, If we’re walk -- ing in the beau -- ti -- ful light the beau -- ti -- ful light of God."
+
+[parts.Soprano.lyrics.chorus]
+text = "O, it shin -- eth more and more, Shin -- eth bright -- ly on be -- fore, If we’re walk -- ing in the light, if we’re walk -- ing in the light, Grow -- ing bright -- er ev -- ’ry mo -- ment till it reach -- es per -- fect day, If we’re walk -- ing in the beau -- ti -- ful light of God."
+
+[lyrics.s1]
+text = "If we’re walk -- ing in the light, if we’re walk -- ing in the light,"
+
+[lyrics.s2]
+text = "If we’re walk -- ing in the light, in the beau -- ti -- ful light of God."
