@@ -1,0 +1,90 @@
+title = "He Will Hide Thee Under His Wings"
+copyrights = [
+  "Lyrics: E. E. Hewitt, 1906 (public domain)",
+  "Music: William J. Kirkpatrick, 1906 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "F"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 80
+verse_count = 3
+phrase_breaks = ["3:44", "5:40", "7:44", "9:48", "11:48", "13:48", "15:48"]
+non_breaking_phrase_breaks = ["9:64", "11:64", "13:16", "17:16"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 s8 f'8 g'8. a'16 | bes'4 a'4 g'4 f'4 | a'4 c''4 c''8. c''16 d''8. c''16 |
+bes'4 a'4 g'4 f'4 | e'4 c''4 c''8! c''8 b'8. c''16 | d''4 c''4 bes'4 a'8[ bes'8] |
+c''4 bes'4 a'8. f'16 g'8. a'16 | c''8. bes'16 a'8. bes'16 d'4 e'4 | f'2. c''8.@c c''16 |
+c''2 a'4 {3 a'8 bes'8 c''8 } | d''2~ d''4 bes'8. bes'16 |
+bes'2 g'4 {3 g'8 a'8 bes'8 } | c''2. c''8. c''16 |
+f''4 e''4 d''4 c''8 c''8 | bes'4 a'4 g'4 d''8. d''16 |
+c''2 a'4\\rit {3 g'8 a'8 g'8 } | f'2~ f'8\\spanend s8 s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 s8 f'8 f'8. f'16 | f'4 f'4 e'4 f'4 | f'4 f'4 f'8. f'16 f'8. f'16 |
+e'4 f'4 c'4 b4 | c'4 e'4 e'8! f'8 f'8. f'16 | fis'4 fis'4 g'4 g'4 |
+g'4 e'4 f'8. f'16 f'8. f'16 | f'8. f'16 f'8. f'16 d'4 c'4 | c'2. a'8.@c a'16 |
+a'2 f'4 {3 f'8 g'8 a'8 } | f'2~ f'4 g'8. g'16 |
+g'2 e'4 {3 e'8 f'8 g'8 } | a'4 {3 bes'8 a'8 g'8 } f'4 a'8. a'16 |
+a'4 g'4 f'4 ees'8 ees'8 | d'4 ees'4 d'4 gis'8. gis'16 |
+a'2 f'4 {3 e'8 e'8 e'8 } | f'4 {3 d'8 d'8 d'8 } c'8 s8 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 s8 a8 bes8. c'16 | d'4 c'4 bes4 a4 | c'4 a4 a8. a16 bes8. a16 |
+c'4 c'4 g4 g4 | g4 g4 g8! a8 gis8. a16 | a4 d'4 d'4 c'8[ d'8] |
+e'4 c'4 c'8. a16 bes8. c'16 | d'8. d'16 d'8. d'16 bes4 bes4 | a2. c'8.@c c'16 |
+f'8. f'16 {3 f'8 f'8 f'8 } c'4 {3 c'4 c'8 } | bes8. bes16 {3 bes8 bes8 bes8 } bes4 r4 |
+e'2 c'4 {3 c'8 c'8 c'8 } | c'4 {3 d'8 c'8 bes8 } a4 c'8. c'16 |
+d'4 cis'4 a4 a8 a8 | bes4 c'4 d'4 f'8. f'16 |
+f'2 c'4 {3 bes8 c'8 bes8 } | a4 {3 bes8 a8 gis8 } a8 s8 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 s8 f8 f8. f16 | f4 f4 f4 f4 | f4 f4 f8. f16 f8. f16 |
+g4 f4 e4 d4 | c4 c4 c8! f8 f8. f16 | d4 d4 g4 g4 |
+c4 c4 f8. f16 f8. f16 | bes,8. bes,16 bes,8. bes,16 bes,4 c4 | f2. f8.@c f16 |
+f8. f16 {3 f8 f8 f8 } f4 {3 f4 f8 } | bes,8. bes,16 {3 bes,8 d8 f8 } bes4 r4 |
+c'2 c4 {3 bes8 a8 g8 } | f2. f8. f16 |
+d4 e4 f4 fis8 fis8 | g4 a4 bes4 b8. b16 |
+c'2 c'4 {3 c8 c8 c8 } | f2~ f8 s8 s4
+"""
+
+[lyrics.1]
+text = "He will not al -- ways drive the cloud a -- way, But thro’ the gloom He’ll send a gold -- en ray; He will not al -- ways dry the fall -- ing tear, But to the heart He’ll whis -- per words of cheer."
+
+[lyrics.2]
+text = "He will not al -- ways smooth the ston -- y place, But with the thorn He’ll give suf -- fi -- cient grace; He may not spare the rose from win -- try blight, But He will bring a -- gain the spring -- time bright."
+
+[lyrics.3]
+text = "He may not grant us ev -- ’ry fond de -- sire; He bet -- ter knows the bless -- ings we re -- quire: But let us not e’er mur -- mur or com -- plain, For faith shall find a more ex -- ceed -- ing gain."
+
+[lyrics.chorus]
+text = "He will hide thee un -- der His wings, He will hide thee un -- der His wings; O the God of love is the King a -- bove, He will hide thee un -- der His wings."
+
+[parts.Alto.lyrics.chorus]
+text = "He will hide thee un -- der His wings, He will hide thee un -- der His wings; un -- der His wings; O the God of love is the King a -- bove, He will hide thee un -- der His wings. un -- der His wings."
+
+[parts.Tenor.lyrics.chorus]
+text = "He will hide thee un -- der His wings, He will hide thee un -- der His wings, hide thee un -- der His wings; un -- der His wings; O the God of love is the King a -- bove, He will hide thee un -- der His wings. un -- der His wings."
+
+[parts.Bass.lyrics.chorus]
+text = "He will hide thee un -- der His wings, He will hide thee un -- der His wings, hide thee un -- der His wings; O the God of love is the King a -- bove, He will hide thee un -- der His wings."
