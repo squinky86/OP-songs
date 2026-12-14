@@ -1,0 +1,89 @@
+title = "The Lamb Is the Light Thereof"
+copyrights = [
+  "Lyrics: Horatius Bonar, 1844 (public domain)",
+  "Music: J. B. Herbert, 1919 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Db"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 92
+verse_count = 4
+phrase_breaks = ["5:48", "9:32", "13:48", "17:32"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
+non_breaking_phrase_breaks = ["11:16", "12:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. aes'4 | bes'4 aes'4 f'4 des'4 | ees'4( f'4 ges'4) bes'4 |
+aes'4 f'4 ees'4 des'4 | ees'2. f'4 | ges'4 f'4 aes'4 ges'4 |
+c''4. bes'8 aes'4 ges'4 | f'4 aes'8[ ges'8] f'4 ees'4 | des'2 aes'4.!@c f'8 |
+des'16 des'8. des'8 des'8 des'4 ees'8. ees'16 | f'2. ees'8. ees'16 | f'4. ges'8 aes'4 f'4 |
+f'4. ees'8 ees'4 aes'8 bes'8 | aes'8[ ges'8] f'8 ges'8 aes'4 aes'4 |
+bes'8[ a'8] bes'8[ c''8] des''4 des''8 ees''8 | f''4 des''8. des''16 f''4 ees''4 |
+des''2 bes'2 | aes'4 f'8. f'16 aes'4! c'4 | des'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. f'4 | ges'4 f'4 des'4 des'4 | c'4( des'4 ees'4) ges'4 |
+f'4 des'4 des'4 des'4 | c'2. des'4 | ees'4 des'4 f'4 ees'4 |
+aes'4. ges'8 f'4 ees'4 | des'4 f'8[ ees'8] des'4 c'4 | des'2 aes'4.!@c f'8 |
+des'16 des'8. des'8 des'8 des'4 c'8. c'16 | des'2. c'8. c'16 | des'4. des'8 des'4 des'4 |
+des'4. c'8 c'4 ges'8 ges'8 | f'8[ ees'8] des'8 ees'8 f'4 f'4 |
+ges'4 ges'4 ges'4 bes'8 bes'8 | aes'4 f'8. f'16 aes'4 ges'4 |
+f'2 ges'2 | f'4 des'8. des'16 ees'4! aes4 | aes2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+splice_lyrics_into = "soprano"
+notes = """
+s2. des'4 | des'4 des'4 aes4 f4 | aes2. c'4 |
+des'4 aes4 g4 g4 | aes2. aes4 | aes4 aes4 aes4 aes4 |
+aes4. aes8 aes4 aes4 | aes4 bes4 aes4 ges4 | f2 aes4.!@c f8 |
+des16 des8. des8 des8 f4 aes8. aes16 | aes4 aes8. bes16 aes4~ aes4~ | aes2. aes4 |
+aes4. aes8 aes4 c'8 c'8 | des'8[ aes8] aes8 aes8 des'4 des'4 |
+des'8[ ees'8] des'8[ c'8] bes4 des'8 des'8 | des'4 aes8. aes16 des'4 c'4 |
+des'2 des'2 | des'4 aes8. aes16 c'4! ges4 | f2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. des4 | des4 des4 des4 des4 | aes,2. aes,4 |
+des4 des4 bes,4 bes,4 | aes,2. aes,4 | aes,4 aes,4 aes,4 aes,4 |
+aes,4. aes,8 aes,4 aes,4 | des4 ges,4 aes,4 aes,4 | des2 aes4.!@c f8 |
+des16 des8. des8 des8 bes,4 aes,8. aes,16 | des2. aes,8. aes,16 | des4. ees8 f4 des4 |
+aes,4. aes,8 aes,4 aes,8 aes,8 | des4 des8 des8 des4 des4 |
+ges4 ges4 ges4 g8 g8 | aes4 aes8. aes16 aes4 a4 |
+bes2 ges2 | aes4 aes8. aes16 aes,4! aes,4 | des2. s4
+"""
+
+[lyrics.1]
+text = "A few more suns shall set O’er these dark hills of time, And we shall be where suns are not, A far se -- ren -- er clime."
+
+[lyrics.2]
+text = "A few more storms shall beat On this wild, rock -- y shore, And we shall be where temp -- ests cease, And sur -- ges swell no more."
+
+[lyrics.3]
+text = "A few more strug -- gles here, A few more part -- ings o’er; A few more toils, a few more tears, And we shall weep no more."
+
+[lyrics.4]
+text = "’Tis but a lit -- tle while, And He shall come a -- gain, Who died that we might live, Who lives that we with Him may reign."
+
+[lyrics.chorus]
+text = "O the cit -- y hath no need of the sun, Nei -- ther of the moon to shine on it, For the glo -- ry of God doth light -- en it, And the Lamb is the light there -- of, The Lamb is the light there -- of."
+
+[parts.Tenor.lyrics.chorus]
+text = "O the cit -- y hath no need of the sun, of the sun to shine on it, For the glo -- ry of God doth light -- en it, And the Lamb is the light there -- of, The Lamb is the light there -- of."
