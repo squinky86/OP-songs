@@ -1,0 +1,71 @@
+title = "Jesus, Saviour, Keep Me Holy"
+copyrights = [
+  "Lyrics and Music: Austin Taylor, 1914 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 88
+verse_count = 4
+phrase_breaks = ["4:64", "8:64", "12:64"]
+optional_phrase_breaks = ["2:64", "6:64", "10:64", "14:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+b'4. c''8 b'8 g'8 e'8 ees'8 | d'2 g'2 | a'4. g'8 fis'8 e'8 d'8 e'8 | d'2. r4 |
+b'4. c''8 b'8 g'8 e'8 ees'8 | d'2 g'2 | a'8 g'8 fis'8 g'8 a'4 b'4 | g'2. r4 |
+c''4.@c c''8 g'8 e'8 g'8 c''8 | b'2 g'2 | d''4. d''8 d''8 b'8 a'8 g'8 | a'2. r4 |
+b'4. c''8 b'8 g'8 e'8 ees'8 | d'2 g'2 | a'8 g'8 fis'8 g'8 a'4 b'4 | g'2. r4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+d'4. e'8 d'8 d'8 c'8 c'8 | b2 d'2 | d'4. d'8 d'8 c'8 b8 c'8 | b2. r4 |
+d'4. e'8 d'8 d'8 c'8 c'8 | b2 d'2 | d'8 d'8 c'8 b8 c'4 d'4 | b2. r4 |
+e'4.@c e'8 e'8 c'8 e'8 e'8 | d'2 d'2 | g'4. g'8 g'8 d'8 d'8 e'8 | fis'2. r4 |
+d'4. e'8 d'8 d'8 c'8 c'8 | b2 d'2 | d'8 d'8 c'8 b8 c'4 d'4 | b2. r4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+g4. g8 g8 g8 g8 g8 | g2 b2 | c'4. b8 a8 g8 g8 fis8 | g2. r4 |
+g4. g8 g8 g8 g8 g8 | g2 b2 | c'8 b8 a8 g8 fis4 fis4 | g2. r4 |
+g4.@c g8 g8 g8 g8 g8 | g2 g2 | b4. b8 b8 g8 a8 b8 | c'2. r4 |
+g4. g8 g8 g8 g8 g8 | g2 b2 | c'8 b8 a8 g8 fis4 fis4 | g2. r4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+g4. g8 g8 b,8 c8 c8 | g,2 g,2 | d4. d8 d8 d8 d8 d8 | g,2. r4 |
+g4. g8 g8 b,8 c8 c8 | g,2 g,2 | d8 d8 d8 d8 d4 d4 | g,2. r4 |
+c4.@c c8 c8 c8 c8 c8 | g,2 b,2 | g4. g8 g8 g8 fis8 e8 | d2. r4 |
+g4. g8 g8 b,8 c8 c8 | g,2 g,2 | d8 d8 d8 d8 d4 d4 | g,2. r4
+"""
+
+[lyrics.1]
+text = "Je -- sus, Sav -- iour, dear Re -- deem -- er, Pre -- cious is Thy love to me; ’Neath Thy shel -- t’ring wings a -- bid -- ing, Sav -- iour, let me ev -- er be."
+
+[lyrics.2]
+text = "Let me come, when I am wea -- ry, To Thy fount of heal -- ing balm; Let me bring to Thee my troub -- les, For with Thee my soul is calm."
+
+[lyrics.3]
+text = "All the world is drear with -- out Thee; All the days are turned to night, Till Thy word, a flood of glo -- ry, Shines with -- in, its gold -- en light."
+
+[lyrics.4]
+text = "Sav -- iour, may I nev -- er wan -- der, From Thy wound -- ed, bleed -- ing side, And with -- in Thy Fa -- ther’s man -- sions, Let my soul with Thee a -- bide."
+
+[lyrics.chorus]
+text = "Je -- sus, keep me pure and ho -- ly, Keep my tongue Thy love to tell; When this life of toil is end -- ed, Take me home with Thee to dwell."
