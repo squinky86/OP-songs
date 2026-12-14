@@ -1,0 +1,107 @@
+title = "Spread the News"
+copyrights = [
+  "Lyrics: Eben E. Rexford, 1916 (public domain)",
+  "Music: Samuel W. Beazley, 1916 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Eb"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 3
+phrase_breaks = ["3:48", "5:48", "7:48", "11:48", "15:48", "17:48", "19:48", "21:48"]
+optional_phrase_breaks = ["2:48", "4:48", "6:48", "9:48", "13:48", "23:48"]
+non_breaking_phrase_breaks = ["8:48", "10:16", "10:48", "11:16", "13:16", "14:16", "14:48", "15:16", "18:16", "18:48", "19:16", "21:12"]
+non_breaking_format_resets = ["2:48", "4:48"]
+optional_break_threshold_ticks = 145
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'8. f'16 | g'8. aes'16 g'8. f'16 ees'4 g'8. aes'16 | bes'2. aes'8. g'16 |
+f'8. e'16 f'8. g'16 aes'4 bes'8. aes'16 | g'2. g'8. bes'16 |
+ees''8. ees''16 ees''8. c''16 bes'4 g'8. g'16 | f'8. g'16 aes'8. bes'16 c''4! d''8. c''16 |
+bes'2. g'8. f'16 | ees'2. ees'8.@c f'16 |
+g'4 r4 r4 ees'8. f'16 | g'4 r4 r4 g'8. aes'16 | bes'4 c''4 bes'4 ees'4 | d'2. f'8. g'16 |
+aes'4 r4 r4 f'8. g'16 | aes'4 r4 r4 aes'8. bes'16 | c''4 d''4 c''4 d''4 | bes'2. bes'8. aes'16 |
+g'4 r4 r4 ees'8. f'16 | g'4 r4 r4 g'8. aes'16 | bes'4 g'4 aes'4 bes'4 | c''2. c''8. d''16 |
+ees''4 d''4 c''4 bes'8. aes'16 | g'4 ees'4 ees''4! d''8.[ c''16] | bes'4 g'8. ees'16 aes'4 d'4 |
+ees'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'8. ees'16 | ees'8. ees'16 ees'8. ees'16 ees'4 ees'8. f'16 | g'2. f'8. ees'16 |
+d'8. cis'16 d'8. ees'16 f'4 g'8. f'16 | ees'2. ees'8. g'16 |
+g'8. g'16 aes'8. aes'16 g'4 ees'8. ees'16 | d'8. ees'16 d'8. ees'16 ees'4! bes'8. aes'16 |
+g'2. ees'8. d'16 | ees'2. ees'8.@c ees'16 |
+ees'4 r4 r4 ees'8. ees'16 | ees'4 r4 r4 ees'8. f'16 | g'4 aes'4 g'4 bes4 | bes2. d'8. ees'16 |
+f'4 r4 r4 d'8. ees'16 | f'4 r4 r4 f'8. g'16 | aes'4 aes'4 aes'4 aes'4 | g'2( aes'4) aes'8. f'16 |
+ees'4 r4 r4 ees'8. d'16 | ees'4 r4 r4 ees'8. f'16 | g'4 ees'4 ees'4 ees'4 | ees'2. ees'8. ees'16 |
+ees'4 ees'4 ees'4 ees'8. d'16 | ees'4 ees'4 ees'4! fis'4 | g'4 ees'8. ees'16 d'4 bes4 |
+bes2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. g8. aes16 | bes8. c'16 bes8. aes16 g4 r4 | r4 ees'8. ees'16 ees'4 bes8. bes16 |
+bes8. bes16 bes8. bes16 bes4 r4 | r4 bes8. bes16 bes4 bes8. bes16 |
+bes8. bes16 c'8. ees'16 ees'4 bes8. bes16 | bes8. bes16 bes8. bes16 aes4! r4 |
+r4 ees'8. ees'16 ees'4 bes8. aes16 | g2. g8.@c aes16 |
+bes4 {3 bes8 bes8 bes8 } bes4 g8. aes16 | bes4 {3 bes8 bes8 bes8 } bes4 bes8. bes16 |
+ees'4 ees'4 ees'4 bes4 | aes2. bes8. bes16 |
+bes4 {3 bes8 bes8 bes8 } bes4 bes8. bes16 | bes4 {3 bes8 bes8 bes8 } bes4 bes8. bes16 |
+bes4 bes4 bes4 bes4 | bes4 cis'4 d'4 d'8. bes16 |
+bes4 {3 bes8 bes8 bes8 } bes4 bes8. bes16 | bes4 {3 bes8 bes8 bes8 } bes4 bes8. bes16 |
+bes4 bes4 aes4 g4 | aes8. aes16 {3 aes8 aes8 aes8 } aes4 aes8. bes16 |
+c'4 bes4 aes4 bes8. bes16 | bes4 des'4 c'4! c'8.[ d'16] | ees'4 bes8. bes16 bes4 aes4 |
+g2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. ees8. ees16 | ees8. ees16 ees8. ees16 ees4 r4 | r4 ees8. ees16 ees4 d8. ees16 |
+bes,8. bes,16 bes,8. bes,16 bes,4 r4 | r4 ees8. ees16 ees4 ees8. ees16 |
+ees8. ees16 aes8. aes16 ees4 ees8. ees16 | aes8. g16 f8. g16 aes4! r4 |
+r4 bes8. bes16 bes4 bes,8. bes,16 | ees2. ees8.@c ees16 |
+ees4 r4 r4 ees8. ees16 | ees4 r4 r4 ees8. ees16 | ees4 ees4 ees4 f4 |
+f4 {3 f8 f8 f8 } bes,4 bes,8. bes,16 |
+bes,4 r4 r4 bes,8. bes,16 | bes,4 r4 r4 bes,8. bes,16 | bes,4 bes,4 bes,4 bes,4 |
+ees4 e4 f4 bes,8. d16 |
+ees4 r4 r4 g,8. bes,16 | ees4 r4 r4 ees8. ees16 | ees4 d4 c4 bes,4 |
+aes,8. aes,16 {3 aes,8 aes,8 aes,8 } aes,4 aes8. bes16 |
+c'4 bes4 aes4 g8. f16 | ees4 g4 aes4! a4 | bes4 bes8. g16 f4 bes,4 |
+ees2. s4
+"""
+
+[lyrics.1]
+text = "Far and wide o’er land and wave @s1 Christ has come to seek and save, @s1 Love has o -- pened heav -- en’s door, Swung it wide for ev -- er -- more, Spread the news, glad, good news!"
+
+[lyrics.2]
+text = "Christ has come to par -- don sin, @s1 His great heart will take us in, @s1 He has died that we might live, He has come heav’n’s peace to give, Spread the news, glad, good news!"
+
+[lyrics.3]
+text = "O the full -- ness of His love! @s1 O the home that waits a -- bove, @s1 Home with Him whose life was giv’n, That the sin -- ner might find heav’n, Spread the news, glad, good news!"
+
+[lyrics.chorus]
+text = "Spread the news, glad, good news! Send the mes -- sage far and wide, Tell the news to the world, Of the Sav -- iour cru -- ci -- fied; How He bore on the cross, All earth’s load of sin and shame, O He died for you and He died for me, All hon -- or un -- to His name."
+
+[parts.Tenor.lyrics.chorus]
+text = "Spread the news, Send it a -- way, glad, good news! tell it to -- day, Send the mes -- sage far and wide, Tell the news Glo -- ri -- ous news to the world, un -- to the world, Of the bless -- ed Sav -- iour cru -- ci -- fied; How He bore Bore for all men on the cross, Cal -- va -- ry’s cross All earth’s load of sin and shame, its bur -- den of shame, O He died for you and He died for me, All hon -- or un -- to His name."
+
+[parts.Bass.lyrics.chorus]
+text = "Spread the news, glad, good news! Send the mes -- sage far and wide, Send it a -- way, Tell the news to the world, Of the bless -- ed Sav -- iour cru -- ci -- fied; How He bore on the cross, All earth’s load of sin and shame, its bur -- den of shame, O He died for you and He died for me, All hon -- or un -- to His name."
+
+[lyrics.s1]
+text = "Spread the news!"
