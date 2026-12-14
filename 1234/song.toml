@@ -1,0 +1,72 @@
+title = "Over There In Glory"
+copyrights = [
+  "Lyrics: James Rowe, 1919 (public domain)",
+  "Music: A. J. Showalter, 1919 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "F"
+time_sig_numerator = 6
+time_sig_denominator = 4
+tempo_bpm = 100
+verse_count = 4
+phrase_breaks = ["4:96", "8:96", "12:96"]
+optional_phrase_breaks = ["2:96", "6:96", "10:96", "14:96"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+a'2 a'4 g'2 f'4 | c''2 b'4 d''2 c''4 | c''2 a'4 f'2 a'4 | a'2. g'2. |
+a'2 a'4 g'2 f'4 | c''2 b'4 d''2 c''4 | c''2 d''4 e''2 c''4 | d''2. c''2. |
+c'2@c d'4 e'2 f'4 | a'2 a'4 g'2. | c'2 d'4 e'2 f'4 | bes'2 bes'4 a'2. |
+a'2 bes'4 c''2 f'4 | f''2 f''4 f''2.! | c''2 d''4 a'2 c''4 | g'2. f'2.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+f'2 f'4 c'2 c'4 | f'2 f'4 f'2 f'4 | f'2 f'4 c'2 f'4 | f'2. e'2. |
+f'2 f'4 c'2 c'4 | f'2 f'4 f'2 f'4 | g'2 g'4 g'2 e'4 | f'2. e'2. |
+c'2@c d'4 e'2 f'4 | f'2 f'4 e'2. | c'2 d'4 e'2 f'4 | f'2 f'4 f'2. |
+f'2 f'4 f'2 f'4 | f'2 f'4 f'2.! | f'2 f'4 f'2 f'4 | e'2. f'2.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+c'2 c'4 bes2 a4 | a2 gis4 bes2 a4 | a2 c'4 a2 c'4 | c'2. c'2. |
+c'2 c'4 bes2 a4 | a2 gis4 bes2 a4 | c'2 c'4 c'2 c'4 | b2. c'2. |
+c2@c d4 e2 f4 | c'2 c'4 c'2. | c2 d4 e2 f4 | d'2 d'4 c'2. |
+c'2 d'4 a2 c'4 | bes2 a4 d'2.! | a2 bes4 c'2 a4 | bes2. a2.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+f2 f4 f2 f4 | f2 f4 f2 f4 | f2 f4 f2 f4 | c2. c2. |
+f2 f4 f2 f4 | f2 f4 f2 f4 | e2 f4 g2 a4 | g2. c2. |
+c2@c d4 e2 f4 | c2 c4 c2. | c2 d4 e2 f4 | bes,2 bes,4 f2. |
+f2 f4 f2 ees4 | d2 c4 bes,2.! | c2 c4 c2 c4 | c2. f2.
+"""
+
+[lyrics.1]
+text = "We shall have no care or sor -- row, O -- ver there in glo -- ry; We shall all re -- joice to -- mor -- row, O -- ver there in glo -- ry."
+
+[lyrics.2]
+text = "We shall meet be -- side the riv -- er, O -- ver there in glo -- ry; And to -- geth -- er be for -- ev -- er, O -- ver there in glo -- ry."
+
+[lyrics.3]
+text = "None will ev -- er be com -- plain -- ing, O -- ver there in glo -- ry; With the King we shall be reign -- ing, O -- ver there in glo -- ry."
+
+[lyrics.4]
+text = "Fade -- less crowns we shall be wear -- ing, O -- ver there in glo -- ry; And the King’s own pal -- ace shar -- ing, O -- ver there in glo -- ry."
+
+[lyrics.chorus]
+text = "We shall rest with all the throng, And with voi -- ces sweet and strong, Sing the ev -- er -- last -- ing song, O -- ver there in glo -- ry."
