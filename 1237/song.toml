@@ -1,0 +1,89 @@
+title = "Singing in the Soul’s Bright Home"
+headnote = "Mrs. Ida E. Carr, a member of the church the author pastored, died suddenly, leaving three little daughters; the Sunday after, the father brought the three motherless children into church just before the sermon, and that sight led to this hymn."
+copyrights = [
+  "Lyrics: S. M. Brown, 1895 (public domain)",
+  "Lyrics: 'Funeral Song' by S. M. Brown, 1895 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "A"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 84
+verse_count = 4
+phrase_breaks = ["3:64", "5:48", "7:64", "9:64", "13:64"]
+optional_phrase_breaks = ["11:64", "15:64"]
+non_breaking_phrase_breaks = ["10:56", "14:56"]
+commentary = "<p>This song may contain an archaic meaning of the word \"mansion\" or reflect a misunderstanding of its translation. See <a href=\"/blog/20261022-mansions-and-dwellings\">From Mansions to Dwellings</a>.</p>"
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. a'8. b'16 | cis''4 cis''8. b'16 a'4 a'8. a'16 | b'16[ a'8.] fis'4 e'2 |
+a'16 a'8. a'8. b'16 cis''4 b'8.[ a'16] | b'2. a'8. b'16 | cis''4 cis''8. b'16 a'4 a'8. a'16 |
+b'16[ a'8.] fis'4 e'2 | a'16 a'8. a'8. b'16 cis''4 b'4 | a'2. r4 |
+cis''4.@c b'8 a'4. cis''8 | b'16[ a'8.] fis'4 e'2 | a'16 a'8. a'8. b'16 cis''4 b'8.[ a'16] |
+b'4.( cis''8 b'4) r4 | cis''4. b'8 a'4. cis''8 | b'16[ a'8.] fis'4 e'2 |
+a'16 a'8. a'8. b'16 cis''4 b'4 | a'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. cis'8. d'16 | e'4 e'8. d'16 cis'4 e'8. e'16 | fis'4 d'4 cis'2 |
+cis'16 cis'8. e'8. e'16 e'4 dis'4 | e'2. cis'8. d'16 | e'4 e'8. d'16 cis'4 e'8. e'16 |
+fis'4 d'4 cis'2 | e'16 e'8. e'8. gis'16 a'4 gis'4 | a'2. r4 |
+e'4.@c d'8 cis'4. e'8 | fis'4 d'4 cis'2 | cis'16 cis'8. e'8. e'16 e'4 dis'4 |
+e'2. r4 | e'4. d'8 cis'4. e'8 | fis'4 d'4 cis'2 |
+e'16 e'8. e'8. e'16 e'4 e'4 | e'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. a8. a16 | a4 a8. a16 a4 a8. a16 | a4 a4 a2 |
+a16 a8. a8. gis16 a4 a4 | gis2. a8. a16 | a4 a8. a16 a4 a8. a16 |
+a4 a4 a2 | cis'16 cis'8. cis'8. d'16 e'4 d'4 | cis'2. r4 |
+a16@c a8. a8. a16 a4. a8 | a4 a4 a2 | a16 a8. a8. gis16 a4 a4 |
+gis4.( a8 gis4) r4 | a16 a8. a8. a16 a4. a8 | a4 a4 a2 |
+cis'16 cis'8. cis'8. d'16 e'4 d'4 | cis'2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. a,8. a,16 | a,4 a,8. a,16 a,4 cis8. cis16 | d4 d4 a,2 |
+a,16 a,8. cis8. e16 a4 fis4 | e2. a,8. a,16 | a,4 a,8. a,16 a,4 cis8. cis16 |
+d4 d4 a,2 | a16 a8. a8. a16 e4 e4 | a,2. r4 |
+a,16@c a,8. a,8. a,16 a,4. a,8 | d4 d4 a,2 | a,16 a,8. cis8. e16 a4 fis4 |
+e2. r4 | a,16 a,8. a,8. a,16 a,4. cis8 | d4 d4 a,2 |
+a16 a8. a8. a16 e4 e4 | a,2. s4
+"""
+
+[lyrics.1]
+text = "She has pass’d to the land of the man -- sions fair, Sing -- ing in the soul’s bright home; She will pa -- tient -- ly wait till they all meet there, Sing -- ing in the soul’s bright home."
+
+[lyrics.2]
+text = "Lit -- tle chil -- dren are left to a fa -- ther’s care, Wend -- ing to the soul’s bright home; We will give him the help of a broth -- er’s pray’r, Go -- ing to the soul’s bright home."
+
+[lyrics.3]
+text = "Lit -- tle feet oft will tire in the rug -- ged road, Sad and lone -- ly they will be; But a dear moth -- er’s hand beck -- ons them to God, Come, my pre -- cious ones, to me."
+
+[lyrics.4]
+text = "Bless -- ed Fa -- ther of love, may Thy gra -- cious hand Lead them in the bless -- ed way, Till they all meet her there in the heav’n -- ly land, Shar -- ing that e -- ter -- nal day."
+
+[lyrics.chorus]
+text = "O the home, the soul’s bright home, Sing -- ing in the soul’s bright home; O the home, the soul’s bright home, sing -- ing in the soul’s bright home."
+
+[parts.Tenor.lyrics.chorus]
+text = "Sing -- ing in the home, the soul’s bright home, Sing -- ing in the soul’s bright home; Sing -- ing in the home, the soul’s bright home, sing -- ing in the soul’s bright home."
+
+[parts.Bass.lyrics.chorus]
+text = "Sing -- ing in the home, the soul’s bright home, Sing -- ing in the soul’s bright home; Sing -- ing in the home, the soul’s bright home, sing -- ing in the soul’s bright home."
