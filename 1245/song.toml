@@ -1,0 +1,91 @@
+title = "When My Work On Earth Is Done"
+copyrights = [
+  "Lyrics and Music: Austin Taylor, 1919 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "F"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 5
+phrase_breaks = ["5:48", "9:48", "13:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
+non_breaking_phrase_breaks = ["13:16"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. a'4 | c''4. c''8 a'4 c''4 | d''4 c''4 c''8 a'8 f'8 g'8 | a'4 a'4 a'4 f'4 |
+g'2. a'4 | c''4. c''8 a'4 c''4 | d''4 c''4 c''8 a'8 f'8 g'8 | a'4 a'4 f'4 g'4 |
+f'2. f'8@c a'8 | c''4. a'8 c''4 d''4 | a'2. f'8 g'8 | a'4. a'8 g'4 f'4 |
+c''2. c''4 | f''4. f''8 f''4 c''4 | d''4 c''4 c''8 a'8 f'8 g'8 | a'4 a'4 f'4 g'4 |
+f'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. f'4 | f'4. f'8 f'4 f'4 | f'4 f'4 f'8 f'8 f'8 f'8 | f'4 f'4 f'4 f'4 |
+e'2. f'4 | f'4. f'8 f'4 f'4 | f'4 f'4 f'8 f'8 f'8 f'8 | f'4 f'4 c'4 c'4 |
+c'2. c'8@c f'8 | f'4. f'8 f'4 f'4 | f'2. f'8 f'8 | f'4. f'8 c'4 d'4 |
+e'4 g'8[ f'8] e'4 f'4 | a'4. bes'8 a'4 f'4 | f'4 f'4 f'8 f'8 f'8 f'8 | f'4 f'4 c'4 c'4 |
+c'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. c'4 | a4. a8 c'4 a4 | bes4 a4 a8 c'8 a8 bes8 | c'4 c'4 d'4 bes4 |
+c'2. c'4 | a4. a8 c'4 a4 | bes4 a4 a8 c'8 c'8 d'8 | c'4 c'4 a4 bes4 |
+a2. a8@c c'8 | a4. c'8 a4 bes4 | c'2. a8 bes8 | c'4. c'8 c'4 b4 |
+c'4 bes8[ a8] g4 a4 | c'4. d'8 c'4 a4 | bes4 a4 a8 c'8 c'8 d'8 | c'4 c'4 a4 bes4 |
+a2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. f4 | f4. f8 f4 f4 | bes,4 f4 f8 f8 f8 f8 | f4 f4 d4 g4 |
+c2. f4 | f4. f8 f4 f4 | bes,4 f4 f8 f8 a,8 bes,8 | c4 c4 c4 c4 |
+f2. f8@c f8 | f4. f8 f4 f4 | f2. f8 f8 | f4. f8 e4 d4 |
+c2. f4 | f4. f8 f4 f4 | bes,4 f4 f8 f8 a,8 bes,8 | c4 c4 c4 c4 |
+f2. s4
+"""
+
+[lyrics.1]
+text = "I want to hear my Sav -- iour’s wel -- come, @s1 I want to meet His kind ap -- prov -- al, @s2"
+
+[lyrics.2]
+text = "I’ll praise my Sav -- iour for His mer -- cy, @s1 I know He’ll take me home to heav -- en, @s2"
+
+[lyrics.3]
+text = "My soul will reach its glad fru -- i -- tion, @s1 At home I’ll live in peace for -- ev -- er, @s2"
+
+[lyrics.4]
+text = "O bless -- ed hope of life e -- ter -- nal! @s1 There’ll be no sin my soul to trou -- ble, @s2"
+
+[lyrics.5]
+text = "The Lord of love will be my com -- fort, @s1 He’ll safe -- ly lead me thro’ the val -- ley, @s2"
+
+[lyrics.chorus]
+text = "When my work on earth is done, When the Lord shall claim His own, I want to be a -- mong that num -- ber, When my work on earth is done."
+[lyrics.s1]
+text = "When my work on earth is done;"
+
+[lyrics.s2]
+text = "When my work on earth is done."
+
+
+[parts.Alto.lyrics.chorus]
+text = "When my work on earth is done, When the Lord shall claim His own, His own, I want to be a -- mong that num -- ber, When my work on earth is done."
+
+[parts.Tenor.lyrics.chorus]
+text = "When my work on earth is done, When the Lord shall claim His own, His own, I want to be a -- mong that num -- ber, When my work on earth is done."
