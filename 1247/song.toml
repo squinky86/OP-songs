@@ -1,0 +1,75 @@
+title = "Numberless as the Sands"
+copyrights = [
+  "Lyrics: Laura E. Newell, 1907 (public domain)",
+  "Music: J. B. Herbert, 1907 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "A"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["2:64", "4:64", "6:64", "8:64", "10:64", "12:48", "14:48"]
+non_breaking_phrase_breaks = ["12:16"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+cis''8. d''16 cis''8. b'16 a'4 e'4 | fis'8. gis'16 a'8. b'16 cis''2 | b'8. cis''16 b'8. gis'16 b'4 e''4 | gis'8. a'16 gis'8. fis'16 e'2 |
+cis''8. d''16 cis''8. b'16 a'4 e'4 | fis'8. gis'16 a'8. b'16 cis''2 | b'8. b'16 e''8. d''16 cis''8. b'16 a'8. fis'16 | e'4 b'4 a'2 |
+cis''4.@c b'8 a'4. r8 | a'4. gis'8 fis'4. r8 | {3 b'8 b'8 b'8 } b'8. b'16 b'4 b'8. b'16 | b'2. e'4 |
+e''4. d''8 cis''4 e''4 | d''4 b'4 a'4 fis'4 | {3 fis'8 e'8 e'8 } e'8. a'16 cis''4! a'8. b'16 | a'2.! s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+e'8. fis'16 e'8. d'16 cis'4 cis'4 | d'8. e'16 fis'8. fis'16 e'2 | e'8. e'16 e'8. e'16 gis'4 e'4 | e'8. fis'16 e'8. dis'16 e'2 |
+e'8. fis'16 e'8. d'16 cis'4 cis'4 | d'8. e'16 fis'8. fis'16 e'2 | e'8. e'16 e'8. e'16 e'8. e'16 e'8. d'16 | cis'4 d'4 cis'2 |
+a'4.@c e'8 e'4. r8 | fis'4. cis'8 cis'4. r8 | {3 dis'8 dis'8 dis'8 } dis'8. dis'16 fis'4 a'8. a'16 | gis'2. e'4 |
+e'4. e'8 e'4 g'4 | fis'4 fis'4 fis'4 d'4 | {3 d'8 cis'8 cis'8 } cis'8. cis'16 e'4! e'8. e'16 | e'4( fis'4 e'4!) s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+a8. a16 a8. e16 e4 a4 | a8. a16 a8. a16 a2 | gis8. a16 gis8. b16 e'4 b4 | b8. b16 b8. a16 gis2 |
+a8. a16 a8. e16 e4 a4 | a8. a16 a8. a16 a2 | gis8. gis16 a8. gis16 a8. gis16 a8. a16 | a4 gis4 a2 |
+e'4.@c d'8 cis'4. r8 | cis'4. b8 a4. r8 | {3 fis8 fis8 fis8 } b8. b16 dis'4 dis'8. dis'16 | e'2. d'4 |
+cis'4. b8 a4 a4 | a4 d'4 d'4 a4 | {3 a8 a8 a8 } a8. a16 a4! cis'8. d'16 | cis'4( d'4 cis'4!) s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+a,8. a,16 a,8. a,16 a,4 a,4 | d8. d16 d8. d16 a,2 | e8. e16 e8. e16 e4 gis4 | b8. b16 b,8. b,16 e2 |
+a,8. a,16 a,8. a,16 a,4 a,4 | d8. d16 d8. d16 a,2 | e8. d16 cis8. b,16 a,8. b,16 cis8. d16 | e4 e4 a,2 |
+{3 a8@c a8 a8 } e8. e16 a,4 a,8. gis,16 | fis,4 a,8. cis16 fis4. r8 | {3 b,8 b,8 b,8 } dis8. fis16 b8[ a8] gis8. fis16 | e4 e8. fis16 e8[ d8] cis8[ b,8] |
+a,4( cis8) e8 a4 cis4 | d4 d4 d4 d4 | {3 e8 e8 e8 } e8. e16 e4! e8. e16 | a,2.! s4
+"""
+
+[lyrics.1]
+text = "Who can count the mer -- cies that our God be -- stows? Dai -- ly on His peo -- ple who in Him re -- pose? Trust His love, be -- liev -- ing on His ho -- ly name, He is Lord and might -- y, ev -- er -- more the same."
+
+[lyrics.2]
+text = "Who can count His mer -- cies? as the stars of heav’n Bless -- ings are He sends us, He who hath for -- giv’n All of our trans -- gres -- sions, and our souls set free From sin’s griev -- ous bond -- age, to His lib -- er -- ty."
+
+[lyrics.3]
+text = "Who can count His mer -- cies, man -- i -- fold and great? He, who with com -- pas -- sion, viewed man’s lost es -- tate, Gra -- cious -- ly re -- called us who were lost in sin, To His fold of safe -- ty bade us en -- ter in."
+
+[lyrics.4]
+text = "Who can count His mer -- cies to the sons of men, Whom His own will suc -- cor till He comes a -- gain? Great His lov -- ing kind -- ness whose re -- ward is sure, And His ten -- der mer -- cies ev -- er -- more en -- dure."
+
+[lyrics.chorus]
+text = "Num -- ber -- less, Num -- ber -- less, Num -- ber -- less as the sands by the sea; His mer -- cies free, for you and me, Are num -- ber -- less as the sands by the sea."
+
+[parts.Bass.lyrics.chorus]
+text = "Num -- ber -- less as the sands, as the sands by the sea, Num -- ber -- less as the sands by the sea; by the sea; His mer -- cies free, for you and me, Are num -- ber -- less as the sands by the sea."
