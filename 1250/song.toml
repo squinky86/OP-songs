@@ -1,0 +1,82 @@
+title = "Little Ones Like Me"
+copyrights = [
+  "Lyrics: Anonymous, 1872 (public domain)",
+  "Music: Charles Edward Pollock, 1914 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Eb"
+time_sig_numerator = 2
+time_sig_denominator = 4
+tempo_bpm = 104
+verse_count = 4
+phrase_breaks = ["4:32", "8:32", "12:32"]
+optional_phrase_breaks = ["2:32", "6:32", "10:32", "14:32"]
+non_breaking_phrase_breaks = ["10:8", "12:8"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+g'8 g'8 g'8 aes'8 | bes'8 bes'8 bes'4 | g'8 g'8 g'8 ees'8 | f'8 g'8 f'4 |
+g'8 g'8 g'8 aes'8 | bes'8 bes'8 bes'4 | g'16 ees'8. f'8 g'8 | ees'2 |
+g'16 g'8. ees'8 g'8 | bes'2 | c''16 c''8. c''8 ees''8 | bes'2 |
+g'8 g'8 g'8 aes'8 | bes'8 bes'8 bes'4 | g'16 ees'8. f'8 g'8 | ees'2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+ees'8 ees'8 ees'8 f'8 | g'8 g'8 g'4 | ees'8 ees'8 ees'8 ees'8 | d'8 ees'8 d'4 |
+ees'8 ees'8 ees'8 f'8 | g'8 g'8 g'4 | ees'16 ees'8. d'8 ees'8 | ees'2 |
+ees'16 ees'8. ees'8 ees'8 | g'2 | aes'16 aes'8. aes'8 aes'8 | g'2 |
+ees'8 ees'8 ees'8 f'8 | g'8 g'8 g'4 | ees'16 ees'8. d'8 ees'8 | ees'2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+bes8 bes8 bes8 bes8 | ees'8 ees'8 ees'4 | bes8 bes8 bes8 bes8 | bes8 bes8 bes4 |
+bes8 bes8 bes8 bes8 | ees'8 ees'8 ees'4 | bes16 g8. aes8 bes8 | g2 |
+bes16 bes8. g8 bes8 | ees'8 ees'8 ees'4 | ees'16 ees'8. ees'8 ees'8 | ees'8 ees'8 ees'4 |
+bes8 bes8 bes8 bes8 | ees'8 ees'8 ees'4 | bes16 g8. aes8 bes8 | g2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+ees8 ees8 ees8 ees8 | ees8 ees8 ees4 | ees8 ees8 ees8 g8 | f8 ees8 bes,4 |
+ees8 ees8 ees8 ees8 | ees8 ees8 ees4 | ees16 ees8. bes,8 bes,8 | ees2 |
+ees16 ees8. ees8 ees8 | ees8 ees8 ees4 | aes16 aes8. aes8 c8 | ees8 ees8 ees4 |
+ees8 ees8 ees8 ees8 | ees8 ees8 ees4 | ees16 ees8. bes,8 bes,8 | ees2
+"""
+
+[lyrics.1]
+text = "Je -- sus when He left the sky, And for sin -- ners came to die, In His mer -- cy passed not by, @s1 In His mer -- cy pass not by, @s2"
+
+[lyrics.2]
+text = "Moth -- ers then the Sav -- iour sought, In the pla -- ces where He taught, Un -- to Him their chil -- dren bro’t, @s1 Un -- to Him their chil -- dren bro’t, @s2"
+
+[lyrics.3]
+text = "Did the Sav -- iour say them nay? No, He kind -- ly bade them stay; Suf -- fered none to turn a -- way, @s1 Suf -- fered none to turn a -- way, @s2"
+
+[lyrics.4]
+text = "Chil -- dren, then, should love Him now, Strive His ho -- ly will to do; Pray to Him and praise Him, too, @s1 Pray to Him and praise Him, too, @s2"
+
+[lyrics.s1]
+text = "Lit -- tle ones like me. Lit -- tle ones like me, Lit -- tle ones like me,"
+
+[parts.Tenor.lyrics.s1]
+text = "Lit -- tle ones like me. Lit -- tle ones like me, like me, Lit -- tle ones like me, like me,"
+
+[parts.Bass.lyrics.s1]
+text = "Lit -- tle ones like me. Lit -- tle ones like me, like me, Lit -- tle ones like me, like me,"
+
+[lyrics.s2]
+text = "Lit -- tle ones like me."
