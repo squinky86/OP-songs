@@ -1,0 +1,85 @@
+title = "One of God’s Days"
+copyrights = [
+  "Lyrics: Civilla D. Martin, 1909 (public domain)",
+  "Music: W. Stillman Martin, 1909 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "F"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 100
+verse_count = 3
+phrase_breaks = ["4:48", "8:48", "16:48", "24:48"]
+optional_phrase_breaks = ["10:48", "20:48", "28:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+a'4 f'4 bes'4 | a'2. | f'4 e'4 d'4 | c'2. |
+f'4 e'4 f'4 | bes'4 a'4 f'4 | f'4 d'4 a'4 | g'2. |
+a'4 f'4 bes'4 | a'2. | a'4 bes'4 c''4 | bes'2. |
+d''4 c''4 bes'4 | a'4 c''2! | bes'4 a'4 g'4 | f'2. |
+c''4@c g'4 d''4 | c''2. | d''4 a'4 c''4 | bes'2. |
+bes'4 a'4 g'4 | c''2 d''4 | e''4( g'4) d''4 | c''2.! |
+a'4 f'4 bes'4 | a'2. | c''4 a'4\\< f'4\\! | f''2. |
+f''4 e''4\\> d''4\\! | c''4 f'2! | a'4\\rit a'4 g'4 | f'2.\\spanend
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+f'4 c'4 f'4 | f'2. | d'4 c'4 bes4 | a2. |
+c'4 c'4 c'4 | f'4 f'4 c'4 | b4 b4 f'4 | e'2. |
+f'4 c'4 f'4 | f'2. | f'4 f'4 f'4 | f'2. |
+f'4 f'4 f'4 | f'4 f'2! | e'4 e'4 e'4 | c'2. |
+e'4@c e'4 e'4 | f'4( a'4 f'4) | fis'4 fis'4 a'4 | g'2. |
+e'4 e'4 e'4 | f'2 f'4 | g'4( e'4) f'4 | e'4( bes'4 g'4!) |
+f'4 c'4 f'4 | f'2. | f'4 f'4\\< f'4\\! | f'2. |
+f'4 f'4\\> f'4\\! | f'4 b2! | f'4 f'4 e'4 | c'2.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+c'4 a4 d'4 | c'2. | bes4 bes4 f4 | f2. |
+c'4 bes4 a4 | d'4 c'4 a4 | g4 g4 b4 | bes2. |
+c'4 a4 d'4 | c'2. | c'4 d'4 ees'4 | d'2. |
+f'4 e'4 d'4 | c'4 a2! | d'4 c'4 bes4 | a2. |
+c'4@c bes4 bes4 | a4( c'4 a4) | a4 d'4 d'4 | d'2( c'4) |
+c'4 c'4 c'4 | c'2 c'4 | c'2 b4 | g2( bes4!) |
+c'4 a4 d'4 | c'2. | ees'4 ees'4\\< ees'4\\! | d'2. |
+d'4 c'4\\> bes4\\! | a4 g2! | c'4 c'4 bes4 | a2.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+f4 f4 f4 | f2. | bes,4 bes,4 bes,4 | f2. |
+a4 g4 f4 | f4 f4 f4 | d4 g,4 g,4 | c2. |
+f4 f4 f4 | f2. | f4 f4 a,4 | bes,2. |
+bes,4 bes,4 bes,4 | f4 f2! | c4 c4 c4 | f2. |
+c4@c c4 c4 | f2. | d4 d4 fis4 | g4( f4 e4) |
+c8[ d'8] c'4 bes4 | a2 aes4 | g2 g4 | c2.! |
+f4 f4 f4 | f2. | a4 a4\\< a4\\! | bes2. |
+bes,4 bes,4\\> bes,4\\! | c4 d2! | c4 c4 c4 | f2.
+"""
+
+[lyrics.1]
+text = "One of God’s days, ev -- ’ry dark cloud, Hid -- ing the sun -- light of heav -- en -- ly grace, He will re -- move, And face to face we shall see Je -- sus, One of God’s days."
+
+[lyrics.2]
+text = "One of God’s days, those who are now Faith -- ful to Je -- sus in life’s con -- stant maze, Soon shall see light; Then will they know all of life’s mean -- ing, One of God’s days."
+
+[lyrics.3]
+text = "One of God’s days loved ones so dear, Who in the glo -- ry are sing -- ing His praise, Lost for a while, We shall soon meet with all the ran -- somed, One of God’s days."
+
+[lyrics.chorus]
+text = "One of God’s days, beau -- ti -- ful days, We shall in glo -- ry sing His praise; Fight -- ings all done, Vic -- to -- ries won, We shall see Je -- sus, One of God’s days."
