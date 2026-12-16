@@ -1,0 +1,93 @@
+title = "Home On the Banks of the River"
+copyrights = [
+  "Lyrics and Music: Austin Taylor, 1913 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "A"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 85
+verse_count = 6
+default_verses = [1, 2, 5, 6]
+phrase_breaks = ["3:40", "5:40", "7:40", "9:48", "11:48", "13:48", "15:40"]
+non_breaking_phrase_breaks = ["10:40", "12:40", "14:40"]
+commentary = "<p>This song may contain an archaic meaning of the word \"mansion\" or reflect a misunderstanding of its translation. The original verses 3 and 4 are replaced in the default selection with alternate verses. See <a href=\"/blog/20261022-mansions-and-dwellings\">From Mansions to Dwellings</a>.</p>"
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 e'16 a'16 | cis''8 cis''8 cis''8 cis''4 cis''8 | b'8 a'8 a'8 fis'16 e'8. e'16 e'16 |
+a'8 a'8 a'8 a'8 b'8 cis''8 | e''4.~ e''4 cis''16-( cis''16-) | e''8 e''8 e''8 cis''4 cis''8 |
+b'8 a'8 a'8 fis'16 e'8. a'16 b'16 | cis''8 cis''8 e''8 cis''4 b'8 | a'2.! |
+e''4.~@c e''4 cis''16 cis''16 | b'8 a'8 a'8 fis'16 e'8. r8 | e''4.~ e''4 cis''16 cis''16 |
+cis''8 b'8 a'8 cis''16 b'8. r8 | cis''4.~ cis''4 cis''16 cis''16 | b'8 a'8 a'8 fis'16 e'8. a'16 b'16 |
+cis''8 cis''8 e''8 cis''4! a'16 a'16 | b'8 a'4. r8 s8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 cis'16 cis'16 | e'8 e'8 e'8 e'4 e'8 | fis'8 fis'8 fis'8 d'16 cis'8. cis'16 cis'16 |
+e'8 e'8 e'8 e'8 e'8 a'8 | gis'4.~ gis'4 e'16-( e'16-) | a'8 a'8 a'8 e'4 e'8 |
+fis'8 fis'8 fis'8 d'16 cis'8. e'16 fis'16 | a'8 a'8 a'8 a'4 gis'8 | e'2.! |
+a'4.~@c a'4 e'16 e'16 | fis'8 fis'8 fis'8 d'16 cis'8. r8 | a'4.~ a'4 a'16 a'16 |
+a'8 e'8 e'8 a'16 gis'8. r8 | a'4.~ a'4 a'16 a'16 | fis'8 fis'8 fis'8 d'16 cis'8. e'16 fis'16 |
+a'8 a'8 a'8 a'4! e'16 e'16 | e'8 e'4. r8 s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 a16 e16 | a8 a8 a8 a4 a8 | a8 a8 a8 a16 a8. a16 a16 |
+cis'8 cis'8 cis'8 cis'8 b8 a8 | b4.~ b4 a16-( a16-) | cis'8 cis'8 cis'8 a4 a8 |
+a8 a8 a8 a16 a8. a16 a16 | a8 a8 cis'8 e'4 d'8 | cis'2.! |
+cis'4@c cis'8 cis'4 a16 a16 | a8 a8 a8 a16 a8. r8 | cis'4 cis'8 cis'4 e'16 e'16 |
+e'8 d'8 cis'8 e'16 e'8. r8 | e'4 e'8 fis'4 cis'16 cis'16 | d'8 d'8 d'8 a16 a8. a16 a16 |
+a8 a8 cis'8 e'4! cis'16 cis'16 | d'8 cis'4. r8 s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 a,16 a,16 | a,8 a,8 a,8 a,4 a,8 | d8 d8 d8 a,16 a,8. a,16 a,16 |
+a8 a8 a8 a8 gis8 fis8 | e4.~ e4 a16-( a16-) | a8 a8 a8 a4 a8 |
+d8 d8 d8 a,16 a,8. cis16 d16 | e8 e8 e8 a4 e8 | a,2.! |
+a4@c a8 a4 a16 a16 | d8 d8 d8 a,16 a,8. r8 | a4 a8 a4 a16 a16 |
+a8 a8 a8 e16 e8. r8 | a4 cis8 fis4 fis16 fis16 | d8 d8 d8 a,16 a,8. cis16 d16 |
+e8 e8 e8 a4! e16 e16 | e8 a,4. r8 s8
+"""
+
+[lyrics.1]
+text = "There’s a beau -- ti -- ful home be -- yond the dark riv -- er, There’s a man -- sion by faith I can see; And the Sav -- iour is there His faith -- ful to wel -- come, There’s a beau -- ti -- ful home for me."
+
+[lyrics.2]
+text = "’Tis a beau -- ti -- ful home, and God is its Mak -- er, In a land that no mor -- tal has trod; Soon the an -- gels will come and car -- ry me o -- ver, To that beau -- ti -- ful home of God."
+
+[lyrics.3]
+text = "O that won -- der -- ful place to which I am go -- ing, It by faith I in rap -- ture be -- hold; Its _ gates are of pearl, its walls are of jas -- per, And its beau -- ti -- ful streets are gold."
+
+[lyrics.4]
+text = "I have fol -- lowed the way of life to the riv -- er, I can see the glad por -- tals a -- bove; I am read -- y to go and live with my Sav -- iour, In the beau -- ti -- ful home of love."
+
+[lyrics.5]
+text = "O that won -- der -- ful place to which I am go -- ing, Where His face I shall see in the light; In my Fa -- ther's own house are rooms He's pre -- par -- ing, Where my faith shall be turned to sight."
+
+[lyrics.6]
+text = "I have fought the good fight, I've fin -- ished the jour -- ney, I am look -- ing to Je -- sus a -- bove; I am read -- y to go and live with my Sav -- iour, In the beau -- ti -- ful home of love."
+
+[lyrics.chorus]
+text = "Home on the banks of the riv -- er, Home where the ran -- somed ones gath -- er, Home with its an -- gels for -- ev -- er, On the beau -- ti -- ful banks of the riv -- er."
+
+[parts.Tenor.lyrics.chorus]
+text = "Home, yes, home, on the banks of the riv -- er, Home, sweet home, where the ran -- somed ones gath -- er, Home for me with its an -- gels for -- ev -- er, On the beau -- ti -- ful banks of the riv -- er."
+
+[parts.Bass.lyrics.chorus]
+text = "Home, yes, home, on the banks of the riv -- er, Home, sweet home, where the ran -- somed ones gath -- er, Home for me with its an -- gels for -- ev -- er, On the beau -- ti -- ful banks of the riv -- er."
