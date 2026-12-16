@@ -1,0 +1,68 @@
+title = "Room at the Cross"
+copyrights = [
+  "Lyrics and Music: William B. Blake, 1880 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "A"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 95
+verse_count = 3
+phrase_breaks = ["4:48", "8:48", "12:48"]
+optional_phrase_breaks = ["2:48", "6:48", "10:48", "14:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+e'8 fis'8 e'8 cis''8 b'8 a'8 | b'8[ a'8] fis'8 e'4. | e'8 fis'8 e'8 d''4 cis''8 | b'4.~ b'4.
+| e'8 fis'8 e'8 cis''8 b'8 a'8 | b'8[ a'8] fis'8 e'4. | e'8 gis'8 b'8 d''4 gis'8 | a'4.~ a'4 r8
+| cis''4.@c a'4. | b'8 a'8 fis'8 e'4. | e'8 fis'8 e'8 d''4 cis''8 | b'4.~ b'4.
+| cis''4. a'4. | b'8 a'8 fis'8 e'4. | e'8 gis'8 b'8 d''4 gis'8 | a'4.~ a'4.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+cis'8 d'8 cis'8 e'8 d'8 cis'8 | fis'4 d'8 cis'4. | cis'8 d'8 cis'8 e'4 e'8 | e'4.~ e'4.
+| cis'8 d'8 cis'8 e'8 d'8 cis'8 | fis'4 d'8 cis'4. | d'8 d'8 e'8 e'4 d'8 | cis'4.~ cis'4 r8
+| e'4.@c cis'4. | fis'8 fis'8 d'8 cis'4. | cis'8 d'8 cis'8 e'4 e'8 | e'4.~ e'4.
+| e'4. cis'4. | fis'8 fis'8 d'8 cis'4. | d'8 d'8 e'8 e'4 d'8 | cis'4.~ cis'4.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+a8 a8 a8 a8 a8 a8 | a4 a8 a4. | a8 a8 a8 b4 a8 | gis4.~ gis4.
+| a8 a8 a8 a8 a8 a8 | a4 a8 a4. | gis8 b8 gis8 gis4 b8 | a4.~ a4 r8
+| a4.@c a4. | a8 a8 a8 a4. | a8 a8 a8 b4 a8 | gis4.~ gis4.
+| a4. a4. | a8 a8 a8 a4. | gis8 b8 gis8 gis4 a8 | a4.~ a4.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+a,8 a,8 a,8 a,8 a,8 a,8 | d4 d8 a,4. | a,8 a,8 a,8 a,4 a,8 | e4.~ e4.
+| a,8 a,8 a,8 a,8 a,8 a,8 | d4 d8 a,4. | e8 e8 e8 e4 e8 | a,4.~ a,4 r8
+| a,4.@c a,4. | d8 d8 d8 a,4. | a,8 a,8 a,8 a,4 a,8 | e4.~ e4.
+| a,4. a,4. | d8 d8 d8 a,4. | e8 e8 e8 e4 e8 | a,4.~ a,4.
+"""
+
+[lyrics.1]
+text = "Room at the Cross for a trem -- bling soul, Room at the Cross for you; Where the sin- -- la -- den may be made whole, Room at the Cross for you."
+
+[lyrics.2]
+text = "Room at the Cross for a break -- ing heart, Room at the Cross for you; Choose, then, like Ma -- ry, the bet -- ter part, Room at the Cross for you."
+
+[lyrics.3]
+text = "Room at the Cross for the sad and worn, Room at the Cross for you; Come, then, oh, come, then, why lon -- ger mourn, Room at the Cross for you."
+
+[lyrics.chorus]
+text = "Room, room, room at the Cross, Room at the Cross for you; Room, room, room at the Cross, Room at the Cross for you."
