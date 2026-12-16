@@ -1,0 +1,83 @@
+title = "There Will Be No Dark Valley"
+copyrights = [
+  "Lyrics and Music: A. J. Showalter, 1918 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 88
+verse_count = 3
+phrase_breaks = ["3:48", "5:48", "7:48", "9:64", "11:56", "13:64", "15:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. c'8 des'8 | ees'4 ees'8 ees'8 f'8 ees'4 ees'8 | f'8. g'16 aes'8. bes'16 c''4 c''8 bes'8 |
+aes'4 aes'8 aes'8 bes'8 aes'4 aes'8 | bes'8. aes'16 g'8. f'16 ees'4 c'8 des'8 |
+ees'4 ees'8 ees'8 f'8 ees'4 ees'8 | aes'8. aes'16 bes'8. c''16 des''4! bes'8 bes'8 |
+c''4 ees''8. f''16 ees''8 c''4 aes'8 | bes'8. bes'16 aes'8. g'16 aes'2 |
+ees'4@c%p ees'4 f'8 ees'4. | c''4%f c''4 des''8 c''4 bes'8 |
+aes'4 aes'8 aes'8 bes'8 aes'8 g'8 f'8 | ees'4 aes'4 bes'2 |
+c''4%f ees''4 ees''8 c''4. | aes'4%p aes'4 bes'8 aes'8 g'8 f'8 |
+ees'4\\< aes'8 bes'8 c''8 ees''4 des''8 | c''8.\\! c''16 bes'8. bes'16 aes'4! s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. aes8 bes8 | c'4 c'8 c'8 des'8 c'4 c'8 | des'8. des'16 ees'8. ees'16 ees'4 ees'8 des'8 |
+c'4 c'8 c'8 c'8 c'4 ees'8 | f'8. f'16 ees'8. des'16 c'4 aes8 bes8 |
+c'4 c'8 c'8 des'8 c'4 c'8 | ees'8. ees'16 ees'8. ges'16 f'4! ees'8 ees'8 |
+ees'4 aes'8. aes'16 aes'8 aes'4 ees'8 | f'8. f'16 ees'8. des'16 c'2 |
+c'4@c%p c'4 des'8 c'4. | ees'4%f ees'4 f'8 ees'4 des'8 |
+c'4 c'8 c'8 f'8 f'8 ees'8 des'8 | c'4 ees'4 ees'2 |
+ees'4%f ees'4 ees'8 ees'4. | f'4%p f'4 f'8 f'8 ees'8 des'8 |
+c'4\\< ees'8 ees'8 ees'8 ees'4 f'8 | ees'8.\\! ees'16 des'8. des'16 c'4! s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. ees8 ees8 | aes4 aes8 aes8 aes8 aes4 aes8 | aes8. bes16 aes8. g16 aes4 aes8 g8 |
+aes4 aes8 aes8 aes8 aes4 aes8 | des'8. des'16 des'8. aes16 aes4 ees8 ees8 |
+aes4 aes8 aes8 aes8 aes4 aes8 | aes8. aes16 g8. aes16 aes4! g8 g8 |
+aes4 c'8. des'16 c'8 ees'4 c'8 | des'8. des'16 c'8. bes16 aes2 |
+aes4@c%p aes4 aes8 aes4. | aes4%f aes4 aes8 aes4 g8 |
+aes4 aes8 aes8 des'8 des'8 des'8 aes8 | aes4 aes4 g2 |
+aes4%f c'4 c'8 aes4. | c'4%p c'4 des'8 des'8 des'8 aes8 |
+aes4\\< aes8 g8 aes8 c'4 aes8 | aes8.\\! aes16 g8. g16 aes4! s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes,8 aes,8 | aes,4 aes,8 aes,8 aes,8 aes,4 aes,8 | des8. des16 c8. ees16 aes4 aes8 ees8 |
+f4 f8 f8 f8 f4 c8 | des8. des16 des8. des16 aes,4 aes,8 aes,8 |
+aes,4 aes,8 aes,8 aes,8 aes,4 aes,8 | c8. c16 ees8. aes16 des4! ees8 ees8 |
+aes4 aes8. aes16 aes8 aes4 aes8 | des8. des16 ees8. ees16 aes,2 |
+aes,4@c%p aes,4 aes,8 aes,4. | aes4%f aes4 aes8 aes4 ees8 |
+f4 f8 f8 des8 des8 des8 des8 | aes,4 c4 ees2 |
+aes4%f aes4 aes8 aes4. | f4%p f4 des8 des8 des8 des8 |
+aes,4\\< c8 ees8 aes8 aes4 des8 | ees8.\\! ees16 ees8. ees16 aes,4! s4
+"""
+
+[lyrics.1]
+text = "There will be no dark val -- ley when I am called to go, There will be no dark val -- ley for me to tread, I know, But the path will be light -- ed with glo -- ry from on high, And I’ll cross o’er the riv -- er in safe -- ty by and by."
+
+[lyrics.2]
+text = "There can be no dark val -- ley where Je -- sus is the light, There can be no dark val -- ley where He dis -- pels the night, But a glo -- ry trans -- cen -- dent il -- lum -- ines all the way, And I’ll go with re -- joic -- ing to that fair land of day."
+
+[lyrics.3]
+text = "Death no more can ap -- pall me since Je -- sus con -- quered there, Death is on -- ly tran -- si -- tion to man -- sions bright and fair, And I dread not the cross -- ing which leads to that sweet home, For there’ll be no dark val -- ley when Je -- sus bids me come."
+
+[lyrics.chorus]
+text = "No dark val -- ley, no dark val -- ley, There’ll be no dark val -- ley for my feet to tread; No dark val -- ley, no dark val -- ley, For the light of my Sav -- iour is stream -- ing o -- ver -- head."
