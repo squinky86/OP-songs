@@ -1,0 +1,126 @@
+title = "Singing the Vict’ry Song"
+copyrights = [
+  "Lyrics and Music: Samuel W. Beazley, 1916 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "C"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 100
+verse_count = 3
+phrase_breaks = ["4:64", "8:64", "12:64", "16:64", "18:64", "20:64", "24:64", "26:64", "28:64"]
+optional_phrase_breaks = ["2:64", "6:64", "10:48", "14:48"]
+non_breaking_phrase_breaks = ["18:40", "20:40", "22:64", "23:64", "26:40", "28:40", "29:32", "29:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+g'4 e'8. f'16 g'4 c''4 | g'4 e'8. f'16 g'4 c''4 |
+b'4 f'8. f'16 b'4 f'4 | b'8. a'16 g'8. f'16 e'4( g'4) |
+a'4 a'8. a'16 c''4 b'8.[ a'16] | g'4 e'8. g'16 c''4 e'4 |
+d'4 b'4 d'4 a'4 | g'4 g'4 g'2 |
+g'4 e'8. f'16 g'4 c''4 | g'4 e'8. f'16 g'4 c''4 |
+b'4 f'8. f'16 b'4 f'4 | b'8. a'16 g'8. f'16 e'4( g'4) |
+a'4 a'8. a'16 c''4 b'8.[ a'16] | g'4 e'8. g'16 c''4! d''4 |
+e''4 c''8. g'16 a'4 g'4 | c'4 e'4 c'2 |
+c''8@c c''4 g'8 a'8 g'8 e'8 f'8 | g'4 e''4 e''4 r4 |
+c''8 c''4 g'8 a'8 g'8 e'8 a'8 | g'4 f''4 f''4 r4 |
+b'8 d''4 g'8 b'8 d''4 g'8 | c''8 e''4 g'8 c''8 e''4 c''8 |
+d''4 d''4 d''4 d''4 | d''2. r4 |
+c''8 c''4 g'8 a'8 g'8 e'8 f'8 | g'4 e''4 e''4 r4 |
+c''8 c''4 g'8 a'8 g'8 e'8 g'8 | a'4 f''4 f''4 r4 |
+c''4 c''4 c''8 b'8 c''8 d''8 | e''4 e''4 d''8 c''8 b'8 a'8 |
+g'2 b'2 | c''2. r4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+e'4 c'8. d'16 e'4 e'4 | e'4 c'8. d'16 e'4 e'4 |
+f'4 d'8. d'16 f'4 d'4 | f'8. f'16 e'8. d'16 c'4( e'4) |
+f'4 f'8. f'16 a'4 g'8.[ f'16] | e'4 c'8. e'16 e'4 ais4 |
+b4 d'4 c'4 c'4 | b4 e'4 f'2 |
+e'4 c'8. d'16 e'4 e'4 | e'4 c'8. d'16 e'4 e'4 |
+f'4 d'8. d'16 f'4 d'4 | f'8. f'16 e'8. d'16 c'4( e'4) |
+f'4 f'8. f'16 a'4 g'8.[ f'16] | e'4 c'8. e'16 e'4! fis'4 |
+g'4 e'8. c'16 b4 b4 | c'4 c'4 c'2 |
+e'8@c e'4 e'8 e'8 e'8 c'8 d'8 | e'4 g'4 g'4 r4 |
+e'8 e'4 e'8 e'8 e'8 c'8 e'8 | f'4 g'4 g'4 r4 |
+f'8 f'4 f'8 f'8 f'4 f'8 | e'8 g'4 e'8 e'8 g'4 g'8 |
+fis'4 fis'4 g'4 fis'4 | f'2. r4 |
+e'8 e'4 e'8 e'8 e'8 c'8 d'8 | e'4 g'4 g'4 r4 |
+e'8 e'4 e'8 e'8 e'8 c'8 e'8 | f'4 a'4 a'4 r4 |
+e'4 dis'4 e'4 r4 | gis'4 a'4 a'8 a'8 g'8 f'8 |
+e'2 g'2 | e'2. r4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+c'4 g8. g16 c'4 g4 | c'4 g8. g16 c'4 g4 |
+g4 b8. b16 d'4 b4 | g8. g16 g8. g16 g4( c'4) |
+c'4 c'8. c'16 c'4 c'4 | c'4 g8. g16 g4 g4 |
+g4 g4 fis4 fis4 | g4 c'4 d'4( b4) |
+c'4 g8. g16 c'4 g4 | c'4 g8. g16 c'4 g4 |
+g4 b8. b16 d'4 b4 | g8. g16 g8. g16 g4( c'4) |
+c'4 c'8. c'16 c'4 c'4 | c'4 g8. g16 a4! c'4 |
+c'4 g8. e16 f4 f4 | e4 g4 e2 |
+g8@c g4 c'8 c'8 c'8 g8 g8 | c'4 c'4 c'4 r4 |
+g8 g4 c'8 c'8 c'8 g8 c'8 | b4 b4 b4 r4 |
+g8 b4 b8 d'8 b4 b8 | g8 c'4 c'8 g8 c'4 c'8 |
+c'4 a4 g4 c'4 | b8 bes8 a8 aes8 g8 b8 a8 g8 |
+g8 g4 c'8 c'8 c'8 g8 g8 | c'4 c'4 c'4 r4 |
+bes8 bes4 bes8 bes8 bes8 bes8 bes8 | a4 c'4 c'4 r4 |
+c'4 c'4 c'4 r4 | b4 c'4 c'8 c'8 c'8 c'8 |
+c'2 d'2 | c'2. r4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+c4 c8. c16 c4 c4 | c4 c8. c16 c4 c4 |
+g4 g8. g16 g4 g4 | g8. g,16 a,8. b,16 c2 |
+f4 f8. f16 f4 f4 | c4 c8. c16 c4 cis4 |
+d4 d4 d4 d4 | g,4 g,4 g,2 |
+c4 c8. c16 c4 c4 | c4 c8. c16 c4 c4 |
+g4 g8. g16 g4 g4 | g8. g,16 a,8. b,16 c2 |
+f4 f8. f16 f4 f4 | c4 c8. c16 a,4! aes,4 |
+g,4 g,8. g,16 g,4 g,4 | c4 c4 c2 |
+c8@c c4 c8 c8 c8 c8 c8 | c4 g,4 c8 g,8 a,8 b,8 |
+c8 c4 c8 c8 c8 c8 c8 | d4 g,4 d8 c8 b,8 a,8 |
+g,4 g,4 g4 g4 | c4 c4 c4 c8 e8 |
+d4 c4 b,4 a,4 | g,8 gis,8 a,8 ais,8 b,8 g,8 a,8 b,8 |
+c8 c4 c8 c8 c8 c8 c8 | c4 g,4 c8 g,8 a,8 b,8 |
+c8 c4 c8 c8 c8 c8 c8 | f4 f4 f8 d8 e8 f8 |
+g4 aes4 g4 r4 | e4 a4 f8 f8 f8 f8 |
+g2 g2 | c2. r4
+"""
+
+[lyrics.1]
+text = "Keep -- ing the path that leads on to glo -- ry, Heed -- ing the or -- ders of the King di -- vine, Giv -- ing to lost ones love’s pre -- cious sto -- ry, In His light we live and shine; And with His stand -- ard wav -- ing a -- bove, With Je -- sus our Lord we brave -- ly press a -- long, Trust -- ing each day His glo -- ri -- ous love, With glad -- ness we sing the vict -- ’ry song."
+
+[lyrics.2]
+text = "Hear -- ing His word of com -- fort and glad -- ness, See -- ing the sun -- shine of His lov -- ing smile, On -- ward we go thro’ val -- leys of sad -- ness, Serv -- ing Je -- sus all the while; Do -- ing our best to scat -- ter the light, All do -- ing our best to les -- sen doubt and wrong, Sure of His help, all fear -- less and bright, With glad -- ness we sing the vict -- ’ry song."
+
+[lyrics.3]
+text = "Soon with the saints and an -- gels in heav -- en, When all our la -- bors of this life are o’er, Where the bright crown of life will be giv -- en, We shall sing it ev -- er -- more; Close to the throne of Je -- sus the Lord, So hap -- py a -- mid the ev -- er -- last -- ing throng, While we en -- joy the soul’s great re -- ward, With glad -- ness we sing the vict -- ’ry song."
+
+[lyrics.chorus]
+text = "Sing -- ing the vict -- ’ry song we press a -- long, Hap -- py with Je -- sus, try -- ing to be strong, Win -- ning true glo -- ry by tell -- ing the sto -- ry of ev -- er -- last -- ing love; Sing -- ing the vict -- ’ry song from day to day, Prais -- ing the Ho -- ly One a -- long the way, In His love- -- light we are march -- ing on -- ward to our home a -- bove."
+
+[parts.Alto.lyrics.chorus]
+text = "Sing -- ing the vict -- ’ry song we press a -- long, Hap -- py with Je -- sus, try -- ing to be strong, Win -- ning true glo -- ry by tell -- ing the sto -- ry of ev -- er -- last -- ing love; Sing -- ing the vict -- ’ry song from day to day, Prais -- ing the Ho -- ly One a -- long the way, In His light march -- ing on -- ward to our home a -- bove."
+
+[parts.Tenor.lyrics.chorus]
+text = "Sing -- ing the vict -- ’ry song we press a -- long, Hap -- py with Je -- sus, try -- ing to be strong, Win -- ning true glo -- ry by tell -- ing the sto -- ry of ev -- er -- last -- ing ev -- er -- last -- ing love and mer -- cy, Sing -- ing the vict -- ’ry song from day to day, Prais -- ing the Ho -- ly One a -- long the way, In His light march -- ing on -- ward to our home a -- bove."
+
+[parts.Bass.lyrics.chorus]
+text = "Sing -- ing the vict -- ’ry song we press a -- long, with glad -- ness, Hap -- py with Je -- sus, try -- ing to be strong, and loy -- al. Win -- ning glo -- ry with the sto -- ry of Je -- sus and His ev -- er -- last -- ing love and mer -- cy, Sing -- ing the vict -- ’ry song from day to day, re -- joic -- ing Prais -- ing the Ho -- ly One a -- long the way, to heav -- en In His light march -- ing on -- ward to our home a -- bove."
