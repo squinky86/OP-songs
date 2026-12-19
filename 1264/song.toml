@@ -1,0 +1,120 @@
+title = "My Heart’s Glad Song"
+copyrights = [
+  "Lyrics: James Rowe, 1919 (public domain)",
+  "Music: R. H. Davis, 1919 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "C"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 92
+verse_count = 3
+phrase_breaks = ["3:44", "5:44", "7:44", "9:44", "11:44", "13:44", "15:44"]
+non_breaking_phrase_breaks = ["2:12", "2:44", "3:12", "4:12", "4:44", "5:12", "6:12", "6:44", "7:12", "8:12", "8:44", "9:12", "11:12", "12:12", "12:44", "13:12", "14:12", "14:44", "16:12", "16:48", "17:12"]
+non_breaking_format_resets = ["9:12", "14:44", "17:12"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 s8. g'16 e''8. f''16 | e''2~ e''8. d''16 c''8. a'16 | g'2~ g'8. g'16 a'8. g'16 |
+a'2~ a'8. b'16 a'8. g'16 | g'2~ g'8. g'16 e''8. f''16 | e''2~ e''8. c''16 d''8. e''16 |
+a'2~ a'8. g'16 a'8. f''16 | d''2~ d''8. e''16 c''8. b'16 | c''2~ c''8. r16@c r4 |
+r8. e''16 e''8. e''16 e''8. r16 r4 | r8. g'16 g'8. g'16 g'8. r16 r4 |
+r8. a'16 a'8. a'16 a'8. b'16 a'8. g'16 | g'2~ g'8. g'16 e''8. f''16 | e''2~ e''8. r16 r4 |
+r8. a'16 a'8. a'16 a'8. g'16 a'8. f''16 | d''2~ d''8. e''16 c''8. b'16 | c''2~ c''8. s16 s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+suppress_verses = [2, 3]
+suppress_verses_when = ["soprano"]
+notes = """
+s2 s8. e'16 g'8. a'16 | g'2~ g'8. gis'16 a'8. f'16 | e'8. e'16 f'8. f'16 e'8. e'16 f'8. e'16 |
+f'2~ f'8. g'16 f'8. e'16 | e'8. e'16 f'8. f'16 e'8. e'16 g'8. a'16 | g'2~ g'8. e'16 f'8. g'16 |
+f'2~ f'8. e'16 f'8. a'16 | f'2~ f'8. g'16 e'8. d'16 | e'8. e'16 f'8. f'16 e'8. e'16@c g'8. a'16 |
+g'2~ g'8. gis'16 a'8. f'16 | e'8. e'16 f'8. f'16 e'8. r16 r4 |
+r8. f'16 f'8. f'16 f'8. g'16 f'8. e'16 | e'8. e'16 f'8. f'16 e'8. e'16 g'8. a'16 | g'2~ g'8. r16 r4 |
+r8. f'16 f'8. f'16 f'8. e'16 f'8. a'16 | f'2~ f'8. g'16 e'8. d'16 | e'8. e'16 f'8. f'16 e'8. s16 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+suppress_verses = [2, 3]
+suppress_verses_when = ["soprano", "alto"]
+notes = """
+s2 s8. r16 r4 | r8. c'16 c'8. c'16 c'8. r16 r4 | r8. c'16 b8. b16 c'8. r16 r4 |
+r8. c'16 c'8. c'16 c'8. c'16 c'8. c'16 | c'8. c'16 b8. b16 c'8. r16 r4 | r8. c'16 c'8. c'16 c'8. r16 r4 |
+r8. c'16 c'8. c'16 c'8. r16 r4 | r8. b16 b8. b16 b8. b16 c'8. g16 | g8. g16 a8. a16 g8. r16@c r4 |
+r8. c'16 c'8. c'16 c'8. r16 r4 | r8. c'16 b8. b16 c'8. g16 a8. g16 |
+c'2~ c'8. c'16 c'8. c'16 | c'8. c'16 b8. b16 c'8. r16 r4 | r8. c'16 c'8. c'16 c'8. r16 r4 |
+r8. c'16 c'8. c'16 c'8. r16 r4 | r8. b16 b8. b16 b8. b16 c'8. g16 | g8. g16 a8. a16 g8. s16 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+suppress_verses = [2, 3]
+suppress_verses_when = ["soprano", "alto"]
+notes = """
+s2 s8. r16 r4 | r8. c16 c8. c16 c8. r16 r4 | r8. c16 g8. g16 c8. r16 r4 |
+r8. f16 f8. f16 f8. f16 f8. f16 | c8. c16 g,8. g,16 c8. r16 r4 | r8. c16 c8. c16 c8. r16 r4 |
+r8. f16 f8. f16 f8. r16 r4 | r8. g16 g8. g16 g8. g16 g8. g16 | c2~ c8. r16@c r4 |
+r8. c16 c8. c16 c8. r16 r4 | r8. c16 g8. g16 c8. r16 r4 |
+r8. f16 f8. f16 f8. f16 f8. f16 | c8. c16 g,8. g,16 c8. r16 r4 | r8. c16 c8. c16 c8. c16 d8. e16 |
+f2~ f8. r16 r4 | r8. g16 g8. g16 g8. g16 g8. g16 | c2~ c8. s16 s4
+"""
+
+[lyrics.1]
+text = "I have a song with -- in my heart, And naught can cause it to de -- part; It makes my home -- ward path -- way shine— My heart’s glad song is love di -- vine."
+
+[parts.Alto.lyrics.1]
+text = "I have a song with -- in my heart, with -- in my heart, And naught can cause it to de -- part; it to de -- part; It makes my home -- ward path -- way shine— My heart’s glad song is love di -- vine. is love di -- vine."
+
+[parts.Tenor.lyrics.1]
+text = "I have a song with -- in my heart, And naught can cause it to de -- part; it to de -- part; It makes my home -- ward path -- way shine— My heart’s glad song is love di -- vine. is love di -- vine."
+
+[parts.Bass.lyrics.1]
+text = "I have a song with -- in my heart, And naught can cause it to de -- part; it to de -- part; It makes my home -- ward path -- way shine— My heart’s glad song is love di -- vine."
+
+[lyrics.2]
+text = "In sor -- row’s hour I sing my song, And when the night is dark and long; And when my heart o’er -- flows with joy The same sweet strains my lips em -- ploy."
+
+[parts.Alto.lyrics.2]
+text = "In sor -- row’s hour I sing my song, I sing my song, And when the night is dark and long; is dark and long; And when my heart o’er -- flows with joy The same sweet strains my lips em -- ploy. my lips em -- ploy."
+
+[parts.Tenor.lyrics.2]
+text = "In sor -- row’s hour I sing my song, And when the night is dark and long; is dark and long; And when my heart o’er -- flows with joy The same sweet strains my lips em -- ploy. my lips em -- ploy."
+
+[parts.Bass.lyrics.2]
+text = "In sor -- row’s hour I sing my song, And when the night is dark and long; is dark and long; And when my heart o’er -- flows with joy The same sweet strains my lips em -- ploy."
+
+[lyrics.3]
+text = "I’ll sing it here while life shall last, And sing it there when all is past; In life or death, wher -- e’er I be, I’ll sing of Him who died for me."
+
+[parts.Alto.lyrics.3]
+text = "I’ll sing it here while life shall last, while life shall last, And sing it there when all is past; when all is past; In life or death, wher -- e’er I be, I’ll sing of Him who died for me. who died for me."
+
+[parts.Tenor.lyrics.3]
+text = "I’ll sing it here while life shall last, And sing it there when all is past; when all is past; In life or death, wher -- e’er I be, I’ll sing of Him who died for me. who died for me."
+
+[parts.Bass.lyrics.3]
+text = "I’ll sing it here while life shall last, And sing it there when all is past; when all is past; In life or death, wher -- e’er I be, I’ll sing of Him who died for me."
+
+[lyrics.chorus]
+text = "My heart’s glad song is love di -- vine— The love that saved this soul of mine; And this, some day, I hope to sing With -- in the pal -- ace of my King."
+
+[parts.Alto.lyrics.chorus]
+text = "My heart’s glad song is love di -- vine— is love di -- vine— The love that saved this soul of mine; this soul of mine; And this, some day, I hope to sing With -- in the pal -- ace of my King. my glo -- rious King."
+
+[parts.Tenor.lyrics.chorus]
+text = "My heart’s glad song is love di -- vine— The love that saved this soul of mine; this soul of mine; And this, some day, I hope to sing With -- in the pal -- ace of my King. my glo -- rious King."
+
+[parts.Bass.lyrics.chorus]
+text = "My heart’s glad song is love di -- vine— The love that saved this soul of mine; this soul of mine; And this, some day, I hope to sing With -- in the pal -- ace of my King."
