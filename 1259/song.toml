@@ -1,0 +1,90 @@
+title = "My Refuge"
+copyrights = [
+  "Lyrics: Jennie Wilson, 1918 (public domain)",
+  "Music: A. J. Showalter, 1918 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["4:64", "8:64", "13:64"]
+optional_phrase_breaks = ["2:64", "6:64", "11:64", "15:64"]
+
+[[time_sig_changes]]
+measure = 9
+numerator = 1
+denominator = 4
+duration = 1
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+ees'4 aes'4 c''4 aes'8. aes'16 | bes'4 aes'4 f'4 ees'4 | aes'4 bes'4 c''4 aes'8. aes'16 |
+des''4 c''4 bes'2 | c''4 des''4 ees''4 aes'8. aes'16 | bes'4 c''4 ees''4 des''4 |
+aes'4 bes'4 c''4 des''8. des''16 | c''4 bes'4 aes'2! |
+g'8.@c aes'16 |
+bes'4 bes'8. bes'16 bes'4 ees'4 | aes'4 bes'4 c''4 aes'4 | bes'4 c''4 des''4 bes'8. bes'16 |
+c''4 d''8. d''16 ees''2 | ees''4 des''4 c''4 aes'8. bes'16 | c''4 aes'8. aes'16 bes'4 f'4 |
+ees'4 aes'4 aes'4 aes'8. bes'16 | c''4 bes'4 aes'2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+c'4 c'4 ees'4 ees'8. ees'16 | f'4 f'4 des'4 c'4 | c'4 ees'4 ees'4 ees'8. ees'16 |
+ees'4 ees'4 ees'2 | ees'4 ees'4 ees'4 ees'8. ees'16 | ees'4 ges'4 f'4 f'4 |
+ees'4 ees'4 ees'4 f'8. f'16 | ees'4 des'4 c'2! |
+des'8.@c c'16 |
+ees'4 ees'8. ees'16 ees'4 ees'4 | ees'4 ees'4 ees'4 c'4 | ees'4 ees'4 ees'4 ees'8. ees'16 |
+ees'4 aes'8. aes'16 g'2 | aes'4 aes'4 aes'4 aes'8. g'16 | aes'4 ges'8. ges'16 f'4 des'4 |
+ees'4 c'4 c'4 ees'8. f'16 | ees'4 des'4 c'2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+aes4 ees4 aes4 c'8. c'16 | des'4 des'4 aes4 aes4 | aes4 g4 aes4 aes8. aes16 |
+g4 aes4 g2 | aes4 bes4 c'4 aes8. aes16 | g4 aes4 aes4 aes4 |
+aes4 g4 aes4 aes8. aes16 | aes4 g4 aes2! |
+bes8.@c aes16 |
+g4 g8. g16 g4 bes4 | aes4 g4 aes4 ees4 | g4 aes4 bes4 g8. g16 |
+aes4 aes8. aes16 bes2 | c'4 f'4 ees'4 ees'8. ees'16 | ees'4 ees'8. ees'16 des'4 aes4 |
+aes4 aes4 aes4 aes8. aes16 | aes4 g4 aes2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+aes,4 aes,4 aes,4 aes,8. aes,16 | des4 f4 aes4 aes4 | f4 ees4 aes4 c8. c16 |
+bes,4 aes,4 ees2 | aes4 aes4 aes4 c8. c16 | ees4 aes4 des4 des4 |
+c4 ees4 aes4 des8. des16 | ees4 ees4 aes,2! |
+ees8.@c ees16 |
+ees4 ees8. ees16 ees4 des4 | c4 bes,4 aes,4 aes,4 | ees4 ees4 ees4 ees8. ees16 |
+aes4 f8. f16 ees2 | aes4 aes4 aes4 c'8. bes16 | aes4 c8. c16 des4 des4 |
+c4 aes,4 f4 c8. des16 | ees4 ees4 aes,2
+"""
+
+[lyrics.1]
+text = "In my heart is a blest as -- sur -- ance, Far more pre -- cious than words can tell, In the Arms Ev -- er -- last -- ing shel -- tered, I can say, with me all is well."
+
+[lyrics.2]
+text = "What tho’ dan -- gers may gath -- er near me, And deep sor -- rows, like bil -- lows roll, By the Arms Ev -- er -- last -- ing shield -- ed, Naught can ev -- er -- more harm my soul."
+
+[lyrics.3]
+text = "When the voice of the tempt -- er moves me, And to path -- ways of death would win, By the Arms Ev -- er -- last -- ing guard -- ed, I am safe from the snares of sin."
+
+[lyrics.4]
+text = "When my stay in this world is fin -- ished, And the sum -- mons to go has come, In the Arms Ev -- er -- last -- ing fold -- ed, I shall pass to my heav’n -- ly home."
+
+[lyrics.chorus]
+text = "The e -- ter -- nal Je -- ho -- vah is my ref -- uge, I am safe ’mid all earth -- ly a -- larms, For I know that a -- round and be -- neath me Are the strong, Ev -- er -- last -- ing Arms."
