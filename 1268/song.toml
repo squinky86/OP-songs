@@ -1,0 +1,115 @@
+title = "I Wonder Where"
+copyrights = [
+  "Lyrics: George P. Hott, 1913 (public domain)",
+  "Music: James Monroe Hagan, 1913 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "E"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 88
+verse_count = 3
+phrase_breaks = ["5:24", "9:24", "11:40", "13:40", "15:40"]
+optional_phrase_breaks = ["3:24", "7:24"]
+non_breaking_phrase_breaks = ["10:8", "10:40", "10:64", "11:8", "12:8", "12:40", "13:8", "14:8", "14:40", "14:64", "15:8", "17:8"]
+
+[[time_sig_changes]]
+measure = 10
+numerator = 4
+denominator = 4
+duration = 8
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. gis'8 fisis'8 gis'8 | b4. b8 cis'8 e'8 | gis'4. gis'8 fis'8 gis'8 | a'4. gis'8 fis'8 cis'8 |
+fis'4. gis'8 fisis'8 gis'8 | b4. b8 cis'8 e'8 | gis'4. gis'8 fis'8 gis'8 | b'8 e'8 gis'4. fis'8 |
+e'4. b'8@c b'8 b'8 |
+dis''2~ dis''8 b'8 cis''8 b'8 | e''2~ e''8 gis'8 a'8 b'8 |
+cis''2~ cis''8 e''8 dis''8 cis''8 | b'2~ b'8 b'8 b'8 b'8 |
+dis''2~ dis''8 b'8 cis''8 b'8 | e''2~ e''8 b'8 dis''8 cis''8 |
+b'8 a'8 gis'2 fis'4 | e'2~ e'8 s4.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4. | s4. s4. | s4. s4. | s4. s4. |
+s4. s4. | s4. s4. | s4. s4. | s4. s4. |
+s4. gis'8@c gis'8 gis'8 |
+a'2~ a'8 a'8 a'8 a'8 | gis'8 e'8 e'8 e'8 e'8 e'8 e'8 e'8 |
+a'2~ a'8 cis''8 b'8 a'8 | gis'8 dis'8 dis'8 dis'8 e'8 gis'8 gis'8 gis'8 |
+a'2~ a'8 a'8 a'8 a'8 | gis'8 e'8 e'8 e'8 e'8 gis'8 b'8 a'8 |
+gis'8 fis'8 e'2 dis'4 | e'8 b8 cis'8. cis'16 b8 s4.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. b8 ais8 b8 | gis4. gis8 a8 cis'8 | b4. b8 a8 b8 | cis'4. b8 ais8 ais8 |
+a4. b8 ais8 b8 | gis4. gis8 a8 cis'8 | b4. b8 a8 b8 | dis'8 cis'8 b4. a8 |
+gis4. b8@c b8 b8 |
+b8 b8 b8 b8 b8 dis'8 dis'8 dis'8 | e'8 cis'8 b8 a8 gis8 b8 b8 e'8 |
+e'8 e'8 e'8 e'8 e'8 r8 r4 | r8 fis8 fis8 fis8 gis8 b8 b8 b8 |
+b8 b8 b8 b8 b8 dis'8 dis'8 dis'8 | e'8 cis'8 b8 a8 gis8 e'8 e'8 e'8 |
+e'8 cis'8 b2 a4 | gis8 gis8 a8. a16 gis8 s4.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4. | s4. s4. | s4. s4. | s4. s4. |
+s4. s4. | s4. s4. | s4. s4. | s4. s4. |
+s4. e8@c e8 e8 |
+fis8 b,8 dis8 fis8 b8 b8 b8 b8 | e8 a8 gis8 fis8 e8 e8 fis8 gis8 |
+a8 a,8 cis8 e8 a8 r8 r4 | r8 b,8 b,8 b,8 e8 e8 e8 e8 |
+fis8 b,8 dis8 fis8 b8 b8 b8 b8 | e8 a8 gis8 fis8 e8 e8 e8 e8 |
+e8 a,8 b,2 b,4 | e2~ e8 s4.
+"""
+
+[lyrics.1]
+text = "I won -- der where my friends have gone, So oft -- en now I walk a -- lone; Like morn -- ing dews they pass a -- way, I won -- der why so long they stay."
+
+[parts.Alto.lyrics.1]
+text = ""
+
+[parts.Bass.lyrics.1]
+text = ""
+
+[lyrics.2]
+text = "In child -- hood’s cheer -- ful, rose -- ate days, They cheered my life, they joined my lays, In calm, in storm, by night, by day, They helped me o’er life’s rug -- ged way."
+
+[parts.Alto.lyrics.2]
+text = ""
+
+[parts.Bass.lyrics.2]
+text = ""
+
+[lyrics.3]
+text = "I won -- der oft if o -- ver there, A -- gain their fel -- low -- ship I’ll share; En -- riched by love, com -- plete, di -- vine, And sor -- row nev -- er -- more be mine."
+
+[parts.Alto.lyrics.3]
+text = ""
+
+[parts.Bass.lyrics.3]
+text = ""
+
+[lyrics.chorus]
+text = "I won -- der where, I won -- der where my friends have gone, If o -- ver there? I lift my eyes to look and see, And won -- der if they wait for me."
+
+[parts.Alto.lyrics.chorus]
+text = "I won -- der where, I won -- der won -- der, won -- der where my friends have gone, If o -- ver there? If o -- ver there? I lift my eyes to look and eyes to look and see, And won -- der if they wait for me. and watch for me."
+
+[parts.Tenor.lyrics.chorus]
+text = "I won -- der where, I won -- der where, I oft -- en won -- der, won -- der where my friends have gone, my friends have gone, If o -- ver there? I lift my eyes to look and see, I lift my eyes to look and see, And won -- der if they wait for me. and watch for me."
+
+[parts.Bass.lyrics.chorus]
+text = "I won -- der where, I won -- der where, I oft -- en won -- der, won -- der where my friends have gone, my friends have gone, If o -- ver there? I lift my eyes to look and see, I lift my eyes to look and see, And won -- der if they wait for me."
