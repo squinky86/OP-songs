@@ -1,0 +1,120 @@
+title = "I’m Hiding In Thee"
+copyrights = [
+  "Lyrics: W. H. Whitworth, 1901 (public domain)",
+  "Music: Hampton Roach, 1901 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Db"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 72
+verse_count = 3
+phrase_breaks = ["3:44", "5:44", "7:44", "9:64", "12:64", "14:64", "16:64", "18:64", "20:64", "22:64", "24:64"]
+non_breaking_phrase_breaks = ["3:12", "5:12", "7:12", "8:44", "25:16", "25:64", "26:16"]
+non_breaking_format_resets = ["26:16"]
+
+[[time_sig_changes]]
+measure = 10
+numerator = 12
+denominator = 8
+duration = 17
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 s8. des'16 f'8. ges'16 | aes'2~ aes'8. aes'16 des''8. ees''16 | f''2~ f''8. ees''16 des''8. bes'16 |
+aes'2~ aes'8. f'16 ges'8. f'16 | ees'2~ ees'8. des'16 f'8. ges'16 |
+aes'2~ aes'8. aes'16 des''8. ees''16 | f''2~ f''8. ees''16 des''8. bes'16 |
+aes'2~ aes'8. aes'16 bes'8. c''16 | des''2~ des''8. s16 s4 |
+s1 r8@c r4. | r4 des''8 des''8 des''8 des''8 des''4 r8 r4. | r4 ees''8 ees''8 ees''8 ees''8 ees''4 r8 r4. |
+r4 ees''8 ees''8 ees''8 ees''8 ees''4 r8 r4. | r4 ees''8 ees''8 ees''8 ees''8 ees''4 r8 r4. |
+r4 des''8 des''8 aes'8 bes'8 aes'4 r8 r4. | r4 des''8 des''8 des''8 des''8 des''4 r8 r4. |
+r4 des''8 c''8 c''8 c''8 c''4 r8 r4. | r4 des''8 des''8 aes'8 bes'8 aes'4 aes'8 des''8 c''8 bes'8 |
+aes'4.~ aes'4.~ aes'4 f'8 aes'8 ges'8 f'8 | ees'4.~ ees'4.~ ees'4 ees'8 ges'8 f'8 ees'8 |
+ges'4.~ ges'4.~ ges'4 ges'8 bes'8 aes'8 ges'8 | f'4.~ f'4.~ f'4 aes'8 des''8 c''8 bes'8 |
+aes'4.~ aes'4.~ aes'4 f'8 aes'8 ges'8 f'8 | ees'4.~ ees'4.~ ees'4 ees'8 ges'8 f'8 ees'8 |
+ges'4.~ ges'4.~ ges'4 ges'8 c''8 bes'8 c''8 | des''4.~ des''4.~ des''4 s2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+suppress_verses = [2, 3]
+suppress_verses_when = ["soprano"]
+notes = """
+s2 s8. r16 r4 | r8. f'16 f'8. f'16 f'8. r16 r4 | r8. aes'16 aes'8. aes'16 aes'8. r16 r4 |
+r8. f'16 ees'8. ees'16 f'8. r16 r4 | r8. c'16 c'8. c'16 c'8. r16 r4 |
+r8. f'16 f'8. f'16 f'8. r16 r4 | r8. aes'16 aes'8. aes'16 aes'8. r16 r4 |
+r8. f'16 ges'8. ges'16 ges'8. ges'16 ges'8. ges'16 | f'2~ f'8. s16 s4 |
+s1 r8@c r4. | r4 f'8 f'8 f'8 f'8 f'4 r8 r4. | r4 ges'8 ges'8 ges'8 ges'8 ges'4 r8 r4. |
+r4 g'8 g'8 g'8 g'8 g'4 r8 r4. | r4 ges'8 ges'8 ges'8 ges'8 ges'4 r8 r4. |
+r4 f'8 f'8 f'8 ges'8 f'4 r8 r4. | r4 ges'8 ges'8 ges'8 ges'8 ges'4 r8 r4. |
+r4 f'8 ges'8 ges'8 ges'8 ges'4 r8 r4. | r4 f'8 f'8 f'8 ges'8 f'4 f'8 bes'8 aes'8 ges'8 |
+f'4.~ f'4.~ f'4 des'8 f'8 ees'8 des'8 | c'4.~ c'4.~ c'4 c'8 ees'8 des'8 c'8 |
+ees'4.~ ees'4.~ ees'4 ees'8 ges'8 f'8 ees'8 | des'4.~ des'4.~ des'4 f'8 bes'8 aes'8 ges'8 |
+f'4.~ f'4.~ f'4 des'8 f'8 ees'8 des'8 | c'4.~ c'4.~ c'4 c'8 ees'8 des'8 c'8 |
+ees'4.~ ees'4.~ ees'4 ees'8 ges'8 ges'8 ges'8 | f'4 f'8 ges'4 ges'8 f'4 s2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+suppress_verses = [2, 3]
+suppress_verses_when = ["soprano"]
+notes = """
+s2 s8. r16 r4 | r8. des'16 des'8. des'16 des'8. r16 r4 | r8. des'16 des'8. des'16 des'8. r16 r4 |
+r8. des'16 c'8. c'16 des'8. r16 r4 | r8. aes16 aes8. aes16 aes8. r16 r4 |
+r8. des'16 des'8. des'16 des'8. r16 r4 | r8. des'16 des'8. des'16 des'8. r16 r4 |
+r8. des'16 c'8. c'16 c'8. c'16 c'8. aes16 | aes2~ aes8. s16 s4 |
+s1 r8@c r4. | r4 aes8 aes8 aes8 aes8 aes4 r8 r4. | r4 c'8 c'8 c'8 c'8 c'4 r8 r4. |
+r4 bes8 bes8 bes8 bes8 bes4 r8 r4. | r4 c'8 c'8 c'8 c'8 c'4 r8 r4. |
+r4 aes8 aes8 des'8 des'8 des'4 r8 r4. | r4 bes8 bes8 bes8 bes8 bes4 r8 r4. |
+r4 aes8 aes8 aes8 aes8 aes4 r8 r4. | r4 bes8 bes8 des'8 des'8 des'4 r8 r4. |
+r4 des'8 des'8 des'8 des'8 des'4 r8 r4. | r4 aes8 aes8 aes8 aes8 aes4 r8 r4. |
+r4 aes8 aes8 aes8 aes8 aes4 r8 r4. | r4 aes8 aes8 aes8 aes8 aes4 r8 r4. |
+r4 c'8 c'8 c'8 c'8 des'4 r8 r4. | r4 aes8 aes8 aes8 aes8 aes4 r8 r4. |
+r4 aes8 aes8 aes8 aes8 aes4 r8 r4. | r4 aes8 bes4 bes8 aes4 s2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+suppress_verses = [2, 3]
+suppress_verses_when = ["soprano"]
+notes = """
+s2 s8. r16 r4 | r8. des16 des8. des16 des8. r16 r4 | r8. des16 f8. aes16 des8. r16 r4 |
+r8. aes16 aes8. aes16 des8. r16 r4 | r8. aes,16 c8. ees16 aes,8. r16 r4 |
+r8. des16 des8. des16 des8. r16 r4 | r8. des16 f8. aes16 des8. r16 r4 |
+r8. aes16 aes8. aes16 aes8. aes16 aes,8. aes,16 | des2~ des8. s16 s4 |
+s1 aes8@c ges8 f8 ees8 | des4.~ des4.~ des4 des8 des8 c8 bes,8 | aes,4.~ aes,4.~ aes,4 aes,8 c8 bes,8 aes,8 |
+ees4.~ ees4.~ ees4 ees8 f8 ees8 g8 | aes4.~ aes4.~ aes4 aes8 ges8 f8 ees8 |
+des4.~ des4.~ des4 des8 des8 ees8 f8 | ges4.~ ges4.~ ges4 bes,8 des8 c8 bes,8 |
+aes,4.~ aes,4.~ aes,4 aes,8 c8 bes,8 aes,8 | des4.~ des4.~ des4 r8 r4. |
+r4 des8 des8 des8 des8 des4 r8 r4. | r4 aes,8 aes,8 aes,8 aes,8 aes,4 r8 r4. |
+r4 aes,8 aes,8 aes,8 aes,8 aes,4 r8 r4. | r4 des8 des8 des8 des8 des4 r8 r4. |
+r4 aes8 aes8 aes8 aes8 des4 r8 r4. | r4 aes,8 aes,8 aes,8 aes,8 aes,4 r8 r4. |
+r4 aes,8 aes,8 c8 ees8 aes,4 aes,8 aes,8 aes,8 aes,8 | des4.~ des4.~ des4 s2
+"""
+
+[lyrics.1]
+text = "When tem -- pests dark sweep o’er my soul, And an -- gry waves a -- round me roll, To Christ my Lord in haste I fly, For safe -- ty when the storm is nigh."
+
+[lyrics.2]
+text = "When waves of doubt and sin op -- press When threat -- ’ning clouds my soul dis -- tress; Do Thou, O Lord be ver -- y near, When Thou art nigh I feel no fear."
+
+[lyrics.3]
+text = "And when the work of life is done, Its bat -- tle’s fought, its tri -- umphs won, To Christ the Rock all praise shall be, Who all the way hath shel -- tered me."
+
+[lyrics.chorus]
+text = "To Je -- sus the Rock for shel -- ter I flee, No tem -- pests can harm, for might -- y is He, He lead -- eth me where the still wa -- ters glide, When safe in His love, no harm can be -- tide, I’m hid -- ing in Thee, I’m hid -- ing in Thee, To Je -- sus the Rock for ref -- uge I flee, From tem -- pests so wild, O shel -- ter Thou me, I’m hid -- ing in Thee. I’m hid -- ing in Thee."
+
+[parts.Alto.lyrics.chorus]
+text = "To Je -- sus the Rock for shel -- ter I flee, No tem -- pests can harm, for might -- y is He, He lead -- eth me where the still wa -- ters glide, When safe in His love, no harm can be -- tide, I’m hid -- ing in Thee, I’m hid -- ing in Thee, To Je -- sus the Rock for ref -- uge I flee, From tem -- pests so wild, O shel -- ter Thou me, I’m hid -- ing in Thee. I’m hid -- ing in Thee. dear Lord, in Thee."
+
+[parts.Tenor.lyrics.chorus]
+text = "To Je -- sus the Rock for shel -- ter I flee, No tem -- pests can harm, for might -- y is He, He lead -- eth me where the still wa -- ters glide, When safe in His love, no harm can be -- tide, I’m hid -- ing in Thee, I’m hid -- ing in Thee, To Je -- sus the Rock for ref -- uge I flee, From tem -- pests so wild, O shel -- ter Thou me, I’m hid -- ing in Thee. dear Lord, in Thee."
