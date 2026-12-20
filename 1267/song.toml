@@ -1,0 +1,83 @@
+title = "Memories of Mother"
+copyrights = [
+  "Lyrics and Music: W. W. Wood, 1913 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 84
+verse_count = 3
+phrase_breaks = ["5:24", "9:24", "13:24"]
+optional_phrase_breaks = ["3:24", "7:24", "11:24", "15:24"]
+non_breaking_phrase_breaks = ["14:24"]
+non_breaking_format_resets = ["11:24"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. b'8 ais'8 b'8 | d''4. e''8 d''8 c''8 | b'4. b'8 ais'8 b'8 | d''4. b'8 a'8 c''8 |
+b'4. d''8 cis''8 d''8 | b'4. d''8 c''8 b'8 | e''4. g''8 fis''8 e''8 | d''4. c''8 b'8 a'8 |
+b'4. e''8@c e''8 e''8 | e''4~ e''8 b'8 a'8 g'8 | b'4. r8 r4 |
+c''8 c''8 c''8 c''8 cis''8 cis''8 | d''4. d''8 d''8 c''8 | b'4~ b'8 b'8 c''8 d''8 |
+e''4. g''8 fis''8 e''8 | d''4. d''8 cis''8 c''8 | b'4. s4.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. g'8 g'8 g'8 | b'4. c''8 b'8 a'8 | g'4. g'8 g'8 g'8 | g'4. g'8 fis'8 a'8 |
+g'4. b'8 ais'8 b'8 | g'4. g'8 fis'8 g'8 | g'4. e''8 d''8 c''8 | b'4. a'8 g'8 fis'8 |
+g'4. r8@c r4 | b'8 b'8 b'8 e'8 e'8 e'8 | dis'4. d'8 e'8 fis'8 |
+g'4~ g'8 g'8 g'8 g'8 | fis'4. b'8 b'8 a'8 | g'4~ g'8 g'8 a'8 b'8 |
+c''4. e''8 d''8 c''8 | b'4. g'8 g'8 a'8 | g'4. s4.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. d8 cis8 d8 | g4. g8 g8 e8 | d4. d8 cis8 d8 | g4. d8 d8 d8 |
+d4. d8 e8 d8 | d4. d8 d8 g8 | g4. g8 g8 g8 | g4. fis8 g8 d8 |
+d4. g8@c g8 g8 | g4~ g8 g8 g8 e8 | fis4. b,8 c8 d8 |
+e4~ e8 e8 e8 e8 | d4. r8 r4 | d8 d8 d8 g8 g8 g8 |
+g4. g8 g8 g8 | g4. g8 a8 fis8 | d4. s4.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. g,8 g,8 g,8 | g,4. g,8 g,8 g,8 | g,4. g,8 g,8 g,8 | b,4. g,8 d8 d8 |
+g,4. g,8 g,8 g,8 | g,4. b,8 a,8 g,8 | c4. c8 c8 c8 | d4. d8 d8 d8 |
+g,4. r8@c r4 | e8 e8 e8 e8 c8 c8 | b,4. r8 r4 |
+c8 c8 c8 c8 a,8 a,8 | d4. r8 r4 | g,8 g,8 g,8 g,8 g,8 g,8 |
+c4. c8 c8 c8 | d4. b,8 a,8 d8 | g,4. s4.
+"""
+
+[lyrics.1]
+text = "Dear moth -- er left this world be -- low, For Ca -- naan’s hap -- py land a -- bove; She left us here a -- lone to mourn And went to that sweet home of love."
+
+[lyrics.2]
+text = "We view the mound where moth -- er lies, Be -- neath the cold and mould -- ing clay, Our hearts are sad, but in the skies We’ll meet her there and live for aye."
+
+[lyrics.3]
+text = "O chil -- dren, dear, look up to Christ, Make peace with God e’er ’tis too late; In ful -- ness trust His cleans -- ing pow’r, O come to Him, no long -- er wait."
+
+[lyrics.chorus]
+text = "If we to Je -- sus faith -- ful be, Meet her in e -- ter -- ni -- ty; If true to God we all shall meet A -- round the throne at Je -- sus’ feet."
+
+[parts.Alto.lyrics.chorus]
+text = "We’ll to Je -- sus faith -- ful be, We’ll meet her in e -- ter -- ni -- ty; If true to God we all shall meet A -- round the throne at Je -- sus’ feet."
+
+[parts.Tenor.lyrics.chorus]
+text = "If we to Je -- sus faith -- ful be, We’ll meet her in e -- ter -- ni -- ty; True to God we all shall meet A -- round the throne at Je -- sus’ feet."
+
+[parts.Bass.lyrics.chorus]
+text = "We’ll to Je -- sus faith -- ful be, Meet her in e -- ter -- ni -- ty; True to God we all shall meet A -- round the throne at Je -- sus’ feet."
