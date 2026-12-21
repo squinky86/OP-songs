@@ -1,0 +1,118 @@
+title = "The Old Musician and His Harp"
+copyrights = [
+  "Lyrics: William S. Pitts, 1866 (public domain)",
+  "Music: H. M. Higgins, 1866 (public domain)",
+  "Arrangement: Horace Neely Lincoln, 1913 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 92
+verse_count = 3
+phrase_breaks = ["5:48", "9:48", "13:48", "17:48", "21:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48", "19:48", "23:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'8\\moderato aes'8 | c''2~ c''8 bes'8 aes'8 f'8 | aes'2. aes'8 aes'8 | aes'2~ aes'8 g'8 f'8 ees'8 |
+bes'2. ees'8 aes'8 | c''2~ c''8 bes'8 aes'8 f'8 | aes'2. aes'8 f'8 | ees'2~ ees'8 ees'8 ees'16[ f'16] g'8 |
+aes'2. bes'8 bes'8 | bes'2~ bes'8 bes'8 c''8 c''8 | bes'2. f'8 f'8 | f'2~ f'8 f'8 f'8 g'8 |
+ees'2. ees'8 aes'8 | c''2~ c''8 bes'8 aes'8 f'8 | aes'2. aes'8 f''8 | ees''2~ ees''8 bes'8 bes'8 c''8 |
+aes'2. ees''8@c ees''8 |
+f''2~ f''8 f''8 ees''8 c''8 | ees''2. ees''8 f''8 | ees''2~ ees''8 c''8 bes'8 aes'8 | bes'2. c''8 c''8 |
+c''2~ c''8 bes'8 aes'8 f'8 | aes'2. aes'8 f'8 | ees'4. ees''8 ees''4! bes'8[ c''8] | aes'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s1 | s1 | s1 | s1 |
+s1 | s1 | s1 | s1 |
+s1 | s1 | s1 | s1 |
+s1 | s1 | s1 | s1 |
+s2. r4@c |
+r4 aes'8 aes'8 aes'4 aes'4 | aes'4 g'4 aes'4 r4 | g'4 g'4 aes'8[ aes'8 ees'8 c'8] | ees'4 d'8 d'8( ees'4) ees'8 ees'8 |
+ees'2~ ees'8 ees'8 f'8 des'8 | f'2. f'8 des'8 | c'4. aes'8 g'4! g'4 | ees'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s1 | s1 | s1 | s1 |
+s1 | s1 | s1 | s1 |
+s1 | s1 | s1 | s1 |
+s1 | s1 | s1 | s1 |
+s2. r4@c |
+r4 des'8 des'8 des'8[ des'8] c'8[ aes8] | c'4 bes4 c'4 r4 | des'4 des'4 c'8[ aes8 g8 aes8] | g4 f8 f8( g4) aes8 aes8 |
+aes2~ aes8 aes8 des'8 des'8 | des'2. aes8 aes8 | aes4. c'8 bes4! des'8[ ees'8] | c'2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s1 | s1 | s1 | s1 |
+s1 | s1 | s1 | s1 |
+s1 | s1 | s1 | s1 |
+s1 | s1 | s1 | s1 |
+s2. r4@c |
+r4 des8 des8 des4 ees4 | aes4 ees4 aes4 r4 | ees4 ees4 aes8[ aes8 ees8 f8] | ees4 bes,8 bes,8( ees4) aes,8 aes,8 |
+aes,2~ aes,8 c8 des8 des8 | des2. des8 des8 | ees4. ees8 ees4! ees4 | aes,2. s4
+"""
+
+[lyrics.1]
+text = "Years have come and passed a -- way, Gold -- en locks have turned to gray, Gold -- en ring -- lets, once so fair, Time has changed to sil -- v’ry hair; Yes, I’ve neared the riv -- er’s side, Soon I’ll launch up -- on its tide— Soon my boat with noise -- less oar, Safe will pass to yon -- der shore."
+
+[parts.Alto.lyrics.1]
+text = ""
+
+[parts.Tenor.lyrics.1]
+text = ""
+
+[parts.Bass.lyrics.1]
+text = ""
+
+[lyrics.2]
+text = "O those chords with mag -- ic pow’r! Take me back to child -- hood’s hour, To that cot be -- side the sea, Where I knelt at moth -- er’s knee; But that moth -- er, she has gone— Calm she sleeps be -- neath the stone, While I wan -- der here a -- lone, Sigh -- ing for a bright -- er home."
+
+[parts.Alto.lyrics.2]
+text = ""
+
+[parts.Tenor.lyrics.2]
+text = ""
+
+[parts.Bass.lyrics.2]
+text = ""
+
+[lyrics.3]
+text = "Soon I’ll be a -- mong the blest, Where the wea -- ry are at rest; Soon I’ll tread the gold -- en shore, Sing -- ing prais -- es ev -- er -- more. Now my boat is on the stream, I can see its wa -- ters gleam, And my Sav -- iour bids me come— Dear old harp, I’m go -- ing home."
+
+[parts.Alto.lyrics.3]
+text = ""
+
+[parts.Tenor.lyrics.3]
+text = ""
+
+[parts.Bass.lyrics.3]
+text = ""
+
+[lyrics.chorus]
+text = "Bring my harp to me a -- gain, Let me sing a gen -- tle strain— Let me hear its chords once more, Ere I pass to yon bright shore."
+
+[parts.Alto.lyrics.chorus]
+text = "Bring my harp to me a -- gain, Let me sing gen -- tle strain— Let me hear its chords once more, Ere I pass to yon bright shore."
+
+[parts.Tenor.lyrics.chorus]
+text = "Bring my harp to me a -- gain, Let me sing gen -- tle strain— Let me hear its chords once more, Ere I pass to yon bright shore."
+
+[parts.Bass.lyrics.chorus]
+text = "Bring my harp to me a -- gain, Let me sing gen -- tle strain— Let me hear its chords once more, Ere I pass to yon bright shore."
