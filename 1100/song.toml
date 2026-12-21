@@ -10,6 +10,7 @@ tempo_bpm = 80
 verse_count = 3
 phrase_breaks = ["5:48", "9:48", "13:48"]
 optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
+commentary = "<p>H. N. Lincoln's words rework Corolla H. Criswell's poem \"I Have No Mother Now,\" printed in <i>Godey's Lady's Book</i>, January 1856. For Criswell's original words, set by Knowles Shaw, see <a href=\"/songs/1271\">I Have No Mother Now (Shaw)</a>.</p>"
 
 [parts.Soprano]
 choral_type = "soprano"
