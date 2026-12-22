@@ -1,0 +1,105 @@
+title = "I Will Uphold Thee"
+copyrights = [
+  "Lyrics: Loula K. Rogers, 1886 (public domain)",
+  "Music: Rigdon M. McIntosh, 1886 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "C"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 88
+verse_count = 5
+phrase_breaks = ["5:48", "9:48", "13:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. e'8[ f'8] |
+g'4 c''4 c''4 g'4 | a'4 c''4 c''4 a'4 | g'4 e'4 a'8[ g'8] e'4 | d'2. e'8[ f'8] |
+g'4 c''4 c''4 g'4 | a'4 c''4 c''4 a'4 | g'4 c''4 b'4 a'8[ b'8] | c''2. e'8@c f'8 |
+g'4 g'8. g'16 a'8 g'8 e'8 g'8 | c''2 g'4 g'8 g'8 |
+a'4 a'8. a'16 a'8 c''8 b'8 a'8 | g'2 e'4 e'8 f'8 |
+g'4 g'8. g'16 a'8 g'8 c''8 d''8 | e''2 c''4 g'4 |
+a'4 d''4 b'4 a'8[ b'8] | c''2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. c'8[ d'8] |
+e'4 e'4 e'4 e'4 | f'4 a'4 a'4 f'4 | e'4 c'4 c'4 c'4 | b2. c'8[ d'8] |
+e'4 e'4 e'4 e'4 | f'4 a'4 a'4 f'4 | e'4 e'4 d'4 f'4 | e'2. c'8@c d'8 |
+e'4 e'8. e'16 f'8 e'8 c'8 e'8 | e'2 e'4 e'8 e'8 |
+f'4 f'8. f'16 f'8 a'8 g'8 f'8 | e'2 c'4 c'8 d'8 |
+e'4 e'8. e'16 f'8 e'8 g'8 g'8 | g'2 e'4 g'4 |
+f'4 d'4 d'4 f'4 | e'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. g4 |
+g4 g4 g4 c'4 | c'4 c'4 c'4 c'4 | c'4 g4 f8[ e8] g4 | g2. g4 |
+g4 g4 g4 c'4 | c'4 c'4 c'4 c'4 | c'4 g4 g4 g4 | g2. c'8@c c'8 |
+c'4 c'8. c'16 c'8 c'8 c'8 c'8 | g2 c'4 c'8 c'8 |
+c'4 c'8. c'16 c'8 c'8 c'8 c'8 | c'2 g4 c'8 c'8 |
+c'4 c'8. c'16 c'8 c'8 c'8 b8 | c'2 c'4 c'4 |
+a4 a4 g4 g4 | g2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. c4 |
+c4 c4 c4 c4 | f4 f4 f4 f4 | c4 c4 c4 c4 | g,2. c4 |
+c4 c4 c4 c4 | f4 f4 f4 f4 | g4 g4 g,4 g,4 | c2. c8@c c8 |
+c4 c8. c16 c8 c8 c8 c8 | c2 c4 c8 c8 |
+f4 f8. f16 f8 f8 f8 f8 | c2 c4 c8 c8 |
+c4 c8. c16 c8 c8 e8 g8 | c'2 c'4 e4 |
+f4 fis4 g4 g,4 | c2. s4
+"""
+
+[lyrics.1]
+text = """
+O prom -- ise sweet! He lead -- eth me O’er wa -- ters wild and deep;
+I will not fear the rag -- ing sea If He my soul doth keep.
+"""
+
+[lyrics.2]
+text = """
+Some -- times He leads o’er moun -- tain height, Or val -- leys dark and drear,
+Yet worn and wea -- ry in the night, His bless -- ed voice I hear.
+"""
+
+[lyrics.3]
+text = """
+Some -- times He leads by wa -- ters still, Where all is peace and love,
+And qui -- et joys my bos -- om fill Like that sweet rest a -- bove.
+"""
+
+[lyrics.4]
+text = """
+It mat -- ters not if shad -- ows lie Up -- on my path -- way here,
+A gold -- en light il -- lumes my sky, If on -- ly God is near.
+"""
+
+[lyrics.5]
+text = """
+O glo -- rious Light! I’ll fol -- low Thee, Wher -- ev -- er Thou mayst shine;
+At home, a -- broad, on land or sea, No oth -- er joy is mine.
+"""
+
+[lyrics.chorus]
+text = """
+I will trust in the prom -- ise of my Sav -- iour, I will trust in the prom -- ise of my Sav -- iour,
+I will trust in the prom -- ise of my Sav -- iour, And He will lead me home.
+"""
