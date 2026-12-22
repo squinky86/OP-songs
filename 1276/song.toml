@@ -1,0 +1,88 @@
+title = "I Must Tell Jesus"
+copyrights = [
+  "Lyrics: Elisha A. Hoffman, 1893 (public domain)",
+  "Music: 'Orwigsburg' by Elisha A. Hoffman, 1893 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Eb"
+time_sig_numerator = 9
+time_sig_denominator = 8
+tempo_bpm = 115
+verse_count = 4
+phrase_breaks = ["5:48", "9:48", "13:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'8 f'8 g'8 | bes'4. bes'4. ees'8 f'8 g'8 | f'4. ees'4. ees'8 f'8 g'8
+| bes'4. bes'4. ees'8 f'8 g'8 | f'2. ees'8 f'8 g'8
+| bes'4. bes'4. ees'8 f'8 g'8 | f'4. ees'4. ees''8 ees''8 ees''8
+| bes'4. g'4. ees'8 g'8 f'8 | ees'2. ees''8@c ees''8 ees''8
+| ees''4. bes'4. ees''8 ees''8 ees''8 | ees''4. c''4. aes'8 bes'8 c''8
+| bes'4. bes'4. bes'8 aes'8 g'8 | f'2. ees'8 f'8 g'8
+| bes'4. bes'4. ees'8 f'8 g'8 | f'4. ees'4. ees''8 ees''8 ees''8
+| bes'4. g'4.! ees'8 g'8\\rit f'8 | ees'2.\\spanend s4.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'8 ees'8 ees'8 | ees'4. ees'4. ees'8 ees'8 ees'8 | d'4. ees'4. ees'8 ees'8 ees'8
+| ees'4. ees'4. ees'8 ees'8 ees'8 | d'2. ees'8 ees'8 ees'8
+| ees'4. ees'4. ees'8 ees'8 ees'8 | d'4. ees'4. ees'8 ees'8 ees'8
+| ees'4. ees'4. ees'8 ees'8 d'8 | ees'2. g'8@c g'8 g'8
+| g'4. g'4. bes'8 bes'8 bes'8 | c''4. aes'4. aes'8 aes'8 aes'8
+| g'4. g'4. f'8 f'8 ees'8 | d'2. ees'8 ees'8 ees'8
+| ees'4. ees'4. ees'8 ees'8 ees'8 | d'4. ees'4. ees'8 ees'8 ees'8
+| ees'4. ees'4.! ees'8 ees'8 d'8 | ees'2. s4.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. g8 aes8 bes8 | g4. g4. g8 aes8 bes8 | aes4. g4. g8 aes8 bes8
+| g4. g4. g8 aes8 bes8 | bes2. g8 aes8 bes8
+| g4. g4. g8 aes8 bes8 | aes4. g4. fis8 fis8 fis8
+| g4. bes4. g8 bes8 aes8 | g2. bes8@c bes8 bes8
+| bes4. ees'4. ees'8 ees'8 ees'8 | ees'4. ees'4. c'8 d'8 ees'8
+| ees'4. bes4. bes8 bes8 bes8 | bes2. g8 aes8 bes8
+| g4. g4. g8 aes8 bes8 | aes4. g4. fis8 fis8 fis8
+| g4. bes4.! g8 bes8 aes8 | g2. s4.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. ees8 ees8 ees8 | ees4. ees4. ees8 ees8 ees8 | bes,4. ees4. ees8 ees8 ees8
+| ees4. ees4. ees8 ees8 ees8 | bes,2. ees8 ees8 ees8
+| ees4. ees4. ees8 ees8 ees8 | bes,4. c4. ces8 ces8 ces8
+| bes,4. bes,4. bes,8 bes,8 bes,8 | ees2. ees8@c ees8 ees8
+| ees4. ees4. g8 g8 g8 | aes4. aes4. aes8 aes8 aes8
+| ees4. ees4. d8 d8 ees8 | bes,2. ees8 ees8 ees8
+| ees4. ees4. ees8 ees8 ees8 | bes,4. c4. ces8 ces8 ces8
+| bes,4. bes,4.! bes,8 bes,8 bes,8 | ees2. s4.
+"""
+
+[lyrics.1]
+text = "I must tell Je -- sus all of my tri -- als; I can -- not bear these bur -- dens a -- lone; In my dis -- tress He kind -- ly will help me, He ev -- er loves and cares for His own."
+
+[lyrics.2]
+text = "I must tell Je -- sus all of my trou -- bles, He is a kind, com -- pas -- sion -- ate Friend; If I but ask Him, He will de -- liv -- er, Make of my trou -- bles quick -- ly an end."
+
+[lyrics.3]
+text = "Tempt -- ed and tried I need a great Sav -- iour, One Who can help my bur -- dens to bear; I must tell Je -- sus, I must tell Je -- sus, He all my cares and sor -- rows will share."
+
+[lyrics.4]
+text = "O how the world to e -- vil al -- lures me! O how my heart is tempt -- ed to sin! I must tell Je -- sus, and He will help me O -- ver the world the vic -- t’ry to win."
+
+[lyrics.chorus]
+text = "I must tell Je -- sus! I must tell Je -- sus! I can -- not bear my bur -- dens a -- lone; I must tell Je -- sus! I must tell Je -- sus! Je -- sus can help me, Je -- sus a -- lone."
