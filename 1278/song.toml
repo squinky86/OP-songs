@@ -1,0 +1,81 @@
+title = "Is It Not Wonderful?"
+copyrights = [
+  "Lyrics and Music: Elisha A. Hoffman, 1899 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 90
+verse_count = 5
+phrase_breaks = ["4:48", "8:48", "12:48"]
+optional_phrase_breaks = ["2:48", "6:48", "10:48", "14:48"]
+non_breaking_phrase_breaks = ["11:40", "16:12"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+d'8. g'16 b'8 a'8. g'16 fis'8 | g'4.~ g'4 r8 | g'8. b'16 d''8 d''8. c''16 b'8 | a'4.~ a'4 r8 |
+b'8. b'16 b'8 b'4 a'8 | g'8. a'16 b'8 b'4 g'8 | d'8. g'16 b'8 a'8. g'16 fis'8 | g'4.~ g'4 r8 |
+d''8.@c d''16 d''8 b'8. a'16 g'8 | b'8. b'16 b'8 a'8. g'16 e'8 | d'8. g'16 g'8 g'8. a'16 b'8 | d''4.~ d''4 r8 |
+d''8. d''16 d''8 b'8. a'16 g'8 | b'8. b'16 b'8 a'8. g'16 e'8 | d'8. g'16 b'8 a'8. g'16 fis'8 | g'4.~ g'4 r8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+b8. d'16 g'8 fis'8. d'16 d'8 | d'4.~ d'4 r8 | b8. d'16 g'8 b'8. a'16 g'8 | fis'4.~ fis'4 r8 |
+g'8. g'16 g'8 g'4 fis'8 | d'8. d'16 g'8 g'4 d'8 | b8. d'16 g'8 fis'8. d'16 d'8 | d'4.~ d'4 r8 |
+g'8.@c g'16 g'8 g'8. d'16 d'8 | dis'8. dis'16 dis'8 e'8. c'16 c'8 | b8. d'16 d'8 d'8. d'16 g'8 | fis'8. fis'16 g'8 a'4 r8 |
+g'8. g'16 g'8 g'8. d'16 d'8 | dis'8. dis'16 dis'8 e'8. c'16 c'8 | b8. d'16 g'8 fis'8. d'16 d'8 | d'8. d'16 ees'8 d'4 r8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+g8. b16 d'8 c'8. b16 a8 | b4.~ b4 r8 | g8. g16 b8 d'8. d'16 d'8 | d'4.~ d'4 r8 |
+d'8. d'16 d'8 d'4 c'8 | b8. c'16 d'8 d'4 b8 | g8. b16 d'8 c'8. b16 a8 | b4.~ b4 r8 |
+b8.@c b16 b8 d'8. c'16 b8 | fis8. fis16 fis8 e8. e16 g8 | g8. g16 b8 b8. c'16 d'8 | d'8. a16 b8 c'4 r8 |
+b8. b16 b8 d'8. c'16 b8 | fis8. fis16 fis8 e8. e16 g8 | g8. b16 d'8 c'8. b16 a8 | b8. b16 c'8 b4 r8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+g8. g16 g8 d8. d16 d8 | g,4.~ g,4 r8 | g8. g16 g8 g8. g16 g8 | d4.~ d4 r8 |
+d8. d16 d8 d4 d8 | g,8. g,16 g,8 g,4 g,8 | g8. g16 g8 d8. d16 d8 | g,4.~ g,4 r8 |
+g8.@c g16 g8 g,8. g,16 g,8 | b,8. b,16 b,8 c8. c16 c8 | g,8. b,16 d8 g8. g16 g8 | d4.~ d4 r8 |
+g8. g16 g8 g,8. g,16 g,8 | b,8. b,16 b,8 c8. c16 c8 | d8. d16 d8 d8. d16 d8 | g,4.~ g,4 r8
+"""
+
+[lyrics.1]
+text = "Won -- drous it seem -- eth to me, Je -- sus so gra -- cious should be, Mer -- cy re -- veal -- ing, com -- fort -- ing, heal -- ing, Bless -- ing a sin -- ner like me."
+
+[lyrics.2]
+text = "Heart of mine nev -- er could know, Je -- sus such peace could be -- stow; Till the dear Sav -- iour showed me His fa -- vor, Cleansed my heart whit -- er than snow."
+
+[lyrics.3]
+text = "Once I was full of all sin, Now thro’ the blood I am clean; Will -- ing to save me, par -- don He gave me, And I am hap -- py with -- in."
+
+[lyrics.4]
+text = "Long I re -- sist -- ed His grace, In my heart gave Him no place; Kind -- ly He sought me, till He had bro’t me Pen -- i -- tent, seek -- ing His face."
+
+[lyrics.5]
+text = "He doth my new heart con -- trol, Cleans -- ing and keep -- ing me whole; Ban -- ish -- ing sad -- ness, with such sweet glad -- ness Fill -- ing and thrill -- ing my soul."
+
+[lyrics.chorus]
+text = "Is it not won -- der -- ful, Is it not won -- der -- ful, Je -- sus so gra -- cious should be? Yes, it is won -- der -- ful, strange and so won -- der -- ful, That He should save e -- ven me."
+
+[parts.Alto.lyrics.chorus]
+text = "Is it not won -- der -- ful, Is it not won -- der -- ful, Je -- sus so gra -- cious so gra -- cious should be? Yes, it is won -- der -- ful, strange and so won -- der -- ful, That He should save e -- ven me. e -- ven me."
+
+[parts.Tenor.lyrics.chorus]
+text = "Is it not won -- der -- ful, Is it not won -- der -- ful, Je -- sus so gra -- cious so gra -- cious should be? Yes, it is won -- der -- ful, strange and so won -- der -- ful, That He should save e -- ven me. e -- ven me."
