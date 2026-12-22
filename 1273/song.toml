@@ -1,0 +1,77 @@
+title = "Gathering Home"
+copyrights = [
+  "Lyrics: Mariana B. Slade, 1876 (public domain)",
+  "Music: Rigdon M. McIntosh, 1876 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Eb"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 96
+verse_count = 3
+phrase_breaks = ["4:48", "8:24", "14:24"]
+optional_phrase_breaks = ["2:48", "6:40", "12:24", "18:24"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+g'8 g'8 g'8 g'8 f'8 g'8 | bes'8 c''8 bes'8 g'4. | f'8 aes'8 aes'8 aes'8.[ bes'16 c''8] | c''8 bes'8 bes'8 g'4. |
+g'8 g'8 g'8 g'8 f'8 g'8 | bes'8 c''8 bes'8 g'4 g'8 | f'8 f'8 f'8 f'8 g'8 f'8 | ees'4.! ees'8@c g'8 bes'8 |
+ees''2.~ | ees''4. c''8 d''8 ees''8 | bes'2.~ | bes'4. bes'8 c''8 bes'8 |
+bes'8 g'8 ees'8 f'8 f'8 g'8 | f'4. ees'8 g'8 bes'8 |
+ees''2.~ | ees''4. f''8 ees''8 c''8 | bes'2.~ | bes'4. c''4. |
+bes'8 g'8 ees'8 f'8 g'8 f'8 | ees'2.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+ees'8 ees'8 ees'8 ees'8 d'8 ees'8 | g'8 aes'8 g'8 ees'4. | d'8 f'8 f'8 f'8.[ g'16 aes'8] | aes'8 g'8 g'8 ees'4. |
+ees'8 ees'8 ees'8 ees'8 d'8 ees'8 | g'8 aes'8 g'8 ees'4 ees'8 | d'8 d'8 d'8 d'8 d'8 d'8 | ees'4.! r4.@c |
+r4. g'8 g'8 g'8 | g'4. r4. | r4. g'8 g'8 g'8 | g'4. g'8 aes'8 g'8 |
+g'8 ees'8 ees'8 d'8 d'8 ees'8 | d'4. r4. |
+r4. g'8 g'8 g'8 | g'4. r4. | r4. g'8 g'8 g'8 | g'4. aes'4. |
+g'8 ees'8 ees'8 d'8 d'8 d'8 | ees'2.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+bes8 bes8 bes8 bes8 bes8 bes8 | ees'8 ees'8 ees'8 bes4. | bes8 bes8 bes8 d'4. | ees'8 ees'8 ees'8 bes4. |
+bes8 bes8 bes8 bes8 bes8 bes8 | ees'8 ees'8 ees'8 bes4 bes8 | aes8 aes8 aes8 aes8 bes8 aes8 | g4.! r4.@c |
+r4. bes8 bes8 bes8 | bes4. r4. | r4. ees'8 ees'8 ees'8 | ees'4. ees'8 ees'8 ees'8 |
+ees'8 bes8 g8 bes8 bes8 bes8 | bes4. r4. |
+r4. bes8 bes8 bes8 | bes4. r4. | r4. ees'8 ees'8 ees'8 | ees'4. ees'4. |
+ees'8 bes8 g8 aes8 bes8 aes8 | g2.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+ees8 ees8 ees8 ees8 ees8 ees8 | ees8 ees8 ees8 ees4. | bes,8 bes,8 bes,8 bes,4. | ees8 ees8 ees8 ees4. |
+ees8 ees8 ees8 ees8 ees8 ees8 | ees8 ees8 ees8 ees4 ees8 | bes,8 bes,8 bes,8 bes,8 bes,8 bes,8 | ees4.! r4.@c |
+r4. ees8 ees8 ees8 | ees4. r4. | r4. ees8 ees8 ees8 | ees4. ees8 ees8 ees8 |
+ees8 ees8 ees8 bes,8 bes,8 bes,8 | bes,4. r4. |
+r4. ees8 ees8 ees8 | ees4. r4. | r4. ees8 ees8 ees8 | ees4. aes,4. |
+bes,8 bes,8 bes,8 bes,8 bes,8 bes,8 | ees2.
+"""
+
+[lyrics.1]
+text = "Up to the boun -- ti -- ful Giv -- er of life,— Gath -- er -- ing home! gath -- er -- ing home! Up to the dwell -- ing where com -- eth no strife, The dear ones are gath -- er -- ing home."
+
+[lyrics.2]
+text = "Up to the cit -- y where fall -- eth no night,— Gath -- er -- ing home! gath -- er -- ing home! Up where the Sav -- iour’s own face is the light, The dear ones are gath -- er -- ing home."
+
+[lyrics.3]
+text = "Up to the beau -- ti -- ful man -- sions a -- bove,— Gath -- er -- ing home! gath -- er -- ing home! Safe in the arms of His in -- fi -- nite love, The dear ones are gath -- er -- ing home."
+
+[lyrics.chorus]
+text = "Gath -- er -- ing home! gath -- er -- ing home! Nev -- er to sor -- row more, nev -- er to roam; Gath -- er -- ing home! gath -- er -- ing home! God’s chil -- dren are gath -- er -- ing home."
