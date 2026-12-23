@@ -1,0 +1,104 @@
+title = "Tell His Love"
+copyrights = [
+  "Lyrics: James Rowe, 1911 (public domain)",
+  "Music: Jacob Henry Hall, 1911 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["4:48", "7:48", "9:48"]
+optional_phrase_breaks = ["2:48", "5:48", "8:48", "11:48"]
+non_breaking_phrase_breaks = ["3:16", "3:48", "4:16", "6:16", "6:48", "7:16", "12:16", "12:48", "13:16"]
+non_breaking_format_resets = ["2:48", "5:48", "7:16"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'8 f'8 | aes'8 g'8 aes'8 aes'8 f'8 ees'8 aes'8 bes'8 | c''2. bes'8 aes'8 | bes'2. aes'8 c''8 |
+c''8 ees'8 f'8 aes'8 f'8 ees'8 aes'8 bes'8 | c''2. bes'8 c''8 | aes'2. c''8@c des''8 |
+ees''8 d''8 ees''8 f''8 ees''8 c''8 aes'8 bes'8 | c''8 b'8 c''8 des''8 c''8 aes'8 aes'8 g'8 | f'4 g'4 aes'4 f'4 |
+f'4 ees'2 aes'8 bes'8 | c''2. bes'8 c''8 | aes'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. c'8 c'8 | c'8 c'8 c'8 c'8 des'8 c'8 c'8 des'8 | ees'4 ees'8 ees'8 ees'4 r4 | r4 ees'8 d'8 ees'4 ees'8 ees'8 |
+ees'8 c'8 des'8 f'8 des'8 c'8 c'8 des'8 | ees'4 ees'8 ees'8 ees'4 des'8 ees'8 | c'4 des'8 des'8 c'4 ees'8@c ees'8 |
+aes'8 aes'8 aes'8 aes'8 aes'8 ees'8 c'8 des'8 | ees'8 d'8 ees'8 f'8 ees'8 c'8 c'8 ees'8 | des'4 ees'4 f'4 des'4 |
+des'4 c'2 c'8 des'8 | ees'4 ees'8 ees'8 ees'4 des'8 ees'8 | c'4 des'8 des'8 c'4 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes8 aes8 | ees8 ees8 ees8 f8 aes8 aes8 r4 | r4 aes8 aes8 aes4 g8 f8 | g4 g8 aes8 g4 aes8 g8 |
+aes8 aes8 aes8 aes8 aes8 aes8 r4 | r4 aes8 aes8 aes4 g8 g8 | aes4 f8 f8 ees4 aes8@c bes8 |
+c'8 bes8 c'8 des'8 c'8 aes8 ees8 ees8 | aes8 aes8 aes8 aes8 aes8 ees8 f8 aes8 | aes4 aes4 aes4 aes4 |
+aes4 aes2 r4 | r4 aes8 aes8 aes4 g8 g8 | aes4 f8 f8 ees4 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes,8 aes,8 | aes,8 aes,8 aes,8 aes,8 aes,8 aes,8 r4 | r4 aes8 aes8 aes4 r4 | r4 ees8 f8 ees8[ des8] c8 bes,8 |
+aes,8 aes,8 aes,8 aes,8 aes,8 aes,8 r4 | r4 aes,8 c8 ees4 ees8 ees8 | aes,2. aes8@c aes8 |
+aes8 aes8 aes8 aes8 aes8 aes,8 ees8 ees8 | aes,8 aes,8 aes,8 aes,8 aes,8 aes,8 aes,8 c8 | des4 des4 des4 des4 |
+aes,4 aes,2 r4 | r4 aes,8 c8 ees4 ees8 ees8 | aes,2. s4
+"""
+
+[lyrics.1]
+text = "To the weak and worn and wea -- ry @s1 To the friend -- less and the drear -- y @s2"
+
+[lyrics.2]
+text = "On the plain and in the val -- ley @s1 Hope to give and strength to ral -- ly, @s2"
+
+[lyrics.3]
+text = "In the haunts of sin and sad -- ness @s1 Spread -- ing light and peace and glad -- ness, @s2"
+
+[lyrics.4]
+text = "Good to do which naught can meas -- ure, @s1 That our souls may lay up treas -- ure, @s2"
+
+[lyrics.chorus]
+text = "Let us keep the sto -- ry ring -- ing, Peace and hope to mor -- tals bring -- ing; To His lov -- ing bos -- om cling -- ing, Tell His love, tell His love."
+
+[parts.Alto.lyrics.chorus]
+text = "Let us keep the sto -- ry ring -- ing, Peace and hope to mor -- tals bring -- ing; To His lov -- ing bos -- om cling -- ing, Tell His love, Tell His love, tell His love. tell His love."
+
+[parts.Tenor.lyrics.chorus]
+text = "Let us keep the sto -- ry ring -- ing, Peace and hope to mor -- tals bring -- ing; To His lov -- ing bos -- om cling -- ing, Tell His love, tell His love. tell His love."
+
+[lyrics.s1]
+text = "Tell His love, tell His love;"
+
+[parts.Alto.lyrics.s1]
+text = "Tell His love, Tell His love, tell His love,"
+
+[parts.Tenor.lyrics.s1]
+text = "Tell His love, tell His love; tell His love,"
+
+[parts.Bass.lyrics.s1]
+text = "Tell His love, tell His love,"
+
+[lyrics.s2]
+text = "Tell His love, tell His love."
+
+[parts.Alto.lyrics.s2]
+text = "Tell His love, Tell His love; tell His love. tell His love."
+
+[parts.Tenor.lyrics.s2]
+text = "Tell His love; tell His love. tell His love."
+
+[parts.Bass.lyrics.s2]
+text = "Tell His love; tell His love."
