@@ -1,0 +1,73 @@
+title = "There is Sunshine In the Heart"
+headnote = "Dedicated to Hope and Margaret."
+copyrights = [
+  "Lyrics: Julia H. Johnston, 1912 (public domain)",
+  "Music: Charles C. Case, 1912 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Bb"
+time_sig_numerator = 2
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["5:16", "8:16", "12:16", "15:16", "19:16", "22:16", "26:16"]
+optional_phrase_breaks = ["3:16", "10:16", "17:16", "24:16"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4 d'8 c'8 | bes8 d'8 f'8 bes'8 | d''4 ees''8 d''8 | c''8 g'8 fis'8 g'8 | c''4 c''8 bes'8 | a'8 bes'8 a'8 g'8 | f'8 g'8 f'8. ees'16 | d'4! d'8 c'8 |
+bes8 d'8 f'8 bes'8 | d''4 ees''8 d''8 | c''8 g'8 fis'8 g'8 | c''4 c''8 bes'8 | a'8 g'8 f'8 bes'8 | a'8 bes'8 c''8. f'16 | bes'4! f'8!@c d'8 | f'8 d''8 f'8 d''8 |
+c''4 c''8 f'8 | ees'8 c''8 ees'8 c''8 | bes'4 bes'8 a'8 | g'8 f'8 g'8 a'8 | bes'8 a'8 bes'8. g'16 | c''4! f'8! d'8 | f'8 d''8 f'8 d''8 | c''4 c''8 f'8 |
+ees'8 c''8 ees'8 c''8 | bes'4 bes'8 a'8 | g'8 f'8 g'8 a'8 | bes'8 f'8 d''8. c''16 | bes'4 s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4 bes8 bes8 | bes8 bes8 d'8 d'8 | f'4 g'8 f'8 | ees'8 ees'8 ees'8 ees'8 | e'4 e'8 g'8 | f'8 g'8 f'8 ees'8 | d'8 ees'8 d'8. c'16 | bes4! bes8 bes8 |
+bes8 bes8 d'8 d'8 | f'4 g'8 f'8 | ees'8 ees'8 ees'8 ees'8 | e'4 e'8 g'8 | f'8 f'8 f'8 d'8 | c'8 d'8 ees'8. ees'16 | d'4! d'8!@c bes8 | d'8 f'8 d'8 f'8 |
+ees'4 ees'8 d'8 | c'8 ees'8 c'8 ees'8 | d'4 d'8 f'8 | ees'8 ees'8 ees'8 ees'8 | d'8 c'8 d'8. ees'16 | ees'4! d'8! bes8 | d'8 f'8 d'8 f'8 | ees'4 ees'8 d'8 |
+c'8 ees'8 c'8 ees'8 | d'4 d'8 f'8 | ees'8 ees'8 ees'8 ees'8 | d'8 d'8 f'8. ees'16 | d'4 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4 f8 ees8 | d8 f8 bes8 f8 | bes4 bes8 bes8 | g8 bes8 bes8 bes8 | c'4 c'8 c'8 | c'8 c'8 c'8 c'8 | f8 f8 f8. f16 | f4! f8 ees8 |
+d8 f8 bes8 f8 | bes4 bes8 bes8 | g8 bes8 bes8 bes8 | c'4 c'8 c'8 | c'8 bes8 a8 f8 | f8 f8 f8. f16 | f4! f8!@c f8 | bes8 bes8 bes8 bes8 |
+a4 a8 a8 | a8 a8 a8 a8 | bes4 bes8 bes8 | bes8 bes8 bes8 bes8 | g8 g8 g8. g16 | a4! f8! f8 | bes8 bes8 bes8 bes8 | a4 a8 a8 |
+a8 a8 a8 a8 | bes4 bes8 bes8 | bes8 bes8 bes8 bes8 | bes8 bes8 bes8. a16 | bes4 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4 bes,8 bes,8 | bes,8 bes,8 bes,8 bes,8 | bes,4 bes,8 bes,8 | ees8 ees8 ees8 ees8 | c4 c8 c8 | f8 f8 f8 f8 | f8 f8 f8. f16 | bes,4! bes,8 bes,8 |
+bes,8 bes,8 bes,8 bes,8 | bes,4 bes,8 bes,8 | ees8 ees8 ees8 ees8 | c4 c8 c8 | f8 f8 f8 f8 | f8 f8 f8. f16 | bes,4! bes,8!@c bes,8 | bes,8 bes,8 bes,8 bes,8 |
+f4 f8 f8 | f8 f8 f8 f8 | bes,4 bes,8 d8 | ees8 ees8 ees8 ees8 | g8 g8 g8. g16 | f4! bes,8! bes,8 | bes,8 bes,8 bes,8 bes,8 | f4 f8 f8 |
+f8 f8 f8 f8 | bes,4 bes,8 d8 | ees8 ees8 ees8 ees8 | f8 f8 f8. f16 | bes,4 s4
+"""
+
+[lyrics.1]
+text = "There is sun -- shine in my heart, And the shad -- ows fall a -- part From a -- bove the light of love is shin -- ing clear; All with -- out may be in shade, But my spir -- it un -- dis -- mayed, Look a -- far, where gates un -- bar with ra -- diant cheer."
+
+[lyrics.2]
+text = "Tho’ my path be strange and rough, There is al -- ways light e -- nough For mine eyes to see where lies the up -- ward way; And I trust my lov -- ing Guide, Who is ev -- er by my side, So the light is ev -- er bright each pass -- ing day."
+
+[lyrics.3]
+text = "Tho’ my shoul -- ders bear a load, As I take the up -- ward road, And my hands, at His com -- mands, are la -- den too, If the Mas -- ter’s smile I win, There is sun -- shine fair with -- in, And with joy, in His em -- ploy my work I do."
+
+[lyrics.4]
+text = "There is sun -- shine, and to spare, And I long the light to share, With the life a -- mid the strife, where shad -- ows lie, If in Je -- sus we a -- bide, Then no e -- vil can be -- tide, And no room is there for gloom, if He is nigh."
+
+[lyrics.chorus]
+text = "There is sun -- shine in my heart, There is sun -- shine in my heart, ’Tis the light that earth -- ly shad -- ows can -- not dim; There is sun -- shine in my heart, There is sun -- shine in my heart, God is light and all the way I walk with Him."
