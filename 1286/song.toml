@@ -1,0 +1,99 @@
+title = "There Will Come a Happy Time"
+copyrights = [
+  "Lyrics: A. J. Showalter, 1912 (public domain)",
+  "Music: W. S. Tidwell, 1912 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 3
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "13:48"]
+optional_phrase_breaks = ["11:48", "15:48"]
+non_breaking_phrase_breaks = ["4:48", "5:16", "8:48", "12:48", "13:16", "16:48"]
+optional_break_threshold_ticks = 145
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. b'8. c''16 | d''8. d''16 d''8. e''16 b'4 g'8. g'16 | a'8. g'16 g'8. e'16 d'4 {3 d'8[ e'8] g'8 } |
+b'2. g'8. g'16 | a'2. b'8. c''16 |
+d''8. d''16 d''8. e''16 b'4 g'8. g'16 | a'8. g'16 g'8. e'16 d'4 {3 d'8[ e'8] g'8 } |
+b'2. g'8 a'8 | g'2. {3 g'8[@c a'8] b'8 } |
+d''2. {3 b'8[ a'8] g'8 } | b'2. {3 b'8[ a'8] g'8 } |
+g'2. {3 a'8[ g'8] e'8 } | d'2. {3 d'8[ e'8] g'8 } |
+b'2. {3 g'8[ a'8] b'8 } | d''2. {3 b'8[ a'8] g'8 } |
+b'2. {3 fis'8[ g'8] a'8 } | g'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. d'8. d'16 | g'8. g'16 g'8. g'16 g'4 d'8. d'16 | e'8. e'16 e'8. c'16 b4 r4 |
+g'4 g'4 g'4 g'8. g'16 | fis'4 e'8. g'16 fis'4 d'8. d'16 |
+g'8. g'16 g'8. g'16 g'4 d'8. d'16 | e'8. e'16 e'8. c'16 b4 r4 |
+g'4 g'4 g'4 g'8 fis'8 | g'2. r4@c |
+g'4 fis'4 g'4 r4 | g'4 g'4 g'4 r4 |
+e'4 e'4 e'4 {3 e'4 c'8 } | b4 d'8. c'16 b4 r4 |
+g'4 g'4 g'4 r4 | g'4 fis'4 g'4 r4 |
+d'4 e'4 d'4 {3 d'4 d'8 } | d'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. g8. a16 | b8. b16 b8. c'16 d'4 b8. b16 | c'8. c'16 c'8. g16 g4 r4 |
+d'4 e'4 d'4 cis'8. cis'16 | d'4 cis'8. e'16 d'4 g8. a16 |
+b8. b16 b8. c'16 d'4 b8. b16 | c'8. c'16 c'8. g16 g4 r4 |
+d'4 e'4 d'4 a8 c'8 | b2. r4@c |
+b4 a4 b4 r4 | d'4 e'4 d'4 r4 |
+c'4 c'4 c'4 {3 c'4 g8 } | g4 g8. fis16 g4 r4 |
+d'4 e'4 d'4 r4 | b4 a4 b4 r4 |
+g4 g4 g4 {3 a8[ b8] c'8 } | b2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. g8. g16 | g8. g16 g8. g16 g4 g8. g16 | c8. c16 c8. e16 g4 r4 |
+g4 e4 g4 e8. e16 | d4 a,8. a,16 d4 g8. g16 |
+g8. g16 g8. g16 g4 g8. g16 | c8. c16 c8. e16 g4 r4 |
+g4 e4 g4 d8 d8 | g2. r4@c |
+g4 d4 g4 r4 | g4 e4 g4 r4 |
+c4 c4 c4 {3 c4 c8 } | g,4 b,8. d16 g4 r4 |
+g4 e4 g4 r4 | g4 d4 g4 r4 |
+g4 e4 g4 {3 d4 d8 } | g,2. s4
+"""
+
+[lyrics.1]
+text = "There will come a hap -- py time in the glo -- rious by and by, @s1 When the ran -- somed ones shall find that sweet rest for which they sigh, @s2"
+
+[lyrics.2]
+text = "When we’ve done our du -- ty here, by God’s grace have con -- quered sin, @s1 We shall lay our ar -- mor by and to glo -- ry en -- ter in, @s2"
+
+[lyrics.3]
+text = "Tho’ the way be long and drear, we shall reach the end at last, @s1 Then with cour -- age let us go, for the toil will soon be past, @s2"
+
+[lyrics.chorus]
+text = "Bless -- ed home of the soul, Glo -- ry land bright and fair! bright and fair! May we all reach that goal, When the saints gath -- er there."
+
+[parts.Soprano.lyrics.chorus]
+text = "Bless -- ed home of the soul, Glo -- ry land, bright and fair! May we all reach that goal, When the saints gath -- er there."
+
+[lyrics.s1]
+text = "When the saints gath -- er home; gath -- er home;"
+
+[parts.Soprano.lyrics.s1]
+text = "When the saints gath -- er home;"
+
+[lyrics.s2]
+text = "When the saints gath -- er home."
