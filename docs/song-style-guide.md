@@ -107,6 +107,8 @@ g'2~ | g'4 ...      ← one sound held across the barline
 3. In a chord, the first pitch is the primary voice and carries the lyric.
 4. **Extra voices get extra parts, not chords.** When an arrangement has more than one voice of a type (e.g. a second bass line answering the choir), add a numbered part (`[parts.Bass2]`) with the same `choral_type` so export filters treat the voices together. Put it on its own staff (`staff_number = 3`) when it is rhythmically independent, or share a staff when it pairs with another voice. A part that only sings some sections fills the rest with spacers (`s1.`), never rests, and marks its first sung event with `@c`/`@e` as usual — song 103 ("Pray All The Time") is the reference example.
 
+5. **Small notes are optional, so they are never the main line.** When a plate prints a run in small noteheads beside a full-size note, write the full-size note in `notes` and the run in that part's `small_notes` (see the format reference). Slur the run when it is sung on one syllable, even if the plate leaves the slur out. Song 1283 bar 8 is the reference example.
+
 ## 8. Lyric-slot bookkeeping
 
 1. Every verse (and the chorus/coda) of a part must fill its lyric capacities: one syllable per ordinary onset, N syllables for a reciting breve with `@N` (§15). Balance verse-dependent melismas with `_` placeholders (§2); placeholders cannot occur inside a recitation.

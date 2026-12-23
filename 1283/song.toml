@@ -1,0 +1,80 @@
+title = "Lifted"
+copyrights = [
+  "Lyrics: James Rowe, 1914 (public domain)",
+  "Music: James Monroe Hagan, 1914 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "A"
+time_sig_numerator = 6
+time_sig_denominator = 4
+tempo_bpm = 108
+verse_count = 4
+phrase_breaks = ["4:96", "8:96", "12:96"]
+optional_phrase_breaks = ["2:96", "6:96", "10:96", "14:96"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+e'4 fis'4 gis'4 a'4 a'4 b'4 | cis''2. a'2. | a'4 d''4 d''4 d''4 a'4 b'4 | cis''2.~ cis''2 r4 |
+b'4 b'4 b'4 b'4 cis''4 d''4 | cis''2. e''2. | dis''4 cis''4 b'4 a'4 fis'4 gis'4 | e'2.~ e'2 r4 |
+cis''4@c cis''4 cis''4 cis''4 gis'4 b'4 | a'2. cis''2. | d''4. cis''8 b'4 d''2. | e''4. d''8 cis''4 e''2. |
+e'4 fis'4 gis'4 a'4 b'4 cis''4 | e''2. d''2. | cis''4.( b'8) a'4 e''4. b'8 cis''4 | a'2.~ a'2 r4
+"""
+small_notes = { "8:0" = "e'4( fis'4 gis'4 a'4 b'4 d''4)" }
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+cis'4 cis'4 cis'4 cis'4 e'4 e'4 | e'2. e'2. | fis'4 fis'4 fis'4 fis'4 fis'4 f'4 | e'2.~ e'2 r4 |
+e'4 e'4 e'4 e'4 e'4 e'4 | e'2. a'2. | a'4 a'4 a'4 dis'4 dis'4 dis'4 | e'2.~ e'2 r4 |
+e'4@c e'4 e'4 eis'4 eis'4 eis'4 | fis'2. fis'2( a'4) | gis'4. e'8 e'4 e'2. | a'4. e'8 e'4 a'2. |
+cis'4 cis'4 cis'4 cis'4 d'4 e'4 | g'2. fis'2. | e'2 fis'4 gis'2 gis'4 | a'4 e'4 fis'4 e'2 r4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+a4 a4 a4 a4 a4 gis4 | a2. cis'2. | d'4 a4 a4 a4 a4 a4 | a2.~ a2 r4 |
+gis4 gis4 gis4 gis4 a4 b4 | a2. cis'2. | b4 b4 b4 b4 a4 b4 | gis2.~ gis2 r4 |
+a4@c a4 a4 gis4 gis4 gis4 | a2. a2. | b4. a8 gis4 b2. | cis'4. b8 a4 cis'2. |
+a4 a4 a4 a4 a4 a4 | a2. a2. | a4.( b8) cis'4 d'2 e'4 | cis'4 cis'4 d'4 cis'2 r4
+"""
+small_notes = { "8:0" = "gis4( a4 b4 cis'4 d'4 gis4)" }
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+a,4 a,4 a,4 a,4 cis4 e4 | a2. a2. | d4 d4 d4 d4 d4 d4 | a,2.~ a,2 r4 |
+e4 e4 e4 e4 e4 e4 | a2. a2. | fis4 fis4 fis4 b,4 b,4 b,4 | e2.~ e2 r4 |
+a,4@c a,4 a,4 cis4 cis4 cis4 | fis2. fis2. | e4. e8 e4 e2. | a,4. a,8 a,4 a,2. |
+a,4 a,4 a,4 a,4 a,4 a,4 | d2. d2. | fis2 fis4 e4. e8 e4 | a,2.~ a,2 r4
+"""
+
+[lyrics.1]
+text = "Far from my home I had drift -- ed Down in the val -- ley of night, Now by His love I am lift -- ed Up to the moun -- tain of light."
+
+[lyrics.2]
+text = "E -- vil no long -- er shall harm me, Close to His soul I will stay; Love ev -- er -- last -- ing will charm me, In -- to the king -- dom of day."
+
+[lyrics.3]
+text = "Won -- der -- ful, mar -- vel -- ous sto -- ry, Once a poor vic -- tim of sin, Now on the high -- way of glo -- ry, Hap -- py and stain -- less with -- in!"
+
+[lyrics.4]
+text = "Sin -- ners in bond -- age, de -- spair -- ing, Look to my Sav -- iour a -- bove, Come, and this rap -- ture be shar -- ing, Come, and re -- joice in His love."
+
+[lyrics.chorus]
+text = "This is the song I am sing -- ing: Glo -- ry to God! glo -- ry to God! This all my heart -- bells are ring -- ing: Glo -- ry, glo -- ry to God!"
+
+[parts.Alto.lyrics.chorus]
+text = "This is the song I am sing -- ing: Glo -- ry to God! glo -- ry to God! This all my heart -- bells are ring -- ing: Glo -- ry, glo -- ry, glo -- ry to God!"
+
+[parts.Tenor.lyrics.chorus]
+text = "This is the song I am sing -- ing: Glo -- ry to God! glo -- ry to God! This all my heart -- bells are ring -- ing: Glo -- ry, glo -- ry, glo -- ry to God!"

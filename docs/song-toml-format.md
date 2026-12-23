@@ -658,6 +658,41 @@ g'4/+48%mf  ← dedup offset +48, mezzo-forte dynamic
 
 ---
 
+### Small (cue-sized) notes
+
+Some plates print an optional run in small noteheads beside a voice's main note,
+for those who can sing it. Keep the full-size line in `notes` and add the run to
+the **same part** with `small_notes`:
+
+```toml
+[parts.Soprano]
+choral_type = "soprano"
+notes = """
+… | e'2.~ e'2 r4 | …
+"""
+small_notes = { "8:0" = "e'4( fis'4 gis'4 a'4 b'4 d''4)" }
+```
+
+- The table it sits in decides the voice. Any part may have runs, and several
+  parts may have them in the same bar. Write the line before the next `[...]`
+  header, or TOML assigns it to that table.
+- The key is `measure:tick`, as in `phrase_breaks` (1-based bar, quarter = 16).
+  Several runs go in one table: `{ "8:0" = "…", "16:32" = "…" }`. TOML keeps an
+  inline table on one line.
+- The value uses the ordinary note syntax: single pitches and rests from `1` to
+  `16` with dots, ties, solid slurs and beams. Chords, tuplets, breves, dynamics,
+  tempo marks, articulations and `@c`/`@e` are errors.
+- A run stays inside one bar. It starts where one of the part's notes starts and
+  ends where one ends. It cannot overlap another run of the part, sit over a
+  spacer, or cross a chorus or coda start.
+- Small notes take no lyric. The main note carries the syllable.
+- They print in the score, slides and MusicXML (as cue notes), follow
+  transposition, and disappear with their voice. MIDI/MP3 play them together with
+  the held main note. Sight-singing, search and the lyrics page use the main line
+  only.
+- A translation inherits a part's runs, replaces them with its own `small_notes`,
+  or clears them with `small_notes = {}`.
+
 ### Breves and recitations
 
 `b'0@7` prints a B breve, lasts eight quarter-note beats, and consumes seven
