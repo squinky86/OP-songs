@@ -1,0 +1,71 @@
+title = "Out On the Mountains"
+copyrights = [
+  "Lyrics: Leander Lycurgus Pickett, 1897 (public domain)",
+  "Music: Charles H. Gabriel, 1914 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["2:48", "4:48", "6:48", "8:48", "10:48", "12:48", "14:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+c''8 bes'8 aes'8 c''8 bes'8 aes'8 | c'8 des'8 d'8 ees'4. | g'8 f'8 ees'8 aes'8 bes'8 c''8 | bes'8 f'8 c''8 bes'4. |
+c''8 bes'8 aes'8 c''8 bes'8 aes'8 | des''8 aes'8 bes'8 c''4. | des''8 c''8 bes'8 ees''8 ees''8 des''8 | c''8 c''8 bes'8 aes'4. |
+bes'8@c bes'8 bes'8 bes'8 c''8 bes'8 | bes'8 aes'8 f'8 ees'4. | c''8 c''8 c''8 c''8 bes'8 aes'8 | des''8 des''8 c''8 bes'4. |
+c''8 bes'8 aes'8 c''8 bes'8 aes'8 | des''8 aes'8 bes'8 c''4. | des''8 c''8 bes'8 ees''8 ees''8! des''8 | c''8 c''8! bes'8 aes'4.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+ees'8 des'8 c'8 ees'8 des'8 c'8 | aes8 bes8 b8 c'4. | des'8 des'8 ees'8 ees'8 ees'8 ees'8 | d'8 d'8 d'8 ees'4. |
+ees'8 des'8 c'8 ees'8 ees'8 ges'8 | f'8 f'8 fes'8 ees'4. | ees'8 ees'8 ees'8 ees'8 ees'8 f'8 | ees'8 ees'8 des'8 c'4. |
+des'8@c des'8 des'8 des'8 ees'8 des'8 | des'8 c'8 des'8 c'4. | ees'8 ees'8 ees'8 ees'8 des'8 des'8 | ees'8 ees'8 ees'8 ees'4. |
+ees'8 des'8 c'8 ees'8 ees'8 ges'8 | f'8 f'8 f'8 e'4. | ees'8 ees'8 ees'8 ees'8 ees'8! f'8 | ees'8 ees'8! des'8 c'4.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+aes8 aes8 ees8 aes8 aes8 ees8 | ees8 ees8 f8 aes4. | ees8 g8 g8 aes8 g8 aes8 | aes8 aes8 aes8 g4. |
+aes8 aes8 ees8 aes8 g8 aes8 | aes8 aes8 aes8 aes4. | g8 g8 g8 aes8 aes8 aes8 | aes8 aes8 g8 aes4. |
+g8@c g8 g8 g8 g8 g8 | aes8 aes8 aes8 aes4. | aes8 aes8 aes8 aes8 g8 aes8 | g8 g8 aes8 g4. |
+aes8 aes8 ees8 aes8 g8 aes8 | aes8 aes8 f8 g4. | g8 g8 g8 aes8 aes8! aes8 | aes8 aes8! g8 aes4.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+aes,8 aes,8 aes,8 aes,8 aes,8 aes,8 | aes,8 aes,8 aes,8 aes,4. | bes,8 bes,8 des8 c8 bes,8 aes,8 | bes,8 bes,8 bes,8 ees4. |
+aes,8 aes,8 aes,8 aes,8 bes,8 c8 | des8 des8 des8 aes,4. | bes,8 ees8 des8 c8 c8 des8 | ees8 ees8 ees8 aes,4. |
+ees8@c ees8 ees8 ees8 ees8 ees8 | aes,8 aes,8 aes,8 aes,4. | aes8 aes8 aes8 aes,8 bes,8 c8 | bes,8 bes,8 aes,8 ees4. |
+aes,8 aes,8 aes,8 aes,8 bes,8 c8 | des8 des8 des8 c4. | bes,8 ees8 des8 c8 c8! des8 | ees8 ees8! ees8 aes,4.
+"""
+
+[lyrics.1]
+text = "Out on the moun -- tains poor souls are a -- stray, Je -- sus is seek -- ing them, seek -- ing to -- day; He, the good Shep -- herd, so gen -- tle and mild, Seeks for the wand -- ’ring one out in the wild."
+
+[lyrics.2]
+text = "Lo, He is call -- ing for help -- ers to -- day, Res -- cue the lost ones, O broth -- er, I pray; Join with our Sav -- iour to gath -- er them in, From the drear moun -- tains, the moun -- tains of sin."
+
+[lyrics.3]
+text = "Souls are now dy -- ing, the time speeds a -- way, If you would save them O do not de -- lay; In -- stant -- ly, earn -- est -- ly af -- ter them fly, Speed -- i -- ly bring them or soon they shall die."
+
+[lyrics.4]
+text = "Then at the crown -- ing time you shall be -- hold, Treas -- ures more pre -- cious than sil -- ver or gold; Jew -- els un -- fad -- ing in crown of the King, Ev -- ’ry true toil -- er with glad -- ness shall bring."
+
+[lyrics.chorus]
+text = "An -- gels in glo -- ry all join the glad song, Pub -- lish with rap -- ture through -- out the glad throng; Sing -- ing and shout -- ing with loud, swell -- ing strain, “Je -- sus our Shep -- herd for -- ev -- er shall reign.”"
