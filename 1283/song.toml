@@ -11,6 +11,7 @@ tempo_bpm = 108
 verse_count = 4
 phrase_breaks = ["4:96", "8:96", "12:96"]
 optional_phrase_breaks = ["2:96", "6:96", "10:96", "14:96"]
+non_breaking_phrase_breaks = ["15:48"]
 
 [parts.Soprano]
 choral_type = "soprano"
