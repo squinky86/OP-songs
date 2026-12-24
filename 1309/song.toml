@@ -1,0 +1,98 @@
+title = "Ye Must Be Born Again"
+copyrights = [
+  "Lyrics: L. White, 1885 (public domain)",
+  "Music: J. M. Hagan, 1914 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Db"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["5:40", "9:40", "13:40"]
+optional_phrase_breaks = ["3:40", "7:40", "11:40", "15:40"]
+non_breaking_phrase_breaks = ["9:16", "11:16", "13:16", "17:16"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 s8 aes'8 | aes'4 aes'8 f'8 ges'8 aes'8 | bes'8 des''8 bes'8 aes'4 f'8 | aes'4 ges'8 ees'4 bes'8 |
+bes'4.( aes'4) aes'8 | aes'4 aes'8 f'8 ges'8 aes'8 | bes'8 des''8 bes'8 aes'4 des''8 | c''4 bes'8 aes'4 g'8 |
+aes'4.~ aes'4 aes'8@c | des''4 des''8 f'8[ ges'8] aes'8 | bes'4.~ bes'4 bes'8 | ees''4 ees''8 bes'8[ c''8] des''8 |
+c''4.~ c''4 bes'16[! aes'16] | aes'8 f''8 f''8 f''8 ees''8 des''8 | ees''8 des''8 des''8 des''4! bes'8 | aes'4 des''8 c''8[ bes'8] c''8 |
+des''4.~ des''4 s8
+"""
+
+[parts.Soprano.lyrics.s1]
+text = "You must be born a -- gain!"
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+splice_lyrics_into = "soprano"
+notes = """
+s2 s8 f'8 | f'4 f'8 des'8 ees'8 f'8 | ges'8 bes'8 ges'8 f'4 des'8 | c'4 c'8 c'4 ges'8 |
+ges'4.( f'4) f'8 | f'4 f'8 des'8 ees'8 f'8 | ges'8 bes'8 ges'8 f'4 f'8 | ees'4 des'8 c'4 des'8 |
+c'4 des'8 ees'4 ges'8@c | f'4 f'8 des'8[ ees'8] f'8 | ges'4.~ ges'4 ges'8 | g'4 g'8 g'4 g'8 |
+aes'4.~ aes'4 ges'8! | f'8 aes'8 aes'8 aes'8 aes'8 aes'8 | ges'8 ges'8 ges'8 fes'4! e'8 | f'4 f'8 ges'4 ges'8 |
+f'4 ges'8 f'4 s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+splice_lyrics_into = "soprano"
+notes = """
+s2 s8 des'8 | des'4 des'8 aes8 aes8 des'8 | des'8 des'8 des'8 des'4 aes8 | aes4 aes8 aes4 c'8 |
+des'4.~ des'4 des'8 | des'4 des'8 aes8 aes8 des'8 | des'8 des'8 des'8 des'4 aes8 | aes4 g8 aes4 bes8 |
+aes4 f8 ges4 aes8@c | aes4 aes8 aes4 des'8 | des'4 des'8 des'4 des'8 | des'4 des'8 des'8[ c'8] bes8 |
+aes4 c'8 ees'4 c'8! | des'8 des'8 des'8 des'8 c'8 des'8 | bes8 bes8 bes8 bes4! des'8 | des'4 aes8 aes8[ c'8] ees'8 |
+des'4 bes8 aes4 s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+splice_lyrics_into = "soprano"
+notes = """
+s2 s8 des8 | des4 des8 des8 des8 des8 | ges8 ges8 ges8 des4 des8 | ees4 aes,8 aes,4 aes,8 |
+des4.~ des4 des8 | des4 des8 des8 des8 des8 | ges8 ges8 ges8 des4 des8 | ees4 ees8 ees4 ees8 |
+aes,4.~ aes,4 aes8@c | des4 des8 des4 des8 | ges4 ges8 ges4 ges8 | ees4 ees8 ees4 ees8 |
+aes4 aes8 aes4 aes8! | des8 des8 des8 des8 ees8 f8 | ges8 ges8 ges8 g4! g8 | aes4 aes8 aes,4 aes,8 |
+des4.~ des4 s8
+"""
+
+[lyrics.1]
+text = "O soul a -- stray from the Sav -- iour to -- day, You must be born a -- gain! Make haste and turn from all e -- vil a -- way; @s1"
+
+[lyrics.2]
+text = "If you would en -- ter the king -- dom of God, You must be born a -- gain! For none can en -- ter ex -- cept thro’ the blood, @s1"
+
+[lyrics.3]
+text = "All sin -- ful pleas -- ure your soul must fore -- go, You must be born a -- gain! Or reap a har -- vest of pain and of woe, @s1"
+
+[lyrics.4]
+text = "Oh, wait not, soul, till the har -- vest is past, You must be born a -- gain! Or “lost” will be your sad doom at the last, @s1"
+
+[lyrics.chorus]
+text = "Ye must be born a -- gain, Ye must be born a -- gain; I ver -- i -- ly, ver -- i -- ly say un -- to thee, Ye must be born a -- gain."
+
+[parts.Alto.lyrics.chorus]
+text = "Ye must be born a -- gain, Ye must be born a -- gain; I ver -- i -- ly, ver -- i -- ly say un -- to thee, Ye must be born a -- gain. a -- gain."
+
+[parts.Tenor.lyrics.chorus]
+text = "Ye must be born a -- gain, a -- gain, Ye must be born a -- gain; a -- gain; I ver -- i -- ly, ver -- i -- ly say un -- to thee, Ye must be born a -- gain. a -- gain."
+
+[parts.Bass.lyrics.chorus]
+text = "Ye must be born a -- gain, a -- gain, Ye must be born a -- gain; a -- gain; I ver -- i -- ly, ver -- i -- ly say un -- to thee, Ye must be born a -- gain."
+
+[parts.Bass.lyrics.s1]
+text = "You must be born a -- gain!"
+
+[lyrics.s1]
+text = "You must be born a -- gain! a -- gain!"
