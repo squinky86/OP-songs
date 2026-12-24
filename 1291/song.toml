@@ -1,0 +1,75 @@
+title = "The Light in the Storm"
+copyrights = [
+  "Lyrics and Music: Austin Taylor, 1912 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["4:48", "8:48", "12:48"]
+optional_phrase_breaks = ["2:48", "6:48", "10:48", "14:48"]
+non_breaking_phrase_breaks = ["9:40", "9:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+g'8 fis'8 g'8 b'8 ais'8 b'8 | d''8 cis''8 e''8 d''4. | b'8 b'8 b'8 g'8 a'8 b'8 | d''2. |
+d''8 e''8 d''8 b'8 ais'8 b'8 | d''8 cis''8 e''8 d''4. | b'8 a'8 c''8 b'8 b'8 a'8 | g'2. |
+b'8@c ais'8 b'8 d''4. | e''8 d''8 e''8 b'4. | b'8 b'8 b'8 g'8 a'8 b'8 | d''2. |
+d''8 e''8 d''8 b'8 ais'8 b'8 | d''8 cis''8 e''8 d''4. | b'8 a'8 c''8 b'8 b'8 a'8 | g'2.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+d'8 d'8 d'8 g'8 g'8 g'8 | g'8 g'8 g'8 g'4. | g'8 g'8 g'8 d'8 d'8 g'8 | fis'2. |
+g'8 g'8 g'8 g'8 g'8 g'8 | g'8 g'8 g'8 g'4. | g'8 fis'8 a'8 g'8 g'8 fis'8 | d'2. |
+g'8@c g'8 g'8 g'4. | g'8 g'8 g'8 g'4. | g'8 g'8 g'8 d'8 d'8 g'8 | fis'2. |
+g'8 g'8 g'8 g'8 g'8 g'8 | g'8 g'8 g'8 g'4. | g'8 fis'8 a'8 g'8 g'8 fis'8 | d'2.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+b8 a8 b8 d'8 cis'8 d'8 | b8 ais8 c'8 b4. | d'8 d'8 d'8 b8 c'8 d'8 | d'2. |
+b8 c'8 b8 d'8 cis'8 d'8 | b8 ais8 c'8 b4. | d'8 d'8 d'8 d'8 d'8 c'8 | b2. |
+d'8@c cis'8 d'8 b4. | c'8 b8 c'8 d'4. | d'8 d'8 d'8 b8 c'8 d'8 | d'2. |
+b8 c'8 b8 d'8 cis'8 d'8 | b8 ais8 c'8 b4. | d'8 d'8 d'8 d'8 d'8 c'8 | b2.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+g8 g8 g8 g8 g8 g8 | g8 g8 g8 g4. | g8 g8 g8 g8 g8 g8 | d2. |
+g8 g8 g8 g8 g8 g8 | g8 g8 g8 g4. | d8 d8 d8 d8 d8 d8 | g,2. |
+g8@c g8 g8 g4 g8 | g8 g8 g8 g4. | g8 g8 g8 g8 g8 g8 | d2. |
+g8 g8 g8 g8 g8 g8 | g8 g8 g8 g4. | d8 d8 d8 d8 d8 d8 | g,2.
+"""
+
+[lyrics.1]
+text = "Out on the bil -- low -- y o -- cean of life, Toss -- ing your storm -- driv -- en form; Lo! there’s a bea -- con light shin -- ing for you, There is a light in the storm."
+
+[lyrics.2]
+text = "Glid -- ing and rid -- ing the per -- il -- ous waves, Fac -- ing ’tward dan -- ger and harm; Drift -- ing in dark -- ness from Je -- sus who saves, Je -- sus the light in the storm."
+
+[lyrics.3]
+text = "O ye a -- drift on the tur -- bu -- lent sea, Borne on the muf -- fl -- ing foam; Sig -- nal the life -- boat, O haste for your life! Pull for the light in the storm."
+
+[lyrics.4]
+text = "Down in the dark -- ness and gloom of de -- spair, Sinks the un -- for -- tu -- nate form; Lost from the har -- bor and shel -- ter so fair, Lost from the light in the storm."
+
+[lyrics.chorus]
+text = "Je -- sus, the light, light in the storm, Je -- sus the light in the storm; There is sweet ref -- uge,— O steer your boat there,— Je -- sus the light in the storm."
+
+[parts.Bass.lyrics.chorus]
+text = "Je -- sus, the light, the light in the storm, Je -- sus the light in the storm; There is sweet ref -- uge,— O steer your boat there,— Je -- sus the light in the storm."
