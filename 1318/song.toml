@@ -1,0 +1,79 @@
+title = "The Mountains of Faith"
+copyrights = [
+  "Lyrics: Henry J. Zelley, 1899 (public domain)",
+  "Music: Matthew Lindsay McPhail, 1899 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "C"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 92
+verse_count = 4
+phrase_breaks = ["3:56", "5:48", "7:56", "9:56", "11:56", "13:56", "15:48"]
+non_breaking_phrase_breaks = ["12:56", "16:56"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. g'4 | g'4 e'8. f'16 a'8 g'4 c''8 | c''4 b'8. a'16 b'4. f'8 | f'4 d'8. e'16 g'8 f'4 d''8 |
+d''4 c''8. b'16 c''4 g'4 | g'4 e'8. f'16 a'8 g'4 c''8 | c''4 b'8 c''8 a'4. a'8 | a'4 d''8 c''8 b'4 a'8 g'8 |
+g'4 a'8 b'8 c''4. g'8@c | g'2 c''2 | a'2 d''4. c''8 | b'4 b'8. a'16 g'4 a'8 g'8 |
+g'2( e'4.) g'8 | g'4 c''8. c''16 c''4. g'8 | a'4 a'8. a'16 d''4! d''8 c''8 | b'4 b'8. a'16 g'4 a'8 b'8 |
+c''2~ c''4! s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. e'4 | e'4 c'8. d'16 f'8 e'4 e'8 | e'4 d'8. c'16 d'4. d'8 | d'4 b8. c'16 e'8 d'4 f'8 |
+f'4 e'8. d'16 e'4 e'4 | e'4 c'8. d'16 f'8 e'4 e'8 | e'4 f'8 g'8 f'4. f'8 | fis'4 fis'8 fis'8 f'4 f'8 f'8 |
+f'4 f'8 f'8 e'4. e'8@c | e'4 e'8. e'16 e'8 e'4 e'8 | f'4 f'8. f'16 fis'8 fis'4 fis'8 | f'4 f'8. f'16 f'4 f'8 f'8 |
+e'4 e'8 e'8 c'4. e'8 | e'4 e'8. e'16 e'4. e'8 | f'4 f'8. f'16 fis'4! fis'8 fis'8 | f'4 f'8. f'16 f'4 f'8 f'8 |
+e'8[ f'8] e'8. dis'16 e'4! s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. c'4 | c'4 g8. g16 c'8 c'4 g8 | g4 g8. g16 g4. b8 | b4 g8. g16 b8 b4 b8 |
+b4 c'8. g16 g4 c'4 | c'4 g8. g16 c'8 c'4 g8 | g4 g8 c'8 c'4. c'8 | d'4 d'8 d'8 d'4 c'8 b8 |
+b4 c'8 g8 g4. c'8@c | c'4 c'8. c'16 g8 g4 c'8 | c'4 c'8. c'16 d'8 d'4 d'8 | d'4 d'8. c'16 b4 c'8 b8 |
+c'4 c'8 c'8 c'4. c'8 | c'4 g8. g16 g4. c'8 | c'4 c'8. c'16 d'4! d'8 d'8 | d'4 d'8. c'16 b4 c'8 g8 |
+g8[ a8] g8. fis16 g4! s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. c4 | c4 c8. c16 c8 c4 c8 | g4 g8. g16 g4. g8 | g4 g8. g16 g8 g4 g8 |
+g4 g8. g16 c4 c4 | c4 c8. c16 c8 c4 c8 | c4 d8 e8 f4. f8 | d4 d8 d8 g4 g8 g8 |
+g4 g8 g8 c4. c8@c | c4 c8. c16 c8 c4 c8 | f4 f8. f16 d8 d4 d8 | g4 g8. g16 g4 g8 g8 |
+c4 e8 g8 c4. c8 | c4 c8. c16 c4. c8 | f4 f8. f16 d4! d8 d8 | g4 g8. g16 g4 g8 g8 |
+c4 c8. c16 c4! s4
+"""
+
+[lyrics.1]
+text = "I’m seek -- ing the coun -- try where Je -- sus has gone; I’m fac -- ing the beau -- ty of heav -- en’s bright dawn; I’m climb -- ing the moun -- tains, the moun -- tains of faith, And now I can see o’er the riv -- er of death."
+
+[lyrics.2]
+text = "I’ve climbed to the sum -- mit of ho -- ly de -- sire, But on -- ward and up -- ward my soul doth as -- pire; I see in the sun -- light some high -- er peaks glow, And strong in my Sav -- iour, still up -- ward I go."
+
+[lyrics.3]
+text = "I’ve left all the fogs of the val -- ley be -- hind, And here the bright sun -- light for -- ev -- er I find; The clouds are be -- neath me, a -- bove is my home, And Christ, my dear Sav -- iour, in -- vites me to come."
+
+[lyrics.4]
+text = "I see the fair cit -- y where Je -- sus a -- waits, I see the bright walls with their wide o -- pen’d gates; I’m climb -- ing the moun -- tains, but soon I’ll a -- rise, And leave the last peak for my home in the skies."
+
+[lyrics.chorus]
+text = "I’m climb -- ing the moun -- tains, I’m climb -- ing the moun -- tains, I’m climb -- ing the moun -- tains, the moun -- tains of faith; Still high -- er I climb, to re -- gions sub -- lime, On the peaks of the moun -- tains the moun -- tains of faith."
+
+[parts.Soprano.lyrics.chorus]
+text = "I’m climb -- ing, climb -- ing, I’m climb -- ing the moun -- tains, of faith; Still high -- er I climb, to re -- gions sub -- lime, On the peaks of the moun -- tains of faith."
