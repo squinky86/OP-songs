@@ -1,0 +1,91 @@
+title = "The Story Must Be Told!"
+headnote = "Dedicated to Elder Foy E. Wallace, Paris, Texas.\nTell the blessed gospel story,\nWherever you abide;\nLet thy theme be only Jesus,\nThe Christ, the crucified!"
+copyrights = [
+  "Lyrics and Music: Newton Washington Allphin, 1914 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "A"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 3
+phrase_breaks = ["3:56", "5:48", "7:56", "9:56", "11:56", "13:56", "15:56"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. e'8 e'8 |
+a'8 a'8 a'8 b'8 cis''8 bis'8 cis''8 d''8 | e''4 e''4 cis''4. cis''8 |
+d''8 d''8 fis''8 fis''8 e''8 e''8 d''8 cis''8 | b'2. cis''8 d''8 |
+e''8 e''8 e''8 d''8 cis''8 b'8 a'8 gis'8 | fis'4 d''4 d''4. fis'8 |
+fis'8 e'8 e'8 e'8 a'8 a'8 gis'8 gis'8 | a'2. r8 cis''8@c |
+e''4. cis''8 e''4. cis''8 | b'8 a'8 a'8 gis'8 a'4. fis'8 |
+fis'8 e'8 e'8 e'8 a'8 gis'8 a'8 cis''8 | b'4 b'4 b'4 r8 cis''8 |
+e''4. cis''8 e''4. cis''8 | b'8 a'8 fis'8 d''8 d''4. fis'8 |
+fis'8 e'8 e'8 e'8 a'8 a'8 gis'8 gis'8 | a'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. cis'8 cis'8 |
+cis'8 cis'8 cis'8 d'8 e'8 dis'8 e'8 e'8 | a'4 a'4 e'4. e'8 |
+fis'8 fis'8 a'8 a'8 a'8 a'8 e'8 e'8 | e'2. e'8 e'8 |
+a'8 a'8 a'8 a'8 a'8 gis'8 fis'8 e'8 | d'4 fis'4 fis'4. d'8 |
+cis'8 cis'8 cis'8 cis'8 e'8 e'8 e'8 e'8 | e'2. r8 e'8@c |
+a'4. e'8 a'4. e'8 | fis'8 fis'8 fis'8 d'8 fis'4. d'8 |
+cis'8 cis'8 e'8 e'8 e'8 e'8 e'8 e'8 | e'4 dis'4 e'4 r8 e'8 |
+a'4. e'8 a'4. e'8 | fis'8 fis'8 d'8 fis'8 fis'4. d'8 |
+cis'8 cis'8 cis'8 cis'8 e'8 e'8 e'8 e'8 | e'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. a8 a8 |
+e8 e8 e8 e8 a8 a8 a8 b8 | cis'4 cis'4 a4. a8 |
+a8 a8 b8 b8 cis'8 cis'8 b8 a8 | gis2. a8 b8 |
+cis'8 cis'8 cis'8 b8 e'8 d'8 cis'8 a8 | a4 a4 a4. a8 |
+a8 a8 a8 a8 cis'8 cis'8 d'8 d'8 | cis'2. r8 a8@c |
+cis'4. a8 cis'4. a8 | a8 a8 a8 a8 a4. a8 |
+a8 a8 gis8 gis8 a8 b8 cis'8 a8 | b4 a4 gis4 r8 a8 |
+cis'4. a8 cis'4. a8 | a8 a8 a8 a8 a4. a8 |
+a8 a8 a8 a8 cis'8 cis'8 d'8 d'8 | cis'2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. a,8 a,8 |
+a,8 a,8 a,8 a,8 a,8 a,8 a,8 a,8 | a4 a4 a4. a8 |
+d8 d8 d8 d8 a8 a8 gis8 a8 | e2. a8 a8 |
+a8 a8 a8 a8 a8 e8 fis8 cis8 | d4 d4 d4. d8 |
+e8 e8 e8 e8 e8 e8 e8 e8 | a,2. r8 a8@c |
+a4. a8 a4. a8 | d8 d8 d8 d8 d4. d8 |
+a,8 a,8 b,8 b,8 cis8 e8 a8 a8 | gis4 fis4 e4 r8 a8 |
+a4. a8 a4. a8 | d8 d8 d8 d8 d4. d8 |
+e8 e8 e8 e8 e8 e8 e8 e8 | a,2. s4
+"""
+
+[lyrics.1]
+text = "There are ma -- ny who are stran -- gers to the Sav -- iour’s love Still wand -- ’ring from the ten -- der Shep -- herd’s fold, And, to lead them out of dark -- ness to the glo -- rious light, @s1"
+
+[lyrics.2]
+text = "Stand not i -- dly by, my broth -- er, go and seek to -- day The lost ones on the des -- ert dark and cold; Go, pro -- claim the joy -- ful ti -- dings of the Sav -- iour’s love, @s1"
+
+[lyrics.3]
+text = "Go ye in -- to ev -- ’ry na -- tion is the Lord’s com -- mand, And thro’ the glo -- rious mes -- sage there un -- fold Un -- to them the won -- drous of -- fer of His pard -- ’ning grace, @s1"
+
+[lyrics.chorus]
+text = "It must be told, the sto -- ry must be told To souls who far have wan -- dered from the Shep -- herd’s fold; That they this light from heav -- en may be -- hold, The bless -- ed gos -- pel sto -- ry must be told."
+
+[lyrics.s1]
+text = "The bless -- ed gos -- pel sto -- ry must be told."
