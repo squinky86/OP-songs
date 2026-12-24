@@ -1,0 +1,86 @@
+title = "Going Unprepared"
+copyrights = [
+  "Lyrics: Elisha A. Hoffman, 1909 (public domain)",
+  "Music: Horace Neely Lincoln, 1909 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 92
+verse_count = 3
+phrase_breaks = ["2:64", "4:64", "6:64", "8:64", "12:64"]
+optional_phrase_breaks = ["10:64", "14:64"]
+optional_break_threshold_ticks = 129
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+d'16 d'8. g'8. a'16 b'4 b'8. a'16 | g'4 g'4 g'2 |
+d'16 d'8. g'8. b'16 d''4 c''8. b'16 | a'4 a'4 a'2 |
+d'16 d'8. g'8. a'16 b'4 b'8. a'16 | g'4 g'4 g'2 |
+g'16 g'8. fis'8. e'16 d'4 d'4 | e'4 fis'4 g'2 |
+b'16@c d''8. d''8. d''16 d''2 | g'16 b'8. b'8. b'16 b'2 |
+e'16 g'8. g'8. g'16 g'4 fis'8. e'16 | b'4 a'4 a'2 |
+b'16 d''8. d''8. d''16 d''2 | g'16 b'8. b'8. b'16 b'2 |
+g'16 g'8. fis'8. e'16 d'4 d'4 | e'4 fis'4 g'2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+b16 b8. d'8. d'16 d'4 d'8. c'16 | b4 c'4 b2 |
+d'16 d'8. d'8. d'16 g'4 e'8. d'16 | d'4 cis'4 d'2 |
+d'16 d'8. b8. c'16 d'4 dis'8. dis'16 | e'4 e'4 e'2 |
+e'16 e'8. d'8. c'16 b4 d'4 | cis'4 c'4 b2 |
+d'16@c g'8. g'8. g'16 g'2 | g'16 e'8. e'8. e'16 e'2 |
+e'16 e'8. e'8. e'16 e'4 c'8. c'16 | cis'4 cis'4 d'2 |
+d'16 g'8. fis'8. fis'16 g'2 | g'16 e'8. dis'8. dis'16 e'2 |
+e'16 e'8. d'8. c'16 b4 d'4 | cis'4 c'4 b2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+g16 g8. g8. fis16 g4 fis8. fis16 | g4 e4 d2 |
+b16 b8. b8. d'16 b4 g8. g16 | fis4 e4 fis2 |
+d16 d8. g8. g16 g4 fis8. fis16 | g4 g4 g2 |
+g16 g8. g8. g16 g4 fis4 | g8[ a8] a4 g2 |
+g16@c b8. b8. b16 b2 | b16 g8. g8. g16 g2 |
+g16 g8. g8. g16 g4 g8. g16 | g4 g4 fis2 |
+g16 b8. a8. a16 b2 | b16 g8. fis8. fis16 g2 |
+g16 g8. g8. g16 g4 fis4 | g8[ a8] a4 g2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+g,16 g,8. b,8. d16 g4 d8. d16 | g,4 c4 g,2 |
+g16 g8. g8. g16 g4 g8. g16 | d4 a,4 d2 |
+d16 d8. g8. g16 g4 b,8. b,16 | e4 b,4 e2 |
+c16 c8. c8. c16 g,4 b,4 | a,4 d4 g,2 |
+g16@c g8. g8. g16 g2 | e16 e8. e8. e16 e2 |
+c16 c8. c8. c16 c4 c8. c16 | a,4 a,4 d2 |
+g16 g8. d8. d16 g2 | e16 e8. b,8. b,16 e2 |
+c16 c8. c8. c16 g,4 b,4 | a,4 d4 g,2
+"""
+
+[lyrics.1]
+text = "Go -- ing un -- pre -- pared to the judg -- ment throne, Go -- ing to be tried at the bar a -- lone, Go -- ing up un -- saved thro’ the pre -- cious blood, Go -- ing un -- pre -- pared to meet your God."
+
+[lyrics.2]
+text = "Go -- ing rash -- ly on in your guilt and sin, Care -- less -- ly a -- long, naught of peace with -- in, Tramp -- ling on the ten -- der Re -- deem -- er’s blood, Go -- ing all a -- lone to meet your God."
+
+[lyrics.3]
+text = "Go -- ing fast as mo -- ments can bear you on, Know -- ing that your days will be quick -- ly run, Soon will lay your bod -- y be -- neath the sod, Go -- ing un -- pre -- pared to meet your God."
+
+[lyrics.chorus]
+text = "Go -- ing un -- pre -- pared, go -- ing un -- pre -- pared, Go -- ing un -- pre -- pared to the judg -- ment seat; Go -- ing un -- pre -- pared, Go -- ing un -- pre -- pared, Go -- ing un -- pre -- pared the Lord to meet."
