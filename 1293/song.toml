@@ -1,0 +1,103 @@
+title = "I’ll Follow Where He Leads!"
+headnote = "If only true, with us it be,\nWhat glorious light and liberty! E."
+copyrights = [
+  "Lyrics: Newton Washington Allphin, 1906 (public domain)",
+  "Music: Franklin Lycurgus Eiland, 1906 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Eb"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 3
+phrase_breaks = ["5:48", "9:48", "11:48", "13:48", "15:48"]
+optional_phrase_breaks = ["3:48", "7:48"]
+non_breaking_phrase_breaks = ["9:64", "10:48", "11:8", "13:64", "14:48", "15:8"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'8 ees'8 |
+ees'4 f'4 g'4 aes'8 aes'8 | g'4 f'4 ees'4 bes'8 bes'8 |
+c''8 c''8 ees''8 ees''8 d''4 c''4 | bes'2. ees'8 ees'8 |
+ees'4 f'4 g'4 aes'8 aes'8 | g'4 f'4 ees'4 bes'8 bes'8 |
+c''8 c''8 ees''8 ees''8 d''4 f''4 | ees''2. g'8@c bes'8 |
+ees''2~ ees''8 bes'8 g'8 bes'8 | c''2( bes'4) bes'8 bes'8 |
+c''8 c''8 ees''8 ees''8 d''4 c''4 | bes'2. g'8 bes'8 |
+ees''2~ ees''8 bes'8 g'8 bes'8 | c''2( bes'4) bes'8 bes'8 |
+c''8 c''8 ees''8 ees''8 d''4 f''4 | ees''2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'8 ees'8 |
+ees'4 d'4 ees'4 ees'8 ees'8 | ees'4 d'4 ees'4 g'8 g'8 |
+aes'8 aes'8 g'8 g'8 f'4 ees'4 | d'2. ees'8 ees'8 |
+ees'4 d'4 ees'4 ees'8 ees'8 | ees'4 d'4 ees'4 g'8 g'8 |
+aes'8 aes'8 g'8 g'8 f'4 aes'4 | g'2. ees'8@c g'8 |
+g'2~ g'8 g'8 ees'8 g'8 | aes'2( g'4) g'8 g'8 |
+aes'8 aes'8 g'8 g'8 f'4 ees'4 | d'2. ees'8 g'8 |
+g'2~ g'8 g'8 ees'8 g'8 | aes'2( g'4) g'8 g'8 |
+aes'8 aes'8 g'8 g'8 f'4 aes'4 | g'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. g8 g8 |
+bes4 bes4 bes4 c'8 c'8 | bes4 aes4 g4 bes8 bes8 |
+c'8 c'8 ees'8 ees'8 d'4 a4 | bes2. g8 g8 |
+bes4 bes4 bes4 c'8 c'8 | bes4 aes4 g4 bes8 bes8 |
+c'8 c'8 ees'8 ees'8 d'4 bes4 | bes2. bes8@c bes8 |
+bes8 bes8 bes8 bes8 bes8 bes8 bes8 ees'8 | ees'8 ees'8 ees'8 ees'8 ees'4 bes8 bes8 |
+c'8 c'8 ees'8 ees'8 d'4 a4 | bes2. bes8 bes8 |
+bes8 bes8 bes8 bes8 bes8 bes8 bes8 ees'8 | ees'8 ees'8 ees'8 ees'8 ees'4 bes8 bes8 |
+c'8 c'8 ees'8 ees'8 d'4 bes4 | bes2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. ees8 ees8 |
+g4 f4 ees4 aes8 aes8 | bes4 bes,4 ees4 g8 g8 |
+aes8 aes8 g8 g8 f4 f4 | bes,2. ees8 ees8 |
+g4 f4 ees4 aes8 aes8 | bes4 bes,4 ees4 g8 g8 |
+aes8 aes8 g8 g8 f4 bes4 | ees2. ees8@c ees8 |
+ees8 ees8 ees8 ees8 ees8 ees8 ees8 ees8 | aes8 aes8 aes8 aes8 ees4 g8 g8 |
+aes8 aes8 g8 g8 f4 f4 | bes,2. ees8 ees8 |
+ees8 ees8 ees8 ees8 ees8 ees8 ees8 ees8 | aes8 aes8 aes8 aes8 ees4 g8 g8 |
+aes8 aes8 g8 g8 f4 bes4 | ees2. s4
+"""
+
+[lyrics.1]
+text = "Thro’ this drear -- y life, with its toil and strife, @s1 Since He’s saved my soul, made me ful -- ly whole,— @s2"
+
+[lyrics.2]
+text = "In His love di -- vine, sweet -- ly I re -- cline,— @s1 Strength He doth im -- part, to my anx -- ious heart,— @s2"
+
+[lyrics.3]
+text = "Tho’ my path -- way here, may be dark and drear,— @s1 And His grace, so free, shall my com -- fort be,— @s2"
+
+[lyrics.chorus]
+text = "I will fol -- low, I will fol -- low all the day, yes, all the day, I will fol -- low where my Sav -- iour leads; I will fol -- low, I will fol -- low all the way, yes, all the way, I will fol -- low where my Sav -- iour leads."
+
+[parts.Soprano.lyrics.chorus]
+text = "I will fol -- low all the day, I will fol -- low where my Sav -- iour leads; I will fol -- low all the way, I will fol -- low where my Sav -- iour leads."
+
+[parts.Alto.lyrics.chorus]
+text = "I will fol -- low all the day, I will fol -- low where my Sav -- iour leads; I will fol -- low all the way, I will fol -- low where my Sav -- iour leads."
+
+[lyrics.s1]
+text = "I will fol -- low where my Sav -- iour leads;"
+
+[lyrics.s2]
+text = "I will fol -- low where my Sav -- iour leads."
