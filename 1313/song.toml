@@ -1,0 +1,76 @@
+title = "How Glad I Shall Be to See Jesus"
+copyrights = [
+  "Lyrics: A. H. Ackley, 1914 (public domain)",
+  "Music: Charles H. Gabriel, 1914 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Eb"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["5:40", "9:40", "13:40"]
+optional_phrase_breaks = ["3:40", "7:40", "11:40", "15:40"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 s8 bes'8 | bes'8 c''8 bes'8 g'8 ees'8 f'8 | g'8 bes'4~ bes'4 bes'8 | c''8 ees''8 c''8 c''8 bes'8 g'8 |
+g'4.( f'4) bes'8 | bes'8 c''8 bes'8 g'4 ees'16[ f'16] | g'8 aes'8 bes'8 c''4 ees''8 | ees''8 bes'8 ees'8 g'8 g'8 f'8 |
+ees'4.~ ees'4 bes'8@c | c''8 d''8 ees''8 c''8 d''8 ees''8 | ees''4. bes'4 bes'8 | a'8 a'8 c''8 f''8 c''8 ees''8 |
+d''4.~ d''4 c''16 d''16 | ees''8 d''8 c''8 bes'4 ees'16 f'16 | g'8 aes'8 bes'8 c''4 ees''8 | ees''8 bes'8 ees'8 g'8 g'8 f'8 |
+ees'4.~ ees'4 s8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 s8 ees'8 | ees'8 ees'8 ees'8 ees'8 ees'8 d'8 | ees'8 ees'4~ ees'4 ees'8 | ees'8 ees'8 ees'8 ees'8 ees'8 ees'8 |
+ees'4.( d'4) d'8 | ees'8 ees'8 ees'8 ees'4 ees'8 | ees'8 d'8 ees'8 ees'4 ees'8 | ees'8 ees'8 ees'8 ees'8 d'8 d'8 |
+ees'4.~ ees'4 ees'8@c | ees'8 ees'8 ees'8 ees'8 ees'8 ees'8 | ees'4. g'4 g'8 | f'8 f'8 a'8 a'8 f'8 a'8 |
+aes'4.~ aes'4 aes'16 aes'16 | g'8 g'8 aes'8 g'4 ees'16 ees'16 | ees'8 d'8 ees'8 ees'4 ees'8 | ees'8 ees'8 ees'8 ees'8 d'8 d'8 |
+ees'4.~ ees'4 s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 s8 g8 | g8 aes8 g8 bes8 bes8 bes8 | bes8 g4~ g4 g8 | aes8 c'8 aes8 aes8 g8 bes8 |
+bes4.~ bes4 aes8 | g8 aes8 g8 bes4 g16[ aes16] | bes8 bes8 bes8 aes4 c'8 | bes8 g8 a8 bes8 bes8 aes8 |
+g4.~ g4 g8@c | aes8 bes8 c'8 aes8 bes8 c'8 | bes4. ees'4 ees'8 | ees'8 ees'8 ees'8 c'8 a8 c'8 |
+f'4.~ f'4 bes16 bes16 | bes8 bes8 c'8 ees'4 g16 aes16 | bes8 bes8 bes8 aes4 c'8 | bes8 g8 a8 bes8 bes8 aes8 |
+g4.~ g4 s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 s8 ees8 | ees8 ees8 ees8 ees8 g8 bes8 | ees8 ees4~ ees4 ees8 | aes8 aes8 aes8 ees8 ees8 ees8 |
+bes,4.~ bes,4 bes,8 | ees8 ees8 ees8 ees4 ees8 | ees8 f8 g8 aes4 aes8 | g8 ees8 c8 bes,8 bes,8 bes,8 |
+ees4.~ ees4 ees8@c | aes8 aes8 aes8 aes8 aes8 aes8 | g4. ees4 ees8 | f8 f8 f8 f8 f8 f8 |
+bes,4.~ bes,4 bes16 bes16 | ees8 ees8 ees8 ees4 ees16 ees16 | ees8 f8 g8 aes4 aes8 | g8 ees8 c8 bes,8 bes,8 bes,8 |
+ees4.~ ees4 s8
+"""
+
+[lyrics.1]
+text = "How glad I shall be to see Je -- sus, To gaze on His won -- der -- ful face; To kneel at His feet, con -- tent to re -- peat The sto -- ry of mer -- cy and grace."
+
+[lyrics.2]
+text = "How glad I shall be to see Je -- sus, For -- ev -- er to dwell at His side; I know that my soul, while a -- ges shall roll, Se -- sure in His love shall a -- bide."
+
+[lyrics.3]
+text = "How glad I shall be to see Je -- sus, With those I have lost for a -- while; To serve Him a -- bove, per -- fect -- ed by love, He’ll wel -- come His own with a smile."
+
+[lyrics.4]
+text = "How glad I shall be to see Je -- sus, How glad He will be to see me, For I am His child, by grace rec -- on -- ciled, And heir to life’s e -- ter -- ni -- ty."
+
+[lyrics.chorus]
+text = "How glad I shall be to see Je -- sus, My heav -- en -- ly Lead -- er and Guide, Hal -- le -- lu -- jah, His name is for -- ev -- er the same, For sin -- ners He suf -- fered and died."
