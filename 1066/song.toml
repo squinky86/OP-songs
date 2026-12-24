@@ -8,7 +8,7 @@ key_signature = "Bb"
 time_sig_numerator = 6
 time_sig_denominator = 8
 tempo_bpm = 96
-verse_count = 4
+verse_count = 5
 phrase_breaks = ["4:48", "8:48", "12:48", "14:48"]
 optional_phrase_breaks = ["2:48", "6:48", "10:48", "13:48"]
 non_breaking_phrase_breaks = ["16:16"]
@@ -58,16 +58,19 @@ bes,8 bes,8 bes,8 bes,8 bes,8 bes,8 | ees8 ees8 ees8 ees4. | f8 f8 f8 f4 f8 | be
 """
 
 [lyrics.1]
-text = "Have thine af -- fec -- tions been nailed to the cross? Is thy heart right with God? Dost thou count all things for Je -- sus but loss? Is thy heart right with God?"
+text = "Have thine af -- fec -- tions been nailed to the cross? @s1 Dost thou count all things for Je -- sus but loss? @s1"
 
 [lyrics.2]
-text = "Hast thou do -- min -- ion o’er self and o’er sin? Is thy heart right with God? O -- ver all e -- vil with -- out and with -- in? Is thy heart right with God?"
+text = "Hast thou do -- min -- ion o’er self and o’er sin? @s1 O -- ver all e -- vil with -- out and with -- in? @s1"
 
 [lyrics.3]
-text = "Is there no more con -- dem -- na -- tion for sin? Is thy heart right with God? Does Je -- sus rule in the tem -- ple with -- in? Is thy heart right with God?"
+text = "Is there no more con -- dem -- na -- tion for sin? @s1 Does Je -- sus rule in the tem -- ple with -- in? @s1"
 
 [lyrics.4]
-text = "Are all thy pow’rs un -- der Je -- sus’ con -- trol? Is thy heart right with God? Does He each mo -- ment a -- bide in thy soul? Is thy heart right with God?"
+text = "Are all thy pow’rs un -- der Je -- sus’ con -- trol? @s1 Does He each mo -- ment a -- bide in thy soul? @s1"
+
+[lyrics.5]
+text = "Art thou now walk -- ing in heav -- en's pure light? @s1 Is thy soul wear -- ing the gar -- ment of white? @s1"
 
 [lyrics.chorus]
 text = "Is thy heart right with God, Washed in the crim -- son flood, Cleansed and made ho -- ly, hum -- ble and low -- ly, Right in the sight of God?"
@@ -77,3 +80,6 @@ text = "Is thy heart right with God, Washed in the crim -- son flood, Cleansed a
 
 [parts.Tenor.lyrics.chorus]
 text = "Is thy heart right with God, Washed in the crim -- son flood, Cleansed and made ho -- ly, hum -- ble and low -- ly, Right in the sight of God? of God?"
+
+[lyrics.s1]
+text = "Is thy heart right with God?"
