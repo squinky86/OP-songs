@@ -1,0 +1,108 @@
+title = "We Shall Meet Some Day"
+headnote = "Written in memory of my beloved friend, F. L. Eiland."
+copyrights = [
+  "Lyrics and Music: Tillit S. Teddlie, 1914 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "C"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 92
+verse_count = 3
+phrase_breaks = ["5:48", "9:48", "13:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
+non_breaking_phrase_breaks = ["4:16", "4:48", "8:16", "8:48", "10:48", "12:16", "12:48", "16:16", "16:48"]
+non_breaking_format_resets = ["3:48", "7:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. g'8 a'8 | g'4 e'8 f'8 g'4 c''8 d''8 | c''4 a'4 g'4 g'8 a'8 |
+g'2. e'4 | d'2. g'8 a'8 | g'4 e'8 f'8 g'4 c''8 d''8 |
+c''4 a'4 g'4 e''8 f''8 | e''2. d''4 | c''2. e'8@c f'8 | g'2. c''8 d''8 |
+e''4 c''4 a'8 c''8 b'8 a'8 | g'2. c''4 | d''2. g'8 a'8 | g'4 e'8 f'8 g'4 c''8 d''8 |
+c''4 a'4 g'4 e''8 f''8 | e''2. d''4 | c''2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. e'8 f'8 | e'4 c'8 d'8 e'4 e'8 e'8 | f'4 f'4 e'4 e'8 f'8 |
+e'4 g'8 f'8 e'4 c'4 | b2. e'8 f'8 | e'4 c'8 d'8 e'4 e'8 e'8 |
+f'4 f'4 e'4 g'8 a'8 | g'4 g'8 g'8 g'4 f'4 | e'2. c'8@c d'8 | e'2. e'8 f'8 |
+g'4 g'4 f'8 a'8 g'8 f'8 | e'2. g'4 | g'2( f'4) e'8 f'8 | e'4 c'8 d'8 e'4 e'8 e'8 |
+f'4 f'4 e'4 g'8 a'8 | g'4 g'8 g'8 g'4 f'4 | e'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. c'8 c'8 | c'4 g8 g8 c'4 g8 gis8 | a4 c'4 c'4 r4 |
+r4 c'8 b8 c'4 g4 | g2. c'8 c'8 | c'4 g8 g8 c'4 g8 gis8 |
+a4 c'4 c'4 r4 | r4 c'8 c'8 c'4 g4 | g2. r4@c | c'4 c'4 c'4 g8 g8 |
+c'4 c'4 c'8 c'8 c'8 c'8 | c'4 c'4 c'4 c'4 | b2. c'8 c'8 | c'4 g8 g8 c'4 g8 gis8 |
+a4 c'4 c'4 r4 | r4 c'8 c'8 c'4 g4 | g2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. c8 c8 | c4 c8 c8 c4 c8 c8 | f4 f4 c4 r4 |
+r4 e8 d8 c4 c4 | g,2. c8 c8 | c4 c8 c8 c4 c8 c8 |
+f4 f4 c4 r4 | r4 c8 e8 g4 g,4 | c2. r4@c | c4 c4 c4 c8 c8 |
+c4 e4 f8 f8 f8 f8 | c4 c4 c4 e4 | g2. c8 c8 | c4 c8 c8 c4 c8 c8 |
+f4 f4 c4 r4 | r4 c8 e8 g4 g,4 | c2. s4
+"""
+
+[lyrics.1]
+text = "How our hearts ache with grief as we say good -- by, @s1 Where no sor -- row or tears ev -- er dim the eye, @s2"
+
+[lyrics.2]
+text = "When we’ve all cross -- ed stream with its roll -- ing tide, @s1 In the cit -- y of rest on the oth -- er side, @s2"
+
+[lyrics.3]
+text = "What a glo -- ri -- ous thought, as we say good -- by, @s1 In that beau -- ti -- ful home that’s pre -- pared on high, @s2"
+
+[lyrics.chorus]
+text = "We shall meet where no storm- -- clouds gath -- er, We shall meet some day; By the riv -- er of life, spark -- ling, cool, and clear, We shall meet some day."
+
+[parts.Alto.lyrics.chorus]
+text = "We shall meet where no storm- -- clouds gath -- er, We shall meet some day; By the riv -- er of life, spark -- ling, cool, and clear, We shall meet we shall meet some day."
+
+[parts.Tenor.lyrics.chorus]
+text = "we shall meet where no storm- -- clouds gath -- er, We shall meet shall meet some day; By the riv -- er of life, spark -- ling, cool, and clear, we shall meet some day."
+
+[parts.Bass.lyrics.chorus]
+text = "we shall meet where no storm- -- clouds gath -- er, We shall meet shall meet some day; By the riv -- er of life, spark -- ling, cool, and clear, we shall meet some day."
+
+[lyrics.s1]
+text = "We shall meet some day;"
+
+[parts.Alto.lyrics.s1]
+text = "We shall meet we shall meet some day;"
+
+[parts.Tenor.lyrics.s1]
+text = "we shall meet some day;"
+
+[parts.Bass.lyrics.s1]
+text = "we shall meet some day;"
+
+[lyrics.s2]
+text = "We shall meet some day."
+
+[parts.Alto.lyrics.s2]
+text = "We shall meet we shall meet some day."
+
+[parts.Tenor.lyrics.s2]
+text = "we shall meet some day."
+
+[parts.Bass.lyrics.s2]
+text = "we shall meet some day."
