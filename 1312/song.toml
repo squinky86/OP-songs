@@ -1,0 +1,72 @@
+title = "Why Should I Leave My Dear Saviour?"
+copyrights = [
+  "Lyrics: Elisha A. Hoffman, 1914 (public domain)",
+  "Music: J. M. Hagan, 1914 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "C"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["4:48", "8:48", "12:48"]
+optional_phrase_breaks = ["2:48", "6:48", "10:48", "14:40"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+g'8. a'16 g'8 e'8 f'8 g'8 | c''4. g'4. | b'8. b'16 b'8 a'8 b'8 a'8 | g'2. |
+g'8. a'16 g'8 e'8 g'8 c''8 | d''4. a'4. | b'8. b'16 b'8 d''8 c''8 a'8 | g'2. |
+d''8.@c d''16 d''8 d''8 c''8 b'8 | c''4. g'4. | a'8. a'16 a'8 a'8 b'8 c''8 | d''2. |
+e''8. e''16 e''8 e''8 d''8 c''8 | d''4. a'4 a'8 | g'8. g'16 c''8 b'8 a'8 g'8 | c''2.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+e'8. f'16 e'8 c'8 d'8 e'8 | e'4. e'4. | f'8. f'16 f'8 f'8 f'8 f'8 | e'2. |
+e'8. f'16 e'8 c'8 e'8 g'8 | f'4. f'4. | g'8. g'16 g'8 fis'8 fis'8 fis'8 | g'2. |
+f'8.@c f'16 f'8 f'8 e'8 d'8 | e'4. e'4. | f'8. f'16 f'8 fis'8 fis'8 a'8 | g'2. |
+g'8. g'16 g'8 g'8 g'8 g'8 | f'4. f'4 f'8 | e'8. e'16 e'8 f'8 f'8 f'8 | e'2.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+c'8. c'16 c'8 g8 g8 g8 | g4. c'4. | d'8. d'16 d'8 d'8 d'8 b8 | c'2. |
+c'8. c'16 c'8 g8 c'8 c'8 | a4. d'4. | d'8. d'16 d'8 c'8 a8 c'8 | b2. |
+b8.@c b16 b8 b8 c'8 g8 | g4. c'4. | c'8. c'16 c'8 d'8 d'8 d'8 | b2. |
+c'8. c'16 c'8 c'8 b8 c'8 | a4. d'4 c'8 | c'8. c'16 c'8 d'8 d'8 b8 | c'2.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+c8. c16 c8 c8 c8 c8 | c4. c4. | g8. g16 g8 g8 g8 g8 | c2. |
+c8. c16 c8 c8 c8 e8 | f4. f4. | d8. d16 d8 d8 d8 d8 | g2. |
+g8.@c g16 g8 g8 g8 g8 | c4. c4. | f8. f16 f8 d8 d8 d8 | g2. |
+c8. c16 c8 c8 d8 e8 | f4. f4 f8 | g8. g16 g8 g8 g8 g8 | c2.
+"""
+
+[lyrics.1]
+text = "Why should I leave my dear Sav -- iour? Why should I Je -- sus for -- sake? Why should I for -- feit His fa -- vor, And with Him cov -- e -- nant break?"
+
+[lyrics.2]
+text = "Je -- sus it was who re -- deemed me, Par -- doned my guilt and my sin; Cleansed me from ev -- ’ry de -- file -- ment, And brought His king -- dom with -- in."
+
+[lyrics.3]
+text = "Dai -- ly His love He re -- new -- eth; Mo -- ment by mo -- ment He’s near, Strength -- en -- ing, com -- fort -- ing, cheer -- ing, Ban -- ish -- ing dark -- ness and fear."
+
+[lyrics.4]
+text = "No, I will nev -- er for -- sake Him, Nev -- er from Him turn a -- way; Life would be hope -- less with -- out Him, Nev -- er from Him will I stray."
+
+[lyrics.chorus]
+text = "He has been good to me al -- ways, He has been faith -- ful and true; No, I will nev -- er for -- sake Him, But pledge Him de -- vo -- tion a -- new."
