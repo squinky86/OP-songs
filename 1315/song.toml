@@ -1,0 +1,82 @@
+title = "Come to Jesus"
+copyrights = [
+  "Lyrics and Music: J. F. Mayfield, 1910 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "F"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 90
+verse_count = 4
+phrase_breaks = ["5:40", "9:40", "13:40"]
+optional_phrase_breaks = ["3:40", "7:40", "11:40", "15:40"]
+non_breaking_phrase_breaks = ["17:16"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 f'8 | a'8 a'8 a'8 a'8 g'8 f'8 | c''4. c''4 a'8 | g'8 g'8 c''8 b'8 b'8 d''8 |
+c''4.~ c''4 f'8 | a'8 a'8 a'8 a'8 g'8 f'8 | c''4. a'4 bes'8 | a'8 a'8 a'8 g'8 a'8 g'8 |
+f'4.~ f'4 c''8@c | f''4. d''8[ e''8] f''8 | c''4. a'4 a'8 | g'8 g'8 c''8 b'8 b'8 d''8 |
+c''4.~ c''4 c''8 | f''4. d''8[ e''8] f''8 | c''4. a'4 a'8 | g'8 g'8 bes'8 a'8 a'8 g'8 |
+f'4.~ f'4 s8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 c'8 | f'8 f'8 f'8 f'8 f'8 f'8 | f'4. f'4 f'8 | e'8 e'8 e'8 f'8 d'8 f'8 |
+e'4.~ e'4 c'8 | f'8 f'8 f'8 f'8 f'8 f'8 | f'4. f'4 f'8 | f'8 f'8 f'8 e'8 f'8 e'8 |
+f'4.~ f'4 a'8@c | bes'4. bes'4 bes'8 | a'4. f'4 f'8 | e'8 e'8 e'8 f'8 d'8 f'8 |
+e'4.~ e'4 a'8 | bes'4. bes'4 bes'8 | a'4. f'4 f'8 | e'8 e'8 e'8 f'8 f'8 e'8 |
+f'4 d'8 c'4 s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 a8 | c'8 c'8 c'8 c'8 bes8 a8 | a4. a4 c'8 | c'8 bes8 a8 g8 g8 b8 |
+c'4.~ c'4 a8 | c'8 c'8 c'8 c'8 bes8 a8 | a4. c'4 d'8 | c'8 c'8 c'8 bes8 c'8 bes8 |
+a4.~ a4 c'8@c | d'4. f'4 f'8 | f'4. c'4 c'8 | c'8 bes8 a8 g8 g8 b8 |
+c'4.~ c'4 c'8 | d'4. f'4 f'8 | f'4. c'4 c'8 | c'8 c'8 c'8 c'8 c'8 bes8 |
+a4 bes8 a4 s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 f8 | f8 f8 f8 f8 f8 f8 | f4. f4 f8 | c8 c8 c8 g8 g8 g8 |
+c4.~ c4 f8 | f8 f8 f8 f8 f8 f8 | f4. f4 bes,8 | c8 c8 c8 c8 c8 c8 |
+f4.~ f4 f8@c | bes,4. bes,8[ c8] d8 | f4. f4 f8 | c8 c8 c8 g8 g8 g8 |
+c4.~ c4 f8 | bes,4. bes,8[ c8] d8 | f4. f4 f8 | c8 c8 c8 c8 c8 c8 |
+<f, f>4.~ <f, f>4 s8
+"""
+
+[lyrics.1]
+text = "O hear ye the mes -- sage, dear sin -- ner, It comes from the Sav -- iour a -- bove, Who died on the cross to re -- deem thee, ’Twas all thro’ His mer -- cy and love."
+
+[lyrics.2]
+text = "Dear sin -- ner, this mes -- sage from Je -- sus In mer -- cy is of -- fered to you; Re -- ceive it, be -- lieve it, o -- bey it, And ev -- er prove faith -- ful and true."
+
+[lyrics.3]
+text = "O lin -- ger no long -- er, dear sin -- ner, Your days are swift pass -- ing a -- way; To -- day is the day of sal -- va -- tion, Come, en -- ter His serv -- ice to -- day."
+
+[lyrics.4]
+text = "To -- mor -- row may find you, dear sin -- ner, A -- mong the pale na -- tions that sleep, Who died in their sins and trans -- gres -- sions, Who’ll rise in the judg -- ment to weep,"
+
+[lyrics.chorus]
+text = "Then come un -- to Je -- sus, Why will you now long -- er de -- lay? Yes, come on, be -- liev -- ing, And en -- ter His king -- dom to -- day."
+
+[parts.Alto.lyrics.chorus]
+text = "Then come un -- to Je -- sus, Why will you now long -- er de -- lay? Yes, come on, be -- liev -- ing, And en -- ter His king -- dom to -- day. to -- day."
+
+[parts.Tenor.lyrics.chorus]
+text = "Then come un -- to Je -- sus, Why will you now long -- er de -- lay? Yes, come on, be -- liev -- ing, And en -- ter His king -- dom to -- day. to -- day."
