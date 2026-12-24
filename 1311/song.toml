@@ -1,0 +1,87 @@
+title = "Lord’s Day Worship"
+copyrights = [
+  "Lyrics: Palmer Hartsough, 1898 (public domain)",
+  "Music: J. H. Fillmore, Sr., 1898 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["3:48", "5:40", "7:48", "9:48", "11:48", "13:40", "15:48"]
+optional_phrase_breaks = ["10:48"]
+non_breaking_phrase_breaks = ["9:64", "10:64", "11:64", "14:40"]
+optional_break_threshold_ticks = 145
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 s8 d'8\\moderato e'8 fis'8 | g'2~ g'8 fis'8 g'8 a'8 | b'2~ b'4 b'4 |
+c''4 a'4 b'4 g'4 | a'2~ a'8 d'8 e'8 fis'8 | g'2~ g'8 fis'8 g'8 a'8 |
+b'2~ b'4 c''4 | b'4 g'4 a'4 fis'4 | g'2. d''4@c | a'8. b'16 a'8 g'8 fis'4 d''4 |
+b'8. c''16 b'8 a'8 g'4 d''4 | cis''8. d''16 cis''8 b'8 a'4 e''4 | d''2~ d''8 c''8 b'8 a'8 |
+g'2~ g'8 d''8 b'8 g'8 | e'2~ e'4 c''4 | b'4. g'8 a'4 a'4 | g'2~ g'8 s8 s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+suppress_verses = [2, 3, 4]
+suppress_verses_when = ["soprano"]
+notes = """
+s2 s8 r8 r4 | r8 d'8 d'8 d'8 d'8 r8 r4 | r8 g'8 g'8 g'8 g'4 g'4 |
+a'4 fis'4 g'4 g'4 | fis'2~ fis'8 r8 r4 | r8 d'8 d'8 d'8 d'8 r8 r4 |
+r8 g'8 g'8 g'8 g'4 g'4 | g'4 g'4 fis'4 d'4 | d'2. r4@c | fis'8. g'16 fis'8 e'8 d'4 r4 |
+g'8. g'16 g'8 d'8 d'4 r4 | g'8. g'16 g'8 g'8 g'4 g'4 | fis'2~ fis'8 r8 r4 |
+r8 d'8 d'8 d'8 d'8 r8 r4 | r8 c'8 c'8 c'8 c'4 e'4 | d'4. d'8 fis'4 d'4 | d'2~ d'8 s8 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+suppress_verses = [2, 3, 4]
+suppress_verses_when = ["soprano"]
+notes = """
+s2 s8 r8 r4 | r8 b8 b8 b8 b8 r8 r4 | r8 d'8 d'8 d'8 d'4 d'4 |
+d'4 d'4 d'4 d'4 | d'2~ d'8 r8 r4 | r8 b8 b8 b8 b8 r8 r4 |
+r8 d'8 d'8 d'8 d'4 e'4 | d'4 b4 c'4 a4 | b2. r4@c | d'8. d'16 d'8 d'8 d'4 r4 |
+d'8. e'16 d'8 c'8 b4 r4 | e'8. fis'16 e'8 d'8 cis'4 cis'4 | d'2~ d'8 e'8 d'8 c'8 |
+b2~ b8 r8 r4 | r8 g8 g8 g8 g4 g4 | g4. b8 c'4 c'4 | b2~ b8 s8 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+suppress_verses = [2, 3, 4]
+suppress_verses_when = ["soprano"]
+notes = """
+s2 s8 r8 r4 | r8 g8 g8 g8 g8 r8 r4 | r8 g8 g8 g8 g4 g4 |
+fis4 d4 g4 b,4 | d2~ d8 r8 r4 | r8 g8 g8 g8 g8 r8 r4 |
+r8 g8 g8 g8 g4 c4 | d4 d4 d4 d4 | g,2. r4@c | d8. d16 d8 d8 d4 r4 |
+g8. g16 g8 g8 g4 r4 | a8. a16 a8 a8 a4 a4 | d2~ d8 r8 r4 |
+r8 g8 g8 g8 g8 r8 r4 | r8 c8 c8 c8 c4 c4 | d4. d8 d4 d4 | g,2~ g,8 s8 s4
+"""
+
+[lyrics.1]
+text = "Oft as re -- turns the ho -- ly day, The day of sa -- cred rest, Thy house, O God, Thy peo -- ple throng, With hearts di -- vine -- ly blest."
+
+[lyrics.2]
+text = "The Lord is good, His mer -- cy shines Through -- out all na -- ture fair, His church -- es shall with joy re -- sound, While we His works de -- clare."
+
+[lyrics.3]
+text = "Here, bless the Lord; here, praise His name, And here His tri -- umphs sing; Here, ye His saints, your hom -- age pay, And glo -- ri -- fy your King."
+
+[lyrics.4]
+text = "Lord, in Thy praise shall more and more Be fixed our high -- est love, Till with the blest our songs shall fill Thy tem -- ple bright a -- bove."
+
+[lyrics.chorus]
+text = "beau -- ti -- ful His courts, ex -- cel -- lent His truth, mer -- ci -- ful and just His ways; All ye, His saints, to Zi -- on haste And swell the notes of praise."
+
+[parts.Soprano.lyrics.chorus]
+text = "How beau -- ti -- ful His courts, How ex -- cel -- lent His truth, How mer -- ci -- ful and just His ways; All ye, His saints, to Zi -- on haste And swell the notes of praise."
