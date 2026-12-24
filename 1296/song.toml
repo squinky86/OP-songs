@@ -1,0 +1,85 @@
+title = "My Thoughts of Thee Are Sweet"
+copyrights = [
+  "Lyrics: William Clark Martin and Elisha A. Hoffman, 1900 (public domain)",
+  "Music: Elisha A. Hoffman, 1900 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["5:48", "9:48", "13:48", "17:48"]
+optional_phrase_breaks = ["15:48"]
+non_breaking_phrase_breaks = ["14:64", "16:64"]
+optional_break_threshold_ticks = 273
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. b'8[ c''8] |
+b'4 a'4 d'4 a'8[ b'8] | a'4-( g'4-) b'4 b'8 c''8 | b'4 a'4 d'4 a'4 | g'2. b'8[ c''8] |
+b'4 a'4 d'4 a'8[ b'8] | a'4-( g'4-) b'4 b'8 c''8 | b'4 a'4 d'4 a'4 | g'2. a'4 |
+a'4 g'4 fis'4 d'4 | c''4 b'4 a'4 a'4 | b'4 b'4 cis''4 a'4 | d''2. d''8[@c e''8] |
+d''4 b'4 b'4 b'4 | c''2. c''8[ d''8] | c''4 a'4 a'4 a'4 | b'2. b'8[ c''8] |
+b'4 a'4 d'4 a'8[ b'8] | a'4 g'4 b'4 b'8[ c''8] | b'4 a'4 d'4 a'4 | g'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. g'4 |
+g'4 fis'4 d'4 fis'4 | fis'4-( g'4-) g'4 g'8 g'8 | g'4 fis'4 d'4 fis'4 | d'2. g'4 |
+g'4 fis'4 d'4 fis'4 | fis'4-( g'4-) g'4 g'8 g'8 | g'4 fis'4 d'4 fis'4 | d'2. d'4 |
+d'4 d'4 d'4 d'4 | d'4 d'4 d'4 fis'4 | g'4 g'4 g'4 g'4 | fis'2. g'4@c |
+g'4 g'4 f'4 f'4 | fis'2. a'8[ b'8] | a'4 fis'4 fis'4 fis'4 | g'2. g'4 |
+g'4 fis'4 d'4 fis'4 | fis'4 g'4 g'4 g'4 | g'4 fis'4 d'4 fis'4 | d'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. d'8[ e'8] |
+d'4 c'4 c'4 c'8[ d'8] | c'4-( b4-) d'4 d'8 e'8 | d'4 c'4 c'4 c'4 | b2. d'8[ e'8] |
+d'4 c'4 c'4 c'8[ d'8] | c'4-( b4-) d'4 d'8 e'8 | d'4 c'4 c'4 c'4 | b2. fis4 |
+fis4 b4 a4 fis4 | a4 g4 fis4 d'4 | d'4 e'4 e'4 cis'4 | c'2. b8[@c c'8] |
+b4 d'4 d'4 d'4 | d'2. d'4 | d'4 d'4 d'4 d'4 | d'2. d'8[ e'8] |
+d'4 c'4 c'4 c'8[ d'8] | c'4 b4 d'4 d'8[ e'8] | d'4 c'4 c'4 c'4 | b2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. g8[ c8] |
+d4 d4 fis4 d4 | g4-( g4-) g4 g8 c8 | d4 d4 fis4 d4 | g2. g8[ c8] |
+d4 d4 fis4 d4 | g4-( g4-) g4 g8 c8 | d4 d4 fis4 d4 | g2. d4 |
+d4 d4 d4 d4 | fis4 g4 d4 d4 | g4 e4 a4 a4 | d2. g4@c |
+g4 g4 gis4 gis4 | a4 fis4 d4 d4 | d4 d4 d4 d4 | g4 d4 g4 g8[ c8] |
+d4 d4 fis4 d4 | g4 g4 g4 g8[ c8] | d4 d4 fis4 d4 | g2. s4
+"""
+
+[lyrics.1]
+text = "I think of Thee, dear Sav -- _ -- iour, at the dawn -- ing of the day, When all the earth is wak -- _ -- ing and the gloam -- ing fades a -- way; Thy love, it stirs with -- in my soul, low bend -- ed at Thy feet; @s1 At dawn -- ing of the morn -- ing, Lord, my tho’ts of Thee are sweet."
+
+[lyrics.2]
+text = "I think of Thee at noon -- _ -- day when the world is bath’d in light, And all of God’s cre -- a -- _ -- tion drinks the sun -- beams with de -- light; The flow -- ers lift their crim -- son cups for heav -- en’s sun -- ny heat; @s1 At flood- -- tide of the sun -- shine, Lord, my tho’ts of Thee are sweet."
+
+[lyrics.3]
+text = "I think of Thee at eve -- _ -- ning when the shad -- ows long -- er grow; I think of how they fell up -- on my Re -- deem -- er long a -- go, How an -- gels from the Fa -- ther came with light and help com -- plete; @s1 When shad -- ows dark -- ly gath -- er, Lord, my tho’ts of Thee are sweet."
+
+[lyrics.4]
+text = "And when I turn from toil a -- side just to be a -- while a -- lone, And leave the world, its trou -- _ -- bles, and the tri -- als I have known, And seek with Thee com -- mun -- ion at the bless -- ed mer -- cy seat, @s1 Then Je -- sus, dear Re -- deem -- er mine, my tho’ts of Thee are sweet."
+
+[lyrics.s1]
+text = "My tho’ts of Thee are sweet, My tho’ts of Thee are sweet;"
+
+[parts.Bass.lyrics.s1]
+text = "My tho’ts of Thee are pure and sweet, My tho’ts of Thee are ver -- y sweet;"
