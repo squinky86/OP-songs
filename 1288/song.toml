@@ -1,0 +1,92 @@
+title = "Living In the Glory of His Love"
+copyrights = [
+  "Lyrics and Music: Austin Taylor, 1914 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "13:48", "15:48"]
+optional_phrase_breaks = ["6:48", "14:48"]
+optional_break_threshold_ticks = 145
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. d'8. d'16 |
+g'8. g'16 g'8. g'16 d'8 d'8 e'8 d'8 | d'2. g'8. g'16 |
+g'8. g'16 g'8. g'16 fis'8 fis'8 a'8 b'8 | a'2. g'8. b'16 |
+d''8. d''16 d''8. d''16 b'4 g'8. a'16 | b'8. g'16 g'8. g'16 e'8[ d'8] d'8. d'16 |
+e'8. g'16 g'8. a'16 b'16 b'8. a'16 a'8. | g'2. g'8.@c b'16 |
+d''8. d''16 d''8. d''16 d''8 b'8 a'8 g'8 | e'4 g'4 d'4 b'8. b'16 |
+b'8. b'16 b'8. b'16 b'8 b'8 a'8 g'8 | a'2. g'8. b'16 |
+d''8. d''16 d''8. d''16 b'4 g'8. a'16 | b'8. g'16 g'8. g'16 e'8[ d'8] d'8. d'16 |
+e'8. g'16 g'8. a'16 b'16 b'8. a'16 a'8. | g'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. d'8. d'16 |
+d'8. d'16 d'8. d'16 b8 b8 c'8 b8 | b2. d'8. d'16 |
+e'8. e'16 e'8. e'16 d'8 d'8 cis'8 cis'8 | d'2. d'8. d'16 |
+g'8. g'16 g'8. g'16 d'4 d'8. d'16 | g'8. d'16 e'8. e'16 c'8[ b8] b8. b16 |
+c'8. e'16 e'8. e'16 d'16 d'8. c'16 c'8. | b2. d'8.@c d'16 |
+g'8. g'16 g'8. g'16 g'8 d'8 d'8 d'8 | c'4 c'4 b4 d'8. d'16 |
+g'8. g'16 g'8. g'16 g'8 g'8 d'8 e'8 | fis'2. d'8. d'16 |
+g'8. g'16 g'8. g'16 d'4 d'8. d'16 | g'8. d'16 e'8. e'16 c'8[ b8] b8. b16 |
+c'8. e'16 e'8. e'16 d'16 d'8. c'16 c'8. | b2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. b8. b16 |
+b8. b16 b8. b16 g8 g8 g8 g8 | g2. g8. g16 |
+g8. g16 g8. g16 a8 a8 e8 g8 | fis2. b8. g16 |
+b8. b16 b8. b16 g4 b8. c'16 | d'8. d'16 c'8. g16 g4 g8. g16 |
+g8. g16 g8. g16 g16 g8. fis16 fis8. | g2. b8.@c g16 |
+b8. b16 b8. b16 b8 g8 fis8 g8 | g4 g4 g4 d'8. d'16 |
+d'8. d'16 d'8. d'16 d'8 d'8 d'8 cis'8 | c'2. b8. g16 |
+b8. b16 b8. b16 g4 b8. c'16 | d'8. d'16 c'8. g16 g4 g8. g16 |
+g8. g16 g8. g16 g16 g8. fis16 fis8. | g2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. g,8. g,16 |
+g,8. g,16 g,8. g,16 g,8 g,8 g,8 g,8 | g,2. b,8. b,16 |
+c8. c16 c8. c16 a,8 a,8 a,8 a,8 | d2. g8. g16 |
+g8. g16 g8. g16 g4 g8. g16 | g8. b,16 c8. c16 g,4 g,8. g,16 |
+c8. c16 c8. c16 d16 d8. d16 d8. | g,2. g8.@c g16 |
+g8. g16 g8. g16 g,8 g,8 a,8 b,8 | c4 e4 g4 g8. g16 |
+g8. g16 g8. g16 g8 g8 fis8 e8 | d2. g8. g16 |
+g8. g16 g8. g16 g4 g8. g16 | g8. b,16 c8. c16 g,4 g,8. g,16 |
+c8. c16 c8. c16 d16 d8. d16 d8. | g,2. s4
+"""
+
+[lyrics.1]
+text = "O how dark and lone the scene of Cal -- va -- ry, And the tomb where lay the Man of Gal -- i -- lee! But He burst death’s pris -- on door, Rose to reign for ev -- er -- more,— Now we’re liv -- ing in the glo -- ry of His love."
+
+[lyrics.2]
+text = "O the hope of life, be -- yond, to us re -- vealed, O the treas -- ures from the Lord we have re -- ceived; This is why our joy -- ous song, This is why our praise pro -- long,— We are liv -- ing in the glo -- ry of His love."
+
+[lyrics.3]
+text = "We are thank -- ful for the love of God to man, For the Son that lift -- ed us from sin’s do -- main, For the send -- ing of His peace, For our hope, and joy in -- crease,— We are liv -- ing in the glo -- ry of His love."
+
+[lyrics.4]
+text = "In the shad -- ow of His wing we hide a -- way, Find -- ing shel -- ter on His bos -- om night and day; Life with us is thus made sweet And we feel to oft re -- peat,— We are liv -- ing in the glo -- ry of His love."
+
+[lyrics.chorus]
+text = "We are liv -- ing in the glo -- ry of the Sav -- iour’s love, In the glo -- ry and the full -- ness of His love; We have found the spring of joy That the world can -- not de -- stroy, We are liv -- ing in the glo -- ry of His love."
