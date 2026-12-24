@@ -1,0 +1,97 @@
+title = "Jesus Is Calling"
+copyrights = [
+  "Lyrics and Music: Charles Edward Pollock, 1913 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 80
+verse_count = 4
+phrase_breaks = ["2:48", "4:48", "6:48", "8:48", "11:48", "13:48", "15:48"]
+non_breaking_phrase_breaks = ["16:48"]
+
+[[time_sig_changes]]
+measure = 10
+numerator = 9
+denominator = 8
+duration = 8
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+aes'8. aes'16 aes'8 aes'8 g'8 f'8 | ees'8 c'8 f'8 ees'4. |
+f'8 f'8 f'8 aes'8 g'8 f'8 | ees'8 aes'8 c''8 bes'4. |
+c''8 c''8 c''8 c''8 bes'8 aes'8 | ees'8 c'8 f'8 ees'4. |
+f'8 f'8 f'8 ees'8 aes'8 c''8 | bes'8 f'8 g'8 aes'4. |
+r4.@c c''8 b'8 c''8 | aes'4. ees'4. ees'8 c'8 f'8 |
+ees'4.~ ees'4. ees'8 aes'8 bes'8 | c''4. c''4. c''8 bes'8 aes'8 |
+bes'4.~ bes'4. c''8 b'8 c''8 | ees''4. c''4. bes'8 aes'8 f'8 |
+aes'4.~ aes'4. aes'8 g'8 f'8 | ees'4. c''4. bes'8 f'8 g'8 |
+aes'4.~ aes'4. r4.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+c'8. c'16 c'8 c'8 ees'8 des'8 | c'8 aes8 des'8 c'4. |
+des'8 des'8 des'8 f'8 ees'8 des'8 | c'8 c'8 ees'8 ees'4. |
+ees'8 ees'8 ees'8 ees'8 des'8 c'8 | c'8 aes8 des'8 c'4. |
+des'8 des'8 des'8 c'8 c'8 ees'8 | des'8 des'8 des'8 c'4. |
+r4.@c ees'8 d'8 ees'8 | c'4. c'4. c'8 aes8 des'8 |
+c'4.~ c'4. c'8 c'8 des'8 | ees'4. ees'4. ees'8 des'8 c'8 |
+ees'4.~ ees'4. ees'8 d'8 ees'8 | c''4. aes'4. g'8 f'8 des'8 |
+f'4.~ f'4. f'8 ees'8 des'8 | c'4. ees'4. des'8 des'8 des'8 |
+c'4.~ c'4. r4.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+ees8. ees16 ees8 ees8 aes8 aes8 | aes8 aes8 aes8 aes4. |
+aes8 aes8 aes8 aes8 aes8 aes8 | aes8 aes8 aes8 g4. |
+aes8 aes8 aes8 aes8 aes8 aes8 | aes8 aes8 aes8 aes4. |
+aes8 aes8 aes8 aes8 aes8 aes8 | g8 aes8 bes8 aes4. |
+r4.@c r4. | aes8 aes8 aes8 aes4 aes8 r4. |
+aes8 aes8 aes8 aes4. r4. | aes8 aes8 aes8 aes4 aes8 r4. |
+g8 g8 g8 g4. r4. | aes8 aes8 aes8 aes4 aes8 r4. |
+aes8 aes8 aes8 aes4. r4. | aes8 aes8 aes8 aes4 aes8 g8 aes8 bes8 |
+aes4.~ aes4. r4.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+aes,8. aes,16 aes,8 aes,8 aes,8 aes,8 | aes,8 aes,8 aes,8 aes,4. |
+des8 des8 des8 des8 des8 des8 | aes,8 aes,8 aes,8 ees4. |
+aes,8 aes,8 aes,8 aes,8 aes,8 aes,8 | aes,8 aes,8 aes,8 aes,4. |
+des8 des8 des8 ees8 ees8 ees8 | ees8 ees8 ees8 aes,4. |
+r4.@c r4. | aes,8 aes,8 aes,8 aes,4 aes,8 r4. |
+aes,8 aes,8 aes,8 aes,4. r4. | aes,8 aes,8 aes,8 aes,4 aes,8 r4. |
+ees8 ees8 ees8 ees4. r4. | aes8 aes8 aes8 aes4 aes8 r4. |
+des8 des8 des8 des4. r4. | ees8 ees8 ees8 ees4 ees8 ees8 ees8 ees8 |
+aes,4.~ aes,4. r4.
+"""
+
+[lyrics.1]
+text = "Come to the Sav -- iour, no long -- er de -- lay, Why do ye slight Him by stay -- ing a -- way? It was for you and for me that He died, Suf -- fered the nail -- prints, and wound in His side."
+
+[lyrics.2]
+text = "If you will let Him, your bur -- dens He’ll bear, Help you to car -- ry your great load of care; Bring them to Je -- sus, and bring them to -- day, If you would have them all tak -- en a -- way."
+
+[lyrics.3]
+text = "Come to the Sav -- iour, no long -- er de -- lay, Bring Him your sins and He’ll take them a -- way; Tho’ they are man -- y, and crim -- son in glow, Je -- sus will make them as white as the snow."
+
+[lyrics.4]
+text = "Tri -- fle no long -- er, but come while you may, Far -- ther and far -- ther you’re drift -- ing a -- way; O -- pen to -- day you will find mer -- cy’s gate, But on the mor -- row it may be too late."
+
+[lyrics.chorus]
+text = "Je -- sus is call -- ing, Call -- ing to -- day, From the dear Sav -- iour turn not a -- way; While He is call -- ing, while He is nigh, “Turn ye, O turn ye, why will ye die?”"
