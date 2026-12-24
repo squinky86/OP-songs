@@ -1,0 +1,80 @@
+title = "Vale of Beulah"
+copyrights = [
+  "Lyrics: Elisha A. Hoffman, 1883 (public domain)",
+  "Music: Joseph Garrison, 1883 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "C"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 105
+verse_count = 3
+phrase_breaks = ["5:32", "9:32", "13:32", "17:32", "21:32"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 e'8. f'16 |
+g'4 g'4 e''8. e''16 | d''4 c''4 a'8. a'16 | g'4 fis'4 g'4 | e'2 e'8. f'16 |
+g'4 g'4 e''8. e''16 | d''4 c''4 a'8. a'16 | g'4 c''4 d''4 | c''2 e'8. f'16 |
+g'4 g'4 e''8. e''16 | d''4 c''4 a'8. a'16 | g'4 fis'4 g'4 | e'2 e'8. f'16 |
+g'4 g'4 e''8. e''16 | d''4 c''4 a'8. a'16 | g'4 c''4 d''4 | c''2 b'8.@c c''16 |
+d''4 d''4 c''8. d''16 | e''4 e''4 g'8. g'16 | a'4 c''4 a'4 | g'2 e'8. f'16 |
+g'4 g'4 e''8. e''16 | d''4 c''4 a'8. a'16 | g'4 c''4 d''4 | c''2 s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 c'8. d'16 |
+e'4 e'4 g'8. g'16 | f'4 f'4 f'8. f'16 | e'4 dis'4 e'4 | c'2 c'8. d'16 |
+e'4 e'4 g'8. g'16 | f'4 f'4 f'8. f'16 | e'4 e'4 f'4 | e'2 c'8. d'16 |
+e'4 e'4 g'8. g'16 | f'4 f'4 f'8. f'16 | e'4 dis'4 e'4 | c'2 c'8. d'16 |
+e'4 e'4 g'8. g'16 | f'4 f'4 f'8. f'16 | e'4 e'4 f'4 | e'2 g'8.@c g'16 |
+g'4 g'4 e'8. f'16 | g'4 g'4 e'8. e'16 | f'4 a'4 f'4 | e'2 c'8. d'16 |
+e'4 e'4 g'8. g'16 | f'4 f'4 f'8. f'16 | e'4 e'4 f'4 | e'2 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 g8. g16 |
+c'4 c'4 c'8. c'16 | a4 a4 c'8. c'16 | c'4 c'4 c'4 | g2 g8. g16 |
+c'4 c'4 c'8. c'16 | a4 a4 c'8. c'16 | c'4 g4 g4 | g2 g8. g16 |
+c'4 c'4 c'8. c'16 | a4 a4 c'8. c'16 | c'4 c'4 c'4 | g2 g8. g16 |
+c'4 c'4 c'8. c'16 | a4 a4 c'8. c'16 | c'4 g4 g4 | g2 g8.@c a16 |
+b4 b4 c'8. c'16 | c'4 c'4 c'8. c'16 | c'4 c'4 c'4 | c'2 g8. g16 |
+c'4 c'4 c'8. c'16 | a4 a4 c'8. c'16 | c'4 g4 g4 | g2 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 c8. c16 |
+c4 c4 c8. c16 | f4 f4 f8. f16 | c4 c4 c4 | c2 c8. c16 |
+c4 c4 c8. c16 | f4 f4 f8. f16 | g4 g4 g,4 | c2 c8. c16 |
+c4 c4 c8. c16 | f4 f4 f8. f16 | c4 c4 c4 | c2 c8. c16 |
+c4 c4 c8. c16 | f4 f4 f8. f16 | g4 g4 g,4 | c2 g8.@c g16 |
+g4 g4 c8. c16 | c4 c4 c8. c16 | f4 f4 f4 | c2 c8. c16 |
+c4 c4 c8. c16 | f4 f4 f8. f16 | g4 g4 g,4 | c2 s4
+"""
+
+[lyrics.1]
+text = "I am pass -- ing down the val -- ley that they say is so lone, But I find that all the path -- way is with flow’rs o -- ver -- grown; ’Tis to me the vale of Beu -- lah, ’tis a beau -- ti -- ful way, For the Sav -- iour walks be -- side me, my com -- pan -- ion all day."
+
+[lyrics.2]
+text = "Not a shad -- ow, not a shad -- ow ev -- er dark -- ens the way, For a ra -- diance of rare glo -- ry shines up -- on it all day; And the mu -- sic, sweet -- ly chant -- ed by the heav -- en -- ly throng, Floats in ca -- dence down the val -- ley, and it cheers me a -- long."
+
+[lyrics.3]
+text = "So I jour -- ney with re -- joic -- ing t’ward the cit -- y of light, While each day my joy is deep -- er, and the path grows more bright; And I near the o -- pen por -- tals of the king -- dom a -- bove, For this high -- way leads to Ca -- naan, to the king -- dom of love."
+
+[lyrics.chorus]
+text = "Vale of Beu -- lah! Vale of Beu -- lah! Thou art pre -- cious to me; For the love -- ly land of Ca -- naan In the dis -- tance I see."
