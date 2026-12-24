@@ -1,0 +1,75 @@
+title = "I’ll Live With the Rock of Ages"
+copyrights = [
+  "Lyrics and Music: James J. Bell, 1912 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["5:48", "9:48", "13:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'4 | ees'4 f'4 ees'4 aes'8-( bes'8-) | c''2 ees''4 des''4 | c''4 bes'8-( aes'8-) g'4 bes'4 |
+aes'2. g'4 | f'4 f'4 bes'4 aes'8[ f'8] | ees'2 aes'4 c''4 | ees''4 des''8. des''16 c''4 bes'4 |
+aes'2. c''4@c | des''4 des''4 des''4 aes'8. bes'16 | c''2 c''4 ees''4 | ees''4 c''8. bes'16 aes'4 c''4 |
+c''2 bes'4 ees'4 | ees'4 f'4 ees'4 aes'8. bes'16 | c''4 aes'4 ees''4! f''4! | ees''4 c''8. bes'16 aes'4 c''4 |
+bes'2 aes'4 s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. c'4 | c'4 c'4 c'4 c'8-( des'8-) | ees'2 aes'4 f'4 | ees'4 ees'8-( ees'8-) ees'4 ees'4 |
+ees'2. ees'4 | des'4 des'4 f'4 f'8[ des'8] | c'2 c'4 ees'4 | aes'4 f'8. f'16 ees'4 des'4 |
+c'2. ges'4@c | f'4 f'4 f'4 f'8. f'16 | ees'2 ees'4 aes'4 | aes'4 ees'8. des'16 c'4 ees'4 |
+ees'2 ees'4 des'4 | c'4 c'4 c'4 c'8. des'16 | ees'4 c'4 aes'4! aes'4! | aes'4 aes'8. g'16 ees'4 ees'4 |
+des'2 c'4 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes4 | aes4 aes4 aes4 ees8-( ees8-) | aes2 c'4 aes4 | aes4 des'8-( c'8-) bes4 des'4 |
+c'2. aes4 | aes4 aes4 des'4 aes4 | aes2 ees4 aes4 | aes4 aes8. aes16 aes4 g4 |
+aes2. aes4@c | aes4 aes4 aes4 des'8. aes16 | aes2 aes4 c'4 | c'4 aes8. ees16 ees4 aes4 |
+aes2 g4 g4 | aes4 aes4 aes4 ees8. ees16 | aes4 ees4 aes4! des'4! | c'4 ees'8. des'16 c'4 aes4 |
+g2 aes4 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes,4 | aes,4 aes,4 aes,4 aes,8-( aes,8-) | aes,2 aes,4 des4 | ees4 ees8-( ees8-) ees4 ees4 |
+aes2. c4 | des4 des4 des4 des4 | aes,2 aes,4 aes,4 | c4 des8. des16 ees4 ees4 |
+aes,2. aes,4@c | des4 des4 des4 des8. des16 | aes,2 aes,4 aes4 | aes4 aes,8. aes,16 aes,4 aes,4 |
+ees2 ees4 ees4 | aes,4 aes,4 aes,4 aes,8. aes,16 | aes,4 aes,4 c4! des4! | ees4 ees8. ees16 ees4 ees4 |
+ees2 aes,4 s4
+"""
+
+[lyrics.1]
+text = "Why should my faith grow _ weak -- er, And doubt -- ings _ en -- ter in? Why should my foot -- steps wan -- der, From light in -- to deep -- est sin?"
+
+[lyrics.2]
+text = "Each time I read of the com -- ing, Of Christ to this earth for me, I feel a -- new the great -- ness, That God’s might -- y love must be!"
+
+[lyrics.3]
+text = "What mer -- cy God hath _ shown me, To of -- fer a home a -- bove! And what am I to mer -- it, This gift of His won -- drous love?"
+
+[lyrics.4]
+text = "No gold or world -- ly _ treas -- ure Com -- pares with His book di -- vine; No oth -- er book has giv -- en Such peace to your heart and mine."
+
+[lyrics.chorus]
+text = "O I have faith in the pa -- ges, That tell of the Rock of A -- ges; And then some day, in the far -- a -- way, I’ll live with the Rock of A -- ges."
