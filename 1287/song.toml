@@ -1,0 +1,77 @@
+title = "When the Harvest All Is In"
+copyrights = [
+  "Lyrics: Eden Reeder Latta, 1892 (public domain)",
+  "Music: Frank M. Davis, 1892 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 92
+verse_count = 4
+phrase_breaks = ["3:48", "5:48", "7:48"]
+optional_phrase_breaks = ["2:48", "4:48", "6:48", "8:48", "9:48"]
+optional_break_threshold_ticks = 256
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'8. ees'16 | aes'8. aes'16 aes'8. aes'16 aes'8 aes'8 aes'8. bes'16 |
+c''8. c''16 c''8. bes'16 aes'4 bes'8. c''16 | des''8. des''16 des''8. des''16 des''8. des''16 ees''8. des''16 |
+c''8. bes'16 aes'8. bes'16 c''4 c''8.@c des''16 | ees''8. ees''16 ees''8. c''16 aes'4 aes'8. g'16 |
+f'8. g'16 aes'8. f'16 ees'4 ees'8. ees'16 | aes'8. aes'16 aes'8. bes'16 c''16 ees''8.! ees''8. ees''16 |
+f''8. ees''16 ees''8. des''16 c''16 ees''8.! aes'8. bes'16 | c''8. c''16 c''8. bes'16 aes'4! s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. c'8. c'16 | c'8. c'16 c'8. c'16 c'8 c'8 c'8. des'16 |
+ees'8. ees'16 ees'8. des'16 c'4 ees'8. ees'16 | ees'8. ees'16 ees'8. ees'16 ees'8. ees'16 ees'8. ees'16 |
+ees'8. des'16 c'8. des'16 ees'4 ees'8.@c ees'16 | ees'8. ees'16 ees'8. ees'16 ees'4 ees'8. ees'16 |
+des'8. ees'16 f'8. des'16 c'4 c'8. c'16 | c'8. c'16 c'8. des'16 ees'16 ees'8.! ees'8. ees'16 |
+aes'8. aes'16 aes'8. aes'16 aes'16 aes'8.! ees'8. f'16 | ees'8. ees'16 ees'8. des'16 c'4! s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes8. aes16 | ees8. ees16 ees8. ees16 ees8 ees8 ees8. ees16 |
+aes8. aes16 aes8. ees16 ees4 g8. aes16 | bes8. bes16 bes8. bes16 bes8. bes16 c'8. bes16 |
+aes8. ees16 ees8. ees16 aes4 aes8.@c bes16 | c'8. c'16 c'8. aes16 c'4 aes8. aes16 |
+aes8. aes16 aes8. aes16 aes4 aes8. aes16 | aes8. aes16 aes8. ees16 aes16 c'8.! c'8. c'16 |
+des'8. c'16 c'8. bes16 aes16 c'8.! aes8. aes16 | aes8. aes16 aes8. g16 aes4! s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes,8. aes,16 | aes,8. aes,16 aes,8. aes,16 aes,8 aes,8 aes,8. aes,16 |
+aes,8. aes,16 aes,8. aes,16 aes,4 ees8. ees16 | ees8. ees16 ees8. ees16 ees8. ees16 ees8. ees16 |
+aes,8. aes,16 aes,8. aes,16 aes,4 aes8.@c aes16 | aes8. aes16 aes8. aes16 aes4 c8. c16 |
+des8. des16 des8. des16 aes,4 aes,8. aes,16 | aes,8. aes,16 aes,8. aes,16 aes,16 aes8.! aes8. aes16 |
+aes8. aes16 aes8. aes16 aes16 aes8.! c8. des16 | ees8. ees16 ees8. ees16 aes,4! s4
+"""
+
+[lyrics.1]
+text = "Would you stand a -- mong the toil -- ers, When the har -- vest all is in? For the bless -- ed Lord and Mas -- ter, You must here the work be -- gin."
+
+[lyrics.2]
+text = "Would you join the song of glad -- ness, When the har -- vest all is in? You must be a faith -- ful glean -- er In the haunts of woe and sin."
+
+[lyrics.3]
+text = "Would you have some sheaves to of -- fer, When the har -- vest all is in? From the husks of want and fol -- ly Strive the prod -- i -- gals to win."
+
+[lyrics.4]
+text = "Would you have a crown e -- ter -- nal, When the har -- vest all is in? Seek to swell the heav’n -- ly gar -- ner Ere it be too late to glean."
+
+[lyrics.chorus]
+text = "When the har -- vest all is in, When the har -- vest all is in, What a meet -- ing of the reap -- ers, What a shout -- ing of ho -- san -- nas, When the har -- vest all is in."
