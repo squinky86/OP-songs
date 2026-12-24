@@ -1,0 +1,73 @@
+title = "Where the Shepherd Leads"
+copyrights = [
+  "Lyrics: Abner P. Cobb, 1890 (public domain)",
+  "Music: J. H. Fillmore, Sr., 1890 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Bb"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 100
+verse_count = 3
+phrase_breaks = ["4:64", "8:64", "12:64", "16:64"]
+optional_phrase_breaks = ["2:64", "6:64", "10:64", "14:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+f'4. f'8 f'4 f'4 | g'4 a'4 bes'4 g'4 | f'8. f'16 f'8 f'8 g'4 a'4 | bes'2. r4 |
+f'4. f'8 f'4 f'4 | g'4 a'4 bes'4 g'4 | f'8. f'16 f'8 f'8 g'4 a'4 | bes'2. r4 |
+d''4@c r8 d''8 d''4 d''4 | ees''4 d''4 c''4 bes'4 | c''4. c''8 c''4 c''4 | d''4 c''4 bes'4 a'4 |
+bes'4. bes'8 bes'4 bes'4 | c''4 bes'4 a'4 g'4 | f'8. f'16 f'8 f'8 g'4 a'4 | bes'4 c''4 d''2 |
+f'8. f'16 f'8 f'8 g'4 a'4 | bes'2. r4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+d'4. d'8 d'4 d'4 | ees'4 f'4 g'4 ees'4 | c'8. c'16 c'8 c'8 ees'4 ees'4 | d'2. r4 |
+d'4. d'8 d'4 d'4 | ees'4 f'4 g'4 ees'4 | c'8. c'16 c'8 c'8 ees'4 ees'4 | d'2. r4 |
+f'4@c r8 f'8 f'4 f'4 | g'4 f'4 ees'4 d'4 | ees'4. ees'8 ees'4 ees'4 | f'4 ees'4 d'4 c'4 |
+d'4. d'8 d'4 d'4 | ees'4 ees'4 ees'4 ees'4 | c'8. c'16 c'8 c'8 ees'4 ees'4 | d'4 f'4 f'2 |
+f'8. f'16 f'8 f'8 ees'4 c'4 | d'2. r4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+bes4. bes8 bes4 bes4 | bes4 bes4 bes4 bes4 | a8. a16 a8 a8 c'4 c'4 | bes2. r4 |
+bes4. bes8 bes4 bes4 | bes4 bes4 bes4 bes4 | a8. a16 a8 a8 c'4 c'4 | bes2. r4 |
+bes4@c r8 bes8 bes4 bes4 | bes4 bes4 bes4 bes4 | a4. a8 a4 a4 | a4 a4 bes4 c'4 |
+bes4. bes8 bes4 bes4 | g4 g4 a4 bes4 | a8. a16 a8 a8 c'4 c'4 | bes4 a4 bes2 |
+bes8. bes16 bes8 bes8 bes4 f4 | f2. r4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+bes,4. bes,8 bes,4 bes,4 | ees4 ees4 ees4 ees4 | f8. f16 f8 f8 f4 f4 | bes,2. r4 |
+bes,4. bes,8 bes,4 bes,4 | ees4 ees4 ees4 ees4 | f8. f16 f8 f8 f4 f4 | bes,2. r4 |
+bes4@c r8 bes8 bes4 bes4 | bes4 bes4 bes4 bes4 | f4. f8 f4 f4 | f4 f4 f4 f4 |
+g4. g8 g4 g4 | ees4 ees4 ees4 ees4 | f8. f16 f8 f8 f4 f4 | g4 f4 bes2 |
+d8. d16 d8 d8 ees4 f4 | bes,2. r4
+"""
+
+[lyrics.1]
+text = "Thro’ the mead -- ows green, in -- vit -- ing, Where the Shep -- herd leads I’ll go! Thro’ the shad -- ows dark, ex -- cit -- ing, Where the Shep -- herd leads I’ll go!"
+
+[lyrics.2]
+text = "See the gen -- tle Shep -- herd lead -- ing, Where the Shep -- herd leads I’ll go! Hark! His voice in mer -- cy plead -- ing, Where the Shep -- herd leads I’ll go!"
+
+[lyrics.3]
+text = "Tho’ my feet be worn and wea -- ry, Where the Shep -- herd leads I’ll go! Tho’ the moun -- tain side be drear -- y, Where the Shep -- herd leads I’ll go!"
+
+[lyrics.chorus]
+text = "Hark! His voice is gen -- tly call -- ing, On my ear its strains are fall -- ing, Tho’ the gloom may be ap -- pall -- ing, Where the Shep -- herd leads I’ll go, I’ll go, Where the Shep -- herd leads I’ll go."
