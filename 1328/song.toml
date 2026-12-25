@@ -1,0 +1,99 @@
+title = "The Saviour’s Dying Cry"
+copyrights = [
+  "Lyrics: David J. Beattie, 1914 (public domain)",
+  "Music: Charles H. Gabriel, 1914 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "D"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 88
+verse_count = 4
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "15:48"]
+optional_phrase_breaks = ["2:48", "6:48", "13:48"]
+non_breaking_phrase_breaks = ["10:16", "10:48", "11:16", "13:8", "14:48"]
+optional_break_threshold_ticks = 145
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. fis'8 g'8 | a'8 a'8 a'8 b'8 a'4 fis'8 g'8 | a'8 a'8 a'8 b'8 a'4 a'8 d''8 |
+cis''8 cis''8 cis''8 cis''8 cis''8 b'8 a'8 g'8 | fis'2. fis'8 g'8 |
+a'8 a'8 a'8 b'8 a'4 fis'8 g'8 | a'8 a'8 a'8 b'8 a'4 a'8 d''8 |
+cis''8 cis''8 cis''8 cis''8 d''8 d''8 cis''8 b'8 | a'2. b'8@c cis''8 |
+d''8 d''4.~ d''4 cis''8 b'8 | a'8 a'4.~ a'4 a'8 a'8 |
+b'4 b'4 b'4 d''4 | cis''2. b'8 cis''8 |
+d''2~ d''8 d''8 cis''8 b'8 | a'4 d''2 d'8 e'8 |
+fis'4. a'8 fis'4 e'4 | d'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. d'8 e'8 | fis'8 fis'8 fis'8 g'8 fis'4 d'8 e'8 | fis'8 fis'8 fis'8 g'8 fis'4 fis'8 fis'8 |
+e'8 e'8 e'8 e'8 e'8 g'8 fis'8 e'8 | d'2. d'8 e'8 |
+fis'8 fis'8 fis'8 g'8 fis'4 d'8 e'8 | fis'8 fis'8 fis'8 g'8 fis'4 fis'8 fis'8 |
+e'8 e'8 e'8 e'8 e'8 e'8 e'8 d'8 | cis'2. g'8@c g'8 |
+fis'8 a'8 gis'8 g'8 fis'16 fis'8. g'8 g'8 | fis'8 fis'8 fis'8 g'8 fis'16 fis'8. fis'8 fis'8 |
+g'4 a'4 gis'4 gis'4 | g'2. g'8 g'8 |
+fis'2~ fis'8 d'8 g'8 g'8 | fis'4 fis'2 d'8 d'8 |
+d'4. d'8 d'4 cis'4 | d'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. a8 a8 | d'8 d'8 d'8 d'8 d'4 a8 a8 | d'8 d'8 d'8 d'8 d'4 d'8 a8 |
+a8 a8 a8 a8 a8 a8 a8 a8 | a2. a8 a8 |
+d'8 d'8 d'8 d'8 d'4 a8 a8 | d'8 d'8 d'8 d'8 d'4 d'8 a8 |
+a8 a8 a8 a8 b8 b8 a8 gis8 | a2. a8@c a8 |
+a8 c'8 b8 bes8 a16 a8. bes8 c'8 | d'8 d'8 c'8 b8 a16 d'8. d'8 d'8 |
+d'4 dis'4 e'4 e'4 | e'2. r4 |
+r4 a8 a8 a8 a8 b8 d'8 | d'4 a2 a8 b8 |
+a4. fis8 a4 g4 | fis2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. d8 d8 | d8 d8 d8 d8 d4 d8 d8 | d8 d8 d8 d8 d4 d8 d8 |
+a,8 a,8 a,8 a,8 a,8 a,8 a,8 a,8 | d2. d8 d8 |
+d8 d8 d8 d8 d4 d8 d8 | d8 d8 d8 d8 d4 d8 d8 |
+e8 e8 e8 e8 e8 e8 e8 e8 | a,2. a8@c a8 |
+d8 d8 d8 d8 d16 d8. d8 d8 | d8 d8 d8 d8 d16 d8. d8 d8 |
+g4 fis4 e4 e4 | a,8 a8 e8 cis8 a,4 r4 |
+r4 d8 d8 d8 fis8 g8 g8 | d4 d2 fis,8 g,8 |
+a,4. a,8 a,4 a,4 | d2. s4
+"""
+
+[lyrics.1]
+text = "Dark and cheer -- less was the night; Sin had dimmed life’s gold -- en light, And my heart to some safe ref -- uge longed to flee. Hope had al -- most died a -- way, When a voice reached where I lay— ’Twas the Sav -- iour’s dy -- ing cry on Cal -- va -- ry."
+
+[lyrics.2]
+text = "Slow -- ly turned my lan -- guid eyes, Up -- ward to the star -- less skies, But no light, no ray of mer -- cy could I see; ’Mid the still -- ness and the gloom, Came the voice as from the tomb— ’Twas the Sav -- iour’s dy -- ing cry on Cal -- va -- ry."
+
+[lyrics.3]
+text = "Sick and wretch -- ed, sore dis -- tressed, O -- ver -- whelmed, by sin op -- pressed; There I lay, by Sa -- tan bound, in mis -- e -- ry; And I lis -- tened, till a -- gain Came that sweet voice rent with pain— ’Twas the Sav -- iour’s dy -- ing cry on Cal -- va -- ry."
+
+[lyrics.4]
+text = "Oh, such love, that He should give His own life that I might live; Breathed my soul in si -- lent won -- der— “Can it be?” On the winds the an -- swer came— “It is fin -- ished!” Praise His name!— ’Twas my Sav -- iour’s dy -- ing cry on Cal -- va -- ry."
+
+[lyrics.chorus]
+text = "“It is fin -- ished!” “It is fin -- ished!” Was that ag -- o -- niz -- ing cry, There He pur -- chased my sal -- va -- tion, On the cross up -- lift -- ed high."
+
+[parts.Alto.lyrics.chorus]
+text = "“It is fin -- ished!” “It is fin -- ished!” “It is fin -- ished!” “It is fin -- ished!” Was that ag -- o -- niz -- ing cry, There He pur -- chased my sal -- va -- tion, On the cross up -- lift -- ed high."
+
+[parts.Tenor.lyrics.chorus]
+text = "“It is fin -- ished!” “It is fin -- ished!” “It is fin -- ished!” “It is fin -- ished!” Was that ag -- o -- niz -- ing cry, There He pur -- chased my sal -- va -- tion, On the cross up -- lift -- ed high."
+
+[parts.Bass.lyrics.chorus]
+text = "“It is fin -- ished!” “It is fin -- ished!” “It is fin -- ished!” “It is fin -- ished!” Was that ag -- o -- niz -- ing cry, His dy -- ing cry, There He pur -- chased my sal -- va -- tion, On the cross up -- lift -- ed high."
