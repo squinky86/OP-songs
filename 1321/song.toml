@@ -1,0 +1,93 @@
+title = "He Is Coming Again"
+copyrights = [
+  "Lyrics and Music: Austin Taylor, 1913 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 88
+verse_count = 3
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "13:48", "15:48"]
+non_breaking_phrase_breaks = ["10:48", "13:8", "14:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. g'8 b'8 | d''8 d''8 d''8 e''8 b'4 g'8 a'8 | b'8 b'8 b'8 a'8 g'4 g'8 a'8 |
+b'8 b'8 b'8 b'8 c''8 b'8 a'8 g'8 | a'2. g'8 b'8 |
+d''8 d''8 d''8 e''8 b'4 g'8 a'8 | b'8 b'8 b'8 a'8 g'4 g'8 a'8 |
+b'4 d''8 e''8 b'8 b'4 a'8 | g'2. d''8.@c d''16 |
+e''16 d''2~ d''8. b'8. b'16 | c''16 b'2~ b'8. b'8 c''8 |
+d''8 d''8 d''8 d''8 b'8 b'8 g'8 g'8 | a'2. d''8. d''16 |
+e''16 d''2~ d''8. b'8. b'16 | c''16 b'2~ b'8. g'8 a'8 |
+b'4 d''8 e''8 b'8 b'4 a'8 | g'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. d'8 d'8 | g'8 g'8 g'8 g'8 g'4 d'8 d'8 | d'8 e'8 d'8 d'8 d'4 g'8 fis'8 |
+g'8 g'8 g'8 g'8 fis'8 g'8 d'8 g'8 | fis'2. d'8 d'8 |
+g'8 g'8 g'8 g'8 g'4 d'8 d'8 | d'8 e'8 d'8 d'8 d'4 e'8 d'8 |
+d'4 g'8 g'8 g'8 g'4 d'8 | d'2. r4@c |
+{3 g'8 g'8 g'8 } {3 fis'8 fis'8 fis'8 } g'4 r4 | {3 g'8 g'8 g'8 } {3 g'8 g'8 g'8 } g'4 d'8 d'8 |
+g'8 g'8 g'8 g'8 d'8 d'8 e'8 g'8 | fis'8 fis'8 {3 e'8 e'8 e'8 } fis'4 r4 |
+{3 g'8 g'8 g'8 } {3 g'8 g'8 g'8 } g'4 r4 | {3 g'8 g'8 g'8 } {3 g'8 g'8 g'8 } g'4 g'8 fis'8 |
+g'4 g'8 g'8 g'8 g'4 d'8 | d'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. b8 g8 | b8 b8 b8 c'8 d'4 g8 fis8 | g8 g8 g8 c'8 b4 d'8 d'8 |
+d'8 d'8 d'8 d'8 d'8 d'8 d'8 cis'8 | d'2. b8 g8 |
+b8 b8 b8 c'8 d'4 g8 fis8 | g8 g8 g8 c'8 b4 b8 d'8 |
+d'4 d'8 b8 d'8 d'4 c'8 | b2. r4@c |
+{3 b8 b8 b8 } {3 a8 a8 a8 } b4 r4 | {3 d'8 d'8 d'8 } {3 e'8 e'8 e'8 } d'4 g8 a8 |
+b8 b8 b8 b8 g8 g8 b8 cis'8 | d'8 d'8 {3 cis'8 cis'8 cis'8 } d'4 r4 |
+{3 b8 b8 b8 } {3 a8 a8 a8 } b4 r4 | {3 d'8 d'8 d'8 } {3 e'8 e'8 e'8 } d'4 d'8 d'8 |
+d'4 d'8 b8 d'8 d'4 c'8 | b2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. g8 g8 | g8 g8 g8 g8 g4 b,8 d8 | g8 g8 b,8 d8 g,4 b,8 d8 |
+g8 g8 g8 g8 a8 g8 fis8 e8 | d2. g8 g8 |
+g8 g8 g8 g8 g4 b,8 d8 | g8 g8 b,8 d8 g,4 e8 fis8 |
+g4 b,8 e8 d8 d4 d8 | g,2. r4@c |
+{3 g8 g8 g8 } {3 d8 d8 d8 } g4 r4 | {3 g8 g8 g8 } {3 e8 e8 e8 } g4 g8 g8 |
+g8 g8 g8 g8 g8 g8 e8 e8 | d8 d8 {3 a,8 a,8 a,8 } d4 r4 |
+{3 g8 g8 g8 } {3 d8 d8 d8 } g4 r4 | {3 g8 g8 g8 } {3 e8 e8 e8 } g4 b8 a8 |
+g4 b,8 e8 d8 d4 d8 | g,2. s4
+"""
+
+[lyrics.1]
+text = "We are look -- ing t’ward the sky with a hop -- ing, trust -- ing eye, For the com -- ing of the Lamb who once was slain; As He went from earth a -- way He is com -- ing back some day, Yes, we know He is com -- ing a -- gain."
+
+[lyrics.2]
+text = "He is com -- ing by and by, He is com -- ing in the sky, As He prom -- ised in His ev -- er -- last -- ing word; O the glo -- ry it will be when His pres -- ence we shall see, When He comes to, His faith -- ful, re -- ward."
+
+[lyrics.3]
+text = "He is com -- ing back we know, with the an -- gels white as snow, And shall gath -- er all His faith -- ful to Him then; Let us watch and work and pray, and be read -- y ev -- ’ry day, For we know He is com -- ing a -- gain."
+
+[lyrics.chorus]
+text = "He is com -- ing, He is com -- ing, Wheth -- er morn -- ing, noon or night, we know not when; He is com -- ing, He is com -- ing, Yes, we know He is com -- ing a -- gain."
+
+[parts.Alto.lyrics.chorus]
+text = "Com -- ing, He’s com -- ing a -- gain, Com -- ing, yes, com -- ing a -- gain, Wheth -- er morn -- ing, noon or night, we know not when; He’s com -- ing a -- gain; Com -- ing, He’s com -- ing a -- gain, com -- ing, yes, com -- ing a -- gain, Yes, we know He is com -- ing a -- gain."
+
+[parts.Tenor.lyrics.chorus]
+text = "Com -- ing, He’s com -- ing a -- gain, Com -- ing, yes, com -- ing a -- gain, Wheth -- er morn -- ing, noon or night, we know not when; He’s com -- ing a -- gain; Com -- ing, He’s com -- ing a -- gain, com -- ing, yes, com -- ing a -- gain, Yes, we know He is com -- ing a -- gain."
+
+[parts.Bass.lyrics.chorus]
+text = "Com -- ing, He’s com -- ing a -- gain, Com -- ing, yes, com -- ing a -- gain, Wheth -- er morn -- ing, noon or night, we know not when; He’s com -- ing a -- gain; Com -- ing, He’s com -- ing a -- gain, com -- ing, yes, com -- ing a -- gain, Yes, we know He is com -- ing a -- gain."
