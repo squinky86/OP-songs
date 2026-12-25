@@ -1,0 +1,90 @@
+title = "Singing a Wonderful Song"
+copyrights = [
+  "Lyrics and Music: F. L. Eiland, 1910 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 72
+verse_count = 4
+phrase_breaks = ["5:40", "9:48", "13:48", "17:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48", "19:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 ees'8 | aes'8. aes'16 aes'8 ees'8 f'8 aes'8 | c''4. aes'4 r8 | aes'8. aes'16 aes'8 aes'8 bes'8 c''8 |
+ees''4.~! ees''4! ees'8 | aes'8. aes'16 aes'8 ees'8 f'8 aes'8 | c''4. aes'4 r8 | c''8. c''16 c''8 c''16 aes'8. bes'8 |
+aes'2. | ees'4.~@c ees'8 f'16 g'8. | aes'4.~ aes'4 r8 | aes'4.~ aes'8 ees'16 aes'8. |
+c''4.~ c''4 r8 | aes'8. aes'16 aes'8 aes'8 bes'8 c''8 | ees''4.~! ees''4! r8 | ees''4.~ ees''8 ees''16 ees''8. |
+c''4.~ c''4 r8 | c''4.~ c''8 b'16 c''8. | aes'4.~ aes'4 r8 | c''8.\\rit c''16 c''8 c''16 aes'8. bes'8 |
+aes'4.~ aes'4\\spanend s8
+"""
+small_notes = { "3:0" = "r4 bes'8", "7:0" = "r4 bes'8" }
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 ees'8 | c'8. c'16 c'8 c'8 des'8 c'8 | ees'4. c'4 r8 | ees'8. ees'16 ees'8 ees'8 ees'8 aes'8 |
+g'4(! aes'8 bes'4)! ees'8 | c'8. c'16 c'8 c'8 des'8 c'8 | ees'4. c'4 r8 | ees'8. ees'16 ees'8 ees'16 c'8. des'8 |
+c'2. | c'4.~@c c'8 des'16 bes8. | c'4.~ c'4 r8 | c'4.~ c'8 c'16 c'8. |
+ees'4.~ ees'4 r8 | ees'8. ees'16 ees'8 ees'8 ees'8 aes'8 | g'4(! aes'8 bes'4)! r8 | aes'4.~ aes'8 aes'16 aes'8. |
+ees'4.~ ees'4 r8 | ees'4.~ ees'8 d'16 ees'8. | c'4.~ c'4 r8 | ees'8. ees'16 ees'8 ees'16 c'8. des'8 |
+c'4.~ c'4 s8
+"""
+small_notes = { "3:0" = "r4 des'8", "7:0" = "r4 des'8" }
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 ees8 | ees8. ees16 ees8 aes8 aes8 aes8 | aes4. ees4 r8 | c'8. c'16 c'8 c'8 bes8 aes8 |
+bes4(! c'8 des'4)! ees8 | ees8. ees16 ees8 aes8 aes8 aes8 | aes4. ees4 r8 | aes8. aes16 aes8 aes16 ees8. ees8 |
+ees2. | aes8.@c aes16 aes8 aes4 r8 | ees8. ees16 ees8 ees4 r8 | ees8. ees16 ees8 ees4 r8 |
+aes8. aes16 aes8 aes4 r8 | c'8. c'16 c'8 c'8 bes8 aes8 | bes4(! c'8 des'4)! r8 | c'8. c'16 c'8 c'4 r8 |
+aes8. aes16 aes8 aes4 r8 | aes8. aes16 aes8 aes4 r8 | ees8. ees16 ees8 ees4 r8 | aes8. aes16 aes8 g16 aes8. ees8 |
+ees4.~ ees4 s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 ees8 | aes,8. aes,16 aes,8 aes,8 aes,8 aes,8 | aes4. aes,4 r8 | aes8. aes16 aes8 aes8 g8 aes8 |
+ees4.~! ees4! ees8 | aes,8. aes,16 aes,8 aes,8 aes,8 aes,8 | aes4. aes,4 r8 | aes8. aes16 aes8 ees16 ees8. ees8 |
+aes,2. | aes,8.@c aes,16 aes,8 aes,4 r8 | aes,8. aes,16 aes,8 aes,4 r8 | aes,8. aes,16 aes,8 aes,4 r8 |
+aes8. aes16 aes8 aes4 r8 | aes8. aes16 aes8 aes8 g8 aes8 | ees4.~! ees4! r8 | aes8. aes16 aes8 aes4 r8 |
+aes8. aes16 aes8 aes4 r8 | aes8. aes16 aes8 aes4 r8 | aes,8. aes,16 aes,8 aes,4 r8 | aes8. aes16 aes8 ees16 ees8. ees8 |
+aes,4.~ aes,4 s8
+"""
+
+[lyrics.1]
+text = "Out on the glad hills of God’s glo -- ry, Mov -- ing in rap -- tur -- ous throng; The saints are re -- hears -- ing their sto -- ry, @s1"
+
+[lyrics.2]
+text = "The flow of life’s stream they are view -- ing, Cours -- ing its wa -- ters a -- long, In bliss that is ev -- er ac -- cru -- ing, @s1"
+
+[lyrics.3]
+text = "The fruit of the tree of God’s heal -- ing Giv -- eth them ec -- sta -- sy strong; The joy of sal -- va -- tion ap -- peal -- ing, @s1"
+
+[lyrics.4]
+text = "Shall I with the ran -- somed go thith -- er, There to be one of that throng; To try the great theme of re -- demp -- tion, @s1"
+
+[lyrics.chorus]
+text = "Peace is the dream, Glo -- ry’s the theme, Saved the re -- peat and pro -- long; Crown -- ings they bring, Un -- to their King, Sing -- ing a won -- der -- ful song."
+
+[parts.Tenor.lyrics.chorus]
+text = "Peace is the dream, peace is the dream, Glo -- ry’s the theme, glo -- ry’s the theme, Saved the re -- peat and pro -- long; Crown -- ings they bring, crown -- ings they bring, Un -- to their King, un -- to their King. Sing -- ing a won -- der -- ful song."
+
+[parts.Bass.lyrics.chorus]
+text = "Peace is the dream, peace is the dream, Glo -- ry’s the theme, glo -- ry’s the theme, Saved the re -- peat and pro -- long; Crown -- ings they bring, crown -- ings they bring, Un -- to their King, un -- to their King. Sing -- ing a won -- der -- ful song."
+
+[lyrics.s1]
+text = "Sing -- ing a won -- der -- ful song!"
