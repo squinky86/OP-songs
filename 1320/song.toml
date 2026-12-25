@@ -1,0 +1,97 @@
+title = "At the Battle’s Front"
+copyrights = [
+  "Lyrics and Music: Lelia N. Morris, 1906 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "F"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 104
+verse_count = 3
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:64", "13:48", "15:48", "19:48", "21:64", "23:48"]
+non_breaking_phrase_breaks = ["17:16", "21:44"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. a'8 bes'8 | c''4 f'8. f'16 f'4 bes'8 a'8 | g'8 d'8 d'8. d'16 d'4 g'8 a'8 |
+bes'4 e'8. e'16 e'4 f'8 g'8 | a'8 f'8 f'8 d'8 c'4 a'8 bes'8 | c''4 f'8. f'16 f'4 bes'8 a'8 |
+g'8 d''8 d''8 d''8 d''4 bes'8 g'8 | f'4 c''8. d''16 c''8 a'8 f'8 a'8 | g'2 f'4! c''8.@c bes'16 |
+a'4-. a'4-. a'8.-. g'16 f'8. d''16 | c''2 a'8. c''16 d''8. c''16 | bes'4 g'4.. d''16 e''8. d''16 |
+c''4 a'2 c''8. bes'16 | a'4 a'4 a'8. g'16 f'8. d''16 | c''2 a'4 f''8. f''16 |
+e''4 d''4 c''4 b'4 | c''2~ c''8. bes'16 a'8. bes'16 | c''4 c''4.. a'16 bes'8. c''16 |
+d''4 d''2 bes'8. a'16 | g'4 g'8[ a'8] bes'8. d''16 c''8. bes'16 | a'4..( d''16) c''8. bes'16 a'8. bes'16 |
+c''4 c''4.. a'16 bes'8. c''16 | d''4 f''2! f''8. d''16 | c''4 c''8. d''16 c''8 a'8 f'8 a'8 |
+g'2 f'4! s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. f'8 f'8 | f'4 c'8. c'16 c'4 f'8 f'8 | d'8 bes8 bes8. bes16 bes4 d'8 d'8 |
+d'4 c'8. c'16 c'4 c'8 e'8 | f'8 c'8 c'8 bes8 a4 f'8 g'8 | a'4 c'8. c'16 c'4 f'8 f'8 |
+f'8 f'8 f'8 f'8 f'4 g'8 d'8 | c'4 a'8. bes'16 a'8 f'8 c'8 f'8 | e'2 c'4! a'8.@c g'16 |
+f'4-. f'4-. f'8.-. e'16 f'8. bes'16 | a'2 f'8. a'16 bes'8. a'16 | g'4 e'4.. bes'16 c''8. bes'16 |
+a'4 f'2 a'8. g'16 | f'4 f'4 f'8. e'16 f'8. bes'16 | a'2 f'4 a'8. a'16 |
+g'4 g'4 g'4 g'4 | g'2~ g'8. g'16 f'8. g'16 | a'4 a'4.. f'16 g'8. a'16 |
+bes'4 bes'2 g'8. f'16 | e'4 e'8[ f'8] g'8. bes'16 a'8. g'16 | f'2 f'8. g'16 f'8. g'16 |
+a'4 a'4.. f'16 g'8. a'16 | bes'4 d''2! d''8. bes'16 | a'4 a'8. bes'16 a'8 f'8 f'8 f'8 |
+e'4( c'4) c'4! s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. f8 g8 | a4 a8. a16 a4 d'8 c'8 | bes8 f8 f8. f16 f4 f8 fis8 |
+g4 g8. g16 g4 a8 bes8 | c'8 a8 a8 f8 f4 c'8 c'8 | f'4 a8. a16 a4 d'8 c'8 |
+d'8 bes8 bes8 bes8 bes4 d'8 bes8 | a4 c'8. c'16 c'8 c'8 a8 c'8 | c'4( bes4) a4! r4@c |
+c'4-. c'4-. c'4-. r4 | c'4-. c'4-. c'4-. r4 | c'4-. c'4-. c'4-. r4 |
+c'4-. c'4-. c'4-. r4 | c'4-. c'4-. c'4-. r4 | c'4-. c'4-. c'4-. c'8. c'16 |
+c'4 f'4 e'4 d'8[ f'8] | e'2~ e'8. r16 r4 | c'4-. c'4-. c'4-. r4 |
+d'4-. d'4-. d'4-. d'8. c'16 | c'4 c'4 c'8. c'16 c'8. c'16 | c'4..( bes16) a4 r4 |
+c'4-. c'4-. c'4-. r4 | bes4-. f4-. bes4-.! bes8. f16 | f4 c'8. c'16 c'8 c'8 a8 c'8 |
+bes2 a4! s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. f8 f8 | f4 f8. f16 f4 f8 f8 | bes,8 bes,8 bes,8. bes,16 bes,4 bes,8 a,8 |
+g,4 c8. c16 c4 c8 c8 | f8 f8 f8 f8 f4 f8 f8 | f4 f8. f16 f4 f8 f8 |
+bes8 g8 g8 g8 g4 bes,8 bes,8 | c4 c8. c16 c8 c8 c8 c8 | c2 f4! r4@c |
+f4-. c4-. f4-. r4 | f4-. c4-. f4-. r4 | e4-. c4-. e4-. r4 |
+f4-. c4-. f4-. r4 | f4-. c4-. f4-. r4 | f4-. c4-. f4-. f8. f16 |
+g4 g4 g4 g4 | c4 c'8. d'16 c'8[ bes8] a8[ g8] | f4-. c4-. f4-. r4 |
+g4-. d4-. g4-. g8. a16 | bes4 c4 c8. c16 c8. c16 | f2 f4 r4 |
+f4-. c4-. f4-. r4 | bes,4-. bes,4-. bes,4-.! bes,8. bes,16 | c4 c8. c16 c8 c8 c8 c8 |
+c2 f4! s4
+"""
+
+[lyrics.1]
+text = "I’ve en -- list -- ed for life in the ar -- my of the Lord, Tho’ the fight may be long and the strug -- gle fierce and hard; With the ar -- mor of God and the Spir -- it’s trust -- y sword @s1"
+
+[lyrics.2]
+text = "With the ban -- ner of love and of ho -- li -- ness un -- furl’d, Full sal -- va -- tion pro -- claim to a sin -- ful, dy -- ing world; Tho’ the darts thick and fast from the en -- e -- my be hurl’d, @s1"
+
+[lyrics.3]
+text = "Is your name, friend, en -- roll’d with the loy -- al ones and true? Will you dare now to stand with the Sav -- iour’s faith -- ful few? Will you join with me now and the cov -- e -- nant re -- new, @s1"
+
+[lyrics.chorus]
+text = "Hear the tramp! tramp! tramp -- ing of the ar -- my, The tri -- umph shout -- ing, the foe we’re rout -- ing; Hear the tramp! tramp! tramp -- ing of the ar -- my, March -- ing on to vic -- to -- ry, I’m in this ar -- my, this glo -- rious ar -- my, And the God of bat -- tles will de -- fend me, I’m in this ar -- my, this glo -- rious ar -- my, At the front of the bat -- tle you will find me."
+
+[parts.Tenor.lyrics.chorus]
+text = "Tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! March -- ing on to vic -- to -- ry, tramp! tramp! tramp! tramp! tramp! tramp! And the God of bat -- tles will de -- fend me, tramp! tramp! tramp! tramp! tramp! tramp! At the front of the bat -- tle you will find me."
+
+[parts.Bass.lyrics.chorus]
+text = "Tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! tramp! March -- ing on to vic -- to -- ry, hal -- le -- lu -- jah! tramp! tramp! tramp! tramp! tramp! tramp! And the God of bat -- tles will de -- fend me, tramp! tramp! tramp! tramp! tramp! tramp! At the front of the bat -- tle you will find me."
+
+[lyrics.s1]
+text = "At the front of the bat -- tle you will find me."
