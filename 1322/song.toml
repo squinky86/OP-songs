@@ -1,0 +1,107 @@
+title = "I’m a Child of the King"
+copyrights = [
+  "Lyrics: E. R. Latta, 1906 (public domain)",
+  "Music: J. E. Thomas, 1906 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "C"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 84
+verse_count = 3
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "13:48", "15:48", "17:48"]
+optional_phrase_breaks = ["16:48"]
+non_breaking_phrase_breaks = ["8:16", "8:48", "18:16", "18:48"]
+non_breaking_format_resets = ["8:48", "18:48"]
+optional_break_threshold_ticks = 145
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. g'8. g'16 | c''4 c''8. c''16 c''4 g'8. g'16 | a'16 g'8. g'4 e'4 c'8. d'16 |
+e'4 g'8. g'16 c''4 c''8. e''16 | e''16 d''8. d''4 d''4! g'8. g'16 |
+c''4 c''8. c''16 c''4 g'8. g'16 | a'16 a'8. c''4 c''4! c''8. c''16 |
+e''2. d''8. d''16 | c''2.! c''8.@c c''16 |
+e''2. c''8. c''16 | e''2( c''4) c''8. c''16 |
+c''2. a'8. c''16 | c''2~ c''4 g'8. g'16 |
+c''4 c''8. e''16 e''16 d''8. d''4 | d''2. d''8. d''16 |
+e''8. e''16 e''8. d''16 c''4 c''8. c''16 | a'8. b'16 c''8. a'16 g'4 c''8. c''16 |
+e''2. d''8. d''16 | c''2.! s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. e'8. e'16 | e'4 e'8. e'16 e'4 e'8. e'16 | f'16 e'8. e'4 c'4 c'8. c'16 |
+c'4 c'8. c'16 e'4 e'8. g'16 | fis'16 fis'8. fis'4 g'4! f'8. f'16 |
+e'4 e'8. e'16 e'4 e'8. e'16 | f'16 f'8. f'4 e'4! e'8. e'16 |
+g'4 c''8. c''16 g'4 f'8. f'16 | e'8 dis'8 f'4 e'4! e'8.@c e'16 |
+g'4 a'8. a'16 g'4 e'8. e'16 | g'16 g'8. c''4 g'4 g'8. g'16 |
+a'16 a'8. a'4 a'4 f'8. f'16 | e'16 <e' g'>8. e'4 e'4 e'8. e'16 |
+g'4 e'8. g'16 fis'16 fis'8. fis'4 | g'2. g'8. g'16 |
+g'8. g'16 g'8. f'16 e'4 e'8. g'16 | f'8. g'16 a'8. f'16 e'4 e'8. e'16 |
+g'4 c''8. c''16 g'4 f'8. f'16 | e'8 dis'8 f'4 e'4! s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. c'8. c'16 | g4 g8. g16 g4 c'8. c'16 | c'16 c'8. c'4 g4 e8. f16 |
+g4 g8. g16 g4 g8. c'16 | a16 a8. c'4 b4! b8. b16 |
+c'4 g8. g16 g4 c'8. c'16 | c'16 c'8. c'4 c'4! c'8. c'16 |
+c'4 g8. g16 c'4 g8. g16 | g8 fis8 a4 g4! g8.@c g16 |
+c'4 c'8. c'16 c'4 g8. g16 | c'16 c'8. c'4 e'4 e'8. e'16 |
+e'16 e'8. c'4 c'4 c'8. a16 | g16 g8. g4 g4 c'8. c'16 |
+c'4 g8. c'16 a16 a8. c'4 | b2. b8. b16 |
+c'8. c'16 c'8. c'16 g4 g8. c'16 | c'8. c'16 c'8. c'16 c'4 c'8. c'16 |
+c'4 g8. g16 c'4 g8. g16 | g8 fis8 a4 g4! s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. c8. c16 | c4 c8. c16 c4 c8. c16 | c16 c8. c4 c4 c8. b,16 |
+a,4 e8. e16 c4 c8. c16 | d16 d8. d4 <g, g>4! g8. g16 |
+c4 c8. c16 c4 c8. c16 | f16 f8. <a, a>4 c4! a8. a16 |
+g4 g8. g16 g4 g,8. g,16 | c2.! c8.@c c16 |
+c4 a,8. a,16 c4 c8. c16 | c16 e8. g4 c4 c8. c16 |
+a16 a8. a4 f4 f8. f16 | c16 e8. g4 c4 c8. c16 |
+e4 c8. c16 d16 d8. d4 | <g, g>2. g8. g16 |
+c8. c16 c8. c16 c4 c8. e16 | f8. f16 f8. a16 c'4 a8. a16 |
+g4 g8. g16 g4 g,8. g,16 | c2.! s4
+"""
+
+[lyrics.1]
+text = "I’m a child of the King, Who is might -- i -- er far Than the kings of this world In their pal -- a -- ces are; @s1"
+
+[lyrics.2]
+text = "I’m a child of the King, Who has con -- quered the grave, I’m a child of the King, Who is might -- y to save! @s1"
+
+[lyrics.3]
+text = "I’m a child of the King, And His maj -- es -- ty own! I’m a child of the King, And an heir to the throne! @s1"
+
+[lyrics.chorus]
+text = "I’m a child of the King, of the heav -- en -- ly King! What a won -- der -- ful thing! what a won -- der -- ful thing! I’m a child of the heav -- en -- ly King! Of His love I’ll ev -- er sing, And I’ll make His prais -- es ring! I’m a child I’m a child of the heav -- en -- ly King."
+
+[parts.Soprano.lyrics.chorus]
+text = "I’m a child of the King! What a won -- der -- ful thing! I’m a child of the heav -- en -- ly King! Of His love I’ll ev -- er sing, And I’ll make His prais -- es ring! I’m a child of the King."
+
+[parts.Bass.lyrics.chorus]
+text = "I’m a child of the King, of the heav -- en -- ly King! What a won -- der -- ful thing! what a won -- der -- ful thing! I’m a child of the heav -- en -- ly King! Of His love I’ll ev -- er sing, And I’ll make His prais -- es ring! I’m a child I’m a child of the King."
+
+[lyrics.s1]
+text = "I’m a child of the King, What a won -- der -- ful thing! I’m a child I’m a child of the heav -- en -- ly King."
+
+[parts.Soprano.lyrics.s1]
+text = "I’m a child of the King, What a won -- der -- ful thing! I’m a child of the King."
+
+[parts.Bass.lyrics.s1]
+text = "I’m a child of the King, What a won -- der -- ful thing! I’m a child I’m a child of the King."
