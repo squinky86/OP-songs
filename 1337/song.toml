@@ -1,0 +1,89 @@
+title = "We Shall Cross the Sea in Triumph"
+copyrights = [
+  "Lyrics: Carrie E. Breck, 1914 (public domain)",
+  "Music: J. M. Hagan, 1914 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 3
+phrase_breaks = ["4:64", "8:64", "12:64", "16:64", "18:64", "20:64", "24:64", "26:64", "28:64"]
+optional_phrase_breaks = ["2:64", "6:64", "10:64", "14:64", "22:64", "30:64"]
+non_breaking_phrase_breaks = ["17:64", "19:64", "25:64", "27:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+aes'4 ees'4 aes'4. ees'8 | aes'8.[ bes'16] c''8.[ des''16] ees''4 c''4 | bes'4 f'4 bes'4. f'8 | bes'8.[ c''16] des''8.[ ees''16] c''2 |
+c''4 c''4 c''4. bes'8 | aes'4 c''4 f''4 ees''4 | des''4 c''4 bes'4. aes'8 | g'4 f'4 ees'2 |
+ees'4 f'4 g'4. aes'8 | bes'8.[ a'16] bes'8.[ c''16] des''4 c''4 | aes'4 g'4 aes'4. c''8 | des''8.[ c''16] bes'8.[ aes'16] ees''2 |
+ees''4 ees''4 ees''4. ees''8 | f''4 c''4 ees''4 des''4 | c''4 c''4 c''4. des''8 | c''4 bes'4 aes'2 |
+c''2@c ees'2 | f'8. g'16 aes'8. bes'16 c''4 aes'4 | des''2 g'2 | aes'8. bes'16 c''8. des''16 ees''2 |
+c''4 c''4 c''4. c''8 | f''4 ees''4 des''4 c''4 | bes'4 c''4 bes'4. aes'8 | g'4 f'4 ees'2 |
+aes'2 ees'2 | c''8. bes'16 aes'8. bes'16 c''4 ees''4 | f''2 c''2 | ees''8. des''16 des''8. c''16 des''2 |
+c''4 c''4 c''4. c''8 | f''4 c''4 ees''4 des''4 | c''4 des''4 ees''4. ees''8 | ees''4 g'4 aes'2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+aes'4 ees'4 aes'4. ees'8 | aes'8.[ g'16] aes'8.[ bes'16] c''4 aes'4 | bes'4 f'4 bes'4. f'8 | bes'8.[ aes'16] bes'8.[ c''16] aes'2 |
+ees'4 ees'4 ees'4. ees'8 | f'4 aes'4 aes'4 aes'4 | ees'4 ees'4 ees'4. ees'8 | ees'4 d'4 ees'2 |
+ees'4 ees'4 ees'4. ees'8 | ees'4 g'8.[ aes'16] bes'4 aes'4 | ees'4 ees'4 ees'4. c''8 | des''8.[ c''16] bes'8.[ aes'16] g'2 |
+aes'4 aes'4 aes'4. aes'8 | aes'4 ges'4 f'4 f'4 | ees'4 ees'4 ees'4. f'8 | ees'4 des'4 c'2 |
+ees'2@c c'2 | des'8. ees'16 f'8. fes'16 ees'4 c'4 | ees'2 ees'2 | ees'8. ees'16 aes'8. aes'16 aes'2 |
+ees'4 e'4 f'4. ges'8 | f'4 aes'4 ees'4 ees'4 | ees'4 ees'4 ees'4. f'8 | ees'4 d'4 ees'4( des'4) |
+c'2 c'2 | ees'8. ees'16 ees'8. ees'16 ees'4 aes'4 | a'2 a'2 | c''8. bes'16 bes'8. a'16 bes'2 |
+aes'4 aes'4 aes'4. aes'8 | aes'4 ges'4 f'4 f'4 | ees'4 ees'4 aes'4. aes'8 | g'4 ees'4 ees'2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+aes4 ees4 aes4. ees8 | aes8.[ bes16] c'8.[ des'16] ees'4 c'4 | bes4 f4 bes4. f8 | bes8.[ c'16] des'8.[ ees'16] c'2 |
+aes4 aes4 aes4. bes8 | c'4 aes4 aes4 aes4 | g4 aes4 bes4. c'8 | bes4 aes4 g2 |
+g4 aes4 bes4. c'8 | des'8.[ c'16] ees'4 ees'4 ees'4 | c'4 c'4 c'4. c'8 | des'8.[ c'16] bes8.[ aes16] bes2 |
+c'4 c'4 c'4. c'8 | des'4 aes4 aes4 aes4 | aes4 aes4 aes4. aes8 | aes4 g4 aes2 |
+aes4@c ees4 aes4 ees4 | bes8. bes16 aes8. aes16 aes4 aes4 | bes4 g4 bes4 des'4 | c'8. des'16 ees'8. bes16 c'2 |
+aes4 bes4 aes4. aes8 | aes4 aes4 g4 aes4 | ees4 aes4 g4. c'8 | bes4 aes4 g2 |
+aes4 ees4 aes4 ees4 | aes8. g16 aes8. g16 aes4 c'4 | c'4 a4 c'4 f'4 | f'8. f'16 f'8. f'16 ees'2 |
+ees'4 ees'4 ees'4. ees'8 | des'4 aes4 aes4 aes4 | aes4 bes4 c'4. c'8 | bes4 des'4 c'2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+aes4 ees4 aes4. ees8 | aes8.[ g16] aes8.[ bes16] c'4 aes4 | bes4 f4 bes4. f8 | bes8.[ aes16] bes8.[ c'16] aes2 |
+aes4 aes4 aes4. g8 | f4 ees4 des4 c4 | bes,4 aes,4 g,4. aes,8 | bes,4 bes,4 ees2 |
+ees4 ees4 ees4. ees8 | ees4 ees4 aes4 aes4 | aes4 aes4 aes4. c'8 | des'8.[ c'16] bes8.[ aes16] ees2 |
+aes4 aes4 aes4. ges8 | f4 ees4 des4 des4 | ees4 ees4 ees4. ees8 | ees4 ees4 aes,2 |
+aes,2@c aes,2 | des8. des16 des8. des16 aes,4 aes,4 | ees2 ees2 | aes8. aes16 aes8. aes16 aes2 |
+aes4 g4 f4. ees8 | des4 c4 bes,4 aes,4 | g,4 aes,4 bes,4. bes,8 | bes,4 bes,4 ees2 |
+aes,2 aes,2 | aes,8. bes,16 c8. ees16 aes4 aes4 | f2 f2 | bes8. bes16 bes8. bes16 ees2 |
+aes4 aes4 aes4. ges8 | f4 ees4 des4 des4 | ees4 ees4 ees4. ees8 | ees4 ees4 aes,2
+"""
+
+[lyrics.1]
+text = "When we leave the land of E -- gypt, When from bond -- age we are free, Let our cour -- age nev -- er fal -- ter, Tho’ pur -- su -- ing hosts there be. Yea, the sea may be be -- fore us, Moun -- tain heights on ei -- ther hand, Still God’s lov -- ing care is o’er us, We shall reach the prom -- ised land."
+
+[lyrics.2]
+text = "When we come to seas of sor -- row, And we fear to go a -- cross, When we dread the dark to -- mor -- row, When we come to pain and loss, God is a -- ble to de -- liv -- er, He is with us night and day; He who rul -- eth sea and riv -- er Is our com -- fort and our stay."
+
+[lyrics.3]
+text = "We shall cross the sea in tri -- umph, For our God is strong to aid, And His love is ev -- er -- last -- ing, We shall nev -- er be a -- fraid. He will cut the sea a -- sun -- der, He will make our jour -- ney calm, And a -- bove the wa -- ter’s thun -- der Shall be heard the vic -- tor’s psalm."
+
+[lyrics.chorus]
+text = "We shall cross the sea in tri -- umph, For the wa -- ters will di -- vide, And the Lord will go be -- fore us, Our Com -- man -- der and our Guide; Praise, oh, praise His name for -- ev -- er, He will tri -- umph glo -- rious -- ly; Pha -- raoh’s host shall not a -- larm us, Christ will give us vic -- to -- ry!"
+
+[parts.Tenor.lyrics.chorus]
+text = "We shall cross, shall cross the sea in tri -- umph, For the wa -- ters wa -- ters will di -- vide, And the Lord will go be -- fore us, Our Com -- man -- der and our Guide; Praise, oh, praise, yes, praise His name for -- ev -- er, He will tri -- umph tri -- umph glo -- rious -- ly; Pha -- raoh’s host shall not a -- larm us, Christ will give us vic -- to -- ry!"
