@@ -1,0 +1,72 @@
+title = "What Will You Do With Jesus?"
+copyrights = [
+  "Lyrics: A. B. Simpson, 1891 (public domain)",
+  "Music: Charles Edward Pollock, 1914 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "F"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 80
+verse_count = 5
+phrase_breaks = ["4:48", "8:48", "12:48"]
+optional_phrase_breaks = ["2:48", "6:48", "10:48", "14:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+a'8 a'8 a'8 a'8 g'8 f'8 | c''4 d''8 c''4. | a'8 a'8 a'8 a'8 g'8 f'8 | g'4 a'8 g'4. |
+a'8 a'8 a'8 a'8 g'8 f'8 | c''4 d''8 c''4. | f'8 g'8 a'8 bes'4 a'8 | g'4. f'4. |
+g'8 g'8 a'8 bes'4. | a'8 a'8 bes'8 c''4. | d''8 d''8 d''8 c''4 a'8 | a'4. g'4. |
+a'8 a'8 a'8 a'8 g'8 f'8 | c''4 d''8 c''4. | f'8 g'8 a'8 bes'4 a'8 | g'4. f'4.
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+f'8 f'8 f'8 f'8 f'8 f'8 | f'4 f'8 f'4. | f'8 f'8 f'8 f'8 e'8 f'8 | e'4 f'8 e'4. |
+f'8 f'8 f'8 f'8 f'8 f'8 | f'4 f'8 f'4. | f'8 f'8 f'8 f'4 f'8 | e'4. f'4. |
+e'8 e'8 f'8 g'4. | f'8 f'8 f'8 f'4. | f'8 f'8 f'8 f'4 f'8 | f'4. e'4. |
+f'8 f'8 f'8 f'8 f'8 f'8 | f'4 f'8 f'4. | f'8 f'8 f'8 f'4 f'8 | e'4. f'4.
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+c'8 c'8 c'8 c'8 bes8 a8 | a4 bes8 a4. | c'8 c'8 c'8 c'8 c'8 c'8 | c'4 c'8 c'4. |
+c'8 c'8 c'8 c'8 bes8 a8 | a4 bes8 a4. | a8 bes8 c'8 d'4 c'8 | bes4. a4. |
+c'8 c'8 c'8 c'4. | c'8 c'8 g8 a4. | bes8 bes8 bes8 a4 c'8 | c'4. c'4. |
+c'8 c'8 c'8 c'8 bes8 a8 | a4 bes8 a4. | a8 bes8 c'8 d'4 c'8 | bes4. a4.
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+f8 f8 f8 f8 f8 f8 | f4 f8 f4. | f8 f8 f8 f8 g8 a8 | g4 f8 c4. |
+f8 f8 f8 f8 f8 f8 | f4 f8 f4. | f8 f8 f8 bes,4 f8 | c4. f4. |
+c8 c8 c8 c4. | f8 f8 f8 f4. | bes,8 bes,8 bes,8 f4 f8 | c4. c4. |
+f8 f8 f8 f8 f8 f8 | f4 f8 f4. | f8 f8 f8 bes,4 f8 | c4. f4.
+"""
+
+[lyrics.1]
+text = "Je -- sus is stand -- ing in Pi -- late’s Hall, Friend -- less, for -- sak -- en, be -- trayed by all; Heark -- en! what mean -- eth the sud -- den call; What will you do with Je -- sus? What will you do? What will you do? What will you do with Je -- sus? Heark -- en! what mean -- eth the sud -- den call; What will you do with Je -- sus?"
+
+[lyrics.2]
+text = "Je -- sus is stand -- ing on tri -- al still, You can be false to Him if you will; You can be faith -- ful thro’ good or ill; What will you do with Je -- sus? What will you do? What will you do? What will you do with Je -- sus? You can be faith -- ful thro’ good or ill; What will you do with Je -- sus?"
+
+[lyrics.3]
+text = "Will you e -- vade Him as Pi -- late tried, Or will you choose Him what -- e’er be -- tide; Vain -- ly you strug -- gle from Him to hide; What will you do with Je -- sus? What will you do? What will you do? What will you do with Je -- sus? Vain -- ly you strug -- gle from Him to hide; What will you do with Je -- sus?"
+
+[lyrics.4]
+text = "Will you, like Pe -- ter, your Lord de -- ny? Or will you scorn from His foes to fly, Dar -- ing for Je -- sus to live or die; What will you do with Je -- sus? What will you do? What will you do? What will you do with Je -- sus? Dar -- ing for Je -- sus to live or die; What will you do with Je -- sus?"
+
+[lyrics.5]
+text = "“Je -- sus, I give Thee my heart to -- day; Je -- sus, I fol -- low Thee all the way, Glad -- ly o -- bey -- ing Thee,” will you say; “This will I do with Je -- sus?” This will I do, This will I do, This will I do with Je -- sus; Glad -- ly I’ll fol -- low Him all the way, This will I do with Je -- sus."
