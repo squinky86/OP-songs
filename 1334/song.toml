@@ -1,0 +1,117 @@
+title = "If We Only Understood"
+copyrights = [
+  "Lyrics: Anonymous, 1914 (public domain)",
+  "Music: Charles Edward Pollock, 1914 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Eb"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 76
+verse_count = 4
+phrase_breaks = ["3:56", "5:56", "7:56", "9:56", "11:56", "13:56", "15:56", "17:56", "19:56"]
+non_breaking_phrase_breaks = ["9:64", "11:64", "12:48", "15:64", "17:64", "18:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 s4 s8 ees'16 f'16 | g'8. g'16 g'8. f'16 f'8 ees'4 bes'16 bes'16 |
+c''8. c''16 ees''8. c''16 bes'4. g'16 aes'16 | bes'8. bes'16 c''8. bes'16 bes'8 g'4 ees'16 f'16 |
+g'8. g'16 f'8. ees'16 f'4. ees'16 f'16 | g'8. g'16 g'8. f'16 f'8 ees'4 bes'16 bes'16 |
+c''8. c''16 ees''8. c''16 bes'4. g'16 aes'16 | bes'8. bes'16 c''8. bes'16 bes'8 g'4 ees'16 f'16 |
+g'8. g'16 g'8. f'16 ees'4. g'16@c aes'16 |
+bes'2~ bes'8. bes'16 g'8. aes'16 | bes'2~ bes'4 r8 bes'16 bes'16 |
+c''2~ c''8. ees''16 d''8. c''16 | bes'2~ bes'4 r8 g'16 aes'16 |
+bes'8. bes'16 c''8. bes'16 bes'8 g'4 ees'16 f'16 |
+g'8. g'16 f'8. ees'16 f'4. g'16 aes'16 |
+bes'2~ bes'8. bes'16 g'8. aes'16 | bes'2~ bes'4 r8 bes'16 bes'16 |
+c''2~ c''8. ees''16 d''8. c''16 | bes'2~ bes'4 r8 g'16 aes'16 |
+bes'8. bes'16 c''8. bes'16 bes'8 g'4 ees'16 f'16 |
+g'8. g'16 g'8. f'16 ees'4. s8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 s4 s8 ees'16 ees'16 | ees'8. ees'16 ees'8. ees'16 ees'8 ees'4 g'16 g'16 |
+aes'8. aes'16 aes'8. aes'16 g'4. ees'16 f'16 | g'8. g'16 aes'8. g'16 g'8 ees'4 ees'16 d'16 |
+ees'8. ees'16 bes8. c'16 d'4. ees'16 ees'16 | ees'8. ees'16 ees'8. ees'16 ees'8 ees'4 g'16 g'16 |
+aes'8. aes'16 aes'8. aes'16 g'4. ees'16 f'16 | g'8. g'16 aes'8. g'16 g'8 ees'4 ees'16 ees'16 |
+ees'8. ees'16 ees'8. d'16 ees'4. ees'16@c f'16 |
+g'8. g'16 f'8. aes'16 g'8. r16 r4 | ees'8. g'16 f'8. aes'16 g'4 r8 g'16 g'16 |
+aes'2~ aes'8. c''16 bes'8. aes'16 | g'8. g'16 f'8. aes'16 g'4 r8 ees'16 f'16 |
+g'8. g'16 aes'8. g'16 g'8 ees'4 ees'16 d'16 |
+ees'8. ees'16 bes8. c'16 d'4. ees'16 f'16 |
+g'8. g'16 f'8. aes'16 g'8. r16 r4 | ees'8. g'16 f'8. aes'16 g'4 r8 g'16 g'16 |
+aes'2~ aes'8. c''16 bes'8. aes'16 | g'8. g'16 f'8. aes'16 g'4 r8 ees'16 f'16 |
+g'8. g'16 aes'8. g'16 g'8 ees'4 ees'16 ees'16 |
+ees'8. ees'16 ees'8. d'16 ees'4. s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 s4 s8 g16 aes16 | bes8. bes16 bes8. aes16 aes8 g4 ees'16 ees'16 |
+ees'8. ees'16 c'8. ees'16 ees'4. bes16 bes16 | ees'8. ees'16 ees'8. ees'16 ees'8 bes4 bes16 bes16 |
+bes8. bes16 bes8. a16 bes4. g16 aes16 | bes8. bes16 bes8. aes16 aes8 g4 ees'16 ees'16 |
+ees'8. ees'16 c'8. ees'16 ees'4. bes16 bes16 | ees'8. ees'16 ees'8. ees'16 ees'8 bes4 a16 a16 |
+bes8. bes16 bes8. aes16 g4. bes16@c bes16 |
+ees'8. ees'16 d'8. d'16 ees'8. r16 r4 | bes8. ees'16 d'8. d'16 ees'4 r8 ees'16 ees'16 |
+ees'4 ees'4 ees'8. ees'16 ees'8. ees'16 | ees'8. ees'16 d'8. d'16 ees'4 r8 bes16 bes16 |
+ees'8. ees'16 ees'8. ees'16 ees'8 bes4 bes16 bes16 |
+bes8. bes16 bes8. a16 bes4. bes16 bes16 |
+ees'8. ees'16 d'8. d'16 ees'8. r16 r4 | bes8. ees'16 d'8. d'16 ees'4 r8 ees'16 ees'16 |
+ees'4 ees'4 ees'8. ees'16 ees'8. ees'16 | ees'8. ees'16 d'8. d'16 ees'4 r8 bes16 bes16 |
+ees'8. ees'16 ees'8. ees'16 ees'8 bes4 a16 a16 |
+bes8. bes16 bes8. aes16 g4. s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 s4 s8 ees16 ees16 | ees8. ees16 ees8. ees16 ees8 ees4 ees16 ees16 |
+aes8. aes16 aes8. aes16 ees4. ees16 ees16 | ees8. ees16 ees8. ees16 ees8 ees4 g16 f16 |
+ees8. ees16 d8. c16 bes,4. ees16 ees16 | ees8. ees16 ees8. ees16 ees8 ees4 ees16 ees16 |
+aes8. aes16 aes8. aes16 ees4. ees16 ees16 | ees8. ees16 ees8. ees16 ees8 ees4 c16 c16 |
+bes,8. bes,16 bes,8. bes,16 ees4. ees16@c ees16 |
+ees8. ees16 bes,8. bes,16 ees8. r16 r4 | g8. ees16 bes,8. bes,16 ees4 r8 ees16 ees16 |
+aes4 aes4 aes8. aes16 aes8. aes16 | ees8. ees16 bes,8. bes,16 ees4 r8 ees16 ees16 |
+ees8. ees16 ees8. ees16 ees8 ees4 g16 f16 |
+ees8. ees16 d8. c16 bes,4. ees16 ees16 |
+ees8. ees16 bes,8. bes,16 ees8. r16 r4 | g8. ees16 bes,8. bes,16 ees4 r8 ees16 ees16 |
+aes4 aes4 aes8. aes16 aes8. aes16 | ees8. ees16 bes,8. bes,16 ees4 r8 ees16 ees16 |
+ees8. ees16 ees8. ees16 ees8 ees4 c16 c16 |
+bes,8. bes,16 bes,8. bes,16 ees4. s8
+"""
+
+[lyrics.1]
+text = "Could we but draw back the cur -- tain, That sur -- rounds each oth -- er’s lives, See the na -- ked heart and spir -- it, Know what spur the ac -- tion gives; Of -- ten we should find it clear -- er, Pur -- er than we judge we should— We would love each oth -- er bet -- ter, If we on -- ly un -- der -- stood."
+
+[lyrics.2]
+text = "Could we judge all deeds by mo -- tives, See the good and bad with -- in, Of -- ten we would love the sin -- ner All the while we loathed the sin; Could we know the pow -- ers work -- ing To o’er -- throw in -- teg -- ri -- ty, We would judge each oth -- er’s er -- rors With more pa -- tient char -- i -- ty."
+
+[lyrics.3]
+text = "If we knew the cares and tri -- als, Knew the ef -- fort all in vain, All the bit -- ter dis -- ap -- point -- ment, Un -- der -- stood the loss and pain; Would the grim ex -- te -- rior rough -- ness, Seem, I won -- der, just the same? Would we help where now we hin -- der, Would we pit -- y where we blame?"
+
+[lyrics.4]
+text = "Ah, we judge each oth -- er harsh -- ly, Know -- ing not life’s hid -- den force, Know -- ing not the fount of ac -- tion Is less tur -- bulent at its source; See -- ing not a -- mid the e -- vil, All the gold -- en grains of good— Oh! we’d love each oth -- er bet -- ter, If we on -- ly un -- der -- stood."
+
+[lyrics.chorus]
+text = "If we on -- ly un -- der -- stood, If we on -- ly un -- der -- stood, We would love each oth -- er bet -- ter, If we on -- ly un -- der -- stood, If we on -- ly un -- der -- stood, If we on -- ly un -- der -- stood, We would love each oth -- er bet -- ter, If we on -- ly un -- der -- stood."
+
+[parts.Alto.lyrics.chorus]
+text = "If we on -- ly un -- der -- stood, on -- ly un -- der -- stood, If we on -- ly if we on -- ly un -- der -- stood, We would love each oth -- er bet -- ter, If we on -- ly un -- der -- stood, If we on -- ly un -- der -- stood, on -- ly un -- der -- stood, If we on -- ly if we on -- ly un -- der -- stood, We would love each oth -- er bet -- ter, If we on -- ly un -- der -- stood."
+
+[parts.Tenor.lyrics.chorus]
+text = "If we on -- ly un -- der -- stood, on -- ly un -- der -- stood, If we on -- ly, on -- ly, if we on -- ly un -- der -- stood, We would love each oth -- er bet -- ter, If we on -- ly un -- der -- stood, If we on -- ly un -- der -- stood, on -- ly un -- der -- stood, If we on -- ly, on -- ly, if we on -- ly un -- der -- stood, We would love each oth -- er bet -- ter, If we on -- ly un -- der -- stood."
+
+[parts.Bass.lyrics.chorus]
+text = "If we on -- ly un -- der -- stood, on -- ly un -- der -- stood, If we on -- ly, on -- ly, if we on -- ly un -- der -- stood, We would love each oth -- er bet -- ter, If we on -- ly un -- der -- stood, If we on -- ly un -- der -- stood, on -- ly un -- der -- stood, If we on -- ly, on -- ly, if we on -- ly un -- der -- stood, We would love each oth -- er bet -- ter, If we on -- ly un -- der -- stood."
