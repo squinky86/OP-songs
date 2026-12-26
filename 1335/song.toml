@@ -1,0 +1,72 @@
+title = "I Am Kept By Him Alone"
+copyrights = [
+  "Lyrics: E. R. Latta, 1911 (public domain)",
+  "Music: Woodie W. Smith, 1911 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "C"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 80
+verse_count = 4
+phrase_breaks = ["4:64", "8:64", "12:64"]
+optional_phrase_breaks = ["2:64", "6:64", "10:64", "14:64"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+e'4. f'8 g'8 c''8 b'8 a'8 | g'2 e'2 | f'4. g'8 a'8 g'8 d'8. d'16 | e'4(\\< f'4\\> e'2)\\! |
+e'4. f'8 g'8 c''8 b'8 a'8 | g'2 c''2 | b'4. a'8 g'8 g'8 a'8. a'16 | b'2~ b'2 |
+c''4.@c c''8 d''8. c''16 b'8 a'8 | g'2 e'2 | f'4. g'8 a'8 g'8 d'8. d'16 | e'4(\\< f'4\\> e'2)\\! |
+e'4. f'8 g'8 g'8 a'8 b'8 | c''2 g'2 | b'4. a'8 g'8 g'8 a'8 b'8 | c''2~\\< c''4~\\> c''4\\!
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+c'4. d'8 e'8 e'8 g'8 f'8 | e'2 c'2 | d'4. e'8 f'8 e'8 b8. b16 | c'2~\\< c'2\\! |
+c'4. d'8 e'8 e'8 g'8 f'8 | e'2 e'2 | d'4. c'8 b8 b8 c'8. c'16 | d'2( f'2) |
+e'4.@c g'8 f'8. a'16 g'8 f'8 | e'2 c'2 | d'4. e'8 f'8 e'8 b8. b16 | c'2~\\< c'2\\! |
+c'4. d'8 e'8 e'8 f'8 f'8 | e'2 e'2 | f'4. f'8 f'8 f'8 f'8 f'8 | e'2~\\< e'4~\\> e'4\\!
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+g4. g8 c'8 g8 a8 b8 | c'2 g2 | g4. g8 g8 g8 g8. g16 | g4(\\< a4\\> g2)\\! |
+g4. g8 c'8 g8 a8 b8 | c'2 g2 | g4. fis8 g8 g8 fis8. fis16 | g2~ g2 |
+g4.@c g8 a8. a16 a8 b8 | c'2 g2 | g4. g8 g8 g8 g8. g16 | g4(\\< a4\\> g2)\\! |
+g4. g8 c'8 c'8 c'8 g8 | g2 c'2 | d'4. d'8 d'8 d'8 d'8 g8 | g2~\\< g4~\\> g4\\!
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+c4. c8 c8 c8 c8 c8 | c2 c2 | g,4. g,8 g,8 g,8 g,8. g,16 | c2~\\< c2\\! |
+c4. c8 c8 c8 c8 c8 | c2 c2 | d4. d8 d8 d8 d8. d16 | g,2~ g,2 |
+c4.@c e8 f8. f16 f8 f8 | c2 c2 | g,4. g,8 g,8 g,8 g,8. g,16 | c2~\\< c2\\! |
+c4. c8 c8 c8 f8 d8 | c2 c2 | g4. g8 g8 g8 g8 g8 | c2~\\< c4~\\> c4\\!
+"""
+
+[lyrics.1]
+text = "In this world of sin and trou -- ble, Where so ma -- ny ills are known, If I shun the way of e -- vil, I am kept by Him a -- lone."
+
+[lyrics.2]
+text = "If by faith, in Him con -- fid -- ing, I will fol -- low day by day, In pur -- su -- ance of His guid -- ing, He’ll go with me all the way."
+
+[lyrics.3]
+text = "What if some should try to tempt me, And my name and home de -- stroy; By His grace ’tis mine to con -- quer, What -- so -- ev -- er may an -- noy."
+
+[lyrics.4]
+text = "When my pil -- grim -- age is o -- ver, I shall see Him on His throne, And I’ll sing thro’ end -- less a -- ges, I am kept by Him a -- lone."
+
+[lyrics.chorus]
+text = "On the cross He died to save me, And He ev -- er is my own. From the sins that would en -- slave me, I am kept by Him a -- lone."
