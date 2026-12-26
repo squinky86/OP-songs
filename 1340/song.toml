@@ -1,0 +1,89 @@
+title = "O, the Grand Old Book!"
+copyrights = [
+  "Lyrics and Music: Flavil Hall, 1908 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 88
+verse_count = 3
+phrase_breaks = ["3:48", "5:48", "7:48", "9:64", "12:48", "14:48"]
+optional_phrase_breaks = ["2:48", "4:48", "6:40", "8:48", "11:48", "13:48", "15:48"]
+non_breaking_phrase_breaks = ["10:48", "16:48"]
+optional_break_threshold_ticks = 160
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. d'8 g'8 | b'8 b'8 b'8 b'8 c''8 b'8 a'8 g'8 | d''8 d''8 d''8 d''8 d''2~ | d''2. b'8 b'8 |
+c''8 b'8 a'8 g'8 a'4! d'8 g'8 | b'8 b'8 b'8 b'8 c''8 b'8 a'8 g'8 | d''8 d''8 d''8 d''8 d''2~ | d''2.\\< b'8\\! b'8 |
+c''8 a'8 fis'8 d'8 g'2 | g'8@c a'8 b'8 c''8 d''2~ | d''2. d'8 d'8 | e'8 fis'8 g'8 a'8 b'4 b'8 b'8 |
+c''8 c''8 c''8 c''8 b'8 b'8 a'8 g'8 | d''8 d''8 d''8 d''8 d''2~ | d''2.\\< b'8\\! b'8 | c''8 a'8 fis'8 d'8 g'2~ |
+g'2.! s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+splice_lyrics_into = "soprano"
+notes = """
+s2. d'8 d'8 | g'8 g'8 g'8 g'8 g'8 g'8 d'8 d'8 | g'8 g'8 g'8 fis'8 g'4 g'8 g'8 | a'8 fis'8 g'8 a'8 g'4 g'8 g'8 |
+fis'8 g'8 d'8 g'8 fis'4! d'8 d'8 | g'8 g'8 g'8 g'8 g'8 g'8 d'8 d'8 | g'8 g'8 g'8 fis'8 g'4 g'8 g'8 | a'8\\< fis'8 g'8 a'8 g'4 g'8\\! g'8 |
+a'8 fis'8 d'8 d'8 d'2 | d'8@c d'8 g'8 a'8 b'4 b'4 | g'4 fis'4 g'4 d'8 d'8 | e'8 fis'8 g'8 a'8 b'4 g'8 g'8 |
+g'8 g'8 g'8 g'8 g'8 g'8 d'8 d'8 | g'8 g'8 g'8 fis'8 g'4 g'8 g'8 | a'8\\< fis'8 g'8 a'8 g'4 g'8\\! g'8 | a'8 fis'8 d'8 d'8 d'4 d'4 |
+d'8 e'8 g'8 d'8 d'4! s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+splice_lyrics_into = "soprano"
+notes = """
+s2. b8 b8 | d'8 d'8 d'8 d'8 e'8 d'8 c'8 b8 | d'8 d'8 d'8 c'8 b4 b8 b8 | c'8 c'8 c'8 c'8 b4 d'8 d'8 |
+d'8 d'8 d'8 cis'8 d'4! b8 b8 | d'8 d'8 d'8 d'8 e'8 d'8 c'8 b8 | d'8 d'8 d'8 c'8 b4 b8 b8 | c'8\\< c'8 c'8 c'8 b4 d'8\\! d'8 |
+d'8 d'8 c'8 c'8 b2 | b8@c c'8 d'8 d'8 d'4 d'4 | d'4 c'4 b4 d8 d8 | e8 fis8 g8 a8 b4 d'8 d'8 |
+e'8 e'8 e'8 e'8 d'8 d'8 c'8 b8 | d'8 d'8 d'8 c'8 b4 b8 b8 | c'8\\< c'8 c'8 c'8 b4 d'8\\! d'8 | d'8 d'8 c'8 c'8 b4 b4 |
+g8 g8 b8 d'8 b4! s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+splice_lyrics_into = "soprano"
+notes = """
+s2. g8 g8 | g8 g8 g8 g8 g8 g8 g8 g8 | b8 b8 b8 a8 g4 g8 g8 | fis8 d8 e8 fis8 g4 g8 g8 |
+a8 g8 fis8 e8 d4! g8 g8 | g8 g8 g8 g8 g8 g8 g8 g8 | b8 b8 b8 a8 g4 g8 g8 | fis8\\< d8 e8 fis8 g4 g8\\! g8 |
+d8 d8 d8 d8 g,2 | g8@c g8 g8 g8 g4 g4 | b4 a4 g4 d8 d8 | e8 fis8 g8 a8 b4 g8 g8 |
+c8 d8 e8 fis8 g8 g8 g8 g8 | b8 b8 b8 a8 g4 g8 g8 | fis8\\< d8 e8 fis8 g4 g8\\! g8 | d8 d8 d8 d8 g,4 g,4 |
+b,8 c8 d8 b,8 g,4! s4
+"""
+
+[lyrics.1]
+text = "O, the grand old Book has stood the tri -- als of the a -- ges past! Tho’ the bat -- tles have been strong, Tho’ the bat -- tles have been strong, And ’twill stand the storms un -- til e -- ter -- nal day shall dawn at last, And God’s love shall be our song, And God’s love shall be our song."
+
+[parts.Soprano.lyrics.1]
+text = "O, the grand old Book has stood the tri -- als of the a -- ges past! Tho’ the bat -- tles have been strong, And ’twill stand the storms un -- til e -- ter -- nal day shall dawn at last, And God’s love shall be our song."
+
+[lyrics.2]
+text = "Ev -- ’ry creed that’s made by men will per -- ish in e -- ter -- nal night, Heav -- en’s Book a -- lone shall stand, Heav -- en’s Book a -- lone shall stand, ’Tis the on -- ly light to guide us in the way of truth and right, And to that bright hap -- py land, And to that bright hap -- py land."
+
+[parts.Soprano.lyrics.2]
+text = "Ev -- ’ry creed that’s made by men will per -- ish in e -- ter -- nal night, Heav -- en’s Book a -- lone shall stand, ’Tis the on -- ly light to guide us in the way of truth and right, And to that bright hap -- py land."
+
+[lyrics.3]
+text = "Back, then, from the wars of par -- ties, and the con -- flicts of the creeds, To the Word of God a -- lone, To the Word of God a -- lone, To the blood- -- bought Church of God, yes, to the way our Cap -- tain leads, Thus in Him we may “be one,” Thus in Him we may “be one.”"
+
+[parts.Soprano.lyrics.3]
+text = "Back, then, from the wars of par -- ties, and the con -- flicts of the creeds, To the Word of God a -- lone, To the blood- -- bought Church of God, yes, to the way our Cap -- tain leads, Thus in Him we may “be one.”"
+
+[lyrics.chorus]
+text = "O, the grand old Book! the grand old Book! Send it forth to ev -- ’ry land, For ’twill lead the souls in dark -- ness to the light of bright -- est day, And for ev -- er -- more shall stand, And for ev -- er -- more shall stand for ev -- er -- more shall stand."
+
+[parts.Soprano.lyrics.chorus]
+text = "O, the grand old Book! Send it forth to ev -- ’ry land, For ’twill lead the souls in dark -- ness to the light of bright -- est day, And for ev -- er -- more shall stand"
