@@ -1,0 +1,77 @@
+title = "Jesus Pleads"
+copyrights = [
+  "Lyrics: E. R. Latta, 1912 (public domain)",
+  "Music: J. M. Hagan, 1912 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "E"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 92
+verse_count = 3
+phrase_breaks = ["3:48", "6:48", "9:48", "11:48", "15:48"]
+optional_phrase_breaks = ["2:48", "5:48", "7:48", "10:48", "13:40"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. e'8 fis'8 | gis'8 gis'8 gis'8 gis'8 gis'4 gis'8 a'8 | b'8 b'8 b'8 b'8 b'4 gis'8 b'8 |
+e''4. e''8 dis''4 cis''4 | b'2. e'8 fis'8 | gis'8 gis'8 gis'8 gis'8 gis'4 gis'8 a'8 |
+b'8 b'8 b'8 b'8 b'4 cis''8 e''8 | b'4. a'8 gis'4 fis'4 | e'2. e''8@c dis''8 |
+cis''8 cis''8 cis''8 cis''8 cis''4 e''8 cis''8 | cis''8 b'8 b'8 b'8 gis'4 a'8 gis'8 |
+fis'2~ fis'8 cis''8 b'8. a'16 | gis'2~ gis'8 b8%p e'8 fis'8 | gis'2~ gis'8 b'8 b'8 b'8 |
+a'2. b'8 a'8 | gis'4-. r8! e'8 gis'4\\rit fis'4 | e'2.\\spanend s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. e'8 e'8 | e'8 e'8 e'8 e'8 e'4 e'8 fis'8 | gis'8 gis'8 gis'8 gis'8 gis'4 e'8 gis'8 |
+gis'4. gis'8 fis'4 e'4 | dis'2. e'8 e'8 | e'8 e'8 e'8 e'8 e'4 e'8 fis'8 |
+gis'8 gis'8 gis'8 gis'8 gis'4 a'8 gis'8 | e'4. e'8 e'4 dis'4 | e'2. gis'8@c b'8 |
+a'8 a'8 a'8 a'8 a'4 cis''8 a'8 | a'8 gis'8 gis'8 gis'8 e'4 fis'8 e'8 |
+dis'2~ dis'8 a'8 gis'8. fis'16 | e'2~ e'8 r8%p r4 | r8 e'8 e'8 e'8 e'8 r8 r4 |
+r8 e'8 e'8 e'8 fis'4 e'8 fis'8 | e'4-. r8! e'8 e'4 dis'4 | e'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. gis8 a8 | b8 b8 b8 b8 b4 b8 b8 | e'8 e'8 e'8 e'8 e'4 b8 b8 |
+cis'4. b8 ais4 ais4 | b2. gis8 a8 | b8 b8 b8 b8 b4 b8 b8 |
+e'8 e'8 e'8 e'8 e'4 e'8 b8 | b4. cis'8 b4 a4 | gis2. e'8@c e'8 |
+e'8 e'8 e'8 e'8 e'4 e'8 e'8 | e'8 e'8 e'8 e'8 b4 r4 |
+r4 b8 b8 b4 r4 | r8 b8 b8. b16 b8 r8%p r4 | r8 b8 b8 b8 cis'8 r8 r4 |
+r8 cis'8 cis'8 cis'8 cis'4 b8 cis'8 | b4-. r8! gis8 b4 a4 | gis2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. e8 e8 | e8 e8 e8 e8 e4 e8 e8 | e8 e8 e8 e8 e4 e8 e8 |
+cis4. cis8 fis4 fis4 | b,2. e8 e8 | e8 e8 e8 e8 e4 e8 e8 |
+e8 e8 e8 e8 e4 e8 e8 | gis4. a8 b4 b,4 | e2. e8@c gis8 |
+a8 a8 a8 a8 a4 a8 a8 | e8 e8 e8 e8 e4 r4 |
+r4 b,8 b,8 b,4 r4 | r8 e8 e8. e16 e8 r8%p r4 | r8 e8 e8 e8 cis8 r8 r4 |
+r8 a8 a8 a8 fis4 gis8 a8 | b4-. r8! b,8 b,4 b,4 | e2. s4
+"""
+
+[lyrics.1]
+text = "Je -- sus pleads with ev -- ’ry one, By the guilt of sin un -- done, To be rec -- on -- ciled to God; Sin -- ner, hark -- en to His plea, While He waits to par -- don thee, Thro’ His pre -- cious cleans -- ing blood."
+
+[lyrics.2]
+text = "Je -- sus pleads with young and old, To be mem -- bers of His fold, And to share His won -- drous love; Sin -- ner, turn Him not a -- way, But ac -- cept of Him to -- day, And His ten -- der mer -- cy prove!"
+
+[lyrics.3]
+text = "Je -- sus pleads with griefs He bore, That He might the lost re -- store To their first and blest es -- tate; Shall we slight His love and pain? Shall we make His death in vain? Shall we bid Him in too late?"
+
+[lyrics.chorus]
+text = "Je -- sus pleads with you and me, His dis -- ci -- ples here to be, Or be lost e -- ter -- nal -- ly! E -- ter -- nal -- ly, e -- ter -- nal -- ly, Or be lost e -- ter -- nal -- ly."
