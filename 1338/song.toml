@@ -1,0 +1,91 @@
+title = "Will You Come?"
+copyrights = [
+  "Lyrics: Jessie Brown Pounds, 1887 (public domain)",
+  "Music: J. H. Fillmore, Sr., 1887 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "A"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 88
+verse_count = 3
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "13:48", "15:48"]
+non_breaking_phrase_breaks = ["10:48", "12:48", "16:16", "16:48", "17:16"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. cis'8 d'8 | e'4 e'8. e'16 e'8 a'4 gis'8 | fis'4 a'8. fis'16 e'4 cis'8 d'8 |
+e'4 e'8. e'16 e'8 a'4 a'8 | d''8[ cis''8] b'8 a'8 b'4 a'8-( b'8-) |
+cis''4 cis''8. cis''16 d''8[ cis''8] b'8 a'8 | fis'4 fis'8. fis'16 b'8[ a'8] gis'8 fis'8 |
+e'4 e'8. e'16 e'8 a'4 a'8 | a'8[ gis'8] fis'8 gis'8 a'4! gis'8.@c a'16 |
+b'2. cis''8 b'8 | a'4 gis'8. fis'16 e'4 gis'8 a'8 |
+b'2. a'8 b'8 | cis''2. a'8 b'8 |
+cis''4 cis''8. cis''16 d''8[ cis''8] b'8 a'8 | fis'4 fis'8. fis'16 b'8[ a'8] gis'8 fis'8 |
+e'2. fis'8 gis'8 | a'2.! s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. a8 b8 | cis'4 cis'8. cis'16 cis'8 cis'4 e'8 | d'4 fis'8. d'16 cis'4 a8 b8 |
+cis'4 cis'8. cis'16 cis'8 cis'4 cis'8 | fis'8[ e'8] d'8 cis'8 e'4 cis'8-( e'8-) |
+e'4 e'8. e'16 fis'8[ e'8] d'8 cis'8 | d'4 d'8. d'16 fis'4 e'8 d'8 |
+cis'4 cis'8. cis'16 cis'8 cis'4 e'8 | e'4 d'8 d'8 cis'4! b8.@c cis'16 |
+d'2. e'8 d'8 | cis'4 e'8. d'16 cis'4 e'8 fis'8 |
+gis'2. a'8 gis'8 | a'2. e'8 e'8 |
+a'4 a'8. a'16 a'4 e'8 e'8 | d'4 d'8. d'16 fis'4 e'8 d'8 |
+cis'4 cis'8 cis'8 b4 d'8 d'8 | cis'4 d'8 d'8 cis'4! s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. e8 e8 | a4 a8. a16 a8 a4 a8 | a4 a8. a16 a4 e8 e8 |
+a4 a8. a16 a8 e4 a8 | a4 a8 a8 gis4 a8-( gis8-) |
+a4 a8. a16 a4 a8 a8 | a4 a8. a16 a4 a8 a8 |
+a4 a8. a16 a8 a4 cis'8 | b4 b8 b8 a4! r4@c |
+r4 gis8. gis16 gis4 gis8 gis8 | a4 a8. a16 a4 r4 |
+r4 e'8. e'16 e'4 cis'8 e'8 | e'2. cis'8 d'8 |
+e'4 e'8. e'16 fis'8[ e'8] d'8 cis'8 | d'4 d'8. d'16 d'4 a8 a8 |
+a4 a8 a8 gis4 b8 b8 | a4 fis8 fis8 e4! s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. a,8 a,8 | a,4 a,8. a,16 a,8 a,4 cis8 | d4 d8. d16 a,4 a,8 a,8 |
+a,4 a,8. a,16 a,8 a,4 a8 | a4 a8 a8 e4 e8-( e8-) |
+a4 a8. a16 a4 a8 a8 | d4 d8. d16 d4 d8 d8 |
+e4 e8. e16 e8 e4 e8 | e4 e8 e8 a,4! r4@c |
+r4 e8. e16 e4 e8 e8 | a,4 a,8. a,16 a,4 r4 |
+r4 e8. e16 e4 e8 e8 | a2. a8 a8 |
+a4 a8. a16 a4 a8 a8 | d4 d8. d16 d4 d8 d8 |
+e4 e8 e8 e4 e8 e8 | a,2.! s4
+"""
+
+[lyrics.1]
+text = "There is rest for the wea -- ry, if rest they will seek, There is cheer for the lone -- ly and strength for the weak; There is par -- don and bless -- ing, and end -- less re -- ward, There is per -- fect sal -- va -- tion in Je -- sus the Lord."
+
+[lyrics.2]
+text = "There is sight for the blind -- ed and cure for the ill, There is balm for the wound -- ed— be healed, if you will; There is rest for your la -- bors, and sweet -- ness in rest, There is all that is pur -- est, and dear -- est and best."
+
+[lyrics.3]
+text = "There is peace for the trou -- bled and free -- dom for slaves, There is hope for the hope -- less, and light up -- on graves; Oh, _ hear the glad mes -- sage, and heed its sweet call! There is room and a wel -- come with Je -- sus for all."
+
+[lyrics.chorus]
+text = "Will you come, will you come to the Lord? Will you come? will you come? Oh, ye souls that have seen Him re -- vealed in His Word! Will you come? will you come? will you come? will you come?"
+
+[parts.Soprano.lyrics.chorus]
+text = "Will you come, will you come to the Lord? Will you come? will you come? Oh, ye souls that have seen Him re -- vealed in His Word! Will you come? will you come?"
+
+[parts.Bass.lyrics.chorus]
+text = "Will you come, will you come to the Lord? Will you come? will you come? Oh, ye souls that have seen Him re -- vealed in His Word! Will you come? will you come? will you come?"
