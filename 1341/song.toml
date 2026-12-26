@@ -1,0 +1,90 @@
+title = "Will the Angels Come For Me?"
+copyrights = [
+  "Lyrics and Music: J. S. Torbett, 1900 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Db"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 84
+verse_count = 3
+phrase_breaks = ["5:32", "9:32", "11:48", "13:48", "15:48"]
+optional_phrase_breaks = ["3:32", "7:32"]
+non_breaking_phrase_breaks = ["9:48", "11:64", "13:64", "15:64"]
+
+[[time_sig_changes]]
+measure = 10
+numerator = 4
+denominator = 4
+duration = 8
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 aes'8 aes'8 | aes'4. aes'8 bes'8 ges'8 | f'8 aes'4. aes'8 des''8 | c''4. aes'8 bes'8 ges'8 |
+f'2 aes'8 aes'8 | aes'4. aes'8 bes'8 ges'8 | f'8 aes'4. aes'8 des''8 | c''4. aes'8 bes'8 c''8 |
+des''2 aes'8@c aes'8 |
+f''2~ f''8 ees''8 des''8 bes'8 | aes'2. des''8 des''8 |
+ees''2~ ees''8 ees''8 des''8 ees''8 | f''2. aes'8 aes'8 |
+f''2~ f''8 ees''8 des''8 bes'8 | aes'2. aes'8 des''8 |
+c''2~ c''8 aes'8 bes'8 c''8 | des''2.! s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 f'8 f'8 | f'4. f'8 ges'8 des'8 | des'8 f'4. f'8 aes'8 | ges'4. f'8 ges'8 ees'8 |
+des'2 f'8 f'8 | f'4. f'8 ges'8 des'8 | des'8 f'4. f'8 aes'8 | ges'4. f'8 ges'8 ges'8 |
+f'2 f'8@c f'8 |
+aes'8 aes'8 aes'8 aes'8 aes'8 aes'8 aes'8 ges'8 | f'8 f'8 ees'8 ges'8 f'4 aes'8 aes'8 |
+aes'8 aes'8 g'8 g'8 aes'8 aes'8 aes'8 aes'8 | aes'8 aes'8 aes'8 aes'8 aes'4 f'8 f'8 |
+aes'8 aes'8 aes'8 aes'8 aes'8 aes'8 aes'8 ges'8 | f'8 f'8 ees'8 ges'8 f'4 f'8 aes'8 |
+ges'8 ges'8 ges'8 ges'8 ges'8 f'8 ges'8 ges'8 | f'8 f'8 ges'8 ges'8 f'4! s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 des'8 des'8 | des'4. des'8 des'8 bes8 | aes8 des'4. des'8 des'8 | ees'4. des'8 c'8 aes8 |
+aes2 des'8 des'8 | des'4. des'8 des'8 bes8 | aes8 des'4. des'8 des'8 | ees'4. des'8 c'8 ees'8 |
+des'2 des'8@c des'8 |
+des'8 des'8 des'8 des'8 des'8 c'8 des'8 des'8 | des'8 des'8 c'8 ees'8 des'4 des'8 des'8 |
+c'8 c'8 bes8 bes8 c'8 c'8 des'8 c'8 | des'8 des'8 des'8 des'8 des'4 des'8 des'8 |
+des'8 des'8 des'8 des'8 des'8 c'8 des'8 des'8 | des'8 des'8 c'8 ees'8 des'4 des'8 des'8 |
+ees'8 ees'8 ees'8 ees'8 ees'8 des'8 c'8 ees'8 | des'8 aes8 bes8 bes8 aes4! s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 des8 des8 | des4. des8 des8 des8 | des8 des4. des8 f8 | aes4. aes8 aes8 aes8 |
+des2 des8 des8 | des4. des8 des8 des8 | des8 des4. des8 f8 | aes4. aes8 aes8 aes8 |
+des2 des8@c des8 |
+des8 des8 des8 des8 des8 ees8 f8 ges8 | aes8 aes8 aes,8 aes,8 des4 f8 f8 |
+aes8 aes8 ees8 ees8 aes8 ges8 f8 ees8 | des8 des8 des8 des8 des4 des8 des8 |
+des8 des8 des8 des8 des8 ees8 f8 ges8 | aes8 aes8 aes,8 aes,8 des4 des8 f8 |
+aes8 aes8 aes8 aes8 <aes, aes>8 <aes, aes>8 <aes, aes>8 <aes, aes>8 | des8 des8 des8 des8 des4! s4
+"""
+
+[lyrics.1]
+text = "When my work on earth is end -- ed, Will the an -- gels come for me? Will they bear me on their pin -- ions O’er the dark and storm -- y sea?"
+
+[lyrics.2]
+text = "When life’s sun is slow -- ly sink -- ing, And the soul will soon be free, Will the gates of heav -- en o -- pen, And the an -- gels come for me?"
+
+[lyrics.3]
+text = "Will the an -- gels bear me up -- ward To that home so bright and fair There to be with Christ my Sav -- iour, And the ran -- somed gath -- ered there?"
+
+[lyrics.chorus]
+text = "Will the an -- gels come for me, oh, will the an -- gels come for me, When I cross the storm -- y sea, yes, when I cross the storm -- y sea? Will they take me home to God, oh, will they take me home to God, When the long, rough way I’ve trod, the long, rough way, the way I’ve trod?"
+
+[parts.Soprano.lyrics.chorus]
+text = "Will the an -- gels come for me, When I cross the storm -- y sea? Will they take me home to God, When the long, rough way I’ve trod?"
