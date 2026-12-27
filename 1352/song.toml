@@ -11,7 +11,7 @@ verse_count = 3
 phrase_breaks = ["4:48", "8:48", "12:48", "16:48", "20:48", "24:40", "28:48"]
 optional_phrase_breaks = ["18:40", "22:40", "26:40", "30:32"]
 non_breaking_phrase_breaks = ["24:16", "27:48", "30:40", "31:40"]
-non_breaking_format_resets = ["27:48", "31:40"]
+non_breaking_format_resets = ["24:16", "27:48", "31:40"]
 optional_break_threshold_ticks = 193
 
 [parts.Soprano]
