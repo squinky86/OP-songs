@@ -13,6 +13,7 @@ tempo_bpm = 84
 verse_count = 4
 phrase_breaks = ["5:40", "9:40", "13:40"]
 optional_phrase_breaks = ["3:40", "7:40", "11:40", "15:24"]
+commentary = "<p>This song may contain an archaic meaning of the word \"mansion\" or reflect a misunderstanding of its translation. See <a href=\"/blog/20261022-mansions-and-dwellings\">From Mansions to Dwellings</a>.</p>"
 
 [parts.Soprano]
 choral_type = "soprano"
