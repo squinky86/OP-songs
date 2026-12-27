@@ -1,0 +1,78 @@
+title = "I Will Never Turn Back"
+copyrights = [
+  "Lyrics and Music: R. N. Grisham, 1909 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "G"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 88
+verse_count = 3
+phrase_breaks = ["5:48", "9:48", "13:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. g'8 a'8 | b'4 b'8. ais'16 b'4 b'8. a'16 | g'2. g'8 b'8 | d''4 b'8. ais'16 b'8 b'8 a'8. g'16 |
+a'2. g'8 a'8 | b'4 b'8. ais'16 b'4 b'8. a'16 | g'2. g'8 b'8 | d''4 b'8. g'16 b'4 a'8. a'16 |
+g'2. g'8@c a'8 | b'2. b'8 a'8 | g'2. g'8 a'8 | d''2. c''8 c''8 |
+b'2. g'8 a'8 | b'2. b'8 a'8 | g'2. g'8 b'8 | d''4 b'8 g'8 b'4 a'8. a'16 |
+g'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. d'8 d'8 | g'4 g'8. g'16 g'4 g'8. d'16 | d'2. d'8 d'8 | g'4 g'8. g'16 g'8 g'8 fis'8. e'16 |
+fis'2. d'8 d'8 | g'4 g'8. g'16 g'4 g'8. d'16 | d'2. d'8 d'8 | g'4 g'8. g'16 g'4 d'8. d'16 |
+d'2. g'8@c fis'8 | g'2. g'8 fis'8 | e'2. g'8 fis'8 | fis'2. a'8 a'8 |
+g'2. g'8 fis'8 | g'2. g'8 fis'8 | e'2. e'8 g'8 | fis'4 g'8 g'8 g'4 d'8. d'16 |
+d'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. b8 c'8 | d'4 d'8. cis'16 d'4 d'8. c'16 | b2. b8 g8 | b4 d'8. cis'16 d'8 d'8 d'8. c'16 |
+d'2. b8 c'8 | d'4 d'8. cis'16 d'4 d'8. c'16 | b2. b8 g8 | b4 d'8. b16 d'4 c'8. c'16 |
+b2. r4@c | d'4 d'8 c'8 b4 r4 | b4 b8 a8 g4 r4 | a4 a8 a8 a4 d'8 d'8 |
+d'4 d'4 d'4 r4 | d'4 d'8 c'8 b4 r4 | b4 b8 a8 g4 b8 g8 | a4 g8 b8 d'4 c'8. c'16 |
+b2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. <g, g>8 <g, g>8 | <g, g>4 <g, g>8. <g, g>16 <g, g>4 <g, g>8. <g, g>16 | <g, g>2. g8 g8 | g4 g8. g16 g8 g8 d8. e16 |
+d2. <g, g>8 <g, g>8 | <g, g>4 <g, g>8. <g, g>16 <g, g>4 <g, g>8. <g, g>16 | <g, g>2. g8 g8 | g4 g8. g16 d4 d8. d16 |
+g2. r4@c | g4 b8 a8 g4 r4 | e4 g8 fis8 e4 r4 | d4 fis8 e8 d4 d8 d8 |
+g4 g4 g4 r4 | g4 b8 a8 g4 r4 | e4 g8 fis8 e4 e8 e8 | d4 g8 e8 d4 d8. d16 |
+<g, g>2. s4
+"""
+
+[lyrics.1]
+text = "Once I wan -- dered in dark -- ness un -- saved, Till the Sav -- iour came knock -- ing at my heart, And I o -- pened the door, let Him in, Now rich bless -- ings to me He im -- parts."
+
+[lyrics.2]
+text = "Of His love I will sing ev -- ’ry day, Yes, I’ll sing of His won -- drous pow’r to save, For my Sav -- iour is lead -- ing the way To those man -- sions of glo -- ry a -- bove."
+
+[lyrics.3]
+text = "In His serv -- ice each day may I be Lead -- ing sin -- ners to Je -- sus to be healed, Thro’ the blood flow -- ing from Cal -- va -- ry, Till the light of His love they be -- hold."
+
+[lyrics.chorus]
+text = "I will nev -- er turn back, He’s my light ev -- ’ry day; No, I’ll nev -- er turn back, For my Sav -- iour is lead -- ing the way."
+
+[parts.Tenor.lyrics.chorus]
+text = "Nev -- er turn back, nev -- er turn back, He is my light ev -- ’ry hour and day; Nev -- er turn back, nev -- er turn back, For my Sav -- iour is lead -- ing the way."
+
+[parts.Bass.lyrics.chorus]
+text = "Nev -- er turn back, nev -- er turn back, He is my light ev -- ’ry hour and day; Nev -- er turn back, nev -- er turn back, For my Sav -- iour is lead -- ing the way."
