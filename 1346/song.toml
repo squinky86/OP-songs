@@ -1,0 +1,105 @@
+title = "That Heavenly Home"
+copyrights = [
+  "Lyrics and Music: James W. Acuff, 1914 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "A"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 84
+verse_count = 4
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "13:48", "15:48"]
+non_breaking_phrase_breaks = ["3:8", "7:8", "10:8", "10:48", "11:8", "14:8", "14:48", "15:8"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. cis'4 | e'8 e'8 fis'8 fis'8 e'8 e'8 gis'8 gis'8 | a'2. e'4 |
+fis'8 fis'8 fis'8 gis'8 a'4 fis'4 | e'2. cis''4 |
+e''8 e''8 e''8 cis''8 a'4 b'4 | cis''2. a'4 |
+cis''8 a'8 b'8 d''8 cis''4 b'4 | a'2. cis''4@c |
+e''2. a'4 | cis''2. e'4 |
+fis'8 fis'8 fis'8 gis'8 a'4 fis'4 | e'2. cis''4 |
+e''2. a'4 | cis''2. a'4 |
+cis''8 a'8 b'8 d''8 cis''4 b'4 | a'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+splice_lyrics_into = "soprano"
+notes = """
+s2. a4 | cis'8 cis'8 d'8 d'8 cis'8 e'8 d'8 d'8 | cis'8 cis'8 e'8 d'8 cis'4 e'4 |
+d'8 d'8 d'8 e'8 fis'4 d'4 | cis'2. e'4 |
+a'8 a'8 a'8 eis'8 fis'4 fis'4 | eis'8 eis'8 fis'8 cis'8 fis'4 cis'4 |
+e'8 e'8 fis'8 fis'8 e'4 d'4 | cis'2. e'4@c |
+a'8 a'8 gis'8 gis'8 a'4 e'4 | fis'8 fis'8 eis'8 eis'8 fis'4 e'4 |
+d'8 d'8 d'8 e'8 fis'4 d'4 | cis'2. e'4 |
+a'8 a'8 gis'8 gis'8 a'4 e'4 | fis'8 fis'8 eis'8 eis'8 fis'4 cis'4 |
+e'8 e'8 fis'8 fis'8 e'4 d'4 | cis'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+splice_lyrics_into = "soprano"
+notes = """
+s2. e4 | a8 a8 a8 a8 a8 a8 e8 e8 | a8 a8 a8 gis8 a4 a4 |
+a8 a8 a8 a8 a4 a4 | a2. a4 |
+cis'8 cis'8 cis'8 b8 a4 fis4 | gis8 gis8 a8 gis8 a4 a4 |
+a8 a8 a8 a8 a4 e4 | e2. a4@c |
+cis'8 cis'8 b8 b8 cis'4 a4 | a8 a8 gis8 gis8 a4 a4 |
+a8 a8 a8 a8 a4 a4 | a2. a4 |
+cis'8 cis'8 b8 b8 cis'4 a4 | a8 a8 gis8 gis8 a4 a4 |
+a8 a8 a8 a8 a4 e4 | e2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+splice_lyrics_into = "soprano"
+notes = """
+s2. a,4 | a,8 a,8 a,8 a,8 a,8 cis8 e8 e8 | a8 e8 cis8 e8 a,4 cis4 |
+d8 d8 d8 d8 d4 fis4 | a2. a4 |
+a8 a8 a8 gis8 fis4 d4 | cis8 cis8 fis8 eis8 fis4 a4 |
+a8 cis8 d8 b,8 e4 e4 | a,2. a4@c |
+a8 a8 e8 e8 a4 cis4 | fis8 fis8 cis8 cis8 fis4 cis4 |
+d8 d8 d8 d8 d4 fis4 | a2. a4 |
+a8 a8 e8 e8 a4 cis4 | fis8 fis8 cis8 cis8 fis4 a4 |
+a8 cis8 d8 b,8 e4 e4 | a,2. s4
+"""
+
+[lyrics.1]
+text = "I love to sing of that blest home a -- bove, (blest home a -- bove), Where saints and shin -- ing an -- gels sing, And ev -- er vie a -- round the throne (that shin -- ing throne), In prais -- ing Christ my Lord and King."
+
+[parts.Soprano.lyrics.1]
+text = "I love to sing of that blest home a -- bove, Where saints and shin -- ing an -- gels sing, And ev -- er vie a -- round the throne In prais -- ing Christ my Lord and King."
+
+[lyrics.2]
+text = "I love to sing of Je -- sus’ dy -- ing love, (His dy -- ing love), And tell the gos -- pel mes -- sage grand, Point sin -- ners to that home a -- bove (that home a -- bove) Pre -- pared by Je -- sus’ lov -- ing hand."
+
+[parts.Soprano.lyrics.2]
+text = "I love to sing of Je -- sus’ dy -- ing love, And tell the gos -- pel mes -- sage grand, Point sin -- ners to that home a -- bove Pre -- pared by Je -- sus’ lov -- ing hand."
+
+[lyrics.3]
+text = "I love to sing and praise His ho -- ly name, (His ho -- ly name), And tell to all the world a -- round Of Him by Whom all bless -- ings came, (all bless -- ings came), And do for ev -- er -- more a -- bound."
+
+[parts.Soprano.lyrics.3]
+text = "I love to sing and praise His ho -- ly name, And tell to all the world a -- round Of Him by Whom all bless -- ings came, And do for ev -- er -- more a -- bound."
+
+[lyrics.4]
+text = "I love to sing re -- demp -- tion’s sto -- ry sweet, (the sto -- ry sweet), And ev -- er be with saints up there, To walk the shin -- ing gold -- en streets, (the gold -- en streets), In that ce -- les -- tial cit -- y fair."
+
+[parts.Soprano.lyrics.4]
+text = "I love to sing re -- demp -- tion’s sto -- ry sweet, And ev -- er be with saints up there, To walk the shin -- ing gold -- en streets, In that ce -- les -- tial cit -- y fair."
+
+[lyrics.chorus]
+text = "I long O how I long to join, yes, there to join That might -- y host of saints up there, And praise for ev -- er praise my King my heav’n -- ly King And ev -- er -- more His glo -- ry share."
+
+[parts.Soprano.lyrics.chorus]
+text = "I long to join, That might -- y host of saints up there, And praise my King And ev -- er -- more His glo -- ry share."
