@@ -1,0 +1,85 @@
+title = "Keep In Step With Jesus"
+copyrights = [
+  "Lyrics: David J. Beattie, 1912 (public domain)",
+  "Music: Charles H. Gabriel, 1912 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Eb"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 100
+verse_count = 3
+phrase_breaks = ["4:40", "8:48", "12:40", "14:40", "16:48", "20:40"]
+optional_phrase_breaks = ["6:40", "22:40"]
+non_breaking_phrase_breaks = ["10:48", "16:16", "18:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+bes'4 bes'8 bes'4 bes'8 | bes'4. ees''4 c''8 | bes'4 g'8 ees'4 f'8 | g'4.~ g'4 g'8 |
+aes'4 c''8 c''4 f'8 | g'4 bes'8 bes'4 g'8 | f'4 bes'8 c''4 d''8 | bes'4.~ bes'4 r8 |
+ees''4@c ees''8 ees''8[ d''8] c''8 | bes'4. bes'4 c''8 | g'4 g'8 g'4 g'8 | g'4.~ g'4 g'8 |
+aes'4 g'8 aes'4 a'8 | bes'4 a'8 bes'4 c''8 | d''4 ees''8 d''4 c''8 | f''4.~ f''4! r8 |
+ees''4 ees''8 ees''8[ d''8] c''8 | bes'4. bes'4 c''8 | g'4 g'8 g'4 g'8 | g'4.~ g'4 g'8 |
+f'4 c''8 c''4 f'8 | ees'4 bes'8 bes'4 bes'8 | d''4 bes'8 d''4 bes'8 | ees''4.~ ees''4 r8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+g'4 g'8 g'4 g'8 | g'4. g'4 aes'8 | g'4 ees'8 ees'4 d'8 | ees'4.~ ees'4 ees'8 |
+f'4 aes'8 aes'4 d'8 | ees'4 g'8 g'4 ees'8 | d'4 d'8 ees'4 f'8 | d'4.( aes'4) r8 |
+g'4@c g'8 g'8[ aes'8] aes'8 | g'4. g'4 g'8 | ees'4 ees'8 ees'4 ees'8 | ees'4.~ ees'4 cis'8 |
+d'4 cis'8 d'4 ees'8 | ees'4 ees'8 ees'4 ees'8 | f'4 f'8 f'4 f'8 | f'4 a'8 aes'4! r8 |
+g'4 g'8 g'8[ aes'8] aes'8 | g'4. g'4 g'8 | ees'4 ees'8 ees'4 ees'8 | ees'4.~ ees'4 ees'8 |
+ees'4 ees'8 ees'4 ees'8 | ees'4 ees'8 ees'4 ees'8 | aes'4 d'8 aes'4 aes'8 | g'4.~ g'4 r8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+ees'4 ees'8 ees'4 ees'8 | ees'4. bes4 ees'8 | ees'4 bes8 bes4 bes8 | bes4.~ bes4 bes8 |
+bes4 d'8 d'4 bes8 | bes4 ees'8 ees'4 bes8 | bes4 bes8 a4 a8 | bes4.( d'4) r8 |
+bes4@c bes8 bes8[ c'8] d'8 | ees'4. ees'4 ees'8 | bes4 ees'8 d'4 c'8 | bes4.~ bes4 bes8 |
+bes4 bes8 bes4 c'8 | bes4 c'8 bes4 bes8 | bes4 c'8 bes4 a8 | bes4 ees'8 d'4! r8 |
+bes4 bes8 bes8[ c'8] d'8 | ees'4. ees'4 ees'8 | bes4 ees'8 d'4 c'8 | bes4.~ bes4 bes8 |
+c'4 aes8 aes4 c'8 | bes4 bes8 bes4 bes8 | bes4 bes8 bes4 bes8 | bes4.~ bes4 r8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+ees4 ees8 ees4 ees8 | ees4. ees4 ees8 | ees4 ees8 g4 bes8 | ees4.~ ees4 ees8 |
+bes,4 bes,8 bes,4 bes,8 | ees4 ees8 ees4 ees8 | f4 f8 f4 f8 | bes,4.( bes4) r8 |
+ees4@c ees8 ees4 ees8 | ees4. ees4 ees8 | ees4. ees4. | ees4 ees8 ees4 e8 |
+f4 e8 f4 fis8 | g4 fis8 g4 ges8 | f4 f8 f4 ees8 | d4 c8 bes,4! r8 |
+ees4 ees8 ees4 ees8 | ees4. ees4 ees8 | ees4. ees4. | ees4 ees8 ees4 ees8 |
+aes4 aes8 aes4 aes8 | g4 g8 g4 g8 | f4 bes8 f4 bes8 | ees4.~ ees4 r8
+"""
+small_notes = { "16:24" = "bes,8[ c8 d8]", "23:0" = "f8[ c'8]", "23:24" = "aes8[ g8] f8" }
+
+[lyrics.1]
+text = "Keep in step with Je -- sus wher -- ev -- er He may lead; Let come what may Serve Him each day In thought and word and deed."
+
+[lyrics.2]
+text = "Keep in step with Je -- sus, with ban -- ners wav -- ing high; Your voic -- es raise In songs of praise, As day by day goes by."
+
+[lyrics.3]
+text = "Keep in step with Je -- sus and yours the prize shall be; A cross laid down, A shin -- ing crown, For all e -- ter -- ni -- ty."
+
+[lyrics.chorus]
+text = "Keep in step with Je -- sus as thro’ the world you go; In Him con -- fide, He’ll safe -- ly guide And shield you from the foe; the foe; Keep in step with Je -- sus! He is your tru -- est Friend; Your cheer -- ful light Keep shin -- ing bright Un -- to the jour -- ney’s end."
+
+[parts.Soprano.lyrics.chorus]
+text = "Keep in step with Je -- sus as thro’ the world you go; In Him con -- fide, He’ll safe -- ly guide And shield you from the foe; Keep in step with Je -- sus! He is your tru -- est Friend; Your cheer -- ful light Keep shin -- ing bright Un -- to the jour -- ney’s end."
+
+[parts.Bass.lyrics.chorus]
+text = "Keep in step with Je -- sus as through the world you go; In Him con -- fide, He’ll safe -- ly guide And shield you from the foe; the foe; Keep in step with Je -- sus! He is your tru -- est Friend; Your cheer -- ful light Keep shin -- ing bright Un -- to the jour -- ney’s end."
