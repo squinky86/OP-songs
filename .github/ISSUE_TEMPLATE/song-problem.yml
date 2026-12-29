@@ -36,6 +36,8 @@ body:
         - Wrong or missing lyrics
         - Wrong copyright or attribution
         - Layout, line breaks, or page breaks
+        - PowerPoint (PPTX) export
+        - MusicXML export
         - Playback (MIDI/MP3) sounds wrong
         - Something else
     validations:
