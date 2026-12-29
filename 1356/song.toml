@@ -1,0 +1,113 @@
+title = "The Greatest Thing is Love"
+copyrights = [
+  "Lyrics and Music: Lelia N. Morris, 1903 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Eb"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 80
+verse_count = 6
+phrase_breaks = ["3:40", "5:40", "9:40", "13:40", "17:40", "21:40"]
+optional_phrase_breaks = ["7:40", "11:40", "15:40", "19:40", "23:40"]
+non_breaking_phrase_breaks = ["12:24", "16:24", "20:24"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 bes'8 | bes'8.[ c''16] bes'8 g'4 ees'8 | ees'8.[ d'16] ees'8 f'4 aes'8 |
+aes'8.[ bes'16] aes'8 f'4 aes'8 | g'8.[ aes'16] g'8 ees'4 bes'8 |
+bes'8.[ c''16] bes'8 g'4 g'8 | aes'4 bes'8 c''4 aes'8 |
+g'4. bes'8 aes'8 f'8 | ees'4.~ ees'4 bes'8@c |
+bes'8.[ c''16] bes'8 g'8[ aes'8] bes'8 | c''4 c''8 ees''8[ d''8] c''8 |
+bes'4.~ bes'4.~ | bes'4.~ bes'4 bes'8 |
+aes'4 aes'8 f'8[ g'8] aes'8 | c''4 c''8 c''8[ d''8] c''8 |
+bes'4.~ bes'4.~ | bes'4.~ bes'4 bes'8 |
+ees''4 ees''8 ees''8[ d''8] c''8 | bes'8.[ c''16] bes'8 g'4 g'8 |
+c''4.(~ c''4. | d''4.~ d''4) d''8 |
+ees''4 ees''8 bes'4 bes'8 | c''4 c''8 ees''4! c''8 |
+bes'4. d''8 ees''8 f''8 | ees''4.~ ees''4 s8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s4. s4 g'8 | g'8.[ aes'16] g'8 ees'4 bes8 | bes4 bes8 d'4 f'8 |
+f'4 f'8 d'4 d'8 | ees'4 ees'8 bes4 ees'8 |
+ees'4 ees'8 ees'4 ees'8 | ees'4 ees'8 ees'4 f'8 |
+ees'4. d'8 d'8 d'8 | bes4.~ bes4 g'8@c |
+g'8.[ aes'16] g'8 ees'8[ d'8] ees'8 | ees'4 ees'8 ees'4 aes'8 |
+g'4. f'8 g'8 aes'8 | g'4.~ g'4 g'8 |
+f'4 f'8 d'8[ ees'8] f'8 | aes'4 aes'8 aes'4 aes'8 |
+g'4. aes'8 g'8 f'8 | g'4.~ g'4 g'8 |
+g'4 g'8 g'8[ bes'8] aes'8 | g'8.[ aes'16] g'8 ees'4 ees'8 |
+ees'4. f'8 f'8 f'8 | f'4.~ f'4 aes'8 |
+g'4 g'8 g'4 g'8 | aes'4 aes'8 aes'4! aes'8 |
+g'4. aes'8 aes'8 aes'8 | g'4.~ g'4 s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 ees'8 | ees'4 ees'8 bes4 g8 | bes4 g8 bes4 d'8 |
+d'4 d'8 bes4 bes8 | bes8.[ c'16] bes8 g4 g8 |
+g8.[ aes16] g8 bes4 bes8 | aes4 g8 aes4 c'8 |
+bes4. f8 bes8 aes8 | g4.~ g4 ees'8@c |
+ees'4 ees'8 bes4 bes8 | aes4 aes8 c'8[ d'8] ees'8 |
+ees'4. d'8 ees'8 f'8 | ees'4.~ ees'4 ees'8 |
+d'4 d'8 bes4 bes8 | d'4 d'8 d'4 d'8 |
+ees'4. f'8 ees'8 d'8 | ees'4.~ ees'4 ees'8 |
+bes4 bes8 bes8[ c'8] d'8 | ees'4 ees'8 bes4 bes8 |
+c'4. a8 a8 a8 | bes4.~ bes4 bes8 |
+bes4 bes8 ees'4 ees'8 | ees'4 ees'8 c'4! ees'8 |
+ees'4. bes8 bes8 bes8 | bes4.~ bes4 s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s4. s4 ees8 | ees4 ees8 ees4 ees8 | g8.[ f16] ees8 bes,4 bes,8 |
+bes,4 bes,8 bes,4 bes,8 | ees4 ees8 ees4 ees8 |
+ees4 ees8 ees4 ees16[ d16] | c4 bes,8 aes,4 aes,8 |
+bes,4. bes,8 bes,8 bes,8 | ees4.~ ees4 ees8@c |
+ees4 ees8 ees8[ f8] g8 | aes4 aes8 aes4 aes8 |
+bes4. bes,8 bes,8 bes,8 | ees4.~ ees4 ees8 |
+bes,4 bes,8 bes,4 bes,8 | bes,4 bes,8 bes,4 bes,8 |
+bes,4. bes,8 bes,8 bes,8 | ees4.~ ees4 ees8 |
+ees4 ees8 ees4 ees8 | ees4 ees8 ees4 ees8 |
+c4. f8 f8 f8 | bes4.~ bes4 bes,8 |
+ees4 ees8 ees4 ees8 | aes4 aes8 aes4! aes8 |
+bes4. bes,8 bes,8 bes,8 | ees4.~ ees4 s8
+"""
+
+[lyrics.1]
+text = "O match -- less love, how could it be? He took my place and died for me; I from the brok -- en law go free, Thro’ love, won -- der -- ful love."
+
+[lyrics.2]
+text = "In ev -- ’ry land be -- neath the sun, It makes us broth -- ers ev -- ’ry one, Thro’ Christ, the “well- -- be -- lov -- ed Son,” This love, won -- der -- ful love."
+
+[lyrics.3]
+text = "It makes all things with joy re -- plete, Makes strong the heart, life’s cares to meet, Turns sor -- row’s bit -- ter in -- to sweet, This love, won -- der -- ful love."
+
+[lyrics.4]
+text = "It sti -- fles ev -- ’ry sigh and moan, It melt -- eth hard -- est hearts of stone, It break -- eth ev -- ’ry bar -- rier down, This love, won -- der -- ful love."
+
+[lyrics.5]
+text = "The stripes that should on me be laid, He bore and suf -- fered in my stead, Like as the lamb to slaugh -- ter led, Through love, won -- der -- ful love."
+
+[lyrics.6]
+text = "Where souls in sin and sad -- ness droop, We go with Him and glad -- ly stoop To lift a fall -- en broth -- er up, Through love, won -- der -- ful love."
+
+[lyrics.chorus]
+text = "The great -- est thing in earth be -- low Is love, won -- der -- ful love, The great -- est thing the an -- gels know Is love, won -- der -- ful love, The great -- est grace in God’s own heart Is love, won -- der -- ful love, In earth and sky, all things a -- bove, Is love, won -- der -- ful love."
+
+[parts.Soprano.lyrics.chorus]
+text = "The great -- est thing in earth be -- low Is love, The great -- est thing the an -- gels know Is love, The great -- est grace in God’s own heart Is love, In earth and sky, all things a -- bove, Is love, won -- der -- ful love."
