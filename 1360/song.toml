@@ -1,0 +1,86 @@
+title = "Be a Toiler for the Lord"
+copyrights = [
+  "Lyrics and Music: R. L. Leftwich, 1914 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["5:48", "9:48", "13:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
+non_breaking_phrase_breaks = ["10:40", "11:16", "13:16", "14:40", "15:16", "17:16"]
+non_breaking_format_resets = ["17:16"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'4 | aes'4 aes'4 aes'8 aes'8 f'8 f'8 | aes'2. aes'4 | c''4 c''4 aes'4 c''4 |
+bes'2. ees'4 | aes'4 aes'4 aes'8 aes'8 f'8 f'8 | aes'2. aes'8[ g'8] | f'4 des''4 c''4. bes'8 |
+aes'2. aes'8@c bes'8 | c''2~ c''8 bes'8 aes'8 bes'8 | c''8 ees''8~ ees''2 aes'8 aes'8 | c''4 c''4 aes'4 c''4 |
+bes'2. aes'8 c''8 | ees''2~ ees''8 c''8 aes'8 bes'8 | c''8 c''8~ c''2 aes'8 g'8 | f'4 des''4 c''4. bes'8 |
+aes'2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. c'4 | ees'4 ees'4 ees'8 ees'8 des'8 des'8 | ees'4( des'4 c'4) ees'4 | ees'4 ees'4 d'4 d'4 |
+ees'2. ees'8[ des'8] | c'4 ees'4 ees'8 ees'8 des'8 des'8 | ees'4( des'4 c'4) ees'4 | des'4 f'4 ees'4. des'8 |
+c'4( des'4 c'4) r4@c | ees'4 f'4 ees'8 ees'8 ees'8 ees'8 | ees'8 ees'8 g'4 aes'8 aes'8 ees'8 ees'8 | ees'4 ees'4 d'4 d'4 |
+ees'2. r4 | aes'4 g'4 aes'8 aes'8 ees'8 ees'8 | ees'8 ees'8 f'4 ees'8 ees'8 ees'8 ees'8 | des'4 f'4 ees'4. des'8 |
+c'4 des'4 c'4 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes4 | c'4 c'4 aes8 aes8 aes8 aes8 | aes4( ees2) c'4 | aes4 aes4 f4 aes4 |
+g2. aes8[ g8] | aes4 c'4 aes8 aes8 aes8 aes8 | aes4( ees2) aes4 | aes4 aes4 aes4. g8 |
+aes4( f4 ees4) r4@c | aes4 aes4 aes8 g8 aes8 g8 | aes8 c'8 bes4 c'8 c'8 c'8 c'8 | aes4 aes4 f4 aes4 |
+g4 bes8 aes8 g4 r4 | c'4 bes4 c'8 aes8 aes8 g8 | aes8 aes8 aes4 aes8 aes8 aes8 aes8 | aes4 aes4 aes4. g8 |
+aes4 f4 ees4 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2. aes,4 | aes,4 aes,4 c8 c8 des8 des8 | c4( bes,4 aes,4) aes,4 | aes,4 aes,4 bes,4 bes,4 |
+ees2( des4) c8[ bes,8] | aes,4 aes,4 c8 c8 des8 des8 | c4( bes,4 aes,4) c4 | des4 bes,4 ees4. ees8 |
+aes,2. r4@c | aes4 f4 aes8 ees8 c8 ees8 | aes8 aes8 ees4 aes8 aes8 aes8 aes8 | aes,4 aes,4 bes,4 bes,4 |
+ees4 g8 f8 ees4 r4 | aes4 ees4 aes8 ees8 c8 ees8 | aes8 aes8 f4 aes8 aes8 c8 c8 | des4 bes,4 ees4. ees8 |
+aes,2. s4
+"""
+
+[lyrics.1]
+text = "Dear Lord, why should we lin -- ger here, And with the i -- dler stand, With sic -- kle dull, the har -- vest fair, And reap -- ers in de -- mand."
+
+[lyrics.2]
+text = "The grain is wav -- ing to and fro, O hear the tem -- pest sweep, As thro’ the har -- vest field it goes, Haste, broth -- er, let us reap."
+
+[lyrics.3]
+text = "Far down the val -- ley i -- dlers stand, Not know -- ing what to do, O give to them a help -- ing hand, That they may la -- bor too."
+
+[lyrics.4]
+text = "Dear Lord, help us to la -- bor on In life’s great har -- vest field, That when our toil -- ing here is done, A -- bun -- dant be Thy yield."
+
+[lyrics.chorus]
+text = "Broth -- er, go and work for Je -- sus, Be a toil -- er for the Lord, La -- bor on and be a win -- ner, And re -- ceive the great re -- ward."
+
+[parts.Alto.lyrics.chorus]
+text = "Broth -- er, go and work for Je -- sus, for Je -- sus, Be a toil -- er for the Lord, la -- bor on and be a win -- ner, a win -- ner, And re -- ceive the great re -- ward. re -- ward."
+
+[parts.Tenor.lyrics.chorus]
+text = "Broth -- er, go and work for Je -- sus, for Je -- sus, Be a toil -- er for the Lord, for the Lord, la -- bor on and be a win -- ner, a win -- ner, And re -- ceive the great re -- ward. re -- ward."
+
+[parts.Bass.lyrics.chorus]
+text = "Broth -- er, go and work for Je -- sus, for Je -- sus, Be a toil -- er for the Lord, for the Lord, la -- bor on and be a win -- ner, a win -- ner, And re -- ceive the great re -- ward."
