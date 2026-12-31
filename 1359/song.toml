@@ -1,0 +1,101 @@
+title = "He’s Pleading for You"
+copyrights = [
+  "Lyrics and Music: Austin Taylor, 1914 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "E"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 96
+verse_count = 4
+phrase_breaks = ["3:40", "5:40", "7:40", "9:40", "11:40", "13:40", "15:40", "17:40", "19:40"]
+non_breaking_phrase_breaks = ["21:16"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 s8 e'8 | gis'8 gis'8 gis'8 gis'8 e'8 gis'8 | cis''8 cis''8 cis''8 b'4 gis'8 |
+b'8 b'8 b'8 fis'8 gis'8 a'8 | gis'4.~ gis'4 e'8 |
+gis'8 gis'8 gis'8 gis'8 e'8 gis'8 | cis''8 cis''8 cis''8 b'4 e''8 |
+dis''8 cis''8 b'8 fis'8 gis'8 ais'8 | b'4.~ b'4 b'8@c |
+e''4.~ e''8 dis''8 cis''8 | b'4.~ b'4 b'8 |
+cis''4.~ cis''8 b'8 a'8 | gis'4.~ gis'4 gis'8 |
+fis'8 eis'8 fis'8 e''8 dis''8 cis''8 | b'4.~ b'4 b'8 |
+e''4.~ e''8 dis''8 cis''8 | b'4.~ b'4 b'8 |
+cis''4.~ cis''8 b'8 a'8 | gis'4.~ gis'4 cis''8! |
+b'8 a'8 gis'8 a'8 gis'8 fis'8 | e'4.~ e'4 s8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 s8 b8 | e'8 e'8 e'8 e'8 e'8 e'8 | e'8 e'8 e'8 e'4 e'8 |
+dis'8 e'8 dis'8 dis'8 e'8 fis'8 | e'4.~ e'4 b8 |
+e'8 e'8 e'8 e'8 e'8 e'8 | e'8 e'8 e'8 e'4 gis'8 |
+fis'8 e'8 dis'8 cis'8 cis'8 e'8 | dis'4.~ dis'4 e'8@c |
+gis'8 gis'8 a'8 gis'8 fisis'8 fisis'8 | gis'8 fis'8 gis'8 gis'4 gis'8 |
+a'8 a'8 a'8 e'8 e'8 e'8 | e'8 e'8 e'8 e'4 e'8 |
+dis'8 cisis'8 dis'8 fis'8 fis'8 e'8 | dis'4.( fis'4) e'8 |
+gis'8 gis'8 a'8 gis'8 fisis'8 fisis'8 | gis'8 e'8 gis'8 gis'4 gis'8 |
+a'8 a'8 a'8 e'8 e'8 e'8 | e'8 e'8 e'8 e'4 e'8! |
+e'8 dis'8 e'8 dis'8 e'8 b8 | b4 cis'8 b4 s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 s8 gis8 | b8 b8 b8 b8 gis8 b8 | a8 a8 a8 gis4 b8 |
+a8 gis8 a8 b8 b8 b8 | b4.~ b4 gis8 |
+b8 b8 b8 b8 gis8 b8 | a8 a8 a8 gis4 b8 |
+b8 b8 b8 ais8 b8 b8 | b4.( a4) gis8@c |
+b8 b8 cis'8 b8 ais8 ais8 | b8 gis8 b8 e'4 e'8 |
+e'8 e'8 e'8 e'8 dis'8 cis'8 | b8 b8 b8 b4 b8 |
+b8 b8 fis8 ais8 ais8 ais8 | b4.( a4) gis8 |
+b8 b8 cis'8 b8 ais8 ais8 | b8 gis8 b8 e'4 e'8 |
+e'8 e'8 e'8 e'8 dis'8 cis'8 | b8 b8 b8 b4 a8! |
+gis8 fis8 e8 fis8 b8 a8 | gis4 a8 gis4 s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 s8 e8 | e8 e8 e8 e8 e8 e8 | a8 a8 a8 e4 e8 |
+b,8 b,8 b,8 b,8 b,8 b,8 | e4.~ e4 e8 |
+e8 e8 e8 e8 e8 e8 | a8 a8 a8 e4 e8 |
+fis8 fis8 fis8 fis8 fis8 fis8 | b,4.~ b,4 e8@c |
+e8 e8 e8 e8 e8 e8 | e8 e8 e8 e4 e8 |
+a8 a8 a8 a8 a8 a8 | e8 e8 e8 e4 e8 |
+fis8 fis8 fis8 fis8 fis8 fis8 | b,4.( dis4) e8 |
+e8 e8 e8 e8 e8 e8 | e8 e8 e8 e4 e8 |
+a8 a8 a8 a8 a8 a8 | e8 e8 e8 e4 a,8! |
+b,8 b,8 b,8 b,8 b,8 b,8 | e4.~ e4 s8
+"""
+
+[lyrics.1]
+text = "O hear the glad mes -- sage from Je -- sus a -- bove And has -- ti -- ly heed it, we pray; He of -- fers a place in His won -- der -- ful love, O will you ac -- cept it to -- day?"
+
+[lyrics.2]
+text = "O sin -- ner, dear sin -- ner, why lon -- ger you wait To come to the Cru -- ci -- fied One? How sad it wil be at the beau -- ti -- ful gate, If there you no wel -- come have won."
+
+[lyrics.3]
+text = "You wan -- der in doubt -- ings, your way is not plain, And soon un -- to death you must come; Then sin -- ner, pre -- pare that a place you may gain With Je -- sus in heav -- en’s bright home."
+
+[lyrics.4]
+text = "The Lord is still wait -- ing and plead -- ing in love; O why will you lon -- ger de -- lay? He of -- fers a man -- sion in glo -- ry a -- bove To all who will trust and o -- bey."
+
+[lyrics.chorus]
+text = "He’s plead -- ing in glo -- ry, in glo -- ry for you, He’s plead -- ing in glo -- ry, in glo -- ry for you, O turn and to Je -- sus be true; He’s plead -- ing, yes, plead -- ing in glo -- ry for you, In glo -- ry He’s plead -- ing in glo -- ry for you, Yes, Je -- sus is plead -- ing for you. for you."
+
+[parts.Soprano.lyrics.chorus]
+text = "He’s plead -- ing for you, In glo -- ry for you, O turn and to Je -- sus be true; He’s plead -- ing for you, In glo -- ry for you, Yes, Je -- sus is plead -- ing for you."
+
+[parts.Bass.lyrics.chorus]
+text = "He’s plead -- ing in glo -- ry, in glo -- ry for you, He’s plead -- ing in glo -- ry, in glo -- ry for you, O turn and to Je -- sus be true; He’s plead -- ing, yes, plead -- ing in glo -- ry for you, In glo -- ry He’s plead -- ing in glo -- ry for you, Yes, Je -- sus is plead -- ing for you."
