@@ -1,0 +1,117 @@
+title = "Remember Me"
+copyrights = [
+  "Lyrics: Mrs. E. Greer Floyd, 1931 (public domain)",
+  "Music: J. W. Corley, 1931 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Bb"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 76
+verse_count = 4
+phrase_breaks = ["3:44", "5:44", "7:44", "9:44", "11:44", "13:44", "15:44"]
+non_breaking_phrase_breaks = ["2:12", "2:44", "3:12", "4:12", "4:44", "5:12", "6:12", "6:44", "7:12", "8:12", "8:44", "10:12", "10:44", "11:12", "12:12", "12:44", "14:12", "14:44", "15:12", "16:12", "16:48", "17:16"]
+non_breaking_format_resets = ["16:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 s8 s16 f'16 g'8. f'16
+| bes'2~ bes'8. c''16 bes'8. g'16 | f'2~ f'8. bes'16 d''8. bes'16
+| c''2~ c''8. ees''16 d''8. c''16 | bes'2~ bes'8. f'16 g'8. f'16
+| bes'2~ bes'8. c''16 bes'8. g'16 | f'2~ f'8. f'16 g'8. f'16
+| d''2~ d''8. bes'16 c''8. d''16 | bes'2~ bes'8. r16@c r4
+| r8. f'16 f'8. f'16 f'8. f'16 g'8. a'16 | bes'8. bes'16 bes'8. bes'16 bes'8. r16 r4
+| r8. d''16 d''8. d''16 d''8. d''16 bes'8. c''16 | d''8. d''16 ees''8. ees''16 d''8.! d''16 bes'8. g'16
+| bes'2~ bes'8. c''16 bes'8. g'16 | f'2~ f'8. f'16 bes'8. c''16
+| d''2~ d''8. bes'16 c''8. d''16 | bes'2~ bes'8. s16 s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+suppress_verses = [2, 3, 4]
+suppress_verses_when = ["soprano"]
+notes = """
+s2 s8 s16 r16 r4
+| r8. f'16 f'8. f'16 f'8. fis'16 g'8. ees'16 | d'8. d'16 d'8. c'16 d'8. r16 r4
+| r8. f'16 f'8. g'16 a'8. g'16 f'8. ees'16 | d'8. d'16 f'8. f'16 d'8. r16 r4
+| r8. f'16 f'8. f'16 f'8. fis'16 g'8. ees'16 | d'8. d'16 f'8. ees'16 d'8. r16 r4
+| r8. f'16 f'8. f'16 f'8. d'16 ees'8. f'16 | d'2~ d'8. r16@c r4
+| r8. c'16 c'8. d'16 ees'8. d'16 ees'8. ees'16 | d'8. d'16 ees'8. ees'16 d'8. r16 r4
+| r8. g'16 g'8. g'16 g'8. g'16 f'8. f'16 | f'8. f'16 g'8. g'16 f'8.! r16 r4
+| r8. g'16 g'8. g'16 g'8. g'16 g'8. ees'16 | d'8. d'16 f'8. f'16 d'8. r16 r4
+| r8. f'16 f'8. f'16 f'8. d'16 ees'8. f'16 | d'8. d'16 ees'8. ees'16 d'8. s16 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+suppress_verses = [2, 3, 4]
+suppress_verses_when = ["soprano", "alto"]
+notes = """
+s2 s8 s16 r16 r4
+| r8. d'16 d'8. d'16 d'8. bes16 bes8. bes16 | bes8. bes16 bes8. a16 bes8. r16 r4
+| r8. a16 a8. bes16 c'8. a16 bes8. a16 | bes8. bes16 bes8. d'16 bes8. r16 r4
+| r8. d'16 d'8. d'16 d'8. bes16 bes8. bes16 | bes8. bes16 d'8. c'16 bes8. r16 r4
+| r8. bes16 bes8. bes16 bes8. bes16 a8. a16 | bes2~ bes8. r16@c r4
+| r8. a16 a8. bes16 c'8. bes16 bes8. f16 | f8. f16 g8. g16 f8. r16 r4
+| r8. bes16 bes8. bes16 bes8. bes16 bes8. a16 | bes8. bes16 bes8. bes16 bes8.! r16 r4
+| r8. bes16 bes8. bes16 bes8. bes16 bes8. bes16 | bes8. bes16 bes8. bes16 bes8. r16 r4
+| r8. bes16 bes8. bes16 bes8. bes16 a8. a16 | bes8. f16 g8. g16 f8. s16 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+suppress_verses = [2, 3, 4]
+suppress_verses_when = ["soprano", "alto", "tenor"]
+notes = """
+s2 s8 s16 r16 r4
+| r8. bes,16 bes,8. bes,16 bes,8. d16 ees8. ees16 | bes,8. bes,16 d8. f16 bes,8. r16 r4
+| r8. f16 f8. f16 f8. f16 f8. f16 | bes,8. bes,16 d8. f16 bes,8. r16 r4
+| r8. bes,16 bes,8. bes,16 bes,8. d16 ees8. ees16 | bes,8. bes,16 f8. f16 bes,8. r16 r4
+| r8. f16 f8. f16 f8. g16 f8. f16 | bes,2~ bes,8. bes,16@c d8. bes,16
+| f2~ f8. f16 ees8. ees16 | bes,2~ bes,8. d16 d8. fis16
+| g2~ g8. g16 d8. f16 | bes,2~ bes,8.! r16 r4
+| r8. ees16 ees8. ees16 ees8. ees16 ees8. ees16 | bes,8. bes,16 d8. f16 bes,8. r16 r4
+| r8. f16 f8. f16 f8. f16 f8. f16 | bes,2~ bes,8. s16 s4
+"""
+
+[lyrics.1]
+text = "“Re -- mem -- ber me,” the Sav -- ior said, the Sav -- ior said, “As oft -- en as ye gath -- er here, ye gath -- er here, To drink the wine and break the bread, and break the bread, And shed the pen -- i -- ten -- tial tear.”"
+
+[parts.Soprano.lyrics.1]
+text = "“Re -- mem -- ber me,” the Sav -- ior said, “As oft -- en as ye gath -- er here, To drink the wine and break the bread, And shed the pen -- i -- ten -- tial tear.”"
+
+[lyrics.2]
+text = "Here, round thy ta -- ble, gra -- cious Lord, -- ble  gra -- cious Lord, We gath -- er now, a faith -- ful few, a faith -- ful few, All read -- y to o -- bey Thy word, o -- bey Thy word, And do the things Thou bid’st us do."
+
+[parts.Soprano.lyrics.2]
+text = "Here, round Thy ta -- ble, gra -- cious Lord, We gath -- er now, a faith -- ful few, All read -- y to o -- bey Thy word, And do the things Thou bid’st us do."
+
+[lyrics.3]
+text = "We think of dark Geth -- sem -- a -- ne, Geth -- sem -- a -- ne, And hear a -- gain that pit -- eous cry, that pit -- eous cry, “My Fa -- ther, if it be Thy will, it be Thy will, Let this cup pass, yes, pass me by.”"
+
+[parts.Soprano.lyrics.3]
+text = "We think of dark Geth -- sem -- a -- ne, And hear a -- gain that pit -- eous cry, “My Fa -- ther, if it be Thy will, Let this cup pass, yes, pass me by.”"
+
+[lyrics.4]
+text = "We think of aw -- ful Cal -- va -- ry, -- ful Cal -- va -- ry, And see Thee hang -- ing on the tree, -- ing on the tree, De -- spised, for -- sa -- ken, there to die, -- ken there to die, The world from sin and death to free."
+
+[parts.Soprano.lyrics.4]
+text = "We think of aw -- ful Cal -- va -- ry, And see Thee hang -- ing on the tree, De -- spised, for -- sa -- ken, there to die, The world from sin and death to free."
+
+[lyrics.chorus]
+text = "Re -- mem -- ber Thee, re -- mem -- ber Thee, re -- mem -- ber Thee. Yea, till life’s lat -- est sun, life’s lat -- est sun is set; Thy love, Thy pa -- tient suf -- fer -- ing, Thy suf -- fer -- ing, Dear Lord, we nev -- er can, we nev -- er can for -- get!"
+
+[parts.Soprano.lyrics.chorus]
+text = "Re -- mem -- ber Thee, re -- mem -- ber Thee, re -- mem -- ber Thee. Yea, till life’s lat -- est sun, life’s lat -- est sun is set; Thy love, Thy pa -- tient suf -- fer -- ing, Dear Lord, we nev -- er can for -- get!"
+
+[parts.Bass.lyrics.chorus]
+text = "Re -- mem -- ber Thee, re -- mem -- ber Thee, Yea, till life’s lat -- est sun is set; Thy love, Thy pa -- tient suf -- fer -- ing, Thy suf -- fer -- ing, Dear Lord, we nev -- er can for -- get!"
