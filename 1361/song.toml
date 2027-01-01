@@ -1,0 +1,94 @@
+title = "Volunteers to the Front!"
+copyrights = [
+  "Lyrics: Mrs. E. E. Williams, 1899 (public domain)",
+  "Music: Pauline Gilmour Hatch, 1899 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 95
+verse_count = 4
+phrase_breaks = ["2:64", "4:64", "6:64", "8:56", "10:56", "12:64", "14:64"]
+non_breaking_phrase_breaks = ["11:32"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+c''8. c''16 c''8. b'16 des''4 c''4 | c''8. bes'16 bes'8. f'16 bes'2 |
+ees'8. bes'16 bes'8. a'16 c''4 bes'4 | bes'8. aes'16 g'8. f'16 ees'2 |
+c''8. c''16 c''8. b'16 des''4 c''4 | c''8. bes'16 bes'8. f'16 bes'2 |
+g'8. aes'16 bes'8. c''16 bes'8. g'16 aes'8. bes'16 | c''4 d''4 ees''4. ees'8@c |
+ees'4 f'8. g'16 aes'8. g'16 aes'8. bes'16 | c''4.. b'16 c''4. ees'8 |
+ees'4 f'8. g'16 aes'8. aes'16 g'8. aes'16 | c''4.. bes'16 bes'2 |
+c''8. c''16 c''8. g'16 bes'4 aes'4 | aes'8. aes'16 bes'8. c''16 ees''4 des''4 |
+d''4 d''8. d''16 ees''8. c''16 aes'8. des''16 | bes'4. aes'8 aes'2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+ees'8. ees'16 ees'8. d'16 f'4 ees'4 | f'8. f'16 f'8. f'16 f'2 |
+des'8. des'16 des'8. des'16 des'4 des'4 | c'8. c'16 b8. b16 c'2 |
+ees'8. ees'16 ees'8. d'16 f'4 ees'4 | f'8. f'16 f'8. f'16 f'2 |
+ees'8. ees'16 g'8. aes'16 g'8. ees'16 f'8. g'16 | aes'4 aes'4 g'4. des'8@c |
+c'4 c'8. c'16 c'8. c'16 c'8. des'16 | ees'4.. d'16 ees'4. c'8 |
+des'4 des'8. des'16 c'8. c'16 c'8. c'16 | d'4.. d'16 ees'2 |
+e'8. e'16 e'8. e'16 g'4 f'4 | f'8. f'16 f'8. f'16 f'4 f'4 |
+aes'4 aes'8. aes'16 aes'8. aes'16 aes'8. bes'16 | g'4. ees'8 ees'2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+aes8. aes16 aes8. aes16 aes4 aes4 | aes8. aes16 aes8. aes16 aes2 |
+g8. g16 g8. fis16 g4 g4 | ees8. ees16 d8. d16 ees2 |
+aes8. aes16 aes8. aes16 aes4 aes4 | aes8. aes16 aes8. aes16 des'2 |
+bes8. c'16 ees'8. ees'16 ees'8. bes16 bes8. ees'16 | ees'4 bes4 bes4. g8@c |
+aes4 ees4 ees4 ees8. ees16 | aes8. aes16 aes8. aes16 aes4. aes8 |
+g4 aes8. bes16 aes4 aes4 | aes8. aes16 aes8. aes16 g2 |
+g8. g16 g8. c'16 c'4 c'4 | des'8. des'16 des'8. a16 c'4 bes4 |
+b4 b8. b16 c'8. c'16 c'8. f'16 | des'4. c'8 c'2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+aes,8. aes,16 aes,8. aes,16 aes,4 aes,4 | des8. des16 des8. des16 des2 |
+ees8. ees16 ees8. ees16 ees4 ees4 | aes,8. aes,16 aes,8. aes,16 aes,2 |
+aes,8. aes,16 aes,8. aes,16 aes,4 aes,4 | des8. des16 des8. des16 des2 |
+ees8. ees16 ees8. ees16 ees8. ees16 ees8. ees16 | aes4 f4 ees4. ees8@c |
+aes,4 aes,4 aes,4 aes,8. aes,16 | aes,8. aes,16 aes,8. aes,16 aes,4. aes,8 |
+ees4 ees8. ees16 f4 f4 | bes,8. bes,16 bes,8. bes,16 ees2 |
+c8. c16 c8. c16 f4 f4 | des8. des16 des8. c16 a,4 bes,4 |
+fes4 fes8. fes16 ees8. ees16 f8. bes,16 | ees4. ees8 aes,2
+"""
+
+[lyrics.1]
+text = "Vol -- un -- teers are want -- ed! hear the stir -- ring call, O be swift to an -- swer, com -- rades one and all; Gird -- ing on your ar -- mor, haste to march a -- way, For the Lord is call -- ing, “to the front to -- day!”"
+
+[lyrics.2]
+text = "Vol -- un -- teers are want -- ed! val -- iant men and true, In the ranks, my broth -- er, there is room for you; Christ is the Com -- mand -- er, let us all o -- bey When He gives the or -- der, “to the front to -- day!”"
+
+[lyrics.3]
+text = "Vol -- un -- teers are want -- ed! for on land and sea, Sa -- tan’s starv -- ing bond -- men clam -- or to be free; Hast -- en to their res -- cue, if you still de -- lay Blood- -- bought souls must per -- ish, to the front to -- day!"
+
+[lyrics.4]
+text = "Vol -- un -- teers are want -- ed! let the ranks be filled, Soon the din of bat -- tle will in peace be stilled; See! the clouds are lift -- ing, soon they’ll clear a -- way, Glo -- ry gilds the heights a -- long the front to -- day!"
+
+[lyrics.chorus]
+text = "A -- way to the bat -- tle- -- field, a -- way, a -- way! The King calls for sol -- diers in His ranks to -- day, Hear the bu -- gle call -- ing, in -- to line be fall -- ing, Forth to the bat -- tle- -- field, a -- way, a -- way!"
+
+[parts.Tenor.lyrics.chorus]
+text = "A -- way, a -- way to the bat -- tle- -- field, a -- way! The King calls for sol -- diers in His ranks to -- day, Hear the bu -- gle call -- ing, in -- to line be fall -- ing, Forth to the bat -- tle- -- field, a -- way, a -- way!"
+
+[parts.Bass.lyrics.chorus]
+text = "A -- way, a -- way to the bat -- tle- -- field, a -- way! The King calls for sol -- diers in His ranks to -- day, Hear the bu -- gle call -- ing, in -- to line be fall -- ing, Forth to the bat -- tle- -- field, a -- way, a -- way!"
