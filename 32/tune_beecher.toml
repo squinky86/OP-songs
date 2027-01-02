@@ -1,7 +1,6 @@
 tune_name = "Beecher"
 tune_number = 1
-subtitle = "Beecher"
-copyrights = [ "Lyrics: James G. Deck, 1841 (public domain)", "Music: John Zundel, 1870 (public domain)", "Courtesy of the [Cyber Hymnal™](http://www.hymntime.com/tch)", "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",]
+copyrights = ["Lyrics: James G. Deck, 1841 (public domain)", "Music: 'Beecher' by John Zundel, 1870 (public domain)", "Courtesy of the [Cyber Hymnal™](http://www.hymntime.com/tch)", "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license"]
 key_signature = "Bb"
 time_sig_numerator = 4
 time_sig_denominator = 4

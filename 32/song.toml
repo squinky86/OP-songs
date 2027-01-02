@@ -1,10 +1,10 @@
 title = "Abba, Father! We Approach Thee"
-subtitle = "Calon Lân"
 tune_name = "Calon Lân"
-copyrights = [ "Lyrics: James G. Deck, 1841 (public domain)",
-  "Music: John Hughes c. 1900 (public domain)",
+copyrights = [
+  "Lyrics: James G. Deck, 1841 (public domain)",
+  "Music: 'Calon Lân' by John Hughes c. 1900 (public domain)",
   "Courtesy of the [Cyber Hymnal™](http://www.hymntime.com/tch)",
-  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license"
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
 ]
 key_signature = "A"
 time_sig_numerator = 6

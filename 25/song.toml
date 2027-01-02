@@ -1,10 +1,9 @@
 title = "Praise the Lord: Ye Heavens, Adore Him"
-subtitle = "Perez"
 tune_name = "Perez"
 copyrights = [
   "Lyrics: Foundling Hospital Collection, 1796 (public domain)",
   "Lyrics verses 5-6: Edward Osler, 1836 (public domain)",
-  "Music: Lowell Mason, c. 1850 (public domain)",
+  "Music: 'Perez' by Lowell Mason, c. 1850 (public domain)",
   "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
 ]
 key_signature = "A"

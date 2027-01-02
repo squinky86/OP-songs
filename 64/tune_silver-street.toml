@@ -1,9 +1,8 @@
 tune_name = "Silver Street"
 tune_number = 1
-subtitle = "Silver Street"
 copyrights = [
   "Lyrics: William Hammond, 1745 (public domain)",
-  "Music: Isaac Smith, c. 1770 (public domain)",
+  "Music: 'Silver Street' by Isaac Smith, c. 1770 (public domain)",
   "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
 ]
 key_signature = "Bb"
