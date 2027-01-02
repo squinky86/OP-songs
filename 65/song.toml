@@ -1,0 +1,73 @@
+title = "Brevity of Life"
+copyrights = [
+  "Lyrics: Joseph H. Martin, 1881 (public domain)",
+  "Music: C. C. Pratt, 1881 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 80
+verse_count = 4
+phrase_breaks = ["5:32", "9:32", "13:32"]
+optional_phrase_breaks = ["3:32", "11:32"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 aes'8[ bes'8] | c''4 des''4 c''4 | c''4. r8 aes'4 | bes'4 aes'4 f'4 |
+f'4. r8 g'8[ aes'8] | bes'4. c''8 bes'4 | bes'4. aes'8 bes'4 | c''2.~ |
+c''4. r8 aes'8[ bes'8] | c''4 des''4 c''4 | c''4. r8 aes'4 | bes'4 aes'4 f'4 |
+f'4. r8 aes'4 | ees'4. f'8 aes'4 | c''4. aes'8 bes'4 | aes'2.~ |
+aes'4. r8 s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 c'8[ des'8] | ees'4 f'4 ees'4 | ees'4. r8 ees'4 | f'4 f'4 des'4 |
+des'4. r8 ees'8[ f'8] | ees'4. ees'8 ees'4 | ees'4. ees'8 ees'4 | ees'2.~ |
+ees'4. r8 c'8[ des'8] | ees'4 f'4 ees'4 | ees'4. r8 ees'4 | f'4 f'4 des'4 |
+des'4. r8 f'4 | ees'4. ees'8 ees'4 | ees'4. ees'8 des'4 | c'2.~ |
+c'4. r8 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 aes4 | aes4 aes4 aes4 | aes4. r8 aes4 | aes4 aes4 aes4 |
+aes4. r8 bes8[ aes8] | g4. aes8 g4 | g4. aes8 g4 | aes2.~ |
+aes4. r8 aes4 | aes4 aes4 aes4 | aes4. r8 aes4 | aes4 aes4 aes4 |
+aes4. r8 aes4 | g4. aes8 c'4 | aes4. c'8 g4 | aes2.~ |
+aes4. r8 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 aes,4 | aes,4 aes,4 aes,4 | aes,4. r8 c4 | des4 des4 des4 |
+des4. r8 bes,4 | ees4. ees8 ees4 | ees4. ees8 ees4 | aes,2.~ |
+aes,4. r8 aes,4 | aes,4 aes,4 aes,4 | aes,4. r8 c4 | des4 des4 des4 |
+des4. r8 des4 | ees4. ees8 ees4 | ees4. ees8 ees4 | aes,2.~ |
+aes,4. r8 s4
+"""
+
+[lyrics.1]
+text = "Like shad -- ows that fly, Like clouds in the sky, Or va -- pors that van -- ish a -- way; Our lives dis -- ap -- pear, We cease to be here, Death comes and his call we o -- bey."
+
+[lyrics.2]
+text = "How swift -- ly we flee, Like ships on the sea, Or ea -- gles that haste to the prey; As stars shoot at night, Our years take their flight, We fall as the leaves that de -- cay."
+
+[lyrics.3]
+text = "As grass of the field, Our bod -- ies we yield, To death who cuts down young and old; A mo -- ment is all, Our life we can call, ’Tis spent as a tale that is told."
+
+[lyrics.4]
+text = "Then teach us, O Lord, By means of Thy word, To num -- ber the days to us given, Pre -- pare us by grace, To gaze on Thy face, And share in the glo -- ries of heaven."
