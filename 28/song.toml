@@ -10,7 +10,8 @@ time_sig_numerator = 3
 time_sig_denominator = 4
 tempo_bpm = 120
 verse_count = 4
-phrase_breaks = ["5:32", "8:32", "12:32", "15:48", "17:32", "19:32", "21:32"]
+phrase_breaks = ["5:32", "8:32", "12:32", "15:48", "19:32"]
+optional_phrase_breaks = ["3:32", "10:32", "17:32", "21:32"]
 
 [parts.Soprano]
 choral_type = "soprano"
@@ -71,7 +72,7 @@ text = "When we walk with the Lord in the light of his word, what a glo -- ry he
 text = "Ev -- 'ry bur -- den we bear, ev -- 'ry sor -- row we share, all our toil he doth rich -- ly re -- pay. E -- ven grief, pain, and loss as we car -- ry a cross will be blessed as we trust and o -- bey."
 
 [lyrics.3]
-text = "But we nev -- er can prove the de -- lights of his love, un -- til all on the al -- tar we lay, for the fa -- favor he shows, and the joy he be -- stows, are for them who will trust and o -- bey."
+text = "But we nev -- er can prove the de -- lights of his love, un -- til all on the al -- tar we lay, for the fa -- vor he shows, and the joy he be -- stows, are for them who will trust and o -- bey."
 
 [lyrics.4]
 text = "Then in fel -- low -- ship sweet we will sit at his feet, or we'll walk by his side in the way. What he says we will do, where he sends we will go, nev -- er fear, on -- ly trust and o -- bey."

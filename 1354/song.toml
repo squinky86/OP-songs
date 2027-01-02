@@ -11,6 +11,7 @@ verse_count = 3
 phrase_breaks = ["3:44", "5:44", "7:44", "9:44", "11:44", "13:44", "15:44"]
 non_breaking_phrase_breaks = ["2:44", "3:12", "4:44", "5:12", "6:44", "7:12", "8:44", "9:12", "10:44", "11:12", "12:44", "13:12", "14:44", "15:12", "16:44", "17:12"]
 non_breaking_format_resets = ["8:44", "16:44"]
+commentary = "<p>This song may contain an archaic meaning of the word \"mansion\" or reflect a misunderstanding of its translation. See <a href=\"/blog/20261022-mansions-and-dwellings\">From Mansions to Dwellings</a>.</p>"
 
 [parts.Soprano]
 choral_type = "soprano"
@@ -79,49 +80,37 @@ r8. g16 g8. g16 d8. d16 {3 d4 d8 } | g,2~ g,8.! s16 s4
 """
 
 [lyrics.1]
+text = "Dear Lord, Thy love in -- deed I need, in -- deed I need, Ev’n as the flow’rs, the sun and dew; the sun and dew; As I for grace so hum -- bly plead, so hum -- bly plead, Wilt Thou my strength each day re -- new. each day re -- new."
+
+[parts.Soprano.lyrics.1]
 text = "Dear Lord, Thy love in -- deed I need, Ev’n as the flow’rs, the sun and dew; As I for grace so hum -- bly plead, Wilt Thou my strength each day re -- new."
-
-[parts.Alto.lyrics.1]
-text = "Dear Lord, Thy love in -- deed I need, in -- deed I need, Ev’n as the flow’rs, the sun and dew; the sun and dew; As I for grace so hum -- bly plead, so hum -- bly plead, Wilt Thou my strength each day re -- new. each day re -- new."
-
-[parts.Tenor.lyrics.1]
-text = "Dear Lord, Thy love in -- deed I need, in -- deed I need, Ev’n as the flow’rs, the sun and dew; the sun and dew; As I for grace so hum -- bly plead, so hum -- bly plead, Wilt Thou my strength each day re -- new. each day re -- new."
 
 [parts.Bass.lyrics.1]
 text = "Dear Lord, Thy love in -- deed I need, in -- deed I need, Ev’n as the flow’rs, the sun and dew; the sun and dew; As I for grace so hum -- bly plead, so hum -- bly plead, Wilt Thou my strength each day re -- new."
 
 [lyrics.2]
+text = "With -- in the straight and nar -- row way, and nar -- row way, Keep me, oh, keep me, Lord, I pray, me, Lord, I pray, Di -- rect my feet while here I stay, while here I stay, To man -- sions fair, and end -- less day. and end -- less day."
+
+[parts.Soprano.lyrics.2]
 text = "With -- in the straight and nar -- row way, Keep me, oh, keep me, Lord, I pray, Di -- rect my feet while here I stay, To man -- sions fair, and end -- less day."
-
-[parts.Alto.lyrics.2]
-text = "With -- in the straight and nar -- row way, and nar -- row way, Keep me, oh, keep me, Lord, I pray, me, Lord, I pray, Di -- rect my feet while here I stay, while here I stay, To man -- sions fair, and end -- less day. and end -- less day."
-
-[parts.Tenor.lyrics.2]
-text = "With -- in the straight and nar -- row way, and nar -- row way, Keep me, oh, keep me, Lord, I pray, me, Lord, I pray, Di -- rect my feet while here I stay, while here I stay, To man -- sions fair, and end -- less day. and end -- less day."
 
 [parts.Bass.lyrics.2]
 text = "With -- in the straight and nar -- row way, and nar -- row way, Keep me, oh, keep me, Lord, I pray, me, Lord, I pray, Di -- rect my feet while here I stay, while here I stay, To man -- sions fair, and end -- less day."
 
 [lyrics.3]
-text = "And when with -- in the heav’n -- ly fold A -- bove, dear Lord, I’ll glad -- ly sing Thy prais -- es then e -- ter -- nal -- ly. Ex -- toll -- ing Teee, my Lord and King."
+text = "And when with -- in the heav’n -- ly fold the heav’n -- ly fold A -- bove, dear Lord, I’ll glad -- ly sing I’ll glad -- ly sing Thy prais -- es then e -- ter -- nal -- ly. e -- ter -- nal -- ly. Ex -- toll -- ing Thee, my Lord and King. my Lord and King."
 
-[parts.Alto.lyrics.3]
-text = "And when with -- in the heav’n -- ly fold the heav’n -- ly fold A -- bove, dear Lord, I’ll glad -- ly sing I’ll glad -- ly sing Thy prais -- es then e -- ter -- nal -- ly. e -- ter -- nal -- ly. Ex -- toll -- ing Teee, my Lord and King. my Lord and King."
-
-[parts.Tenor.lyrics.3]
-text = "And when with -- in the heav’n -- ly fold the heav’n -- ly fold A -- bove, dear Lord, I’ll glad -- ly sing I’ll glad -- ly sing Thy prais -- es then e -- ter -- nal -- ly. e -- ter -- nal -- ly. Ex -- toll -- ing Teee, my Lord and King. my Lord and King."
+[parts.Soprano.lyrics.3]
+text = "And when with -- in the heav’n -- ly fold A -- bove, dear Lord, I’ll glad -- ly sing Thy prais -- es then e -- ter -- nal -- ly. Ex -- toll -- ing Thee, my Lord and King."
 
 [parts.Bass.lyrics.3]
-text = "And when with -- in the heav’n -- ly fold the heav’n -- ly fold A -- bove, dear Lord, I’ll glad -- ly sing I’ll glad -- ly sing Thy prais -- es then e -- ter -- nal -- ly. e -- ter -- nal -- ly. Ex -- toll -- ing Teee, my Lord and King."
+text = "And when with -- in the heav’n -- ly fold the heav’n -- ly fold A -- bove, dear Lord, I’ll glad -- ly sing I’ll glad -- ly sing Thy prais -- es then e -- ter -- nal -- ly. e -- ter -- nal -- ly. Ex -- toll -- ing Thee, my Lord and King."
 
 [lyrics.chorus]
-text = "Be -- liev -- ing in my Sav -- iour’s word, my soul as -- cends, in love di -- vine; Each day and hour I hum -- bly pray, Keep Thou, dear Lord this soul of mine."
-
-[parts.Alto.lyrics.chorus]
 text = "Be -- liev -- ing in my Sav -- iour’s word, my Sav -- iour’s word, my soul as -- cends, in love di -- vine; in love di -- vine; Each day and hour, I hum -- bly pray, I hum -- bly pray, Keep Thou, dear Lord, this soul of mine. this soul of mine."
 
-[parts.Tenor.lyrics.chorus]
-text = "Be -- liev -- ing in my Sav -- iour’s word, my Sav -- iour’s word, my soul as -- cends, in love di -- vine; in love di -- vine; Each day and hour I hum -- bly pray, I hum -- bly pray, Keep Thou, dear Lord, this soul of mine. this soul of mine."
+[parts.Soprano.lyrics.chorus]
+text = "Be -- liev -- ing in my Sav -- iour’s word, my soul as -- cends, in love di -- vine; Each day and hour, I hum -- bly pray, Keep Thou, dear Lord this soul of mine."
 
 [parts.Bass.lyrics.chorus]
 text = "Be -- liev -- ing in my Sav -- iour’s word, my Sav -- iour’s word, my soul as -- cends, in love di -- vine; in love di -- vine; Each day and hour, I hum -- bly pray, I hum -- bly pray, Keep Thou, dear Lord, this soul of mine."

@@ -9,8 +9,7 @@ time_sig_numerator = 4
 time_sig_denominator = 4
 tempo_bpm = 96
 verse_count = 3
-phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "13:48"]
-optional_phrase_breaks = ["15:48"]
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "13:48", "15:48"]
 non_breaking_phrase_breaks = ["10:16", "10:48", "11:16", "14:16", "14:48", "15:16"]
 
 [parts.Soprano]
@@ -65,7 +64,7 @@ g,2. s4
 text = "What re -- joic -- ing 'round the throne of the “King of kings,” When the church, the roy -- al bride shall ap -- pear! All the courts of heav -- en shout -- ing with a glad a -- men! Shall we be a -- mong that num -- ber o -- ver there?"
 
 [lyrics.2]
-text = "What a gath -- 'ring that will be when the trum -- pet sounds, And the an -- gel says that time is no more. Then the voice, a -- tuned to prais -- es; will for -- ev -- er sing In the cho -- rus on the hap -- py, gold -- en shore."
+text = "What a gath -- 'ring that will be when the trum -- pet sounds, And the an -- gel says that time is no more. Then the voice, at -- tuned to prais -- es; will for -- ev -- er sing In the cho -- rus on the hap -- py, gold -- en shore."
 
 [lyrics.3]
 text = "Ev -- 'ry na -- tion, tribe and tongue, shall the an -- them swell, In the tem -- ple where the feast shall be spread, Hal -- le -- lu -- jahs and re -- joic -- ing with the host of God, At the glo -- rious mar -- riage sup -- per of the Lamb!"

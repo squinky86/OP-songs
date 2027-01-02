@@ -10,6 +10,7 @@ time_sig_denominator = 4
 tempo_bpm = 108
 verse_count = 3
 phrase_breaks = ["5:48", "9:48", "13:48", "17:48", "21:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48", "19:48", "23:48"]
 
 [parts.Soprano]
 choral_type = "soprano"
@@ -65,7 +66,7 @@ s2 s4 f4 | f4. f8 f4 f4 | f2 f4 f4 | f4. bes8 a4 bes4 | a2. a4
 text = "O church of God tri -- umph -- ant O'er hu -- man doubts and fears, Which in the faith of a -- ges Comes march -- ing thro' the years; Bap -- tized with blood of mar -- tyrs, With con -- flicts dear -- ly won, Be -- set with per -- se -- cu -- tions, Yet ev -- er march -- ing on."
 
 [lyrics.2]
-text = "With back -- ward look we see thee, Thy scatt -- ered mem -- bers few; We see thee strug -- gling ev -- er Their cour -- age to re -- new; Strong a mid trib -- u -- la -- tion, Up -- ris -- ing from each fall, We see thee march -- ing on -- ward Tri umph -- ant o -- ver all."
+text = "With back -- ward look we see thee, Thy scatt -- ered mem -- bers few; We see thee strug -- gling ev -- er Their cour -- age to re -- new; Strong a mid trib -- u -- la -- tion, Up -- ris -- ing from each fall, We see thee march -- ing on -- ward Tri -- umph -- ant o -- ver all."
 
 [lyrics.3]
 text = "O ref -- uge of the na -- tions, On thee our hope is stayed; Thy cour -- age thro' the a -- ges Shall keep us un -- a -- fraid, And with thy strength in -- creas -- ing Till earth -- ly years are past, God help thee to march on -- ward Tri -- umph -- ant to the last."

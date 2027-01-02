@@ -96,10 +96,10 @@ text = "@s1 @s2"
 text = "Sin is to blame for all sor -- row, Sin is to blame, sin is to blame, Have you no hopes for to -- mor -- row? Sin is to blame for it all."
 
 [parts.Alto.lyrics.chorus]
-text = "Sin is to blame for all sor -- row, Sin is to blame, sin is to blame, Have you no hopes for to -- mor -- row? Sin is to blame for it all. for al’."
+text = "Sin is to blame for all sor -- row, Sin is to blame, sin is to blame, Have you no hopes for to -- mor -- row? Sin is to blame for it all. for all."
 
 [parts.Tenor.lyrics.chorus]
-text = "Sin is to blame for all sor -- row, Sin is to blame, sin is to blame, Have you no hopes for to -- mor -- row? Sin is to blame for it all. for al’."
+text = "Sin is to blame for all sor -- row, Sin is to blame, sin is to blame, Have you no hopes for to -- mor -- row? Sin is to blame for it all. for all."
 
 [lyrics.s1]
 text = "Sin is to blame, sin is to blame,"

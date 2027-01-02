@@ -8,9 +8,9 @@ time_sig_numerator = 4
 time_sig_denominator = 4
 tempo_bpm = 88
 verse_count = 4
-phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "13:48"]
-optional_phrase_breaks = ["15:48"]
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "13:48", "15:48"]
 non_breaking_phrase_breaks = ["14:16", "14:48", "17:16"]
+non_breaking_format_resets = ["17:16"]
 
 [parts.Soprano]
 choral_type = "soprano"
@@ -64,7 +64,7 @@ c4 c8 c8 c4 c8 e8 | f4 f8 f8 c4 e8 e8 | d4 d8 d8 g4 g,8 g,8 | c2. s4
 text = "It’s a straight nar -- row road to that bliss -- ful a -- bode, That we trav -- el a -- long day by day; There are man -- y now sad who could be made so glad, If we’d just on -- ly show them the way."
 
 [lyrics.2]
-text = "Tell them Je -- sus re -- ceives ev -- ’ry soul who be -- lieves, And re -- pent’s and o -- bey’s all His word; And the bliss that a -- waits them no heart can con -- ceive, If they live true to Je -- sus the Lord."
+text = "Tell them Je -- sus re -- ceives ev -- ’ry soul who be -- lieves, And re -- pents and o -- beys all His word; And the bliss that a -- waits them no heart can con -- ceive, If they live true to Je -- sus the Lord."
 
 [lyrics.3]
 text = "If the mes -- sage of love from the Fa -- ther a -- bove, We would give to the wea -- ry and sad; How our souls would re -- joice when they made Him their choice, Then our hearts would for -- ev -- er be glad."

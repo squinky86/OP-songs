@@ -11,7 +11,8 @@ time_sig_numerator = 9
 time_sig_denominator = 8
 tempo_bpm = 80
 verse_count = 4
-phrase_breaks = ["5:48", "9:48", "11:48", "13:48"]
+phrase_breaks = ["5:48", "9:48", "13:48"]
+optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
 
 [parts.Soprano]
 choral_type = "soprano"
@@ -116,7 +117,7 @@ text = "By faith I see the Sav -- iour dy -- ing On the tree, on the tree; To ru
 text = "Did Christ, when I was sin pur -- su -- ing, Think of me, think of me? And did He save my soul from ru -- in? Can it be, can it be? Oh, yes, He did sal -- va -- tion bring; He is a Proph -- et, Priest and King; And now my hap -- py soul can sing, Mer -- cy’s free, mer -- cy’s free."
 
 [lyrics.3]
-text = "Long as I live I’d still be cry -- ing— Mer -- cy’s free, mer -- cy’s free; Point to the Lamb for sin -- ners dy -- ing On the tree, on the tree. There all my foes He hath with -- stood, Washed all my sins a -- way in blood, Made man -- i -- manifest the love of God, E’en to me, e’en to me."
+text = "Long as I live I’d still be cry -- ing— Mer -- cy’s free, mer -- cy’s free; Point to the Lamb for sin -- ners dy -- ing On the tree, on the tree. There all my foes He hath with -- stood, Washed all my sins a -- way in blood, Made man -- i -- fest the love of God, E’en to me, e’en to me."
 
 [lyrics.4]
 text = "How sweet the truth, ye sin -- ners, hear it, Mer -- cy’s free, mer -- cy’s free. Ye saints of God, to all de -- clare it, Mer -- cy’s free, mer -- cy’s free. Vis -- it your neigh -- bor’s dark a -- bode, Pro -- claim to all this love of God, Oh, spread the joy -- ful news a -- broad, Mer -- cy’s free, mer -- cy’s free."

@@ -11,6 +11,7 @@ tempo_bpm = 100
 verse_count = 3
 phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "13:48"]
 optional_phrase_breaks = ["15:48"]
+optional_break_threshold_ticks = 145
 commentary = "<p>The term <em>for aye</em> is pronounced <em>for ā</em> coming from the Norse word <em>ey</em> meaning <em>ever</em> or <em>always</em>.</p>\n<p>This song may contain an archaic meaning of the word \"mansion\" or reflect a misunderstanding of its translation. See <a href=\"/blog/20261022-mansions-and-dwellings\">From Mansions to Dwellings</a>.</p>"
 
 [parts.Soprano]
@@ -68,7 +69,7 @@ text = "Let the Spir -- it of God dwell with -- in us each day, As we trav -- el
 text = "On the cross Je -- sus died— thus a way to pro -- vide, For as man -- y as will o -- bey; Wilt thou hark -- en dear friend, let His love -- light come in? Ev -- er walk in the nar -- row way."
 
 [lyrics.3]
-text = "Let us work, watch and pray, trust our Sav -- ior each day, As we trav -- el the up -- ward way; Keep the truth shin -- ing bright, ev -- er press -- ing the fight, 'Till we reach that e -- ter -- dal day."
+text = "Let us work, watch and pray, trust our Sav -- ior each day, As we trav -- el the up -- ward way; Keep the truth shin -- ing bright, ev -- er press -- ing the fight, 'Till we reach that e -- ter -- nal day."
 
 [lyrics.chorus]
 text = "Soon our tri -- als will end, and our voic -- es shall blend With our loved ones who've gone on be -- fore; Then for -- ev -- er we'll dwell in those man -- sions so fair, With our Sav -- ior for -- ev -- er -- more."

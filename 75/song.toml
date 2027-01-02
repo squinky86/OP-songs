@@ -9,8 +9,8 @@ time_sig_numerator = 2
 time_sig_denominator = 2
 tempo_bpm = 150
 verse_count = 6
-phrase_breaks = ["3:48", "6:64", "10:64", "13:48", "15:48", "17:48"]
-optional_phrase_breaks = ["9:32"]
+phrase_breaks = ["6:64", "10:64", "15:48"]
+optional_phrase_breaks = ["3:48", "9:32", "13:48", "17:48"]
 
 [parts.Soprano]
 choral_type = "soprano"
@@ -84,10 +84,10 @@ text = "Grace first con -- trived a way To save re -- bel -- lious man; And all 
 text = "'Twas grace that wrote my name In God's e -- ter -- nal book: 'Twas grace that gave me to the Lamb 'Twas grace that gave me to the Lamb Who all my sor -- rows took, Who all my sor -- rows took, Who all my sor -- rows took."
 
 [parts.Tenor.lyrics.3]
-text = "'Twas grace that wrote my name In God's e -- ter -- nal book: 'Twas grace that gave me to the Lamb 'Twas grace that gave me to the Lamb Who all my sor -- rows took, Who all my sor, Who all my sor -- rows took."
+text = "'Twas grace that wrote my name In God's e -- ter -- nal book: 'Twas grace that gave me to the Lamb 'Twas grace that gave me to the Lamb Who all my sor -- rows took, Who my sor -- rows, Who all my sor -- rows took."
 
 [parts.Bass.lyrics.3]
-text = "'Twas grace that wrote my name In God's e -- ter -- nal book: 'Twas grace that gave me to the Lamb 'Twas grace that gave me to the Lamb Who all my sor -- rows took, Who all my sor, Who all my sor -- rows took."
+text = "'Twas grace that wrote my name In God's e -- ter -- nal book: 'Twas grace that gave me to the Lamb 'Twas grace that gave me to the Lamb Who all my sor -- rows took, Who my sor -- rows, Who all my sor -- rows took."
 
 [lyrics.4]
 text = "Grace led my ro -- ving feet To tread the heaven -- ly road; And new sup -- plies each hour I meet, And new sup -- plies each hour I meet, While press -- ing on to God, While press -- ing on to God, While press -- ing on to God."

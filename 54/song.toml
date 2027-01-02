@@ -41,7 +41,7 @@ choral_type = "bass"
 clef = "bass"
 staff_number = 2
 notes = """
-s1 c2 | c1 d2 | e2( c2) e2 | f2( g2) a2 | c'2( g2) e2 | d2( f2) e2 | d1 g,2 | c1 c2 | c1 d2 | e2( a,2) b,2 | c1 d2 | g1 g2 | f2( f,2) g,2 | a,1 a,2 | d1 b,2 | c2( e,2) f,2 | g,1 g,2 | e1 s2
+s1 c2 | c1 d2 | e2( c2) e2 | f2( g2) a2 | c'2( g2) e2 | d2( f2) e2 | d1 g,2 | c1 c2 | c1 d2 | e2( a,2) b,2 | c1 d2 | g1 g2 | f2( f,2) g,2 | a,1 a,2 | d1 b,2 | c2( e,2) f,2 | g,1 g,2 | c1 s2
 """
 
 [lyrics.1]

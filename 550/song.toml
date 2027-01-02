@@ -12,6 +12,7 @@ verse_count = 3
 phrase_breaks = ["8:48", "15:48", "23:48", "30:48", "34:48"]
 optional_phrase_breaks = ["32:48", "36:40"]
 non_breaking_phrase_breaks = ["37:48"]
+optional_break_threshold_ticks = 385
 
 [[time_sig_changes]]
 measure = 31
@@ -86,7 +87,7 @@ text = "Once I was stray -- ing, with trou -- bles in -- creas -- ing, Giv -- in
 text = "Then each new morn -- ing bro’t on -- ly new sad -- ness, Find -- ing me far -- ther a -- way from Him; Now ev -- ’ry hour has an in -- crease of glad -- ness, Gone is my bur -- den and shad -- ows dim."
 
 [lyrics.3]
-text = "When I des -- paired it was then He o’er -- toook me, Or then I knew that He bent a -- bove, For thro’ my wan -- d’rings He nev -- er for -- sook me, Ev -- er He fol -- lowed to show His love."
+text = "When I des -- paired it was then He o’er -- took me, Or then I knew that He bent a -- bove, For thro’ my wan -- d’rings He nev -- er for -- sook me, Ev -- er He fol -- lowed to show His love."
 
 [lyrics.chorus]
 text = "Touched by His love, Touched by His love, By the great love of my Fa -- ther a -- bove, Heart- -- bells are ring -- ing, I’m joy -- ous -- ly sing -- ing, I’m touched by my Sav -- iour’s love."

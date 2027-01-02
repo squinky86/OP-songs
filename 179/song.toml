@@ -10,8 +10,9 @@ time_sig_denominator = 4
 tempo_bpm = 100
 verse_count = 4
 phrase_breaks = ["3:48", "5:48", "7:56", "9:48", "13:48"]
-optional_phrase_breaks = ["11:48", "15:48"]
+optional_phrase_breaks = ["2:48", "4:56", "6:48", "8:48", "11:48", "15:48"]
 non_breaking_phrase_breaks = ["10:44", "12:44", "14:44"]
+optional_break_threshold_ticks = 145
 
 [parts.Soprano]
 choral_type = "soprano"
@@ -78,4 +79,4 @@ text = "“For Christ and the Church,” will -- ing of -- f'rings make, Time an
 text = "“For Christ and the Church,” let us cast a -- side, By His con -- quer -- ing grace, chains of self, fear, and pride; May our lives be en -- riched by an aim so grand; Then hap -- py the call to the Sav -- ior’s right hand."
 
 [lyrics.chorus]
-text = "For Christ our dear Re -- deem -- er, For Christ the cru -- ci -- fied; For the Church His blood hath pur -- chased, The church, His ho -- ly bride.."
+text = "For Christ our dear Re -- deem -- er, For Christ the cru -- ci -- fied; For the Church His blood hath pur -- chased, The church, His ho -- ly bride."
