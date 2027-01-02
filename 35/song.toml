@@ -1,0 +1,69 @@
+title = "Thank God for the Bible"
+copyrights = [
+  "Lyrics: Anonymous, 1880 (public domain)",
+  "Music: Frank M. Davis, 1882 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Bb"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 104
+verse_count = 3
+phrase_breaks = ["5:32", "9:32", "13:32"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 d'8[ ees'8] | f'4 d'4 f'4 | bes'4 f'4 f'4 | g'4 bes'4 g'4 |
+f'2 d'4 | c'8[ d'8] ees'8[ f'8] g'8[ a'8] | bes'4 d''8-( d''8-) bes'4 | g'4 c''4 bes'4 |
+a'2 d'8[ ees'8] | f'4 d'4 f'4 | bes'4 f'4 f'4 | g'4 bes'4 g'4 |
+f'2 f'8-( f'8-) | bes'4 d''4 bes'4 | g'4 c''4 bes'4 | a'4 g'4 a'4 |
+bes'2 s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 bes8[ c'8] | d'4 bes4 d'4 | d'4 d'4 d'4 | ees'4 ees'4 ees'4 |
+d'2 bes4 | a8[ bes8] c'8[ d'8] ees'8[ f'8] | d'4 f'8-( f'8-) f'4 | ees'4 ees'4 e'4 |
+f'2 bes8[ c'8] | d'4 bes4 d'4 | d'4 d'4 d'4 | ees'4 ees'4 ees'4 |
+d'2 d'8-( d'8-) | d'4 f'4 f'4 | ees'4 ees'4 ees'4 | ees'4 ees'4 ees'4 |
+d'2 s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 f4 | bes4 f4 bes4 | f4 bes4 bes4 | bes4 g4 bes4 |
+bes2 f4 | f4 f4 f4 | f4 bes8-( bes8-) bes4 | bes4 g4 c'4 |
+c'2 bes4 | bes4 f4 bes4 | f4 bes4 bes4 | bes4 g4 bes4 |
+bes2 bes8-( bes8-) | f4 bes4 bes4 | bes4 g4 g4 | c'4 c'4 f4 |
+f2 s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 bes,4 | bes,4 bes,4 bes,4 | bes,4 bes,4 bes,4 | ees4 ees4 ees4 |
+bes,2 bes,4 | f4 f4 f4 | bes,4 bes,8-( bes,8-) d4 | ees4 ees4 c4 |
+f2 bes,4 | bes,4 bes,4 bes,4 | bes,4 bes,4 bes,4 | ees4 ees4 ees4 |
+bes,2 bes,8-( bes,8-) | bes,4 bes,4 d4 | ees4 ees4 ees4 | f4 f4 f4 |
+bes,2 s4
+"""
+
+[lyrics.1]
+text = "Thank God for the Bi -- ble whose clear shin -- ing ray Has light -- ed our path and _ turned night in -- to day; Its won -- der -- ful treas -- ures have nev -- er been told, More _ pre -- cious than ru -- bies set round with pure gold."
+
+[lyrics.2]
+text = "Thank God for the Bi -- ble in sick -- ness or health, It brings rich -- er com -- forts _ than hon -- or or wealth; Its bless -- ings are bound -- less, an in -- fi -- nite store, We may drink at its foun -- tain and thirst nev -- er more."
+
+[lyrics.3]
+text = "Thank God for the Bi -- ble, how dark is the night Where no ray from its pag -- es sheds forth its pure light; No Je -- sus, no Bi -- ble, no heav -- en of rest, Oh, _ how could we live were our lives so un -- blest!"
