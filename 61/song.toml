@@ -1,0 +1,90 @@
+title = "Praise Ye the Lord"
+copyrights = [
+  "Lyrics: E. A. Barnes, 1886 (public domain)",
+  "Music: John Harrison Tenney, 1886 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "D"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 104
+verse_count = 3
+phrase_breaks = ["4:32", "8:64", "12:64", "16:64", "20:48", "22:64"]
+optional_phrase_breaks = ["2:32", "6:32", "10:32", "14:48", "18:48", "24:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+fis'4 g'4 a'4 b'4 | a'2 d'4 e'4 | fis'2 e'2 | d'2 fis'4 g'4 |
+a'4 a'4 b'4 a'4 | fis'2 d''4 d''4 | cis''2 b'2 | a'2. r4 |
+a'4 fis'4 g'4 a'4 | b'2 d''4 d''4 | d''4 a'4 g'4 e'4 | d'2. r4 |
+a'2.@c b'8. cis''16 | d''2. r4 | e''2. e''4 | cis''4 a'4 r2 |
+a'2. b'8. cis''16 | d''2. d''4 | e''4 e''4 cis''4 a'4 | a'4 d''4 r4 d''8 cis''8 |
+cis''8. b'16 b'4 b'4 d''8 b'8 | b'8. a'16 a'4 a'4 r4 |
+fis'2. a'8. a'16 | d''2. d''4 | e''2 cis''4. cis''8 | d''2 s2
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+d'4 e'4 fis'4 g'4 | fis'2 d'4 d'4 | d'2 cis'2 | d'2 d'4 e'4 |
+fis'4 fis'4 g'4 fis'4 | d'2 fis'4 fis'4 | e'2 d'2 | cis'2. r4 |
+d'4 d'4 cis'4 d'4 | d'2 f'4 f'4 | fis'4 fis'4 e'4 cis'4 | d'2. r4 |
+fis'4@c fis'8. fis'16 fis'4 r4 | fis'4 fis'8. fis'16 fis'4 fis'4 | g'4 g'8. g'16 g'4 g'8. g'16 | g'4 g'4 r2 |
+fis'4 fis'8. fis'16 fis'4 r4 | fis'4 fis'8. fis'16 fis'4 fis'4 | g'4 g'4 g'4 g'4 | fis'4 fis'4 r4 fis'8 a'8 |
+a'8. g'16 g'4 g'4 g'8 g'8 | g'8. fis'16 fis'4 fis'4 r4 |
+d'2. fis'8. fis'16 | fis'2. fis'4 | g'2 e'4. e'8 | fis'2 s2
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+a4 a4 d'4 d'4 | d'2 a4 b4 | a2 g2 | fis2 a4 d'4 |
+d'4 d'4 d'4 d'4 | a2 a4 a4 | a2 gis2 | a2. r4 |
+fis4 a4 a4 a4 | g2 b4 b4 | a4 a4 a4 a4 | fis2. r4 |
+d'4@c d'8. d'16 d'4 r4 | a4 a8. a16 a4 a4 | cis'4 cis'8. cis'16 cis'4 cis'8. cis'16 | e'4 cis'4 r2 |
+d'4 d'8. d'16 d'4 r4 | a4 a8. a16 a4 a4 | cis'4 cis'4 e'4 cis'4 | d'4 a4 r4 d'8 d'8 |
+d'8. d'16 d'4 d'4 b8 d'8 | d'8. d'16 d'4 d'4 r4 |
+a4 a8. a16 a4 d'4 | a4 a8. a16 a4 a4 | b4 b8. b16 a4 a8. a16 | a2 s2
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+d4 d4 d4 d4 | d2 fis4 g4 | a2 a,2 | d2 d4 d4 |
+d4 d4 d4 d4 | d2 d4 d4 | e2 e2 | a,2. r4 |
+d4 d4 e4 fis4 | g2 gis4 gis4 | a4 a4 a,4 a,4 | d2. r4 |
+d4@c d8. d16 d4 r4 | d4 d8. d16 d4 d4 | a4 a8. a16 a4 a8. a16 | a4 a4 r2 |
+d4 d8. d16 d4 r4 | d4 d8. d16 d4 d4 | a,4 a,4 a,4 a,4 | d4 d4 r4 d8 d8 |
+g8. g16 g4 g4 g8 g8 | d8. d16 d4 d4 r4 |
+d4 d8. d16 d4 d4 | d4 d8. d16 d4 d4 | g4 g8. g16 a4 a,8. a,16 | d2 s2
+"""
+
+[lyrics.1]
+text = "For the Gos -- pel word From the bless -- ed Lord, For the Spir -- it and its call, For the love we share, With the ten -- der care That is o -- ver one and all."
+
+[lyrics.2]
+text = "For the mer -- cy seat, Where we oft -- en meet, For the grace that He im -- parts, And the help and cheer In our trou -- bles here, And the hope with -- in our hearts,"
+
+[lyrics.3]
+text = "For the cleans -- ing tide From His wound -- ed side, For the death He meek -- ly bore, For the bless -- ed home In the life to come, When our pil -- grim -- age is o’er."
+
+[lyrics.chorus]
+text = "Praise ye the Lord; Oh, ye peo -- ple, Praise ye the Lord; Oh, praise Him, all ye peo -- ple. For His boun -- ti -- ful gifts To the chil -- dren of me Praise ye the name, the name of the Lord."
+
+[parts.Alto.lyrics.chorus]
+text = "Praise ye the Lord, Praise ye the Lord, Oh, praise ye the Lord; Oh, ye peo -- ple, Praise ye the Lord; Praise ye the Lord, Oh, praise Him, all ye peo -- ple. For His boun -- ti -- ful gifts To the chil -- dren of me Praise ye the name, the name of the Lord."
+
+[parts.Tenor.lyrics.chorus]
+text = "Praise ye the Lord, Praise ye the Lord, Oh, praise ye the Lord; Oh, ye peo -- ple, Praise ye the Lord; Praise ye the Lord, Oh, praise Him, all ye peo -- ple. For His boun -- ti -- ful gifts To the chil -- dren of me Praise ye the name, Oh, praise ye the name, Oh, praise ye the name of the Lord."
+
+[parts.Bass.lyrics.chorus]
+text = "Praise ye the Lord, Praise ye the Lord, Oh, praise ye the Lord; Oh, ye peo -- ple, Praise ye the Lord; Praise ye the Lord, Oh, praise Him, all ye peo -- ple. For His boun -- ti -- ful gifts To the chil -- dren of me Praise ye the name, Oh, praise ye the name, Oh, praise ye the name of the Lord."
