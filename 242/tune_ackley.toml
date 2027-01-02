@@ -1,4 +1,5 @@
-title = "Wonderful Mercy"
+tune_name = "B. D. Ackley"
+tune_number = 1
 copyrights = [
   "Lyrics: E. E. Hewitt, 1918 (public domain)",
   "Music: B. D. Ackley, 1929 (public domain)",
@@ -8,10 +9,9 @@ key_signature = "Ab"
 time_sig_numerator = 6
 time_sig_denominator = 4
 tempo_bpm = 120
-verse_count = 3
 phrase_breaks = ["2:96", "4:96", "6:96", "8:96", "12:96"]
 optional_phrase_breaks = ["10:96", "14:96"]
-commentary = "<p>This same hymn text is also available set to music by <a href=\"/songs/242\">Charles H. Gabriel</a>.</p>\n<p>This song may contain an archaic meaning of the word \"mansion\" or reflect a misunderstanding of its translation. See <a href=\"/blog/20261022-mansions-and-dwellings\">From Mansions to Dwellings</a>.</p>"
+commentary = "<p>This song may contain an archaic meaning of the word \"mansion\" or reflect a misunderstanding of its translation. See <a href=\"/blog/20261022-mansions-and-dwellings\">From Mansions to Dwellings</a>.</p>"
 
 [parts.Soprano]
 choral_type = "soprano"
@@ -44,15 +44,6 @@ staff_number = 2
 notes = """
 aes,4. aes,8 aes,4 bes,4 bes,4 ees4 | ees4 ees4 ees4 aes,2. | c4. c8 c4 f4 e4 f4 | bes,4 bes,4 bes,4 ees2. | aes,4. aes,8 aes,4 bes,4 bes,4 ees4 | ees4 ees4 ees4 aes,2. | a,4. a,8 a,4 bes,4 bes,4 bes,4 | bes,4 bes,4 bes,4 ees2. | aes,4.@c aes,8 aes,4 aes4 aes4 aes4 | ees4 ees4 ees4 ees2. | ees4. ees8 ees4 ees4 ees4 ees4 | aes,4 aes,4 aes,4 aes,4( bes,4 c4) | des4. des8 des4 des4 des4 des4 | aes,4 c4 ees4 aes2. | aes4. g8 aes4 des4 des2 | ees4 ees4 ees4 <aes, ees>2.
 """
-
-[lyrics.1]
-text = "Won -- der -- ful foun -- tain that cleans -- eth from sin, Won -- der -- ful com -- fort, a -- bid -- ing with -- in, Peace roll -- ing in like the waves of the sea; Won -- der -- ful free -- dom, when Christ makes me free."
-
-[lyrics.2]
-text = "Won -- der -- ful prom -- is -- es, meet -- ing my need, Won -- der -- ful an -- swers, my pray’rs far ex -- ceed; Won -- der -- ful help for the work of each hour; Strength for the con -- flict, vic -- to -- ri -- ous pow’r."
-
-[lyrics.3]
-text = "Won -- der -- ful man -- sion that shin -- eth so far, Lit by my Sav -- ior, e -- ter -- ni -- ty’s Star; There shall I praise Him with E -- den’s bright throng, Won -- der -- ful coun -- try, O won -- der -- ful song!"
 
 [lyrics.chorus]
 text = "Won -- der -- ful, won -- der -- ful mer -- cy I sing, Won -- der -- ful grace of my won -- der -- ful King: Won -- der -- ful fa -- vor from Heav -- en a -- bove, Won -- der -- ful mer -- cy, won -- der -- ful love."

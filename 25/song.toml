@@ -1,5 +1,6 @@
 title = "Praise the Lord: Ye Heavens, Adore Him"
 subtitle = "Perez"
+tune_name = "Perez"
 copyrights = [
   "Lyrics: Foundling Hospital Collection, 1796 (public domain)",
   "Lyrics verses 5-6: Edward Osler, 1836 (public domain)",
@@ -13,7 +14,6 @@ tempo_bpm = 110
 verse_count = 6
 phrase_breaks = ["2:64", "4:64", "6:64", "8:48"]
 optional_phrase_breaks = ["9:48", "10:64"]
-commentary = "<p>This same song is also available with the <a href=\"/songs/23\">Austrian Hymn</a> music.</p>"
 
 [parts.Soprano]
 choral_type = "soprano"

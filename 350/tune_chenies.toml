@@ -1,4 +1,5 @@
-title = "O Word of God Incarnate"
+tune_name = "Chenies"
+tune_number = 1
 copyrights = [
   "Lyrics: William Walsham How, 1867 (public domain)",
   "Music: 'Chenies' by Timothy Richard Matthews, 1855 (public domain)",
@@ -9,10 +10,8 @@ key_signature = "G"
 time_sig_numerator = 4
 time_sig_denominator = 4
 tempo_bpm = 115
-verse_count = 4
 phrase_breaks = ["5:48", "9:48", "13:48"]
 optional_phrase_breaks = ["3:48", "7:48", "11:48", "15:48"]
-commentary = "<p>This same song is also available with music for <a href=\"/songs/350\">Munich</a>.</p>"
 
 [parts.Soprano]
 choral_type = "soprano"
@@ -109,15 +108,3 @@ dis2 e4 b,4 |
 c4 c4 d4 d4 |
 g,2. s4
 """
-
-[lyrics.1]
-text = "O Word of God in -- car -- nate, O Wis -- dom from on high, O Truth, un -- changed, un -- chang -- ing, O Light of our dark sky, we praise Thee for the ra -- diance that from the hal -- lowed page, a lan -- tern to our foot -- steps, shines on from age to age."
-
-[lyrics.2]
-text = "The church from her dear Mas -- ter re -- ceived the gift di -- vine, and still that light she lift -- eth o'er all the earth to shine. It is the gold -- en cas -- ket, where gems of truth are stored; it is the heav'n- -- drawn pic -- ture Of Christ, the liv -- ing Word."
-
-[lyrics.3]
-text = "It float -- eth like a ban -- ner be -- fore God's host un -- furled; it shin -- eth like a bea -- con a -- bove the dark -- ling world. It is the chart and com -- pass that o'er life's surg -- ing sea, 'mid mists and rocks and quick -- sands, still guides, O Christ, to Thee."
-
-[lyrics.4]
-text = "O make Thy Church, dear Sav -- ior, a lamp of burn -- ished gold, to bear be -- fore the na -- tions Thy true light as of old. O teach Thy wand' -- ring pil -- grims by this, their path to trace, 'til, clouds and dark -- ness end -- ed, they see Thee face to face."

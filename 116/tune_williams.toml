@@ -1,3 +1,5 @@
+tune_name = "James Williams"
+tune_number = 1
 title = "What Need I More"
 copyrights = [
   "Lyrics: Thomas O. Chisholm, 1926 (public domain)",
@@ -8,7 +10,6 @@ key_signature = "F"
 time_sig_numerator = 3
 time_sig_denominator = 4
 tempo_bpm = 100
-verse_count = 4
 phrase_breaks = ["5:24", "9:24", "13:24"]
 optional_phrase_breaks = ["3:24", "7:24", "11:24", "15:24"]
 commentary = """
@@ -63,18 +64,3 @@ f4. f8 f8 f8 | f4. f8 f8 a,8 | bes,4. bes,8 bes,8 bes,8 | c8 c8 c4 c4 |
 c4. c8 d8 e8 | f4. ees8 d8 c8 | bes,4. bes,8 bes,8 bes,8 | c8 c8 c4 c4 |
 <f, f>4. s4. |
 """
-
-[lyrics.1]
-text = "The love of Je -- sus, 'tis di -- vine, That love so won -- der -- ful is mine; My heart hath to -- kens man -- i -- fold, More dear to me than gems or gold."
-
-[lyrics.2]
-text = "For ev -- 'ry step He gives me light, And songs to sing in dark -- est night, He gives me grace in tri -- al's hour And vict -- 'ry o'er the temp -- ter's pow'r."
-
-[lyrics.3]
-text = "Each day He send -- eth from a -- bove Some fresh as -- sur -- ance of His love, Some prov -- i -- den -- tial to -- ken true, Some mes -- sage sweet, some mer -- cy new."
-
-[lyrics.4]
-text = "But, best of all, Him -- self He gives, With -- in my heart His Spir -- it lives, And wit -- ness bears with mine that He, Who died for oth -- ers, died for me."
-
-[lyrics.chorus]
-text = "My cup is full! It run -- neth o'er! His love is mine, what need I more? I dwell be -- neath His shel -- t'ring wing And trust Him, now, for ev -- 'ry -- thing."

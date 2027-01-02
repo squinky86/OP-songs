@@ -106,6 +106,9 @@ optional_phrase_breaks = ["2:64", "6:64", "10:64"]
 | `subtitle` | string | no | Subtitle, meter, or tune name; omit when empty |
 | `headnote` | string | no | Text the author printed with the title — a dedication, inscription, source line ("From a sermon by …") or epigraph. **Plain text, not HTML**; `\n` forces a line break. Shown in italics under the title and subtitle on the song page, the PDF/SVG score, the slide and PPTX title slides, and the MusicXML credits (not on the social card). Copy it exactly as printed — spelling, commas and capitalization unchanged, with no typo fixes — and without wrapping quotation marks. A translation overlay inherits it, or restates it in its own language. |
 | `language` | string | no | Base song language (BCP-47 code); defaults to `en`. Translation language comes from the `song_{lang}.toml` filename (see [Translations](#translations)). |
+| `tune_name` | string | with melodies | Name of this file's melody, as the song page's Melody menu shows it. Required in every `tune_{slug}.toml` and in the `song.toml` beside one (see [Alternate Melodies](#alternate-melodies)). |
+| `tune_number` | integer | melodies only | Permanent number, 1–20, of an alternate melody within its song (see [Alternate Melodies](#alternate-melodies)). |
+| `inherit_lyrics` | boolean | no | Melodies only. `false` stops the file inheriting any of the song's lyrics. Defaults to `true`. |
 | `active` | boolean | no | If `false`, song is not loaded into the database. Defaults to `true`. |
 | `copyrights` | string array | no | Copyright lines displayed in the PDF footer (see [Copyright Format](#copyright-format)) |
 | `key_signature` | string | yes | Key: `C G D A E B F# F Bb Eb Ab` (major) or append `m` for minor |
@@ -1314,11 +1317,82 @@ never be reused or renumbered.
 
 ---
 
+## Alternate Melodies
+
+Some hymns are sung to more than one tune. The base `song.toml` holds the words
+with their default melody; each other melody lives beside it as
+`tune_{slug}.toml`:
+
+```
+66/song.toml                 Behold the Saviour at the Door   (Holley, the default)
+66/tune_st-catherine.toml    the same words to St. Catherine
+```
+
+`/songs/66` serves the default and `/songs/66/tune/st-catherine` the alternate.
+The song page shows a Melody menu whenever more than one exists. The slug is part
+of the page address, so do not rename it once published. Use lowercase letters,
+digits and single hyphens.
+
+Group songs only when their words are the same. A different selection of verses or
+a rewritten text is a separate song.
+
+### A melody file supplies all of its music
+
+A translation inherits the music and replaces the words. A melody does the
+reverse: it inherits the **words**, and states everything else itself.
+
+```toml
+tune_name = "St. Catherine"
+tune_number = 1
+subtitle = "St. Catherine"
+copyrights = [
+  "Lyrics: Joseph Grigg, 1765 (public domain)",
+  "Music: Henri F. Hemy, 1864; arr. by James G. Walton, 1874 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Ab"
+time_sig_numerator = 3
+time_sig_denominator = 4
+tempo_bpm = 96
+phrase_breaks = ["4:48", "8:48", "12:48", "16:48", "20:48", "24:48"]
+
+[parts.Soprano]
+# … every part, complete …
+
+[lyrics.chorus]
+text = "O -- pen the door: He'll en -- ter in, And sup with you, and you with Him."
+```
+
+| Construct | Rule |
+|---|---|
+| `tune_name`, `tune_number`, `copyrights`, `time_sig_numerator`, `time_sig_denominator` | Required. |
+| `title`, `headnote`, `active` | Inherited unless stated. |
+| `[lyrics.*]` | Inherited, and merged **one section at a time**: a section stated here replaces that section only. |
+| `verse_count`, `default_verses` | Inherited unless stated. |
+| `inherit_lyrics = false` | No lyrics, `verse_count` or `default_verses` are inherited. Use it when the tune divides the words differently, such as three long verses instead of six short ones. |
+| `language` | Not allowed. A melody is in its song's language. |
+| `[parts.*]`, including their `lyrics` | Never inherited. |
+| `subtitle`, `key_signature`, `tempo_bpm`, `[[time_sig_changes]]`, every phrase break and layout setting, `commentary` | Never inherited, so state them or the default applies. |
+
+State a lyric section only where the words or their syllables really differ.
+Otherwise a later correction to `song.toml` will not reach this melody.
+
+`tune_number` orders the menu and is part of the melody's database identity.
+Number the first alternate `1` and count up; never reuse or change a number. It
+is a seed error for two files of one song to share a number, for a required field
+to be missing, or for the `song.toml` beside a melody file to have no
+`tune_name`.
+
+A melody file cannot carry a translation of its own; translations use the default
+melody.
+
+---
+
 ## Seeding and Database
 
 Songs are seeded on startup from `songs/{N}/song.toml`, plus any
-`songs/{N}/song_{lang}.toml` translations, if that (song directory, language)
-has not already been imported. To re-seed after changes to a TOML (including `phrase_breaks`, `optional_phrase_breaks`, or `optional_break_threshold_ticks`), clear the songs table and restart:
+`songs/{N}/song_{lang}.toml` translations and `songs/{N}/tune_{slug}.toml`
+melodies, if that (song directory, language, melody) has not already been imported. To re-seed after changes to a TOML (including `phrase_breaks`, `optional_phrase_breaks`, or `optional_break_threshold_ticks`), clear the songs table and restart:
 
 **SQLite (local dev):**
 ```bash

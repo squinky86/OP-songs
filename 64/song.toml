@@ -1,5 +1,6 @@
 title = "Awake, and Sing the Song"
 subtitle = "St. Thomas"
+tune_name = "St. Thomas"
 copyrights = [
   "Lyrics: William Hammond, 1745 (public domain)",
   "Music: Aaron Williams, 1770 (public domain)",
@@ -11,7 +12,6 @@ time_sig_denominator = 4
 tempo_bpm = 96
 verse_count = 4
 phrase_breaks = ["5:48"]
-commentary = "<p>This same hymn text is also available set to the tune <a href=\"/songs/65\">Silver Street</a>.</p>"
 
 [parts.Soprano]
 choral_type = "soprano"

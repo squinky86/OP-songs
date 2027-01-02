@@ -14,6 +14,8 @@ it, convert it, or correct it, without needing the site.
 1/song.toml                 the song: metadata, parts, notes, lyrics
 2/song.toml
 …
+66/song.toml                a hymn sung to more than one melody: the default …
+66/tune_st-catherine.toml   … and the same words to another
 93/song.toml
 93/copyright.txt            (songs used by permission) a record of that permission
 docs/song-toml-format.md    the format reference — every field, every marker

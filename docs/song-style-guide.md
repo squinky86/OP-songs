@@ -221,6 +221,12 @@ in the format reference, including its exact field order:
    standardization preserves comments and value formatting while removing
    empty subtitles. Apply the same organization to translation overlays without
    copying inherited fields into them.
+5. When a hymn is already in the catalog with the same words and another tune, add
+   the tune as `tune_{slug}.toml` in that song's directory instead of as a new
+   song (see [Alternate Melodies](song-toml-format.md#alternate-melodies)). The
+   default in `song.toml` is the melody most often sung today. Name melodies by
+   their hymnal tune name, or by the composer when the tune has none. Do not link
+   the versions to each other in `commentary`; the Melody menu does that.
 
 ---
 
