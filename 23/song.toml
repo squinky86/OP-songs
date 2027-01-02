@@ -1,0 +1,110 @@
+title = "They Say There’s a Land O’er the Ocean"
+copyrights = [
+  "Lyrics and Music: Will L. Thompson, 1880 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Eb"
+time_sig_numerator = 4
+time_sig_denominator = 4
+tempo_bpm = 92
+verse_count = 3
+phrase_breaks = ["3:48", "5:48", "7:48", "9:48", "11:48", "13:48", "15:48", "17:48", "19:48", "21:48", "23:48"]
+non_breaking_phrase_breaks = ["18:48", "22:48"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2. ees'4 | g'4 g'8 aes'8 bes'4 aes'8 g'8 | aes'4.( bes'8) c''4 c''8-( d''8-) | ees''4 bes'8. bes'16 bes'4 g'8 ees'8 |
+f'2. ees'4 | g'4 g'8. aes'16 bes'4 aes'8 g'8 | aes'4.( bes'8) c''4 c''8-( d''8-) | ees''4 bes'8. g'16 f'8-( aes'8-) g'8-( f'8-) |
+ees'2. ees'8-( ees'8-) | c''4 c''8. bes'16 aes'8[ bes'8] c''8 d''8 | ees''2 bes'4 bes'8-( bes'8-) | d''4 d''8 c''8 bes'8[ a'8] g'8 a'8 |
+bes'2~ bes'8[ c''8] bes'8-( aes'8-) | g'4 g'8. aes'16 bes'4 aes'8 g'8 | aes'4.( bes'8) c''4 c''8 d''8 | ees''4 bes'8 g'8 f'8-( aes'8-) g'8-( f'8-) |
+ees'2. ees'8[@c g'8] | bes'4. bes'8 c''8[ bes'8] g'8 bes'8 | ees''4.( f''8) ees''4 ees''8 c''8 | bes'4 g'8 f'8 ees'8[ f'8] g'8 bes'8 |
+f'2. ees'8[ g'8] | bes'4. bes'8 c''8[ bes'8] g'8 bes'8 | ees''4.( f''8) ees''4 ees''8 c''8 | bes'4 ees''8 ees''8 d''16 f''8. c''8 d''8 |
+ees''2. s4
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s1 | s1 | s1 | s1 |
+s1 | s1 | s1 | s1 |
+s1 | s1 | s1 | s1 |
+s1 | s1 | s1 | s1 |
+s2. ees'4@c | g'4. g'8 aes'8[ g'8] ees'8 g'8 | g'2 aes'4 c''8 aes'8 | g'4 ees'8 d'8 ees'4 ees'8 ees'8 |
+d'2. ees'4 | g'4. g'8 aes'8[ g'8] ees'8 g'8 | g'2 aes'4 c''8 aes'8 | g'4 g'8 g'8 f'16 aes'8. aes'8 aes'8 |
+g'2. s4
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s1 | s1 | s1 | s1 |
+s1 | s1 | s1 | s1 |
+s1 | s1 | s1 | s1 |
+s1 | s1 | s1 | s1 |
+s2. g8[@c bes8] | ees'4. ees'8 ees'4 bes8 bes8 | bes2 c'4 c'8 ees'8 | ees'4 bes8 aes8 g8[ aes8] bes8 g8 |
+bes2. g8[ bes8] | ees'4. ees'8 ees'4 bes8 ees'8 | bes2 c'4 c'8 ees'8 | ees'4 bes8 bes8 bes16 bes8. bes8 bes8 |
+bes2. s4
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s1 | s1 | s1 | s1 |
+s1 | s1 | s1 | s1 |
+s1 | s1 | s1 | s1 |
+s1 | s1 | s1 | s1 |
+s2. ees4@c | ees4 ees8. ees16 ees4 ees8 ees8 | ees2 aes4 aes8 aes8 | ees4 ees8 ees8 ees4 ees8 ees8 |
+bes,2. ees4 | ees4 ees8. ees16 ees4 ees8 ees8 | ees2 aes4 aes8 aes8 | ees4 ees8 ees8 bes16 bes8. bes,8 bes,8 |
+ees2. s4
+"""
+
+[lyrics.1]
+text = "They say there’s a land o’er the o -- cean, Where _ won -- ders and beau -- ties are seen, They say it’s a glo -- ri -- ous E -- den, Where _ none but the bless -- _ -- ed con -- vene. Ma -- ny friends for that land have de -- part -- ed, They have cross’d o -- ver life’s trou -- bled sea, Oh! _ let us sail o -- ver and meet them, Je -- sus’ life -- boat will car -- ry us _ free."
+
+[parts.Alto.lyrics.1]
+text = ""
+
+[parts.Tenor.lyrics.1]
+text = ""
+
+[parts.Bass.lyrics.1]
+text = ""
+
+[lyrics.2]
+text = "They say we shall dwell there for -- ev -- er, If we list to our Sav -- iour’s com -- mand, They say we shall ev -- er be hap -- py, When _ safe in that beau -- ti -- ful _ land. ’Tis _ there we shall meet lov -- ing Je -- sus, Who _ suf -- fer’d and died, us to save, He will stand on the bright shore, and hail us, As we ride o’er the last _ bro -- ken wave."
+
+[parts.Alto.lyrics.2]
+text = ""
+
+[parts.Tenor.lyrics.2]
+text = ""
+
+[parts.Bass.lyrics.2]
+text = ""
+
+[lyrics.3]
+text = "They say we shall know all our loved ones, When we meet on that bright, gold -- en shore, They say we shall clasp hands so glad -- ly, And to -- geth -- er re -- joice _ ev -- er -- more. Oh, _ let us pre -- pare for the jour -- ney, Let our hearts be kept loy -- al and true, Then the Sav -- iour will watch and pro -- tect us, Till the man -- sions of Heav -- en are in view."
+
+[parts.Alto.lyrics.3]
+text = ""
+
+[parts.Tenor.lyrics.3]
+text = ""
+
+[parts.Bass.lyrics.3]
+text = ""
+
+[lyrics.chorus]
+text = "Then sail a -- way o’er the o -- cean, Where we’ll join with the bright an -- gel band, Then sail a -- way o’er the o -- cean, To our home in that hap -- py, hap -- py land."
+
+[parts.Bass.lyrics.chorus]
+text = "Then sail, sail a -- way o’er the o -- cean, Where we’ll join with the bright an -- gel band, Then sail, sail a -- way o’er the o -- cean, To our home in that hap -- py, hap -- py land."
