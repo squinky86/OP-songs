@@ -1,0 +1,117 @@
+title = "Hosanna"
+copyrights = [
+  "Lyrics: Joseph H. Martin, 1881 (public domain)",
+  "Music: C. C. Pratt, 1881 (public domain)",
+  "Arrangement by OpenPsalm, 2026 and released under the CC-BY 4.0 license",
+]
+key_signature = "Eb"
+time_sig_numerator = 6
+time_sig_denominator = 8
+tempo_bpm = 92
+verse_count = 4
+phrase_breaks = ["5:40", "9:40", "13:40", "17:40", "19:40", "21:40", "23:40", "25:40", "27:40", "29:40", "31:40"]
+
+[parts.Soprano]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 s8 g'8 | bes'4.~ bes'8 c''8 bes'8 | g'4. ees'4 g'8 | f'4.~ f'8 ees'8 f'8 | g'4.~ g'8 r8 g'8 |
+bes'4.~ bes'8 c''8 bes'8 | g'4. ees'4 g'8 | f'4.~ f'8 ees'8 f'8 | ees'4.~ ees'8 r8 bes'8 |
+c''4.~ c''8 b'8 c''8 | bes'4. g'4 bes'8 | aes'4.~ aes'8 g'8 f'8 | g'4.~ g'8 r8 bes'8 |
+c''4.~ c''8 b'8 c''8 | bes'4. g'4 ees'8 | bes'4.~ bes'8 aes'8 f'8 | ees'4.~ ees'8 r8 g'8@c |
+g'8 g'8 g'8 g'8 g'8 g'8 | aes'8 aes'8 aes'8 aes'8 r8 aes'8 | f'8 f'8 f'8 f'8 g'8 aes'8 | g'8 g'8 g'8 g'8 r8 g'8 |
+aes'8 aes'8 aes'8 aes'8 aes'8 aes'8 | g'8 g'8 g'8 g'8 g'8 g'8 | f'8 f'8 f'8 f'8 ees'8 d'8 | ees'4.~ ees'8 r8 g'8 |
+g'8 g'8 g'8 g'8 g'8 g'8 | aes'8 aes'8 aes'8 aes'8 r8 aes'8 | f'8 f'8 f'8 f'8 g'8 aes'8 | g'8 g'8 g'8 g'8 r8 g'8 |
+bes'8 bes'8 bes'8 bes'8 bes'8 bes'8 | aes'8 aes'8 aes'8 c''8 c''8 c''8 | bes'8 bes'8 bes'8 aes'8 aes'8 aes'8 | g'4.~ g'8 r8 s8
+"""
+
+[parts.Soprano2]
+choral_type = "soprano"
+clef = "treble"
+staff_number = 3
+notes = """
+s2. | s2. | s2. | s2. | s2. |
+s2. | s2. | s2. | s2. |
+s2. | s2. | s2. | s2. |
+s2. | s2. | s2. | s2 s8 bes'8@c |
+ees''4.~ ees''8 d''8 ees''8 | c''4. f''4 ees''8 | d''4.~ d''8 c''8 d''8 | ees''4.~ ees''8 r8 bes'8 |
+c''4.~ c''8 b'8 c''8 | bes'4. g'4 bes'8 | aes'4.~ aes'8 g'8 f'8 | g'4.~ g'8 r8 bes'8 |
+ees''4.~ ees''8 d''8 ees''8 | c''4. f''4 ees''8 | d''4.~ d''8 c''8 d''8 | ees''4.~ ees''8 r8 bes'8 |
+ees''4. g''4 bes'8 | c''8 f''4~ f''4 ees''8 | d''4.~ d''8 c''8 d''8 | ees''4.~ ees''8 r8 s8
+"""
+
+[parts.Alto]
+choral_type = "alto"
+clef = "treble"
+staff_number = 1
+notes = """
+s2 s8 ees'8 | g'4.~ g'8 aes'8 g'8 | ees'4. ees'4 ees'8 | d'4.~ d'8 c'8 d'8 | ees'4.~ ees'8 r8 ees'8 |
+g'4.~ g'8 aes'8 g'8 | ees'4. ees'4 ees'8 | d'4.~ d'8 c'8 d'8 | ees'4.~ ees'8 r8 g'8 |
+aes'4.~ aes'8 g'8 aes'8 | g'4. ees'4 g'8 | f'4.~ f'8 ees'8 d'8 | ees'4.~ ees'8 r8 g'8 |
+aes'4.~ aes'8 g'8 aes'8 | g'4. ees'4 ees'8 | d'4.~ d'8 d'8 d'8 | ees'4.~ ees'8 r8 ees'8@c |
+ees'8 ees'8 ees'8 ees'8 ees'8 ees'8 | ees'8 ees'8 ees'8 ees'8 r8 ees'8 | d'8 d'8 d'8 d'8 ees'8 f'8 | ees'8 ees'8 ees'8 ees'8 r8 ees'8 |
+ees'8 ees'8 ees'8 ees'8 ees'8 ees'8 | ees'8 ees'8 ees'8 ees'8 ees'8 ees'8 | d'8 d'8 d'8 d'8 bes8 bes8 | bes4.~ bes8 r8 ees'8 |
+ees'8 ees'8 ees'8 ees'8 ees'8 ees'8 | ees'8 ees'8 ees'8 ees'8 r8 ees'8 | d'8 d'8 d'8 d'8 ees'8 f'8 | ees'8 ees'8 ees'8 ees'8 r8 ees'8 |
+g'8 g'8 g'8 g'8 g'8 g'8 | ees'8 ees'8 ees'8 aes'8 aes'8 aes'8 | g'8 g'8 g'8 f'8 f'8 f'8 | ees'4.~ ees'8 r8 s8
+"""
+
+[parts.Tenor]
+choral_type = "tenor"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 s8 ees'8 | ees'4.~ ees'8 ees'8 ees'8 | ees'4. bes4 bes8 | bes4.~ bes8 bes8 bes8 | bes4.~ bes8 r8 bes8 |
+ees'4.~ ees'8 ees'8 ees'8 | ees'4. g4 bes8 | bes4.~ bes8 bes8 aes8 | g4.~ g8 r8 ees8 |
+ees'4.~ ees'8 ees'8 ees'8 | ees'4. bes4 bes8 | bes4.~ bes8 bes8 bes8 | bes4.~ bes8 r8 ees8 |
+ees'4.~ ees'8 ees'8 ees'8 | ees'4. bes4 g8 | f4.~ f8 f8 aes8 | g4.~ g8 r8 bes8@c |
+bes8 bes8 bes8 bes8 bes8 bes8 | c'8 c'8 c'8 c'8 r8 c'8 | bes8 bes8 bes8 bes8 bes8 bes8 | bes8 bes8 bes8 bes8 r8 bes8 |
+c'8 c'8 c'8 c'8 c'8 c'8 | bes8 bes8 bes8 bes8 bes8 bes8 | bes8 bes8 bes8 bes8 bes8 bes8 | bes4.~ bes8 r8 bes8 |
+bes8 bes8 bes8 bes8 bes8 bes8 | c'8 c'8 c'8 c'8 r8 c'8 | bes8 bes8 bes8 bes8 bes8 bes8 | bes8 bes8 bes8 bes8 r8 ees'8 |
+ees'8 ees'8 ees'8 ees'8 ees'8 ees'8 | c'8 c'8 c'8 ees'8 ees'8 ees'8 | bes8 bes8 bes8 bes8 bes8 bes8 | bes4.~ bes8 r8 s8
+"""
+
+[parts.Bass]
+choral_type = "bass"
+clef = "bass"
+staff_number = 2
+notes = """
+s2 s8 ees8 | ees4.~ ees8 ees8 ees8 | ees4. ees4 ees8 | bes,4.~ bes,8 bes,8 bes,8 | ees4.~ ees8 r8 ees8 |
+ees4.~ ees8 ees8 ees8 | ees4. ees4 ees8 | bes,4.~ bes,8 bes,8 bes,8 | ees4.~ ees8 r8 ees8 |
+aes,4.~ aes,8 aes,8 aes,8 | ees4. ees4 ees8 | bes,4.~ bes,8 bes,8 bes,8 | ees4.~ ees8 r8 ees8 |
+aes,4.~ aes,8 aes,8 aes,8 | ees4. ees4 ees8 | bes,4.~ bes,8 bes,8 bes,8 | ees4.~ ees8 r8 ees8@c |
+ees8 ees8 ees8 ees8 ees8 ees8 | aes,8 aes,8 aes,8 aes,8 r8 aes,8 | bes,8 bes,8 bes,8 bes,8 bes,8 bes,8 | ees8 ees8 ees8 ees8 r8 ees8 |
+aes,8 aes,8 aes,8 aes,8 aes,8 aes,8 | ees8 ees8 ees8 ees8 ees8 ees8 | bes,8 bes,8 bes,8 bes,8 bes,8 bes,8 | ees4.~ ees8 r8 ees8 |
+ees8 ees8 ees8 ees8 ees8 ees8 | aes,8 aes,8 aes,8 aes,8 r8 aes,8 | bes,8 bes,8 bes,8 bes,8 bes,8 bes,8 | ees8 ees8 ees8 ees8 r8 ees8 |
+ees8 ees8 ees8 ees8 ees8 ees8 | aes8 aes8 aes8 aes8 aes8 aes8 | bes8 bes8 bes8 bes,8 bes,8 bes,8 | ees4.~ ees8 r8 s8
+"""
+
+[lyrics.1]
+text = "Ho -- san -- na to Je -- sus, our Sav -- iour and King, His cross and His tri -- umph we joy -- ful -- ly sing; With hearts and with voic -- es to -- geth -- er we’ll raise, A cho -- rus of high- -- sound -- ing notes to His praise."
+
+[parts.Soprano2.lyrics.1]
+text = ""
+
+[lyrics.2]
+text = "For Je -- sus is wor -- thy all praise to re -- ceive, He came in His mer -- cy our woes to re -- lieve, He died to re -- deem us from sin and from hell, That we with the an -- gels in glo -- ry might dwell."
+
+[parts.Soprano2.lyrics.2]
+text = ""
+
+[lyrics.3]
+text = "For us He was tor -- tured, and wound -- ed, and slain, For us He was sub -- ject to an -- guish and pain; In love and com -- pas -- sion He poured out His blood, And laid down His life a rich ran -- som to God."
+
+[parts.Soprano2.lyrics.3]
+text = ""
+
+[lyrics.4]
+text = "Ho -- san -- na, ho -- san -- na to Je -- sus on high, Ex -- alt -- ed He reigns far a -- bove the bright sky; There el -- ders with joy cast their crowns at His feet, And ser -- aphs with rap -- ture His prais -- es re -- peat."
+
+[parts.Soprano2.lyrics.4]
+text = ""
+
+[lyrics.chorus]
+text = "Yes, mu -- sic, sweet mu -- sic with glad -- ness we’ll bring, Yes, mu -- sic, sweet mu -- sic with glad -- ness we’ll bring, And lay on the al -- tar, and lay on the al -- tar of Je -- sus, of Je -- sus our King We’ll laud and ex -- tol His a -- dor -- a -- ble name, We’ll laud and ex -- tol His a -- dor -- a -- ble name, And shout to His hon -- or, and shout to His hon -- or, With joy -- ful, with joy -- ful ac -- claim."
+
+[parts.Soprano2.lyrics.chorus]
+text = "Yes, mu -- sic, sweet mu -- sic with glad -- ness we’ll bring, And lay on the al -- tar of Je -- sus our King We’ll laud and ex -- tol His a -- dor -- a -- ble name And shout to His hon -- or with joy -- ful ac -- claim."
